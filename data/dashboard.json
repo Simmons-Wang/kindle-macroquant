@@ -1,20 +1,28 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T14:44Z",
+ "generated_utc": "2026-11-30T15:39Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "Lagarde 14:30/09:30 + 16:30/11:30 · EZ HICP Tue 10:00/05:00 · ISM 15:00/10:00"
+  "alert": "ESRB 16:30/11:30 · Tue EZ HICP 10:00/05:00 · ISM 15:00/10:00"
  },
  "review": {
-  "date": "Mon 30 + weekend · as of 14:44 GMT",
+  "date": "Mon 30 + weekend · as of 15:39 GMT",
   "rows": [
    {
-    "when": "14:36",
+    "when": "~15:01",
     "cat": "RISK",
-    "event": "US open: Nasdaq up over 1%",
-    "result": "S&P +0.65%, Nasdaq +1.09%, Dow +0.35%, Russell 2000 +1.71%",
-    "impact": "As of 14:36: VIX 23.68 (-0.13); UST 10Y 4.944%, +0.8bp; WTI Jan $84.75, +2.0% (Yahoo)"
+    "event": "US stocks up; tech leads",
+    "result": "S&P +0.47%, Nasdaq +0.79%, Dow +0.28%, Russell 2000 +0.34%",
+    "impact": "VIX 23.13 (-0.68); UST 10Y 4.955%, +1.9bp; WTI Jan $83.91, +1.0% (Yahoo; snapshot time approx)"
+   },
+   {
+    "when": "14:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Lagarde at EP ECON",
+    "result": "Measured approach still apt; 2026 GDP seen above Sept forecast",
+    "impact": "No rate-path pre-commitment (ECB); EUR/USD near YTD low, 1.0882 support; reaction to speech n/v (KBC)"
    },
    {
     "when": "13:00",
@@ -45,14 +53,6 @@
     "event": "S&P: France outlook negative",
     "result": "S&P revised France outlook to negative; action time n/v",
     "impact": "Euro fell vs USD (MarketScreener 11:12 CET); size, OAT spread n/v"
-   },
-   {
-    "when": "Sun",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Hormuz: mines, US strike",
-    "result": "IRGC claims 2 more tankers hit mines; CENTCOM says it hit mine-laying drone",
-    "impact": "Tanker claim not independently confirmed (ABC); share of oil move due to this n/v"
    }
   ]
  },
@@ -62,11 +62,11 @@
    "tag": "Next Session",
    "rows": [
     {
-     "ldn": "14:30",
-     "ny": "09:30",
+     "ldn": "16:30",
+     "ny": "11:30",
      "cat": "CB",
-     "event": "Lagarde at EP ECON",
-     "notes": "ESRB 16:30 LDN; no remarks seen by 14:44; ECB Dec 17 framing; EUR, Bund"
+     "event": "Lagarde ESRB hearing at EP",
+     "notes": "As ESRB chair, 17:30 CET (ECB schedule); financial-stability read; EUR, Bund"
     }
    ]
   },
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.944%, +0.8bp (14:36, Yahoo) · 2Y, 2s10s, gilts, real yield n/v"
+   "v": "UST 10Y 4.955%, +1.9bp (~15:01, Yahoo) · 2Y, 2s10s, gilts, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0900, -0.3% (FXStreet, time n/v) · GBP, JPY, AUD, DXY live n/v"
+   "v": "EUR/USD near YTD low, 1.0882 support (KBC 15:12) · GBP, JPY, AUD, DXY live n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.68, -0.13 · S&P +0.65%, NDX Comp +1.09% (14:36) · term, skew, gamma n/v"
+   "v": "VIX 23.13, -0.68 · S&P +0.47%, NDX Comp +0.79% (~15:01) · term, skew, gamma n/v"
   }
  ],
- "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge"
+ "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge·ECB·KBC"
 }
