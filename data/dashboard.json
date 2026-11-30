@@ -1,21 +1,28 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T13:38Z",
+ "generated_utc": "2026-11-30T14:44Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "Lagarde 14:30/09:30 · EZ HICP Tue 10:00/05:00 · US ISM Tue 15:00/10:00"
+  "alert": "Lagarde 14:30/09:30 + 16:30/11:30 · EZ HICP Tue 10:00/05:00 · ISM 15:00/10:00"
  },
  "review": {
-  "date": "Mon 30 + weekend · as of 13:38 GMT",
+  "date": "Mon 30 + weekend · as of 14:44 GMT",
   "rows": [
+   {
+    "when": "14:36",
+    "cat": "RISK",
+    "event": "US open: Nasdaq up over 1%",
+    "result": "S&P +0.65%, Nasdaq +1.09%, Dow +0.35%, Russell 2000 +1.71%",
+    "impact": "As of 14:36: VIX 23.68 (-0.13); UST 10Y 4.944%, +0.8bp; WTI Jan $84.75, +2.0% (Yahoo)"
+   },
    {
     "when": "13:00",
     "cat": "ECO",
     "imp": "H",
     "event": "German flash CPI (Nov)",
     "result": "CPI 2.6% vs 2.7% | 2.8%; HICP 2.7% vs 2.7% | 2.8%; core 2.2% | 2.1%",
-    "impact": "Market reaction n/v. States cooled too: Bavaria 2.6% | 2.8%, NRW 2.5% | 2.7% (Reuters)"
+    "impact": "EUR/USD 1.0900, -0.3% on day; no immediate move (FXStreet, which prints CPI 2.8%: conflicts)"
    },
    {
     "when": "Mon am",
@@ -46,13 +53,6 @@
     "event": "Hormuz: mines, US strike",
     "result": "IRGC claims 2 more tankers hit mines; CENTCOM says it hit mine-laying drone",
     "impact": "Tanker claim not independently confirmed (ABC); share of oil move due to this n/v"
-   },
-   {
-    "when": "Sun",
-    "cat": "RISK",
-    "event": "Spain general election",
-    "result": "80% counted: PP 133, Vox 51, UPN 2 = 186 vs 176 majority; PSOE 117",
-    "impact": "08:16: IBEX +1.1%, Euro Stoxx +0.8%, DAX +0.6%; Spanish banks up 08:24; Bono spread n/v"
    }
   ]
  },
@@ -66,7 +66,7 @@
      "ny": "09:30",
      "cat": "CB",
      "event": "Lagarde at EP ECON",
-     "notes": "ESRB 16:30 LDN; ECB Dec 17 hike framing; EUR, Bund"
+     "notes": "ESRB 16:30 LDN; no remarks seen by 14:44; ECB Dec 17 framing; EUR, Bund"
     }
    ]
   },
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.917%, -1.6bp (12:46) · Fri 2Y 4.685%, 2s10s 23bp (Saxo) · gilt, real n/v"
+   "v": "UST 10Y 4.944%, +0.8bp (14:36, Yahoo) · 2Y, 2s10s, gilts, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0905 JPY 159.70 (AP, by 13:23) · GBP, AUD, DXY n/v"
+   "v": "EUR/USD 1.0900, -0.3% (FXStreet, time n/v) · GBP, JPY, AUD, DXY live n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.81 (Fri) · S&P fut +0.5%, NDX fut +1.0% (12:46) · live VIX, term, gamma n/v"
+   "v": "VIX 23.68, -0.13 · S&P +0.65%, NDX Comp +1.09% (14:36) · term, skew, gamma n/v"
   }
  ],
- "sources": "Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge"
+ "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge"
 }
