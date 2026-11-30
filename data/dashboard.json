@@ -1,28 +1,28 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T18:39Z",
+ "generated_utc": "2026-11-30T19:38Z",
  "summary": {
   "regime": "Hawkish CBs: Fed Dec 9 hike >99% (TradingNews); BoJ Dec hike ~75% to >85%; UST 10Y ~4.98%. Hormuz mine risk.",
   "alert": "Tue: EZ HICP 10:00/05:00 · ISM mfg + JOLTS 15:00/10:00 · MRVL AMC"
  },
  "review": {
-  "date": "Mon 30 + weekend · as of 18:39 GMT",
+  "date": "Mon 30 + weekend · as of 19:38 GMT",
   "rows": [
    {
-    "when": "18:34",
+    "when": "19:04",
     "cat": "RISK",
-    "event": "US afternoon: tech extends gains",
-    "result": "S&P +0.69%, Nasdaq +1.30%, Dow +0.21%, Russell 2000 +0.26%",
-    "impact": "VIX 21.92 (-1.89); 10Y 4.949%, +1.3bp; Jan crude $83.25, +0.2% (Yahoo, as of 18:34)"
+    "event": "US afternoon: tech leads rally",
+    "result": "S&P +0.79%, Nasdaq +1.39%, Dow +0.34%, Russell 2000 +0.08%",
+    "impact": "VIX 22.20 (-6.76%); 10Y 4.936%, chg n/v; Jan crude $82.83, -0.3% (Yahoo, as of 19:04)"
    },
    {
     "when": "14:30",
     "cat": "CB",
     "imp": "H",
     "event": "Lagarde at EP ECON",
-    "result": "Measured approach still apt; 2026 GDP seen above Sept forecast",
-    "impact": "No rate-path pre-commitment (ECB); EUR/USD near YTD low (KBC); speech reaction n/v"
+    "result": "No pre-set rate path; 2026 GDP seen above Sept forecast",
+    "impact": "EUR/USD 1.0886, -0.44%; DXY +0.41% (~15:55); BigGo ties euro fall mainly to USD strength"
    },
    {
     "when": "13:00",
@@ -66,7 +66,7 @@
      "ny": "11:30",
      "cat": "CB",
      "event": "Lagarde ESRB hearing at EP",
-     "notes": "Due 17:30 CET as ESRB Chair (ECB); ESRB remarks not found as of 18:39; EUR, Bund"
+     "notes": "Due 17:30 CET as ESRB Chair (ECB, earlier run); ESRB remarks not found as of 19:38"
     }
    ]
   },
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.949% +1.3bp (18:34) · 2Y 4.76% +5.6bp (am ET) · gilts, real yld n/v"
+   "v": "UST 10Y 4.936% (19:04) · 2Y 4.747% (~15:55) · gilts, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0886 · GBP <1.31 · USD/JPY 159.56 · AUD ~0.66 · DXY 104.44 (~15:26)"
+   "v": "EUR/USD 1.0886 · DXY 104.40 (~15:55) · GBP, USD/JPY, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 21.92, -1.89 (18:34, Yahoo) · term, skew, gamma n/v"
+   "v": "VIX 22.20, -6.76% (19:04, Yahoo) · term, skew, gamma n/v"
   }
  ],
- "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge·ECB·KBC·TradingNews·Investrade·Newsquawk"
+ "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge·ECB·KBC·TradingNews·Investrade·Newsquawk·BigGo"
 }
