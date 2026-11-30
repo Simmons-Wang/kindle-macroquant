@@ -1,13 +1,13 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T09:38Z",
+ "generated_utc": "2026-11-30T10:38Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "Today DE CPI 13:00/08:00 · Lagarde 14:30/09:30 · Tue HICP 10:00/05:00 LDN/NY"
+  "alert": "DE states softer; CPI 13:00/08:00 · Lagarde 14:30/09:30 · HICP Tue 10:00/05:00"
  },
  "review": {
-  "date": "Fri 27 + overnight · as of 09:38 GMT",
+  "date": "Fri 27 + overnight · as of 10:38 GMT",
   "rows": [
    {
     "when": "Mon am",
@@ -79,7 +79,7 @@
      "cat": "ECO",
      "imp": "H",
      "event": "EZ flash HICP (Nov)",
-     "notes": "Cons 4.0% | 4.0% (CMC); ECB Dec 17 'final hike' pricing"
+     "notes": "Cons 3.9% (Reuters) vs 4.0% (CMC) | 4.0%; ECB Dec 17 hike pricing"
     },
     {
      "ldn": "15:00",
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST Fri 2Y 4.685% 10Y 4.918% · Bund 10Y 3.278% (Mon am, Reuters) · gilts, real n/v"
+   "v": "UST 10Y 4.926% (Investing, time n/s) · Fri 2Y 4.685% (Saxo) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD -0.15% (08:30) · DXY +0.16% (08:02) · USD/JPY hit 159.70 early · GBP, AUD n/v"
+   "v": "Asia: EUR 1.0925 GBP 1.3086 AUD .6636 · JPY 159.69 later · DXY 104.28 (time n/s)"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50 (Saxo) · SKEW, gamma n/v"
+   "v": "VIX 23.50 (Investing, time n/s); Fri 23.81 · VIX3M 23.82, SKEW 145.9 Saxo · gamma n/v"
   }
  ],
- "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg·investingLive·ICMarkets·Wisevoter·Reuters/Investing"
+ "sources": "Saxo·Investing/Reuters·TheLibrary·investingLive·IC·WTAQ·ABC·FXBrokerTrust·Bloomberg·BLS·IR·AP·CMC·Edge"
 }
