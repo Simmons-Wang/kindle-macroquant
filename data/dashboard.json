@@ -1,14 +1,22 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T10:38Z",
+ "generated_utc": "2026-11-30T11:39Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "DE states softer; CPI 13:00/08:00 · Lagarde 14:30/09:30 · HICP Tue 10:00/05:00"
+  "alert": "German CPI 13:00/08:00 · Lagarde 14:30/09:30 · EZ HICP Tue 10:00/05:00"
  },
  "review": {
-  "date": "Fri 27 + overnight · as of 10:38 GMT",
+  "date": "Mon 30 + weekend · as of 11:39 GMT",
   "rows": [
+   {
+    "when": "Mon am",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "German state CPIs (Nov)",
+    "result": "Bav 2.6% | 2.8%; NRW 2.5% | 2.7%; BW 2.5% | 2.7%; L.Sax 2.8% | 2.9%",
+    "impact": "Nat'l HICP cons 2.7% | 2.8% at 13:00; reaction n/v. Earlier am Bund 10Y 3.278% steady (Investing)"
+   },
    {
     "when": "Mon am",
     "cat": "CB",
@@ -45,14 +53,6 @@
     "event": "OPEC+ meeting",
     "result": "Q1 2027 targets unchanged; 2027 quota decision deferred to June",
     "impact": "Am: Brent Feb $92.2 +1.5%, WTI $84.40 +1.6%; gold ~$3,665 off $3,704 high (Saxo)"
-   },
-   {
-    "when": "Fri 27",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "S&P: France outlook negative",
-    "result": "A+ affirmed; outlook to negative from stable",
-    "impact": "Mon 08:30: EUR/USD -0.15% (all drivers); OAT yield, OAT-Bund spread today n/v"
    }
   ]
  },
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.926% (Investing, time n/s) · Fri 2Y 4.685% (Saxo) · gilts, real n/v"
+   "v": "Bund 10Y 3.278% (am) · Fri UST 2Y 4.685% 10Y 4.918% (Saxo) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "Asia: EUR 1.0925 GBP 1.3086 AUD .6636 · JPY 159.69 later · DXY 104.28 (time n/s)"
+   "v": "EUR 1.0907 GBP 1.3064 JPY 159.67 DXY 104.23 (Investing, seen 11:39) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.50 (Investing, time n/s); Fri 23.81 · VIX3M 23.82, SKEW 145.9 Saxo · gamma n/v"
+   "v": "VIX 23.81 (Fri) · VIX3M 23.82, SKEW 145.9 (Saxo) · live VIX, gamma n/v"
   }
  ],
- "sources": "Saxo·Investing/Reuters·TheLibrary·investingLive·IC·WTAQ·ABC·FXBrokerTrust·Bloomberg·BLS·IR·AP·CMC·Edge"
+ "sources": "Saxo·Investing/Reuters·KFGO·investingLive·IC·WTAQ·ABC·FXBrokerTrust·Bloomberg·BLS·IR·AP·CMC·Edge"
 }
