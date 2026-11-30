@@ -1,13 +1,13 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T08:10Z",
+ "generated_utc": "2026-11-30T08:40Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "Today Lagarde 14:30 LDN/09:30 NY · Tue ISM+JOLTS 15:00/10:00 · MRVL AMC"
+  "alert": "Today DE CPI 13:00/08:00 · Lagarde 14:30/09:30 · Tue HICP 10:00/05:00 LDN/NY"
  },
  "review": {
-  "date": "Fri 27 + overnight · as of 08:10 GMT",
+  "date": "Fri 27 + overnight · as of 08:40 GMT",
   "rows": [
    {
     "when": "Mon am",
@@ -37,7 +37,7 @@
     "cat": "RISK",
     "event": "Spain general election",
     "result": "80% counted: PP 133, Vox 51, UPN 2 = 186 vs 176 majority; PSOE 117",
-    "impact": "IBEX futures +1.4% (07:31); Euro Stoxx 50 fut +0.6% (06:20); Bono spread n/v"
+    "impact": "At 08:16: IBEX +1.1%, Euro Stoxx +0.8%, DAX +0.6%; NDX fut +1.2%; Bono spread n/v"
    },
    {
     "when": "Sun",
@@ -74,12 +74,12 @@
    "date": "Tue, Dec 1",
    "rows": [
     {
-     "ldn": "n/v",
-     "ny": "",
+     "ldn": "10:00",
+     "ny": "05:00",
      "cat": "ECO",
      "imp": "H",
      "event": "EZ flash HICP (Nov)",
-     "notes": "Time n/v; cons 4.0% | 4.0% (CMC); ECB Dec 17 'final hike' pricing"
+     "notes": "Cons 4.0% | 4.0% (CMC); ECB Dec 17 'final hike' pricing"
     },
     {
      "ldn": "15:00",
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST Fri 2Y 4.69% 10Y 4.92-4.94% · long end +3bp early Mon · gilts, JGB, real n/v"
+   "v": "UST Fri 2Y 4.685% 10Y 4.918% · long end +3bp early Mon (Saxo) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "USD/JPY 159.70 early, later ~159.5 · EUR held 1.09, GBP <1.31 (06:20) · AUD n/v"
+   "v": "Early Mon: USD/JPY to 159.70, EUR near 1.09 (Saxo) · GBP, AUD live n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50, SKEW 145.90 (04:00) · gamma n/v"
+   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50 (Saxo ~04:00 LDN) · SKEW, gamma n/v"
   }
  ],
- "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg"
+ "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg·investingLive·ICMarkets"
 }
