@@ -1,20 +1,20 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T15:39Z",
+ "generated_utc": "2026-11-30T16:38Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
-  "alert": "ESRB 16:30/11:30 · Tue EZ HICP 10:00/05:00 · ISM 15:00/10:00"
+  "alert": "Lagarde ESRB from 16:30/11:30 · Tue EZ HICP 10:00/05:00 · ISM 15:00/10:00"
  },
  "review": {
-  "date": "Mon 30 + weekend · as of 15:39 GMT",
+  "date": "Mon 30 + weekend · as of 16:38 GMT",
   "rows": [
    {
-    "when": "~15:01",
+    "when": "~16:40",
     "cat": "RISK",
-    "event": "US stocks up; tech leads",
-    "result": "S&P +0.47%, Nasdaq +0.79%, Dow +0.28%, Russell 2000 +0.34%",
-    "impact": "VIX 23.13 (-0.68); UST 10Y 4.955%, +1.9bp; WTI Jan $83.91, +1.0% (Yahoo; snapshot time approx)"
+    "event": "US stocks mixed; tech leads",
+    "result": "S&P +0.35%, Nasdaq +0.81%, Dow +0.07%, Russell 2000 -0.34%",
+    "impact": "VIX 23.30 (-0.51); UST 10Y 4.976%, +4bp; WTI Jan $84.21, +1.36% (Yahoo; quote time not shown)"
    },
    {
     "when": "14:30",
@@ -66,7 +66,7 @@
      "ny": "11:30",
      "cat": "CB",
      "event": "Lagarde ESRB hearing at EP",
-     "notes": "As ESRB chair, 17:30 CET (ECB schedule); financial-stability read; EUR, Bund"
+     "notes": "Due 17:30 CET (ECB); no remarks found as of 16:38; financial-stability read; EUR, Bund"
     }
    ]
   },
@@ -206,15 +206,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.955%, +1.9bp (~15:01, Yahoo) · 2Y, 2s10s, gilts, real yield n/v"
+   "v": "UST 10Y 4.976%, +4bp (~16:40, Yahoo) · 2Y, 2s10s, gilts, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD near YTD low, 1.0882 support (KBC 15:12) · GBP, JPY, AUD, DXY live n/v"
+   "v": "EUR/USD, GBP/USD, USD/JPY, AUD/USD, DXY: reliable live quotes n/v this run"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.13, -0.68 · S&P +0.47%, NDX Comp +0.79% (~15:01) · term, skew, gamma n/v"
+   "v": "VIX 23.30, -0.51 · S&P +0.35%, Nasdaq +0.81% (~16:40) · term, skew, gamma n/v"
   }
  ],
  "sources": "FXStreet·Yahoo·Saxo·InvestingLive·AP·MarketScreener·Reuters·IC·ABC·FXBrokerTrust·Bloomberg·BLS·IR·CMC·Edge·ECB·KBC"
