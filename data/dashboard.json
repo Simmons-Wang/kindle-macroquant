@@ -1,13 +1,13 @@
 {
  "session": "MON 30 NOV 2026",
  "edition": "LIVE",
- "generated_utc": "2026-11-30T08:40Z",
+ "generated_utc": "2026-11-30T09:38Z",
  "summary": {
   "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
   "alert": "Today DE CPI 13:00/08:00 · Lagarde 14:30/09:30 · Tue HICP 10:00/05:00 LDN/NY"
  },
  "review": {
-  "date": "Fri 27 + overnight · as of 08:40 GMT",
+  "date": "Fri 27 + overnight · as of 09:38 GMT",
   "rows": [
    {
     "when": "Mon am",
@@ -37,7 +37,7 @@
     "cat": "RISK",
     "event": "Spain general election",
     "result": "80% counted: PP 133, Vox 51, UPN 2 = 186 vs 176 majority; PSOE 117",
-    "impact": "At 08:16: IBEX +1.1%, Euro Stoxx +0.8%, DAX +0.6%; NDX fut +1.2%; Bono spread n/v"
+    "impact": "08:16: IBEX +1.1%, Euro Stoxx +0.8%, DAX +0.6%; Spanish banks up 08:24; Bono spread n/v"
    },
    {
     "when": "Sun",
@@ -47,12 +47,12 @@
     "impact": "Am: Brent Feb $92.2 +1.5%, WTI $84.40 +1.6%; gold ~$3,665 off $3,704 high (Saxo)"
    },
    {
-    "when": "19:00",
+    "when": "Fri 27",
     "cat": "RISK",
     "imp": "H",
-    "event": "US bond early close",
-    "result": "2Y 4.69% +8bp, 10Y 4.94% +9bp, 30Y 5.33% +9bp; bear flattener",
-    "impact": "DXY 104.04 +0.36%, EUR/USD 1.0939 -0.36%, USD/JPY 159.55 +0.26%; FedWatch Dec hike 97.4%"
+    "event": "S&P: France outlook negative",
+    "result": "A+ affirmed; outlook to negative from stable",
+    "impact": "Mon 08:30: EUR/USD -0.15% (all drivers); OAT yield, OAT-Bund spread today n/v"
    }
   ]
  },
@@ -206,16 +206,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST Fri 2Y 4.685% 10Y 4.918% · long end +3bp early Mon (Saxo) · gilts, real n/v"
+   "v": "UST Fri 2Y 4.685% 10Y 4.918% · Bund 10Y 3.278% (Mon am, Reuters) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "Early Mon: USD/JPY to 159.70, EUR near 1.09 (Saxo) · GBP, AUD live n/v"
+   "v": "EUR/USD -0.15% (08:30) · DXY +0.16% (08:02) · USD/JPY hit 159.70 early · GBP, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50 (Saxo ~04:00 LDN) · SKEW, gamma n/v"
+   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50 (Saxo) · SKEW, gamma n/v"
   }
  ],
- "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg·investingLive·ICMarkets"
+ "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg·investingLive·ICMarkets·Wisevoter·Reuters/Investing"
 }
