@@ -1,13 +1,13 @@
 {
  "session": "TUE 01 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-01T12:38Z",
+ "generated_utc": "2026-12-01T13:38Z",
  "summary": {
   "regime": "Hawkish CBs: Fed Dec 9 hike priced; EZ HICP soft at 3.7% before ECB Dec 17. Oil up",
   "alert": "14:00/09:00 Huang · 15:00/10:00 ISM+JOLTS · MRVL call 21:30/16:30"
  },
  "review": {
-  "date": "Tue, Dec 1 · as of 12:38 GMT",
+  "date": "Tue, Dec 1 · as of 13:38 GMT",
   "rows": [
    {
     "when": "10:00",
@@ -159,7 +159,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "FOMC decision + SEP",
-     "notes": "Range 3.75-4.00%; +25bp ~97%, +50bp ~3% (RateWatch); presser 14:30 ET"
+     "notes": "Range 3.75-4.00%; hike fully priced, +50bp ~5.7% (FedWatch/Reuters); presser 14:30 ET"
     },
     {
      "ldn": "AMC",
@@ -194,16 +194,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.77 · 10Y hi 4.98 · gilt 2Y 4.94 · 10Y 5.24 (times n/v) · Bund 10Y 3.29 (10:35)"
+   "v": "UST 2Y 4.77 · 10Y hi 4.98 (Reuters by 11:56) · gilts n/v · Bund 10Y 3.29 (10:35)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0915 · GBP 1.3071 · JPY 159.80 · DXY 104.19 (am, time n/v) · AUD n/v"
+   "v": "EUR 1.0915 · GBP 1.3071 · JPY 159.80 · DXY 104.19 (Reuters by 11:56) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.56 (pre-US, time n/v) vs 21.96 close · term · SKEW · gamma n/v"
+   "v": "VIX 20.97 -4.5% (Yahoo, pre-US c.11:48) vs 21.96 close · term · SKEW · gamma n/v"
   }
  ],
- "sources": "Yahoo·Finwire/Reuters·PreMarketDaily·TradingEcon·Investing; earlier: Euronews·Investing·Tickmill; PiQ·JBizNews·MarketSpeaker·SquawkNews·Saxo·TraderFactor·Bloomberg·TheStar·TradingEcon·Vista·BLS·BoC·IR·financecalendar"
+ "sources": "Reuters via Yerepouni·Yahoo; earlier: PreMarketDaily·TradingEcon·Investing·Euronews·Tickmill·PiQ·JBizNews·MarketSpeaker·SquawkNews·Saxo·TraderFactor·Bloomberg·TheStar·Vista·BLS·BoC·IR·financecalendar"
 }
