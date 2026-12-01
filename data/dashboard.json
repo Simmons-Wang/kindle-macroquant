@@ -1,13 +1,13 @@
 {
  "session": "TUE 01 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-01T06:10Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-01T08:09Z",
  "summary": {
   "regime": "Hawkish CBs: Fed Dec 9 +25bp ~97% (RateWatch); BoJ Dec hike ~80% OIS; ECB Dec 17 ~91-93%. O/N: China PMI 49.4, HSI -1.1%, ES +0.1%, DXY 104.4",
   "alert": "10:00/05:00 EZ HICP · 15:00/10:00 ISM+JOLTS · MRVL call 21:30/16:30"
  },
  "review": {
-  "date": "Mon, Nov 30",
+  "date": "Mon, Nov 30 · as of 08:09 GMT",
   "rows": [
    {"when": "21:00", "cat": "RISK", "imp": "H", "event": "US close: AI/chips lead",
     "result": "S&P 7,345 +0.65%, Nasdaq +1.45%, Dow +0.1%; worst Nov since 2008",
@@ -65,9 +65,9 @@
   ]}
  ],
  "levels": [
-  {"k": "RATES", "v": "UST 2Y 4.77% · 10Y 4.97% (+~3bp Asia, 02:00) · 2s10s ~20bp · 10Y real 2.81% · gilts n/v"},
-  {"k": "FX", "v": "EUR 1.0889 · GBP 1.3042 · JPY 159.59 · AUD 0.6610 · DXY 104.39 (02:00-04:40 GMT)"},
-  {"k": "VOL", "v": "VIX 21.72 Mon close (-8.8%, Vista) · term structure, skew, dealer gamma n/v"}
+  {"k": "RATES", "v": "UST 10Y 4.98% +2bp (06:16) · 2Y, 2s10s, real 10Y, gilts n/v"},
+  {"k": "FX", "v": "EUR ~1.0883 · GBP ~1.3041 · JPY ~159.61 (indic. early Asia) · AUD 0.6633 (06:42)"},
+  {"k": "VOL", "v": "VIX live n/v · Fri close 23.81, VIX3M/VIX 1.00, SKEW 145.9 (Saxo) · gamma n/v"}
  ],
- "sources": "Fool·Vista·Saxo·PiQ·PeterLewis·TraderFactor·MUFG·FatTail·AdmiralMkts·TradingEcon·financecalendar·BLS·BoC·IR(MRVL·CRM·AVGO)"
+ "sources": "Fool·Vista·Saxo·PiQ·PeterLewis·TraderFactor·MUFG·FatTail·AdmiralMkts·TradingEcon·financecalendar·BLS·BoC·IR(MRVL·CRM·AVGO)·FinancialJuice·FinScans"
 }
