@@ -1,14 +1,22 @@
 {
  "session": "TUE 01 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-01T18:38Z",
+ "generated_utc": "2026-12-01T19:37Z",
  "summary": {
   "regime": "UST 10Y >5%, Fed Dec 9 hike priced; soft EZ HICP before ECB Dec 17. Oil up on Hormuz",
   "alert": "MRVL call 21:30/16:30 · Wed ADP 13:15/08:15"
  },
  "review": {
-  "date": "Tue, Dec 1 · as of 18:38 GMT",
+  "date": "Tue, Dec 1 · as of 19:37 GMT",
   "rows": [
+   {
+    "when": "19:04",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Oil up >4%; stocks hold gains",
+    "result": "Hormuz shipping attacks, Houthi strikes on Saudi energy sites",
+    "impact": "19:04: Brent >$91 +4%+, WTI $86.22 +4.6%; S&P +0.92%, NDX Comp +1.33%, VIX 19.42; 10Y 5.05% (Yahoo)"
+   },
    {
     "when": "17:24",
     "cat": "RISK",
@@ -16,14 +24,6 @@
     "event": "UST 10Y holds >5%; USD turns up",
     "result": "10Y 5.050% (+12.4bp), 2Y 4.833% (+9.8bp); Dec 9 50bp odds 11.1%",
     "impact": "17:24: USD/JPY 160.44 +0.53%, EUR/USD 1.0858 -0.2%; S&P +0.8%, NDX +1.3%; gilt 10Y +7.8bp (investingLive)"
-   },
-   {
-    "when": "17:06",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Oil jumps c.5%; Gulf attacks",
-    "result": "After Hormuz tanker-mine, Saudi attack reports; Brent Feb range $90.45-94.33",
-    "impact": "17:06: WTI c.$86.5; S&P c.+0.7%, Nasdaq c.+1%, 10Y c.5.05% (Private Banker)"
    },
    {
     "when": "15:00",
@@ -181,7 +181,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "17:24: UST 2Y 4.83 10Y 5.05 (2s10s c.+22bp) · gilt 10Y 5.26 · gilt 2Y, real n/v"
+   "v": "UST 10Y 5.05 (19:04) · 17:24: 2Y 4.83, gilt 10Y 5.26 · gilt 2Y, real n/v"
   },
   {
    "k": "FX",
@@ -189,8 +189,8 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 20.55 (pre-US, Reuters) · Mon close 21.96 · SKEW 148.5 (Saxo) · gamma n/v"
+   "v": "VIX 19.42, -11.6% (19:04, Yahoo) · term, SKEW, gamma n/v"
   }
  ],
- "sources": "investingLive·Reuters/Kitco·Saxo; earlier: PrivateBanker·Investing·ISM·Euronews·Forbes·BLS·IR"
+ "sources": "Yahoo·investingLive; earlier: Reuters/Kitco·PrivateBanker·Investing·ISM·Euronews·Forbes·BLS·IR"
 }
