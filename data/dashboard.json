@@ -1,16 +1,24 @@
 {
  "session": "TUE 01 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-01T09:39Z",
+ "generated_utc": "2026-12-01T10:41Z",
  "summary": {
-  "regime": "Hawkish CBs: Fed Dec 9 hike near-locked, ECB Dec 17 priced; BoJ ~80% OIS (Mon). Oil up on Hormuz",
-  "alert": "10:00/05:00 EZ HICP · 15:00/10:00 ISM+JOLTS · MRVL call 21:30/16:30"
+  "regime": "Hawkish CBs: Fed Dec 9 hike priced; EZ HICP soft at 3.7% before ECB Dec 17. Oil up",
+  "alert": "14:00/09:00 Huang · 15:00/10:00 ISM+JOLTS · MRVL call 21:30/16:30"
  },
  "review": {
-  "date": "Mon, Nov 30 · as of 09:39 GMT",
+  "date": "Tue, Dec 1 · as of 10:41 GMT",
   "rows": [
    {
-    "when": "Tue am",
+    "when": "10:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "EZ flash HICP (Nov) soft",
+    "result": "3.7% vs 3.9% | 4.0%; core 2.4% vs 2.6% | 2.6%; services 3.1% | 3.3%",
+    "impact": "Pre-data ECB Dec hike ~96% (CNBC via JBiz); post-release EUR, Bunds, pricing n/v"
+   },
+   {
+    "when": "am",
     "cat": "RISK",
     "imp": "H",
     "event": "Oil up: Hormuz/Saudi attacks",
@@ -18,7 +26,7 @@
     "impact": "Brent $92.21 +2.0%, WTI $84.13 +2.1% (07:30); 08:32: UST 10Y 4.98 +3bp"
    },
    {
-    "when": "21:00",
+    "when": "Mon 21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "US close: AI/chips lead",
@@ -33,7 +41,7 @@
     "impact": "DXY 104.43 +0.4% (high 104.59); EUR/USD 1.0882 -0.49%; WTI $82.40 -0.8%"
    },
    {
-    "when": "13:00",
+    "when": "Mon 13:00",
     "cat": "ECO",
     "imp": "H",
     "event": "German CPI flash (Nov)",
@@ -46,13 +54,6 @@
     "event": "BoJ Ueda speech, Nagoya",
     "result": "Rates decided each meeting incl. Dec 17-18; underlying infl. near 2%",
     "impact": "OIS ~80% Dec hike (Saxo); USD/JPY ~159.5, under 160"
-   },
-   {
-    "when": "Mon",
-    "cat": "RISK",
-    "event": "Tesla-SpaceX merger committees",
-    "result": "Special committee exploring all-stock deal (Vista); none announced",
-    "impact": "TSLA up, % n/v; NVDA ~flat on export-control news"
    }
   ]
  },
@@ -61,14 +62,6 @@
    "date": "Tue, Dec 1",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "10:00",
-     "ny": "05:00",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "EZ flash HICP (Nov)",
-     "notes": "Cons 3.8-3.9% (srcs differ) | 4.0%; core cons n/v | 2.6%; DE HICP 2.7%; ECB Dec 17 hike priced"
-    },
     {
      "ldn": "14:00",
      "ny": "09:00",
@@ -201,16 +194,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.77 · 10Y 4.98 (08:32) · 2s10s ~+21bp · gilt 2Y 4.90, 10Y 5.20 · real n/v"
+   "v": "UST 2Y 4.775 · 10Y ~4.98 (am, time n/v) · real 10Y 2.81 · gilts n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0915 · GBP 1.3069 · JPY 159.80 (08:32) · AUD 0.6639 (time n/v)"
+   "v": "EUR 1.0883 · GBP 1.3041 · JPY 159.61 · AUD 0.6610 (~04:57, indicative)"
   },
   {
    "k": "VOL",
-   "v": "VIX 21.96 (Mon close) · VIX3M n/v · SKEW n/v · gamma n/v"
+   "v": "VIX 21.96 (Mon close) · VIX futs contango (Saxo) · SKEW n/v · gamma n/v"
   }
  ],
- "sources": "Bloomberg/Swissinfo·Investing·TheStar·Avalon·TradingEcon·XTB·TraderFactor·Admirals·Fool·Vista·Saxo·BLS·BoC·IR(MRVL·CRM·AVGO)·financecalendar"
+ "sources": "PiQ·JBizNews·MarketSpeaker·SquawkNews·Saxo·Investing·TraderFactor; carried: Bloomberg·TheStar·TradingEcon·Vista·BLS·BoC·IR·financecalendar"
 }
