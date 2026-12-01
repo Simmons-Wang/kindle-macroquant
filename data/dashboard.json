@@ -1,14 +1,22 @@
 {
  "session": "TUE 01 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-01T14:39Z",
+ "generated_utc": "2026-12-01T15:42Z",
  "summary": {
   "regime": "Hawkish CBs: Fed Dec 9 hike priced; EZ HICP soft at 3.7% before ECB Dec 17. Oil up",
-  "alert": "15:00/10:00 ISM+JOLTS · MRVL call 21:30/16:30"
+  "alert": "MRVL call 21:30/16:30 · Wed ADP 13:15/08:15"
  },
  "review": {
-  "date": "Tue, Dec 1 · as of 14:39 GMT",
+  "date": "Tue, Dec 1 · as of 15:42 GMT",
   "rows": [
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US ISM mfg + JOLTS",
+    "result": "ISM 55.4 vs 55.0 | 55.5; prices 70.2 | 75.2; JOLTS 7.74m vs 7.44m",
+    "impact": "By 15:15: UST 10Y 5.028 (4.992 earlier chart); DXY 104.68 (104.43 pre-data) (FXEmpire); 2Y n/v"
+   },
    {
     "when": "14:00",
     "cat": "RISK",
@@ -48,13 +56,6 @@
     "event": "US close: AI/chips lead",
     "result": "S&P 7,345 +0.65%, Nasdaq +1.45%, Dow +0.1%; worst Nov since 2008",
     "impact": "VIX 21.96 (-7.8%); PANW +10%, GOOGL +7.4%, MRVL ~+7%; software lower"
-   },
-   {
-    "when": "Mon",
-    "cat": "RISK",
-    "event": "UST bear-flattening, USD bid",
-    "result": "2Y 4.76% (+5.6bp), 10Y 4.96% (+2.0bp), 30Y 5.34%; real 10Y 2.81%",
-    "impact": "DXY 104.43 +0.4% (high 104.59); EUR/USD 1.0882 -0.49%; WTI $82.40 -0.8%"
    }
   ]
  },
@@ -63,14 +64,6 @@
    "date": "Tue, Dec 1",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "15:00",
-     "ny": "10:00",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "US ISM mfg (Nov) + JOLTS (Oct)",
-     "notes": "ISM 54.9 | 55.5; JOLTS 7.33m | 7.52m; Bowman bank testimony 10:00 ET"
-    },
     {
      "ldn": "AMC",
      "ny": "",
@@ -188,16 +181,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.00 +7.4bp (pre-US) · 2Y 4.77 (a.m.) · gilts n/v · Bund 10Y 3.29 (10:35)"
+   "v": "UST 10Y 5.03 (c.15:15) · 2Y 4.78 (13:25) · gilts n/v · Bund 10Y 3.29 (10:35)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0915 · GBP 1.3071 · JPY 159.80 · DXY 104.19 (Reuters, a.m.) · AUD n/v"
+   "v": "DXY 104.68 (c.15:15) · 13:25: EUR 1.0918 · GBP 1.3070 · JPY 159.78 · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.97 -4.5% (Yahoo, pre-US) vs 21.96 close · term · SKEW · gamma n/v"
+   "v": "VIX 20.55 (13:25, Reuters) vs 21.96 Mon close · term · SKEW · gamma n/v"
   }
  ],
- "sources": "Reuters via GVWire·MarketScreener; Yahoo·Forbes·CBS; earlier: Euronews·TradingEcon·Saxo·Investing·Bloomberg·BLS·BoC·IR·financecalendar"
+ "sources": "FXEmpire·ISM/PRNewswire·Investing·Reuters via Kitco; earlier: GVWire·Yahoo·Forbes·Euronews·BLS·BoC·IR·financecalendar"
 }
