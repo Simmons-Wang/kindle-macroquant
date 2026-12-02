@@ -1,14 +1,22 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T08:07Z",
+ "generated_utc": "2026-12-02T08:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike seen near-certain (~12% 50bp). Brent ~$95.6 on Mideast attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
+  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike seen near-certain (~11% 50bp). Brent ~$96 on Hormuz attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight · as of 08:07 GMT",
+  "date": "Tue, Dec 1 + overnight · as of 08:45 GMT",
   "rows": [
+   {
+    "when": "08:18",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz mine claim lifts oil",
+    "result": "Iran Guards say tankers hit mines (Saxo: unverified); Brent $96.23 +1.5%",
+    "impact": "WTI $87.86 +1.7%; FTSE +0.1% led by miners; GBP/USD 1.3019 flat (Investing.com 08:18)"
+   },
    {
     "when": "07:15",
     "cat": "RISK",
@@ -45,14 +53,6 @@
     "event": "US close: chips lead",
     "result": "S&P +0.81%, Nasdaq +1.31%, Dow +0.22%; SOX +4.7%; AMD +8.4%, MU +6%",
     "impact": "VIX 19.26 -2.7%; NVDA +2.7% on US-stake report; MSFT -2.4%, WMT -2.1% (TE)"
-   },
-   {
-    "when": "All day",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Oil jumps on Mideast attacks",
-    "result": "Brent $94.79 +4.8%, WTI $86.41 +4.9%; gold -0.45%",
-    "impact": "Gilt 2Y 4.96 +10bp, 10Y 5.26 +8bp; GBP/USD 1.3013 -0.23%; BoE Dec hike ~86% (TE, Nov 30)"
    }
   ]
  },
@@ -186,16 +186,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.85 10Y 5.07 (2s10s +22) 30Y 5.42 (Asia) · gilts, 10Y real n/v"
+   "v": "UST 2Y 4.85 10Y 5.07 (2s10s +22) · gilt 2Y 4.97 10Y 5.27 (08:18) · real n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.74 · EUR 1.0853 · JPY 160.84 · AUD 0.6618 (Asia) · GBP 1.3017 (Tue cl)"
+   "v": "EUR 1.0851 · JPY 160.83 (early Wed) · GBP 1.3019 (08:18) · DXY 104.76 (Tue cl)"
   },
   {
    "k": "VOL",
-   "v": "VIX just above 19 (Tue cl, Saxo) · term structure, SKEW, dealer gamma n/v"
+   "v": "VIX 19.26 · VIX3M 20.78 · SKEW 152.6 · MOVE 90.6 (Tue cl) · gamma n/v"
   }
  ],
- "sources": "PIQ·Investing.com·Saxo·ABC·Euronews·Fortune·TradingEconomics·Mitrade·TipRanks·SignalPro·Fed·BLS·IR"
+ "sources": "PIQ·Investing.com·Saxo·ABC·Euronews·Fortune·TradingEconomics·Mitrade·TipRanks·SignalPro·TradingPedia·Fed·BLS·IR"
 }
