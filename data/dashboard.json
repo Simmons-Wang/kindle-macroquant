@@ -1,27 +1,27 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T14:38Z",
+ "generated_utc": "2026-12-02T15:38Z",
  "summary": {
-  "regime": "UST 10Y ~5.05% after hot ISM/JOLTS; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; NQ fut -0.9%; USD/JPY ~161.4, intervention watch",
+  "regime": "UST 10Y ~5.08%; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; Nasdaq lags at open; USD/JPY ~161.4, intervention watch",
   "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + today · as of 14:38 GMT",
+  "date": "Tue, Dec 1 + today · as of 15:40 GMT",
   "rows": [
+   {
+    "when": "14:41",
+    "cat": "RISK",
+    "event": "US open: Nasdaq lags, Dow up",
+    "result": "Nasdaq -0.80%, S&P -0.16%, Dow +0.53%, R2000 +0.54%; AI/chips weigh",
+    "impact": "US10Y 5.080% +2.6bp; DXY 104.79; WTI 87.50 +1.3% (as of 14:41, JournalArta)"
+   },
    {
     "when": "13:15",
     "cat": "ECO",
     "event": "US ADP employment (Nov)",
     "result": "+76k vs +80k cons | Oct +67k (rev from +86k)",
     "impact": "Pay: stayers 3.0%, changers 4.8% y/y (ADP); post-release market move n/v"
-   },
-   {
-    "when": "13:01",
-    "cat": "RISK",
-    "event": "US tech futures slip, yen slides",
-    "result": "NDX fut -0.51%, S&P fut +0.08%, Dow fut +0.51%; Marvell, Nvidia China",
-    "impact": "US10Y 5.054%; DXY 104.77; WTI 87.87 +1.7%; gold 3,667 +1.1% (13:01, JournalArta)"
    },
    {
     "when": "08:18",
@@ -178,16 +178,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.054 (13:01) · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts n/v"
+   "v": "UST 10Y 5.080 (14:41) · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.77 (13:01) · EUR 1.0865 · GBP 1.3018 · JPY 161.36 (10:30) · AUD n/v"
+   "v": "DXY 104.79 (14:41) · EUR 1.0862 · JPY 161.41 (13:12) · GBP 1.3018 (10:30) · AUD n/v"
   },
   {
    "k": "VOL",
    "v": "VIX 19.76 +2.6% (09:43) · 19.26 Tue cl · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·FXEmpire·JournalArta·24/7WallSt"
+ "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·FXEmpire·JournalArta·24/7WallSt·BNN"
 }
