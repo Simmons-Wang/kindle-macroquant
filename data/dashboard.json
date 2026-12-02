@@ -1,20 +1,28 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T15:38Z",
+ "generated_utc": "2026-12-02T16:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.08%; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; Nasdaq lags at open; USD/JPY ~161.4, intervention watch",
+  "regime": "UST 10Y ~5.08%; Fed Dec 9 25bp hike ~88% (~12% 50bp). Gulf tensions lift oil; AI/chips lag; Japan-US yen talks due Thu, USD/JPY ~161",
   "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + today · as of 15:40 GMT",
+  "date": "Tue, Dec 1 + today · as of 16:40 GMT",
   "rows": [
    {
-    "when": "14:41",
+    "when": "Today",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Japan-US FX talks due Thursday",
+    "result": "Katayama to hold online talks with Bessent; yen on agenda (reports)",
+    "impact": "USD/JPY peaked 161.48, then pulled back (Newsquawk); ~160.91 mid-morning NY (Investrade)"
+   },
+   {
+    "when": "Mid-AM NY",
     "cat": "RISK",
-    "event": "US open: Nasdaq lags, Dow up",
-    "result": "Nasdaq -0.80%, S&P -0.16%, Dow +0.53%, R2000 +0.54%; AI/chips weigh",
-    "impact": "US10Y 5.080% +2.6bp; DXY 104.79; WTI 87.50 +1.3% (as of 14:41, JournalArta)"
+    "event": "Nasdaq lags, Dow up; NVDA -3%",
+    "result": "Dow +0.74%, Nasdaq -0.65%; lawmakers accuse Nvidia's Huang",
+    "impact": "US10Y ~5.08%; WTI ~87.83, Brent ~93.45, both up; AI hardware weak after Marvell (Investrade)"
    },
    {
     "when": "13:15",
@@ -44,14 +52,6 @@
     "event": "Warren Buffett dies, aged 96",
     "result": "Berkshire announced death of its Chairman Emeritus (Euronews, Fortune)",
     "impact": "Berkshire shares fell (ABC); size of move n/v"
-   },
-   {
-    "when": "AMC",
-    "cat": "EARN",
-    "imp": "H",
-    "event": "Marvell Q3 FY27",
-    "result": "Rev $3.16B rec (+52%); Q4 guide ~$3.9B vs $3.75B; FY >$22B",
-    "impact": "MRVL -6%, Lumentum -6%, NVDA -1% (24/7 Wall St, 09:02 NY); Jefferies cuts MRVL PT"
    }
   ]
  },
@@ -178,16 +178,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.080 (14:41) · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts n/v"
+   "v": "UST 10Y ~5.08 (mid-AM NY) · 2Y 4.845 (pre-ADP) · Bund 10Y 3.329 (10:30) · gilts n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.79 (14:41) · EUR 1.0862 · JPY 161.41 (13:12) · GBP 1.3018 (10:30) · AUD n/v"
+   "v": "DXY 104.70 · EUR 1.0867 · GBP 1.3030 (by 16:29) · JPY 160.91 (mid-AM NY) · AUD n/v"
   },
   {
    "k": "VOL",
    "v": "VIX 19.76 +2.6% (09:43) · 19.26 Tue cl · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·FXEmpire·JournalArta·24/7WallSt·BNN"
+ "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·Investrade·TheLibrary"
 }
