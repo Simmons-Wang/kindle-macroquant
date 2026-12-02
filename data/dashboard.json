@@ -1,13 +1,13 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T17:37Z",
+ "generated_utc": "2026-12-02T18:37Z",
  "summary": {
   "regime": "UST 10Y ~5.06%; Fed Dec 9 25bp hike ~90% priced. Hormuz tanker attacks lift oil; AI/chips lag; Japan-US yen talks Thu, USD/JPY ~161",
   "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + today · as of 17:37 GMT",
+  "date": "Tue, Dec 1 + today · as of 18:40 GMT",
   "rows": [
    {
     "when": "Today",
@@ -23,14 +23,14 @@
     "imp": "H",
     "event": "Japan-US FX talks due Thursday",
     "result": "Katayama to hold online talks with Bessent; yen on agenda (reports)",
-    "impact": "USD/JPY peaked 161.48, then pulled back (Newsquawk); ~160.91 mid-morning NY (Investrade)"
+    "impact": "USD/JPY 161.47 in later Reuters snapshot; DXY 104.70, 104.78 high (Library, NY midday)"
    },
    {
-    "when": "16:31",
+    "when": "18:40",
     "cat": "RISK",
-    "event": "Nasdaq lags, Dow up; NVDA -3%",
-    "result": "Dow +0.83%, S&P +0.01%, Nasdaq -0.71%; Nvidia China-export scrutiny",
-    "impact": "US10Y 5.06%; NVDA -3.1% (Motley Fool, as of 11:31 NY)"
+    "event": "Chips drag Nasdaq, Dow up",
+    "result": "Dow +0.78%, S&P +0.18%, NDX -0.30%; Nvidia China-export scrutiny",
+    "impact": "US10Y 5.076%, VIX 18.42, NVDA nearly -3% (TE CFD snapshot, as of 18:40)"
    },
    {
     "when": "13:15",
@@ -179,16 +179,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.06 (11:31 NY) · 2Y n/v · Bund 10Y 3.31 · gilt 10Y 5.24 (AM NY)"
+   "v": "UST 10Y 5.08 (18:40) · 2Y 4.85, 30Y 5.41 (pre-ADP) · gilt 10Y 5.24 (AM NY)"
   },
   {
    "k": "FX",
-   "v": "DXY 104.60–104.88 range · EUR 1.0854 · GBP 1.3025 · JPY 160.87 (AM NY) · AUD n/v"
+   "v": "DXY 104.70 · EUR 1.0867 · GBP 1.3030 · JPY 161.47 (NY midday) · AUD 0.6616 (Asia)"
   },
   {
    "k": "VOL",
-   "v": "VIX 19.26 Tue cl · today, VIX3M, SKEW, MOVE, gamma n/v"
+   "v": "VIX 18.42 (TE, 18:40) · Tue cl 19.26 · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "ADP·Newsquawk·Saxo·Mitrade·Fool·TradingNews·TE·SignalPro·Fed·BLS·IR·Investrade"
+ "sources": "ADP·Newsquawk·Saxo·Mitrade·TE·TradingNews·SignalPro·Fed·BLS·IR·Library·BRecorder"
 }
