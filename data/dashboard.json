@@ -1,14 +1,22 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T16:37Z",
+ "generated_utc": "2026-12-02T17:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.08%; Fed Dec 9 25bp hike ~88% (~12% 50bp). Gulf tensions lift oil; AI/chips lag; Japan-US yen talks due Thu, USD/JPY ~161",
+  "regime": "UST 10Y ~5.06%; Fed Dec 9 25bp hike ~90% priced. Hormuz tanker attacks lift oil; AI/chips lag; Japan-US yen talks Thu, USD/JPY ~161",
   "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + today · as of 16:40 GMT",
+  "date": "Tue, Dec 1 + today · as of 17:37 GMT",
   "rows": [
+   {
+    "when": "Today",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "LNG tanker hit leaving Hormuz",
+    "result": "UKMTO: tanker struck by unknown projectile (Newsquawk)",
+    "impact": "Brent $96.13 +1.4%, WTI $87.81 +1.6% (TradingNews, late morning NY)"
+   },
    {
     "when": "Today",
     "cat": "CB",
@@ -18,11 +26,11 @@
     "impact": "USD/JPY peaked 161.48, then pulled back (Newsquawk); ~160.91 mid-morning NY (Investrade)"
    },
    {
-    "when": "Mid-AM NY",
+    "when": "16:31",
     "cat": "RISK",
     "event": "Nasdaq lags, Dow up; NVDA -3%",
-    "result": "Dow +0.74%, Nasdaq -0.65%; lawmakers accuse Nvidia's Huang",
-    "impact": "US10Y ~5.08%; WTI ~87.83, Brent ~93.45, both up; AI hardware weak after Marvell (Investrade)"
+    "result": "Dow +0.83%, S&P +0.01%, Nasdaq -0.71%; Nvidia China-export scrutiny",
+    "impact": "US10Y 5.06%; NVDA -3.1% (Motley Fool, as of 11:31 NY)"
    },
    {
     "when": "13:15",
@@ -45,13 +53,6 @@
     "event": "Australia GDP Q3",
     "result": "0.3% q/q vs 0.5% | 0.5%r; 1.9% y/y vs 2.1%",
     "impact": "AUD/USD 0.6610 -0.24% (Mitrade); RBA Dec 8 hold expected (CBA)"
-   },
-   {
-    "when": "Overnight",
-    "cat": "RISK",
-    "event": "Warren Buffett dies, aged 96",
-    "result": "Berkshire announced death of its Chairman Emeritus (Euronews, Fortune)",
-    "impact": "Berkshire shares fell (ABC); size of move n/v"
    }
   ]
  },
@@ -130,7 +131,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "FOMC decision + SEP",
-     "notes": "Dec 8-9 (Fed); 25bp ~88%, 50bp ~12% (FXStreet); presser 19:30/14:30"
+     "notes": "Dec 8-9 (Fed); 25bp ~90%, 50bp ~10% (Yahoo); presser 19:30/14:30"
     },
     {
      "ldn": "AMC",
@@ -178,16 +179,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y ~5.08 (mid-AM NY) · 2Y 4.845 (pre-ADP) · Bund 10Y 3.329 (10:30) · gilts n/v"
+   "v": "UST 10Y 5.06 (11:31 NY) · 2Y n/v · Bund 10Y 3.31 · gilt 10Y 5.24 (AM NY)"
   },
   {
    "k": "FX",
-   "v": "DXY 104.70 · EUR 1.0867 · GBP 1.3030 (by 16:29) · JPY 160.91 (mid-AM NY) · AUD n/v"
+   "v": "DXY 104.60–104.88 range · EUR 1.0854 · GBP 1.3025 · JPY 160.87 (AM NY) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 19.76 +2.6% (09:43) · 19.26 Tue cl · VIX3M, SKEW, MOVE, gamma n/v"
+   "v": "VIX 19.26 Tue cl · today, VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·Investrade·TheLibrary"
+ "sources": "ADP·Newsquawk·Saxo·Mitrade·Fool·TradingNews·TE·SignalPro·Fed·BLS·IR·Investrade"
 }
