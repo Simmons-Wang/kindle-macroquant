@@ -1,21 +1,42 @@
 {
  "session": "WED 02 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-02T06:25Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-02T08:07Z",
  "summary": {
-  "regime": "UST 10Y ~5.05% after hot ISM/JOLTS; Fed Dec 9 25bp hike fully priced (~11% 50bp). Brent ~$94.8 on Mideast attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
+  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike seen near-certain (~12% 50bp). Brent ~$95.6 on Mideast attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight",
+  "date": "Tue, Dec 1 + overnight · as of 08:07 GMT",
   "rows": [
    {
-    "when": "15:00",
+    "when": "07:15",
+    "cat": "RISK",
+    "event": "Asia: tech bid fades, yen weak",
+    "result": "Nikkei closes +0.62% (was +2.25% early); Kospi >+3% early; Hang Seng -1.1%",
+    "impact": "USD/JPY 160.84; Katayama: ready for decisive FX action; Brent $95.63 +0.9% (Investing.com)"
+   },
+   {
+    "when": "Wed 00:30",
     "cat": "ECO",
+    "event": "Australia GDP Q3",
+    "result": "0.3% q/q vs 0.5% | 0.5%r; 1.9% y/y vs 2.1%",
+    "impact": "AUD/USD 0.6610 -0.24% (Mitrade); RBA Dec 8 hold expected (CBA)"
+   },
+   {
+    "when": "Overnight",
+    "cat": "RISK",
+    "event": "Warren Buffett dies, aged 96",
+    "result": "Berkshire announced death of its Chairman Emeritus (Euronews, Fortune)",
+    "impact": "Berkshire shares fell (ABC); size of move n/v"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
     "imp": "H",
-    "event": "US ISM mfg + JOLTS",
-    "result": "ISM 55.4 vs 55.0; JOLTS 7.739M vs 7.4M (2-yr+ high)",
-    "impact": "UST 2Y 4.84, 10Y 5.05 +13bp; DXY 104.76 +0.35%; USD/JPY 160.85 +0.8%; Dec 25bp hike fully priced"
+    "event": "Marvell Q3 FY27",
+    "result": "Rev $3.16B rec (+52%); Q4 guide ~$3.9B vs $3.75B; FY >$22B",
+    "impact": "MRVL -4-6% AH after +6% day; Lumentum deal dilution worry; NDX fut -0.2% (TE 00:45)"
    },
    {
     "when": "21:00",
@@ -32,28 +53,6 @@
     "event": "Oil jumps on Mideast attacks",
     "result": "Brent $94.79 +4.8%, WTI $86.41 +4.9%; gold -0.45%",
     "impact": "Gilt 2Y 4.96 +10bp, 10Y 5.26 +8bp; GBP/USD 1.3013 -0.23%; BoE Dec hike ~86% (TE, Nov 30)"
-   },
-   {
-    "when": "AMC",
-    "cat": "EARN",
-    "imp": "H",
-    "event": "Marvell Q3 FY27",
-    "result": "Rev $3.16B rec (+52%); Q4 guide ~$3.9B vs $3.75B; FY >$22B",
-    "impact": "MRVL -4-6% AH after +6% day; Lumentum deal dilution worry; NDX fut -0.2% (TE 00:45)"
-   },
-   {
-    "when": "Wed 00:30",
-    "cat": "ECO",
-    "event": "Australia GDP Q3",
-    "result": "0.3% q/q vs 0.5% | 0.5%r; 1.9% y/y vs 2.1%",
-    "impact": "AUD/USD 0.6610 -0.24% (Mitrade); RBA Dec 8 hold expected (CBA)"
-   },
-   {
-    "when": "Asia",
-    "cat": "RISK",
-    "event": "Asia open: tech bid",
-    "result": "Nikkei +1.85%, Kospi +2.41%, Topix +0.6%; HSI fut -0.6%",
-    "impact": "USD/JPY 160.75, intervention alerts; BoJ Dec 18 hike ~93% in swaps; US fut flat"
    }
   ]
  },
@@ -187,16 +186,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.84 10Y 5.05 (2s10s +21) · gilt 2Y 4.96 10Y 5.26 · 10Y real n/v"
+   "v": "UST 2Y 4.85 10Y 5.07 (2s10s +22) 30Y 5.42 (Asia) · gilts, 10Y real n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.76 · EUR 1.0860 · GBP 1.3013 · JPY 160.75 (Asia) · AUD 0.6610 (post-GDP)"
+   "v": "DXY 104.74 · EUR 1.0853 · JPY 160.84 · AUD 0.6618 (Asia) · GBP 1.3017 (Tue cl)"
   },
   {
    "k": "VOL",
-   "v": "VIX 19.26 (-2.7%) · term structure, SKEW, dealer gamma n/v"
+   "v": "VIX just above 19 (Tue cl, Saxo) · term structure, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "TradingEconomics·CNBC-TV18·FXBrokerTrust·Globicus·Mitrade·TipRanks·SignalPro·Fed·BLS·BoC·RBA·ONS·IR"
+ "sources": "PIQ·Investing.com·Saxo·ABC·Euronews·Fortune·TradingEconomics·Mitrade·TipRanks·SignalPro·Fed·BLS·IR"
 }
