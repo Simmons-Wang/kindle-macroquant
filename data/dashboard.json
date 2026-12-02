@@ -1,13 +1,13 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T08:37Z",
+ "generated_utc": "2026-12-02T09:37Z",
  "summary": {
   "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike seen near-certain (~11% 50bp). Brent ~$96 on Hormuz attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight · as of 08:45 GMT",
+  "date": "Tue, Dec 1 + overnight · as of 09:37 GMT",
   "rows": [
    {
     "when": "08:18",
@@ -190,7 +190,7 @@
   },
   {
    "k": "FX",
-   "v": "EUR 1.0851 · JPY 160.83 (early Wed) · GBP 1.3019 (08:18) · DXY 104.76 (Tue cl)"
+   "v": "EUR 1.0855 (Asia) · JPY 160.83 (early Wed) · GBP 1.3019 · DXY 104.76 (Tue cl)"
   },
   {
    "k": "VOL",
