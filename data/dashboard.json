@@ -1,13 +1,13 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T18:37Z",
+ "generated_utc": "2026-12-02T19:42Z",
  "summary": {
   "regime": "UST 10Y ~5.06%; Fed Dec 9 25bp hike ~90% priced. Hormuz tanker attacks lift oil; AI/chips lag; Japan-US yen talks Thu, USD/JPY ~161",
   "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + today · as of 18:40 GMT",
+  "date": "Tue, Dec 1 + today · as of 19:42 GMT",
   "rows": [
    {
     "when": "Today",
@@ -26,11 +26,11 @@
     "impact": "USD/JPY 161.47 in later Reuters snapshot; DXY 104.70, 104.78 high (Library, NY midday)"
    },
    {
-    "when": "18:40",
+    "when": "19:42",
     "cat": "RISK",
     "event": "Chips drag Nasdaq, Dow up",
-    "result": "Dow +0.78%, S&P +0.18%, NDX -0.30%; Nvidia China-export scrutiny",
-    "impact": "US10Y 5.076%, VIX 18.42, NVDA nearly -3% (TE CFD snapshot, as of 18:40)"
+    "result": "Dow +0.77%, S&P +0.13%; Nvidia China-export scrutiny hits chips",
+    "impact": "US10Y ~5.08%, VIX 18.51; NVDA down over 2% (TE snapshot, read 19:42)"
    },
    {
     "when": "13:15",
@@ -179,7 +179,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.08 (18:40) · 2Y 4.85, 30Y 5.41 (pre-ADP) · gilt 10Y 5.24 (AM NY)"
+   "v": "UST 10Y 5.08 (19:42) · 2Y 4.85, 30Y 5.41 (pre-ADP) · gilt 10Y 5.24 (AM NY)"
   },
   {
    "k": "FX",
@@ -187,7 +187,7 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 18.42 (TE, 18:40) · Tue cl 19.26 · VIX3M, SKEW, MOVE, gamma n/v"
+   "v": "VIX 18.51 (TE, 19:42) · Tue cl 19.26 · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
  "sources": "ADP·Newsquawk·Saxo·Mitrade·TE·TradingNews·SignalPro·Fed·BLS·IR·Library·BRecorder"
