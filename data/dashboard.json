@@ -1,20 +1,20 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T11:37Z",
+ "generated_utc": "2026-12-02T12:37Z",
  "summary": {
   "regime": "UST 10Y ~5.05% after hot ISM/JOLTS; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; NQ fut -0.9%; USD/JPY ~161.4, intervention watch",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight · as of 10:30 GMT",
+  "date": "Tue, Dec 1 + overnight · as of 12:37 GMT",
   "rows": [
    {
-    "when": "10:30",
+    "when": "11:06",
     "cat": "RISK",
     "event": "US tech futures slip, yen slides",
-    "result": "NQ -0.9%, ES -0.2%, YM +0.4%; Marvell guide, Nvidia China headlines",
-    "impact": "USD/JPY 161.36 +0.3%; US10Y 5.052%; Stoxx600 +0.3%, FTSE +0.5% (Newsquawk, as of 10:30)"
+    "result": "NQ -1.08%, ES -0.29%, Dow fut +0.25% (11:03); Marvell, Nvidia China",
+    "impact": "US10Y ~5.07% (11:06, TipRanks); USD/JPY 161.36 +0.3%, Stoxx600 +0.3% (10:30, Newsquawk)"
    },
    {
     "when": "08:18",
@@ -186,7 +186,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.052 · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts, real n/v"
+   "v": "UST 10Y ~5.07 (11:06) · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts n/v"
   },
   {
    "k": "FX",
@@ -194,8 +194,8 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 19.26 (Tue cl) · VIX3M, SKEW, MOVE, gamma n/v"
+   "v": "VIX 19.76 +2.6% (09:43) · 19.26 Tue cl · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "Newsquawk·Saxo·Mitrade/FXStreet·ABC·Euronews·Fortune·TE·TipRanks·SignalPro·Fed·BLS·IR"
+ "sources": "Newsquawk·Saxo·Mitrade/FXStreet·ABC·Euronews·Fortune·TE·TipRanks·SignalPro·Fed·BLS·IR·FXEmpire·SquawkNews"
 }
