@@ -1,28 +1,28 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T10:37Z",
+ "generated_utc": "2026-12-02T11:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike ~88% (~12% 50bp). Brent ~$95-96 on Hormuz attacks; USD/JPY ~160.8, intervention watch. NFP Fri",
+  "regime": "UST 10Y ~5.05% after hot ISM/JOLTS; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; NQ fut -0.9%; USD/JPY ~161.4, intervention watch",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight · as of 10:37 GMT",
+  "date": "Tue, Dec 1 + overnight · as of 10:30 GMT",
   "rows": [
+   {
+    "when": "10:30",
+    "cat": "RISK",
+    "event": "US tech futures slip, yen slides",
+    "result": "NQ -0.9%, ES -0.2%, YM +0.4%; Marvell guide, Nvidia China headlines",
+    "impact": "USD/JPY 161.36 +0.3%; US10Y 5.052%; Stoxx600 +0.3%, FTSE +0.5% (Newsquawk, as of 10:30)"
+   },
    {
     "when": "08:18",
     "cat": "RISK",
     "imp": "H",
     "event": "Hormuz mine claim lifts oil",
-    "result": "Iran Guards say tankers hit mines (Saxo: unverified); Brent $96.23 +1.5%",
-    "impact": "WTI $87.86 +1.7%; FTSE +0.1% led by miners; GBP/USD 1.3019 flat (Investing.com 08:18)"
-   },
-   {
-    "when": "07:15",
-    "cat": "RISK",
-    "event": "Asia: tech bid fades, yen weak",
-    "result": "Nikkei closes +0.62% (was +2.25% early); Kospi >+3% early; Hang Seng -1.1%",
-    "impact": "USD/JPY 160.84; Katayama: ready for decisive FX action; Brent $95.63 +0.9% (Investing.com)"
+    "result": "IRGC: two tankers hit mines, burned (Saxo: unverified)",
+    "impact": "Brent Feb +1.2% (94.62-96.47), WTI Jan +1.2% (Newsquawk, as of 10:30)"
    },
    {
     "when": "Wed 00:30",
@@ -186,16 +186,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y ~4.85 10Y ~5.07 (2s10s ~+22) (Saxo, early Wed) · gilts, real n/v"
+   "v": "UST 10Y 5.052 · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR ~1.086 · GBP ~1.3015 · JPY ~160.80 · AUD 0.663 · DXY ~104.70 (Wed Eur am)"
+   "v": "EUR 1.0865 · GBP 1.3018 · JPY 161.36 · DXY 104.74 (10:30) · AUD n/v"
   },
   {
    "k": "VOL",
    "v": "VIX 19.26 (Tue cl) · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "Saxo·Investing.com·Mitrade/FXStreet·RioTimes·IC·ABC·Euronews·Fortune·TE·TipRanks·SignalPro·Fed·BLS·IR"
+ "sources": "Newsquawk·Saxo·Mitrade/FXStreet·ABC·Euronews·Fortune·TE·TipRanks·SignalPro·Fed·BLS·IR"
 }
