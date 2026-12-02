@@ -1,13 +1,13 @@
 {
  "session": "WED 02 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-02T09:37Z",
+ "generated_utc": "2026-12-02T10:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike seen near-certain (~11% 50bp). Brent ~$96 on Hormuz attacks; USD/JPY 160.8 on intervention watch. NFP Fri",
+  "regime": "UST 10Y ~5.07% after hot ISM/JOLTS; Fed Dec 9 25bp hike ~88% (~12% 50bp). Brent ~$95-96 on Hormuz attacks; USD/JPY ~160.8, intervention watch. NFP Fri",
   "alert": "ADP 13:15/08:15 · CRM call 22:00/17:00 · Fri NFP 13:30/08:30"
  },
  "review": {
-  "date": "Tue, Dec 1 + overnight · as of 09:37 GMT",
+  "date": "Tue, Dec 1 + overnight · as of 10:37 GMT",
   "rows": [
    {
     "when": "08:18",
@@ -138,7 +138,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "FOMC decision + SEP",
-     "notes": "Dec 8-9 (Fed); 25bp hike fully priced, ~11% 50bp; presser 19:30/14:30"
+     "notes": "Dec 8-9 (Fed); 25bp ~88%, 50bp ~12% (FXStreet); presser 19:30/14:30"
     },
     {
      "ldn": "AMC",
@@ -186,16 +186,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.85 10Y 5.07 (2s10s +22) · gilt 2Y 4.97 10Y 5.27 (08:18) · real n/v"
+   "v": "UST 2Y ~4.85 10Y ~5.07 (2s10s ~+22) (Saxo, early Wed) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0855 (Asia) · JPY 160.83 (early Wed) · GBP 1.3019 · DXY 104.76 (Tue cl)"
+   "v": "EUR ~1.086 · GBP ~1.3015 · JPY ~160.80 · AUD 0.663 · DXY ~104.70 (Wed Eur am)"
   },
   {
    "k": "VOL",
-   "v": "VIX 19.26 · VIX3M 20.78 · SKEW 152.6 · MOVE 90.6 (Tue cl) · gamma n/v"
+   "v": "VIX 19.26 (Tue cl) · VIX3M, SKEW, MOVE, gamma n/v"
   }
  ],
- "sources": "PIQ·Investing.com·Saxo·ABC·Euronews·Fortune·TradingEconomics·Mitrade·TipRanks·SignalPro·TradingPedia·Fed·BLS·IR"
+ "sources": "Saxo·Investing.com·Mitrade/FXStreet·RioTimes·IC·ABC·Euronews·Fortune·TE·TipRanks·SignalPro·Fed·BLS·IR"
 }
