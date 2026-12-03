@@ -1,14 +1,22 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T16:37Z",
+ "generated_utc": "2026-12-03T17:37Z",
  "summary": {
-  "regime": "Crypto encryption shock plus Nvidia scrutiny hit risk; ISM services beat; Dec 9 hike in focus",
+  "regime": "Crypto encryption shock and Nvidia scrutiny; stocks off lows, cyber surges; Dec 9 hike in focus",
   "alert": "NFP Fri 13:30/08:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 16:37 GMT",
+  "date": "Thu 3 Dec · as of 17:37 GMT",
   "rows": [
+   {
+    "when": "16:31",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks rebound from open",
+    "result": "11:31 ET: Nasdaq +0.47%, S&P +0.03%, Dow -0.35% (Motley Fool)",
+    "impact": "PANW +15.7%, CSCO +9.6%, CRM -9.2%, NVDA -0.15%; 10Y 5.07%, gold +2.8%"
+   },
    {
     "when": "15:00",
     "cat": "ECO",
@@ -34,13 +42,6 @@
     "impact": "USD/JPY 160.72 to 160.51 on remarks, then reversed; day range 160.19-161.05 (15:21)"
    },
    {
-    "when": "13:30",
-    "cat": "ECO",
-    "event": "US initial jobless claims",
-    "result": "181k vs 192k cons (PANews) | 189k prior; continuing n/v",
-    "impact": "Post-release 2Y/10Y, FX reaction n/v (as of 13:40)"
-   },
-   {
     "when": "~13:00",
     "cat": "RISK",
     "imp": "H",
@@ -54,7 +55,7 @@
     "imp": "H",
     "event": "Bitcoin crash: encryption alert",
     "result": "NSA urges faster post-quantum shift; >$2B crypto liquidations (The Block)",
-    "impact": "BTC $54.3k, -8.9% 24h, low $50.8k (Crypto.com 16:37); cyber names +7-10% early (Yahoo)"
+    "impact": "BTC $53.2k, -10.6% 24h, low $50.8k (Crypto.com 17:36); cyber names +7-10% early (Yahoo)"
    }
   ]
  },
@@ -168,7 +169,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y above 5% (~15:01); 5.02%, 30Y 5.38% (12:15) · 2Y ~4.86% (am) · real n/v"
+   "v": "UST 10Y 5.07% (~16:31); 30Y 5.38% (12:15) · 2Y ~4.86% (am) · real n/v"
   },
   {
    "k": "FX",
@@ -179,5 +180,5 @@
    "v": "VIX 21.58 +17.4% (~13:00); Wed close 18.38, 3M 20.25 · SKEW 152.8 (Wed) · gamma n/v"
   }
  ],
- "sources": "ISM/PRNewswire·piQ·24/7 Wall St·Newsquawk·Crypto.com·PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive·FinScans·Crypto.com"
+ "sources": "Motley Fool·BNN Bloomberg·ISM/PRNewswire·piQ·24/7 Wall St·Newsquawk·Crypto.com·PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive·FinScans·Crypto.com"
 }
