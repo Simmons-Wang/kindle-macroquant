@@ -1,14 +1,38 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T14:37Z",
+ "generated_utc": "2026-12-03T15:38Z",
  "summary": {
-  "regime": "Encryption alert hits crypto: BTC off lows but -10%; futures fell ~1%. Dec 9 Fed hike priced; NFP Fri",
-  "alert": "Huang, ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
+  "regime": "Crypto encryption shock plus Nvidia scrutiny hit risk; ISM services beat; Dec 9 hike in focus",
+  "alert": "Huang hearing live · NFP Fri 13:30/08:30"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 14:37 GMT",
+  "date": "Thu 3 Dec · as of 15:37 GMT",
   "rows": [
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US ISM services (Nov)",
+    "result": "55.8 vs 54.5 cons | 54.5; orders 61.9, prices 68.5, employment 48.9",
+    "impact": "Factory orders (Oct) 1.0%, beat. Post-ISM 2Y/10Y move n/v; DXY 104.82-105.10 day (15:21)"
+   },
+   {
+    "when": "15:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Huang at Senate Banking",
+    "result": "Hearing due 15:00; lawmakers cite conflicting Nvidia GC testimony",
+    "impact": "NVDA ~-2% near $149 after >-4% premkt; SPY -0.5%, financials ~-2%, R2000 ETF -1% (~15:01)"
+   },
+   {
+    "when": "14:35",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Katayama-Bessent online talks",
+    "result": "Close FX coordination; Japan vows bold action on one-sided moves",
+    "impact": "USD/JPY 160.72 to 160.51 on remarks, then reversed; day range 160.19-161.05 (15:21)"
+   },
    {
     "when": "13:30",
     "cat": "ECO",
@@ -30,65 +54,11 @@
     "imp": "H",
     "event": "Bitcoin crash: encryption alert",
     "result": "NSA urges faster post-quantum shift; >$2B crypto liquidations (The Block)",
-    "impact": "BTC $53.5k, -9.9% 24h, low $50.7k (14:37); cyber names +7-10% early (Yahoo)"
-   },
-   {
-    "when": "Asia",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Asia chips rally; JGB auction soft",
-    "result": "Weak 10Y JGB sale; China svc PMI 51.4 vs 50.6; DAX +0.3% early Europe",
-    "impact": "JGB 10Y ~2.76% (+3bp), 30Y >4.01% (+6bp); Nikkei +1.6%, KOSPI +3.2%, HSI lower"
-   },
-   {
-    "when": "O/N",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Gulf: Hormuz fighting, Saudi sites",
-    "result": "NYT: most intense since summer; Saudi sites reportedly hit",
-    "impact": "Brent Wed settle $95.33, ~$94.85 Thu am (Saxo); Yahoo has ~$91"
-   },
-   {
-    "when": "Wed AMC",
-    "cat": "EARN",
-    "imp": "H",
-    "event": "Salesforce Q3 FY27",
-    "result": "Rev $11.63B +13%, EPS $4.14; Q4 rev guide short",
-    "impact": "CRM -10.5% to -11% AH; Tyler Tech -9.1% AH"
+    "impact": "BTC $54.0k, -9.1% 24h, low $50.7k (Crypto.com 15:37); cyber names +7-10% early (Yahoo)"
    }
   ]
  },
  "board": [
-  {
-   "date": "Thu, Dec 3",
-   "tag": "Next Session",
-   "rows": [
-    {
-     "ldn": "14:00",
-     "ny": "09:00",
-     "cat": "RISK",
-     "imp": "H",
-     "event": "Katayama-Bessent online talks",
-     "notes": "Due ~14:00 GMT (Reuters); no readout seen 14:40; USD/JPY 160.72 (10:21)"
-    },
-    {
-     "ldn": "15:00",
-     "ny": "10:00",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "US ISM services (Nov)",
-     "notes": "Cons 54.6 | 54.5; factory orders (Oct) 0.4% | 1.9% same time"
-    },
-    {
-     "ldn": "15:00",
-     "ny": "10:00",
-     "cat": "RISK",
-     "imp": "H",
-     "event": "Huang at Senate Banking",
-     "notes": "Export-control oversight hearing (Senate); NVDA/SOX headline risk; implied n/v"
-    }
-   ]
-  },
   {
    "date": "Fri, Dec 4",
    "rows": [
@@ -107,7 +77,8 @@
      "event": "UMich sentiment prelim (Dec)",
      "notes": "Cons 53.0 | 51.5; 5-10y infl exp prior 3.3%"
     }
-   ]
+   ],
+   "tag": "Next Session"
   },
   {
    "date": "Mon, Dec 7",
@@ -197,16 +168,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.02% (12:15) · 30Y 5.38% (12:15) · 2Y ~4.86% (am) · gilts, real n/v"
+   "v": "UST 10Y above 5% (~15:01); 5.02%, 30Y 5.38% (12:15) · 2Y ~4.86% (am) · real n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.95 +0.15% · USD/JPY -0.30% (12:15) · EUR, GBP, AUD n/v"
+   "v": "(15:21 day ranges) EUR 1.0811-44 · GBP 1.2953-1.3018 · JPY 160.19-161.05 · AUD .6604-46"
   },
   {
    "k": "VOL",
    "v": "VIX 21.58 +17.4% (~13:00); Wed close 18.38, 3M 20.25 · SKEW 152.8 (Wed) · gamma n/v"
   }
  ],
- "sources": "PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive"
+ "sources": "ISM/PRNewswire·piQ·24/7 Wall St·Newsquawk·Crypto.com·PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive"
 }
