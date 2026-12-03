@@ -1,58 +1,60 @@
 {
  "session": "THU 03 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-03T06:25Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-03T08:07Z",
  "summary": {
   "regime": "UST 10Y ~5.08%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Brent ~$95 on Hormuz; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks today",
   "alert": "Huang 15:00/10:00 · ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
  },
  "review": {
-  "date": "Wed, Dec 2",
+  "date": "Thu 3 Dec · as of 08:07 GMT",
   "rows": [
    {
-    "when": "AMC",
+    "when": "Asia",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia: KOSPI +3.5%, yen on watch",
+    "result": "Katayama: ready to act on FX; China svc PMI 51.4 vs 50.6",
+    "impact": "Nikkei +1.8%, KOSPI +3.5%, HSI -1.1%; USD/JPY ~160.9"
+   },
+   {
+    "when": "O/N",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Gulf: Hormuz fighting, Saudi sites",
+    "result": "NYT: most intense since summer; Saudi sites reportedly hit",
+    "impact": "Brent ~$94.8 (RTTNews); crude range-bound 06:20"
+   },
+   {
+    "when": "Wed AMC",
     "cat": "EARN",
     "imp": "H",
     "event": "Salesforce Q3 FY27",
-    "result": "Rev $11.63B +13%, adj EPS $4.14; Q4 rev guide $12.14-12.29B short of est; FCF -33% y/y",
-    "impact": "CRM -10.5% to -11% AH; Tyler Tech -9.1% AH; NQ fut +0.6% at 05:28 LDN"
+    "result": "Rev $11.63B +13%, EPS $4.14; Q4 rev guide short",
+    "impact": "CRM -10.5% to -11% AH; Tyler Tech -9.1% AH"
    },
    {
-    "when": "Day",
+    "when": "Wed",
     "cat": "RISK",
     "imp": "H",
     "event": "Nvidia export scrutiny, chips",
-    "result": "Congressional export-control scrutiny; RTX Pro rack project reportedly on hold",
-    "impact": "NVDA ~-3%; XLK -0.9%; WDC/SNDK -4%+; Nasdaq -0.45% 24,689, S&P -0.04% 7,401"
+    "result": "Export-control scrutiny; RTX Pro project reportedly on hold",
+    "impact": "NVDA ~-3%; XLK -0.9%; Nasdaq -0.45%, S&P -0.04%"
    },
    {
-    "when": "Day",
+    "when": "Wed",
     "cat": "CB",
     "imp": "H",
     "event": "Fed hike bets firm, USD bid",
-    "result": "25bp hike at Dec 9 FOMC ~92% priced (IC Markets); Lane: ECB hike next mtg wise",
-    "impact": "2Y 4.862 (+2.9bp), 10Y 5.068 (+1.4bp) late; EUR 1.0839 -0.16%, JPY 160.83, DXY ~104.7-105"
+    "result": "Dec 9 25bp hike ~92% priced; Lane: ECB hike wise",
+    "impact": "2Y 4.862 (+2.9bp), 10Y 5.068 (+1.4bp); EUR -0.16%"
    },
    {
-    "when": "Day",
+    "when": "Wed",
     "cat": "RISK",
     "event": "Defensive rotation, Dow 7-day run",
-    "result": "Health care, utilities, staples led; Amgen +3.4% on upgrade; MDB -19.4%",
-    "impact": "Dow +0.63% 51,257 (7th gain); XLV +1.7%, utilities +1.4%; R2K +0.55% 2,781"
-   },
-   {
-    "when": "Day",
-    "cat": "RISK",
-    "event": "Hormuz tanker tensions",
-    "result": "US-Iran tensions over Strait of Hormuz keep supply risk in focus",
-    "impact": "Brent +0.57% $95.33, WTI +0.67% $86.99; energy +0.9%"
-   },
-   {
-    "when": "AMC",
-    "cat": "EARN",
-    "event": "Snowflake Q3",
-    "result": "Rev $1.74B +43%; FY product rev guide $6.232B; MSFT tie-up",
-    "impact": "SNOW +7% to +9.4% AH (TradingKey, Unusual Whales)"
+    "result": "Health care, utilities, staples led; MDB -19.4%",
+    "impact": "Dow +0.63% (7th gain); XLV +1.7%; R2K +0.55%"
    }
   ]
  },
@@ -194,16 +196,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.862 · 10Y 5.082 (Asia) · 2s10s ~21bp · gilt 10Y 5.234 · JGB 2.735 · real n/v"
+   "v": "UST 10Y 5.082 (Asia, +0.6bp) · 2Y, 2s10s, gilts, JGB, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0831 · GBP 1.3014 (Wed) · JPY 160.90 · AUD 0.6615 (-0.4%) · CNY fix 6.7052"
+   "v": "EUR <1.09 · GBP <1.30 (06:20) · JPY ~160.9 · AUD 0.6615 (-0.4%) · CNY fix 6.7052"
   },
   {
    "k": "VOL",
-   "v": "VIX 19.26 Tue cl, Wed cl n/v · ES +0.1% NQ +0.6% (05:28) · VIX3M, skew, gamma n/v"
+   "v": "VIX 18.38 Wed cl (-4.6%) · ES +0.1% NQ +0.6% (Asia) · VIX3M, skew, gamma n/v"
   }
  ],
- "sources": "AP/Yahoo·Bloomberg/swissinfo·investingLive·IC Markets·TradingKey·UnusualWhales·Zacks·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Continuum·FinanceCalendar"
+ "sources": "Newsquawk/StockNow·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
 }
