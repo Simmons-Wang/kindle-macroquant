@@ -1,13 +1,13 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T18:37Z",
+ "generated_utc": "2026-12-03T19:37Z",
  "summary": {
   "regime": "Crypto encryption shock and Nvidia scrutiny; stocks pare losses, VIX eases; Dec 9 hike in focus",
   "alert": "NFP Fri 13:30/08:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 18:37 GMT",
+  "date": "Thu 3 Dec · as of 19:37 GMT",
   "rows": [
    {
     "when": "~18:36",
@@ -54,7 +54,7 @@
     "imp": "H",
     "event": "Risk-off: BTC rout, VIX up",
     "result": "NSA post-quantum alert hits crypto; futures ES -1.3%, NQ -1.4% (Yahoo)",
-    "impact": "VIX 21.58 +17% (~13:00); BTC ~$52.0k, -12.5% 24h, low $50.8k (Crypto.com 18:36)"
+    "impact": "VIX 21.58 +17% (~13:00); BTC ~$51.4k, -14% 24h, low $50.8k (Crypto.com 19:36)"
    }
   ]
  },
