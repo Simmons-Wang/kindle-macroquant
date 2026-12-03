@@ -1,14 +1,22 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T11:37Z",
+ "generated_utc": "2026-12-03T12:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.05%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks 14:00",
+  "regime": "BTC crashes on encryption alert; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; Huang at Senate; USD/JPY off highs into MoF-UST talks 14:00",
   "alert": "Claims 13:30/08:30 · MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 11:37 GMT",
+  "date": "Thu 3 Dec · as of 12:37 GMT",
   "rows": [
+   {
+    "when": "12:21",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Bitcoin crash: encryption alert",
+    "result": "NSA urges faster post-quantum shift; >$2B crypto liquidations (The Block)",
+    "impact": "BTC ~$51k, -15% 24h (as of 12:21); Coinbase ~-9% pre-mkt; ES ~-0.6% (10:30)"
+   },
    {
     "when": "Asia",
     "cat": "RISK",
@@ -48,13 +56,6 @@
     "event": "Fed hike bets firm, USD bid",
     "result": "Dec 9 25bp hike ~92% priced; Lane: ECB hike wise",
     "impact": "2Y 4.862 (+2.9bp), 10Y 5.068 (+1.4bp); EUR -0.16%"
-   },
-   {
-    "when": "Wed",
-    "cat": "RISK",
-    "event": "Defensive rotation, Dow 7-day run",
-    "result": "Health care, utilities, staples led; MDB -19.4%",
-    "impact": "Dow +0.63% (7th gain); XLV +1.7%; R2K +0.55%"
    }
   ]
  },
@@ -204,16 +205,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y ~4.86%, 10Y ~5.07%, 2s10s ~+21bp (Saxo) · Bund 10Y 3.315% am · gilts, real n/v"
+   "v": "UST 10Y 5.03% (10:30) / 5.08% (Yahoo 11:34) · 2Y ~4.86% (am) · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0821, GBP/USD 1.2965 (09:43) · USD/JPY >161, DXY 105.00 hit (early) · AUD n/v"
+   "v": "USD/JPY ~160.20 (11:45) from 161.48 · DXY >105 (10:30) · EUR low 1.0812 · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 18.38, 3M 20.25 (contango), SKEW 152.8 (Wed close) · SPX 1d ±0.62% · gamma n/v"
+   "v": "VIX 20.38 +10.9% (11:34); Wed close 18.38, 3M 20.25 · SKEW 152.8 (Wed) · gamma n/v"
   }
  ],
- "sources": "Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com"
+ "sources": "The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com"
 }
