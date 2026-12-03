@@ -1,14 +1,21 @@
 {
  "session": "FRI 04 DEC 2026",
- "edition": "PM",
- "generated_utc": "2026-12-03T21:39Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-03T22:37Z",
  "summary": {
   "regime": "Hike-bound Fed (25bp fully priced Dec 9) meets strong data: claims 181k, ISM 55.8; 10Y ~5.07%, USD 6-day run; crypto shock",
   "alert": "NFP Fri 13:30/08:30 · FOMC Wed 19:00/14:00 · CPI Thu 13:30/08:30"
  },
  "review": {
-  "date": "Thu, Dec 3 · US close",
+  "date": "Thu, Dec 3 · as of 22:37 GMT",
   "rows": [
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Software after-hours movers",
+    "result": "S +14% (guide raised); GWRE -15%, PATH -9% (guides light); VEEV -7%",
+    "impact": "Also DOCU +3%, IOT -2%, ULTA +1% (extended trade, finwire/Investing.com); index futures reaction n/v"
+   },
    {
     "when": "21:00",
     "cat": "RISK",
@@ -47,13 +54,6 @@
     "event": "Huang at Senate Banking",
     "result": "Testifies on chips reportedly reaching China",
     "impact": "NVDA whipsawed; 149.59 -1.4% (15:37 ET, Yahoo); Nasdaq 100 still +1.2% at 11:31 ET"
-   },
-   {
-    "when": "Wed AMC",
-    "cat": "EARN",
-    "event": "Salesforce Q3 FY27",
-    "result": "Rev $11.63B vs $11.47B; Q4 EPS guide $3.39-3.41 vs $3.55",
-    "impact": "CRM -10.7% to $171.87 (10:17 ET), steepest drop in a year; close n/v"
    }
   ]
  },
@@ -62,62 +62,135 @@
    "date": "Fri, Dec 4",
    "tag": "Next Session",
    "rows": [
-    {"ldn": "13:30", "ny": "08:30", "cat": "ECO", "imp": "H", "event": "US payrolls (Nov)",
-     "notes": "Cons ~+80k (Axios) | +165k; UR 4.1% | 4.1%; AHE n/v; last labour data pre-FOMC"},
-    {"ldn": "15:00", "ny": "10:00", "cat": "ECO", "event": "UMich sentiment prelim (Dec)",
-     "notes": "Cons n/v | 51.5 (Nov final); watch inflation expectations"}
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons ~+80k (Axios) | +165k; UR 4.1% | 4.1%; AHE n/v; last labour data pre-FOMC"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment prelim (Dec)",
+     "notes": "Cons n/v | 51.5 (Nov final); watch inflation expectations"
+    }
    ]
   },
   {
    "date": "Mon, Dec 7",
    "rows": [
-    {"ldn": "23:50", "ny": "18:50", "cat": "ECO", "event": "Japan GDP Q3 2nd prelim",
-     "notes": "Tue 08:50 JST (ESRI); cons n/v; USD/JPY ~160.7, intervention watch"}
+    {
+     "ldn": "23:50",
+     "ny": "18:50",
+     "cat": "ECO",
+     "event": "Japan GDP Q3 2nd prelim",
+     "notes": "Tue 08:50 JST (ESRI); cons n/v; USD/JPY ~160.7, intervention watch"
+    }
    ]
   },
   {
    "date": "Tue, Dec 8",
    "rows": [
-    {"ldn": "03:30", "ny": "*22:30", "cat": "CB", "event": "RBA decision",
-     "notes": "*Mon NY; 14:30 AEDT; cash 4.85%; CBA: hold, 'not a live meeting'"},
-    {"ldn": "13:30", "ny": "08:30", "cat": "ECO", "event": "US trade balance (Oct)",
-     "notes": "Plus Q3 productivity rev.; cons n/v; FOMC day 1"}
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon NY; 14:30 AEDT; cash 4.85%; CBA: hold, 'not a live meeting'"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US trade balance (Oct)",
+     "notes": "Plus Q3 productivity rev.; cons n/v; FOMC day 1"
+    }
    ]
   },
   {
    "date": "Wed, Dec 9",
    "rows": [
-    {"ldn": "01:30", "ny": "*20:30", "cat": "ECO", "event": "China CPI / PPI (Nov)",
-     "notes": "*Tue NY; 09:30 Beijing (NBS); cons n/v"},
-    {"ldn": "14:45", "ny": "09:45", "cat": "CB", "event": "Bank of Canada decision",
-     "notes": "09:45 ET (BoC); cons n/v"},
-    {"ldn": "19:00", "ny": "14:00", "cat": "CB", "imp": "H", "event": "FOMC decision + SEP",
-     "notes": "3.75-4.00%; 25bp hike fully priced, 50bp 4.5%; presser 19:30/14:30"},
-    {"ldn": "AMC", "ny": "", "cat": "EARN", "imp": "H", "event": "Broadcom Q4 FY26",
-     "notes": "Call 22:00/17:00 (Broadcom IR); cons, implied move n/v"}
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China CPI / PPI (Nov)",
+     "notes": "*Tue NY; 09:30 Beijing (NBS); cons n/v"
+    },
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "09:45 ET (BoC); cons n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "3.75-4.00%; 25bp hike fully priced, 50bp 4.5%; presser 19:30/14:30"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Call 22:00/17:00 (Broadcom IR); cons, implied move n/v"
+    }
    ]
   },
   {
    "date": "Thu, Dec 10",
    "rows": [
-    {"ldn": "08:30", "ny": "03:30", "cat": "CB", "event": "SNB decision",
-     "notes": "09:30 CET, presser 10:00 CET (SNB); policy rate 0%; cons n/v"},
-    {"ldn": "13:30", "ny": "08:30", "cat": "ECO", "imp": "H", "event": "US CPI (Nov)",
-     "notes": "Day after FOMC; Continuum f/c 3.9% | 3.7% y/y, core 3.0%, m/m 0.0%"}
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "09:30 CET, presser 10:00 CET (SNB); policy rate 0%; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "Day after FOMC; Continuum f/c 3.9% | 3.7% y/y, core 3.0%, m/m 0.0%"
+    }
    ]
   },
   {
    "date": "Fri, Dec 11",
    "rows": [
-    {"ldn": "07:00", "ny": "02:00", "cat": "ECO", "event": "UK GDP (Oct)",
-     "notes": "07:00 (ONS); cons n/v; gilt 10Y ~5.25%"}
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "07:00 (ONS); cons n/v; gilt 10Y ~5.25%"
+    }
    ]
   }
  ],
  "levels": [
-  {"k": "RATES", "v": "UST 2Y 4.858% · 10Y 5.074% +1.2bp · 2s10s +21.4bp (NY close) · gilt 10Y 5.25% (am) · real n/v"},
-  {"k": "FX", "v": "(NY pm) DXY 105.03 · EUR/USD 1.0811 · GBP 1.297 · USD/JPY 160.73 · AUD .6623 (earlier)"},
-  {"k": "VOL", "v": "VIX 18.73 +1.9% (15:37 ET) · term, SKEW n/v · gamma n/v · Wed SPX implied ~1.7% (Cboe)"}
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.858% · 10Y 5.074% +1.2bp · 2s10s +21.4bp · 10Y real 2.931% +3.1bp · gilt 5.25% (am)"
+  },
+  {
+   "k": "FX",
+   "v": "(NY pm) DXY 105.03 · EUR/USD 1.0811 · GBP 1.297 · USD/JPY 160.73 · AUD .6623 (earlier)"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 18.73 +1.9% (15:37 ET) · term, SKEW n/v · gamma n/v · Wed SPX implied ~1.7% (Cboe)"
+  }
  ],
- "sources": "ChainCatcher/Gate·Longbridge·Yahoo·Reuters/The Library·Bloomberg/Swissinfo·TradingEconomics·PBS·JournalArta·Axios·FinanceCalendar·Fed·BoC·SNB·CBA·ESRI·NBS·ONS·Broadcom IR·Continuum·Jorgai·Cboe"
+ "sources": "ChainCatcher/Gate·Longbridge·Yahoo·Reuters/The Library·Bloomberg/Swissinfo·TradingEconomics·PBS·JournalArta·Axios·FinanceCalendar·Fed·BoC·SNB·CBA·ESRI·NBS·ONS·Broadcom IR·Continuum·Jorgai·Cboe·finwire/Investing.com"
 }
