@@ -1,20 +1,20 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T09:38Z",
+ "generated_utc": "2026-12-03T10:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.07%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks 14:00",
-  "alert": "MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
+  "regime": "UST 10Y ~5.05%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~160.7, Katayama-Bessent talks 14:00",
+  "alert": "Claims 13:30/08:30 · MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 09:38 GMT",
+  "date": "Thu 3 Dec · as of 10:37 GMT",
   "rows": [
    {
     "when": "Asia",
     "cat": "RISK",
     "imp": "H",
     "event": "Asia chips rally; JGB auction soft",
-    "result": "Weak 10Y JGB sale; China svc PMI 51.4 vs 50.6; STOXX 600 +0.3% (08:13)",
+    "result": "Weak 10Y JGB sale; China svc PMI 51.4 vs 50.6; DAX +0.3% early Europe",
     "impact": "JGB 10Y ~2.76% (+3bp), 30Y >4.01% (+6bp); Nikkei +1.6%, KOSPI +3.2%, HSI lower"
    },
    {
@@ -23,7 +23,7 @@
     "imp": "H",
     "event": "Gulf: Hormuz fighting, Saudi sites",
     "result": "NYT: most intense since summer; Saudi sites reportedly hit",
-    "impact": "Brent ~$94.8 (RTTNews); crude range-bound 06:20"
+    "impact": "Brent ~$95.33, WTI >$87.13 (Thu am, Saxo)"
    },
    {
     "when": "Wed AMC",
@@ -204,16 +204,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y ~4.86%, 10Y ~5.07% (Wed) · JGB 10Y ~2.76% (Thu) · gilts, real yld n/v"
+   "v": "UST 10Y 5.048%, Bund 10Y 3.347% (Thu am) · UST 2Y, gilts, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "O/N: USD/JPY >161, EUR/USD low 1.0812, GBP/USD <1.30, DXY hit 105 · AUD n/v"
+   "v": "EUR/USD 1.0825, GBP/USD 1.2964 (08:00) · USD/JPY 160.67, DXY 104.92 (am) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 18.38 Wed cl (-4.6%) · VIX3M 20.25 (~04:00) · skew, dealer gamma n/v"
+   "v": "VIX, term structure, skew, dealer gamma n/v this update"
   }
  ],
- "sources": "Saxo·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
+ "sources": "Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
 }
