@@ -1,13 +1,13 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T15:38Z",
+ "generated_utc": "2026-12-03T16:37Z",
  "summary": {
   "regime": "Crypto encryption shock plus Nvidia scrutiny hit risk; ISM services beat; Dec 9 hike in focus",
-  "alert": "Huang hearing live · NFP Fri 13:30/08:30"
+  "alert": "NFP Fri 13:30/08:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 15:37 GMT",
+  "date": "Thu 3 Dec · as of 16:37 GMT",
   "rows": [
    {
     "when": "15:00",
@@ -22,8 +22,8 @@
     "cat": "RISK",
     "imp": "H",
     "event": "Huang at Senate Banking",
-    "result": "Hearing due 15:00; lawmakers cite conflicting Nvidia GC testimony",
-    "impact": "NVDA ~-2% near $149 after >-4% premkt; SPY -0.5%, financials ~-2%, R2000 ETF -1% (~15:01)"
+    "result": "Testifies; prepared remarks deny selling chips to customers who diverted to China",
+    "impact": "NVDA ~-3% as he testified (Yahoo); earlier SPY -0.5%, financials ~-2% (24/7 WSt, am)"
    },
    {
     "when": "14:35",
@@ -54,7 +54,7 @@
     "imp": "H",
     "event": "Bitcoin crash: encryption alert",
     "result": "NSA urges faster post-quantum shift; >$2B crypto liquidations (The Block)",
-    "impact": "BTC $54.0k, -9.1% 24h, low $50.7k (Crypto.com 15:37); cyber names +7-10% early (Yahoo)"
+    "impact": "BTC $54.3k, -8.9% 24h, low $50.8k (Crypto.com 16:37); cyber names +7-10% early (Yahoo)"
    }
   ]
  },
@@ -172,12 +172,12 @@
   },
   {
    "k": "FX",
-   "v": "(15:21 day ranges) EUR 1.0811-44 · GBP 1.2953-1.3018 · JPY 160.19-161.05 · AUD .6604-46"
+   "v": "EUR/USD ~1.0818 (16:05) · (15:21 ranges) GBP 1.2953-1.3018 · JPY 160.19-161.05 · AUD .6604-46"
   },
   {
    "k": "VOL",
    "v": "VIX 21.58 +17.4% (~13:00); Wed close 18.38, 3M 20.25 · SKEW 152.8 (Wed) · gamma n/v"
   }
  ],
- "sources": "ISM/PRNewswire·piQ·24/7 Wall St·Newsquawk·Crypto.com·PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive"
+ "sources": "ISM/PRNewswire·piQ·24/7 Wall St·Newsquawk·Crypto.com·PANews·ChainCatcher·Crypto.com·The Block·Yahoo·Newsquawk·FinScans·Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com·PoundSterlingLive·FinScans·Crypto.com"
 }
