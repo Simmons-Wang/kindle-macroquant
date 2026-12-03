@@ -1,13 +1,13 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T10:37Z",
+ "generated_utc": "2026-12-03T11:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.05%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~160.7, Katayama-Bessent talks 14:00",
+  "regime": "UST 10Y ~5.05%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks 14:00",
   "alert": "Claims 13:30/08:30 · MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 10:37 GMT",
+  "date": "Thu 3 Dec · as of 11:37 GMT",
   "rows": [
    {
     "when": "Asia",
@@ -23,7 +23,7 @@
     "imp": "H",
     "event": "Gulf: Hormuz fighting, Saudi sites",
     "result": "NYT: most intense since summer; Saudi sites reportedly hit",
-    "impact": "Brent ~$95.33, WTI >$87.13 (Thu am, Saxo)"
+    "impact": "Brent Wed settle $95.33, ~$94.85 Thu am (Saxo); Yahoo has ~$91"
    },
    {
     "when": "Wed AMC",
@@ -204,16 +204,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.048%, Bund 10Y 3.347% (Thu am) · UST 2Y, gilts, real yld n/v"
+   "v": "UST 2Y ~4.86%, 10Y ~5.07%, 2s10s ~+21bp (Saxo) · Bund 10Y 3.315% am · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0825, GBP/USD 1.2964 (08:00) · USD/JPY 160.67, DXY 104.92 (am) · AUD n/v"
+   "v": "EUR/USD 1.0821, GBP/USD 1.2965 (09:43) · USD/JPY >161, DXY 105.00 hit (early) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX, term structure, skew, dealer gamma n/v this update"
+   "v": "VIX 18.38, 3M 20.25 (contango), SKEW 152.8 (Wed close) · SPX 1d ±0.62% · gamma n/v"
   }
  ],
- "sources": "Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
+ "sources": "Saxo·CentralFX·Edge Consultancy·Newsquawk/StockNow·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Yahoo·Investing.com"
 }
