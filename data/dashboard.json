@@ -1,21 +1,21 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T08:37Z",
+ "generated_utc": "2026-12-03T09:38Z",
  "summary": {
   "regime": "UST 10Y ~5.07%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks 14:00",
   "alert": "MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 08:37 GMT",
+  "date": "Thu 3 Dec · as of 09:38 GMT",
   "rows": [
    {
     "when": "Asia",
     "cat": "RISK",
     "imp": "H",
-    "event": "Asia: KOSPI +3.5%, yen on watch",
-    "result": "China svc PMI 51.4 vs 50.6; STOXX 600 +0.3% at 658.0 (08:13)",
-    "impact": "Nikkei +1.8%, KOSPI +3.5%, HSI -1.1%; USD/JPY ~160.9"
+    "event": "Asia chips rally; JGB auction soft",
+    "result": "Weak 10Y JGB sale; China svc PMI 51.4 vs 50.6; STOXX 600 +0.3% (08:13)",
+    "impact": "JGB 10Y ~2.76% (+3bp), 30Y >4.01% (+6bp); Nikkei +1.6%, KOSPI +3.2%, HSI lower"
    },
    {
     "when": "O/N",
@@ -196,7 +196,7 @@
      "ny": "02:00",
      "cat": "ECO",
      "event": "UK GDP (Oct)",
-     "notes": "07:00 (ONS); cons n/v; gilt 10Y ~5.23%"
+     "notes": "07:00 (ONS); cons n/v"
     }
    ]
   }
@@ -204,16 +204,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y ~5.07% (Wed, Rio Times) · 2Y, 2s10s, gilts, JGB, real yield n/v"
+   "v": "UST 2Y ~4.86%, 10Y ~5.07% (Wed) · JGB 10Y ~2.76% (Thu) · gilts, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "USD/JPY ~160.85 (early Asia; Wed high 161.47) · DXY 105.01 Wed · EUR, GBP, AUD n/v"
+   "v": "O/N: USD/JPY >161, EUR/USD low 1.0812, GBP/USD <1.30, DXY hit 105 · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 18.38 Wed cl (-4.6%) · VIX3M, skew, dealer gamma n/v"
+   "v": "VIX 18.38 Wed cl (-4.6%) · VIX3M 20.25 (~04:00) · skew, dealer gamma n/v"
   }
  ],
- "sources": "Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
+ "sources": "Saxo·Reuters/BizRecorder·TradingPedia·IC Markets·Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
 }
