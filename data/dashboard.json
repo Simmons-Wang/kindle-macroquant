@@ -1,59 +1,58 @@
 {
  "session": "THU 03 DEC 2026",
- "edition": "LIVE",
- "generated_utc": "2026-12-02T22:37Z",
+ "edition": "AM",
+ "generated_utc": "2026-12-03T06:25Z",
  "summary": {
-  "regime": "UST 10Y 5.08%; 25bp Fed hike Dec 9 ~90% priced. Hormuz attacks hold Brent ~$95; Nvidia probe drags chips; CRM -10% AH on soft Q4 guide",
-  "alert": "Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30 · FOMC Dec 9 19:00/14:00"
+  "regime": "UST 10Y ~5.08%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Brent ~$95 on Hormuz; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks today",
+  "alert": "Huang 15:00/10:00 · ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
  },
  "review": {
-  "date": "Wed 2 Dec · as of 22:37 GMT",
+  "date": "Wed, Dec 2",
   "rows": [
    {
     "when": "AMC",
     "cat": "EARN",
     "imp": "H",
-    "event": "Snowflake Q3",
-    "result": "Rev $1.74B vs 1.65B est; adj EPS $0.57 vs 0.60 cons; FY outlook raised",
-    "impact": "SNOW +9% AH; C3.ai -17% on weak guide, FY forecast pulled (Investing.com, 16:32)"
-   },
-   {
-    "when": "AMC",
-    "cat": "EARN",
-    "imp": "H",
     "event": "Salesforce Q3 FY27",
-    "result": "Rev $11.63B vs 11.47B; adj EPS $4.14 vs 3.44 (incl 47c gains); Q4 guide miss",
-    "impact": "CRM -10.5% AH; Q4 rev $12.14-12.29B vs 12.34B, EPS $3.39-3.41 vs 3.55; implied was ±8.1%"
+    "result": "Rev $11.63B +13%, adj EPS $4.14; Q4 rev guide $12.14-12.29B short of est; FCF -33% y/y",
+    "impact": "CRM -10.5% to -11% AH; Tyler Tech -9.1% AH; NQ fut +0.6% at 05:28 LDN"
    },
    {
     "when": "Day",
     "cat": "RISK",
     "imp": "H",
-    "event": "Nvidia DOJ subpoena, chips lag",
-    "result": "NVDA subpoenaed as witness in chip-smuggling probe; Hill criticism of Huang",
-    "impact": "NVDA ~-2.5%; late Wed: Nasdaq -0.45% 24,689, S&P -0.04% 7,401, Dow +0.63% 51,263"
-   },
-   {
-    "when": "Day",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Hormuz tanker attacks",
-    "result": "Shipping attacks near Hormuz raise supply concerns; Brent touched $96.55",
-    "impact": "Brent $95.53 +0.8% late (investingLive); FTSE 100 record close 10,924 +1.3%"
+    "event": "Nvidia export scrutiny, chips",
+    "result": "Congressional export-control scrutiny; RTX Pro rack project reportedly on hold",
+    "impact": "NVDA ~-3%; XLK -0.9%; WDC/SNDK -4%+; Nasdaq -0.45% 24,689, S&P -0.04% 7,401"
    },
    {
     "when": "Day",
     "cat": "CB",
-    "event": "Fed hike bets firm, UST cheaper",
-    "result": "Futures ~90% for 25bp hike at Dec 9 FOMC (Yahoo); FFR 3.75-4.00%",
-    "impact": "2Y 4.862 (+2.9bp), 10Y 5.068 (+1.4bp), EUR 1.0839 (-0.16%), JPY 160.83 flat (investingLive)"
+    "imp": "H",
+    "event": "Fed hike bets firm, USD bid",
+    "result": "25bp hike at Dec 9 FOMC ~92% priced (IC Markets); Lane: ECB hike next mtg wise",
+    "impact": "2Y 4.862 (+2.9bp), 10Y 5.068 (+1.4bp) late; EUR 1.0839 -0.16%, JPY 160.83, DXY ~104.7-105"
    },
    {
-    "when": "13:15",
-    "cat": "ECO",
-    "event": "US ADP employment (Nov)",
-    "result": "+76k vs +80k cons | Oct revised down to +67k",
-    "impact": "VIX 18.35 pm vs 19.26 Tue cl; isolated post-release move n/v"
+    "when": "Day",
+    "cat": "RISK",
+    "event": "Defensive rotation, Dow 7-day run",
+    "result": "Health care, utilities, staples led; Amgen +3.4% on upgrade; MDB -19.4%",
+    "impact": "Dow +0.63% 51,257 (7th gain); XLV +1.7%, utilities +1.4%; R2K +0.55% 2,781"
+   },
+   {
+    "when": "Day",
+    "cat": "RISK",
+    "event": "Hormuz tanker tensions",
+    "result": "US-Iran tensions over Strait of Hormuz keep supply risk in focus",
+    "impact": "Brent +0.57% $95.33, WTI +0.67% $86.99; energy +0.9%"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Snowflake Q3",
+    "result": "Rev $1.74B +43%; FY product rev guide $6.232B; MSFT tie-up",
+    "impact": "SNOW +7% to +9.4% AH (TradingKey, Unusual Whales)"
    }
   ]
  },
@@ -67,7 +66,7 @@
      "ny": "08:30",
      "cat": "ECO",
      "event": "US initial jobless claims",
-     "notes": "Cons 195k | 189k (SignalPro)"
+     "notes": "Cons 190k | 189k; continuing 1,708k | 1,697k"
     },
     {
      "ldn": "15:00",
@@ -75,7 +74,15 @@
      "cat": "ECO",
      "imp": "H",
      "event": "US ISM services (Nov)",
-     "notes": "Cons 54.5 | 54.5; factory orders 0.4% | 1.8% same time (SignalPro)"
+     "notes": "Cons 54.6 | 54.5; factory orders (Oct) 0.4% | 1.9% same time"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Huang at Senate Banking",
+     "notes": "Export-control oversight hearing (Senate); NVDA/SOX headline risk; implied n/v"
     }
    ]
   },
@@ -88,14 +95,14 @@
      "cat": "ECO",
      "imp": "H",
      "event": "US payrolls (Nov)",
-     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; CA UR 6.6% | 6.7%"
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; last data pre-FOMC"
     },
     {
      "ldn": "15:00",
      "ny": "10:00",
      "cat": "ECO",
      "event": "UMich sentiment prelim (Dec)",
-     "notes": "Cons 53 | 51 (SignalPro)"
+     "notes": "Cons 53.0 | 51.5; 5-10y infl exp prior 3.3%"
     }
    ]
   },
@@ -106,8 +113,8 @@
      "ldn": "23:50",
      "ny": "18:50",
      "cat": "ECO",
-     "event": "Japan GDP Q3 final",
-     "notes": "Prior 0.4% q/q, 1.7% ann. (SignalPro); cons n/v; USD/JPY ~161"
+     "event": "Japan GDP Q3 2nd prelim",
+     "notes": "Tue 08:50 JST (ESRI); cons n/v; USD/JPY ~161"
     }
    ]
   },
@@ -115,18 +122,11 @@
    "date": "Tue, Dec 8",
    "rows": [
     {
-     "ldn": "03:00",
-     "ny": "*22:00",
-     "cat": "ECO",
-     "event": "China trade (Nov)",
-     "notes": "*Mon NY; exports prior 35.2% y/y (SignalPro, verify); cons n/v"
-    },
-    {
      "ldn": "03:30",
      "ny": "*22:30",
      "cat": "CB",
      "event": "RBA decision",
-     "notes": "*Mon NY; cash 4.85%, forecast hold 4.85% (SignalPro)"
+     "notes": "*Mon NY; cash 4.85%, CBA sees hold (Dec 7-8 mtg); 14:30 AEDT time n/v"
     }
    ]
   },
@@ -146,7 +146,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "FOMC decision + SEP",
-     "notes": "Dec 8-9; 3.75-4.00%, 25bp hike ~90% (Yahoo); Warsh presser 19:30/14:30"
+     "notes": "3.75-4.00%; 25bp hike ~92% priced (IC Markets); chair presser 19:30/14:30"
     },
     {
      "ldn": "AMC",
@@ -154,7 +154,7 @@
      "cat": "EARN",
      "imp": "H",
      "event": "Broadcom Q4 FY26",
-     "notes": "Date per Broadcom IR release; cons, implied move n/v"
+     "notes": "Call 22:00/17:00 (Broadcom IR); cons, implied move n/v"
     }
    ]
   },
@@ -166,7 +166,7 @@
      "ny": "03:30",
      "cat": "CB",
      "event": "SNB decision",
-     "notes": "Policy rate 0% (SignalPro); cons n/v"
+     "notes": "09:30 CET; policy rate 0%, hold expected (FinanceCalendar)"
     },
     {
      "ldn": "13:30",
@@ -174,7 +174,7 @@
      "cat": "ECO",
      "imp": "H",
      "event": "US CPI (Nov)",
-     "notes": "Day after FOMC; cons 3.9% | 3.7% y/y, core 2.7% | 2.6%, m/m 0.0% | 0.4%"
+     "notes": "Day after FOMC; Continuum f/c 3.9% | 3.7% y/y, core 3.0%, m/m 0.0%"
     }
    ]
   },
@@ -186,7 +186,7 @@
      "ny": "02:00",
      "cat": "ECO",
      "event": "UK GDP (Oct)",
-     "notes": "Prior 0.2% m/m, 3m 0.7% (SignalPro); cons n/v; BoE pricing n/v"
+     "notes": "07:00 (ONS); cons n/v; gilt 10Y ~5.23%"
     }
    ]
   }
@@ -194,16 +194,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.862 · 10Y 5.068 · 30Y 5.418 · 2s10s ~21bp (late Wed) · real, gilts n/v"
+   "v": "UST 2Y 4.862 · 10Y 5.082 (Asia) · 2s10s ~21bp · gilt 10Y 5.234 · JGB 2.735 · real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0839 · GBP 1.3014 · JPY 160.83 · AUD 0.6643 (late Wed US) · DXY n/v"
+   "v": "EUR 1.0831 · GBP 1.3014 (Wed) · JPY 160.90 · AUD 0.6615 (-0.4%) · CNY fix 6.7052"
   },
   {
    "k": "VOL",
-   "v": "VIX 18.35 (Wed pm) vs 19.26 Tue cl · CRM implied ±8.1% · VIX3M, skew, gamma n/v"
+   "v": "VIX 19.26 Tue cl, Wed cl n/v · ES +0.1% NQ +0.6% (05:28) · VIX3M, skew, gamma n/v"
   }
  ],
- "sources": "AP·Yahoo·SEC 8-K·MarketSpeaker·UnusualWhales·MarketScreener·FinScans·SignalPro·BoC·Broadcom IR·Moomoo·Investing.com·investingLive"
+ "sources": "AP/Yahoo·Bloomberg/swissinfo·investingLive·IC Markets·TradingKey·UnusualWhales·Zacks·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA·Continuum·FinanceCalendar"
 }
