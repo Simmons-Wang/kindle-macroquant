@@ -1,20 +1,20 @@
 {
  "session": "THU 03 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-03T08:07Z",
+ "generated_utc": "2026-12-03T08:37Z",
  "summary": {
-  "regime": "UST 10Y ~5.08%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Brent ~$95 on Hormuz; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks today",
-  "alert": "Huang 15:00/10:00 · ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
+  "regime": "UST 10Y ~5.07%; Dec 9 Fed hike ~92% priced, NFP Fri last hurdle. Hormuz risk; chips hit by export scrutiny; USD/JPY ~161, Katayama-Bessent talks 14:00",
+  "alert": "MoF-UST 14:00/09:00 · Huang, ISM svcs 15:00/10:00 · NFP Fri 13:30/08:30"
  },
  "review": {
-  "date": "Thu 3 Dec · as of 08:07 GMT",
+  "date": "Thu 3 Dec · as of 08:37 GMT",
   "rows": [
    {
     "when": "Asia",
     "cat": "RISK",
     "imp": "H",
     "event": "Asia: KOSPI +3.5%, yen on watch",
-    "result": "Katayama: ready to act on FX; China svc PMI 51.4 vs 50.6",
+    "result": "China svc PMI 51.4 vs 50.6; STOXX 600 +0.3% at 658.0 (08:13)",
     "impact": "Nikkei +1.8%, KOSPI +3.5%, HSI -1.1%; USD/JPY ~160.9"
    },
    {
@@ -69,6 +69,14 @@
      "cat": "ECO",
      "event": "US initial jobless claims",
      "notes": "Cons 190k | 189k; continuing 1,708k | 1,697k"
+    },
+    {
+     "ldn": "14:00",
+     "ny": "09:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Katayama-Bessent online talks",
+     "notes": "~14:00 GMT (Reuters); yen intervention headline risk; Wed USD/JPY high 161.47"
     },
     {
      "ldn": "15:00",
@@ -196,16 +204,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.082 (Asia, +0.6bp) · 2Y, 2s10s, gilts, JGB, real yield n/v"
+   "v": "UST 10Y ~5.07% (Wed, Rio Times) · 2Y, 2s10s, gilts, JGB, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR <1.09 · GBP <1.30 (06:20) · JPY ~160.9 · AUD 0.6615 (-0.4%) · CNY fix 6.7052"
+   "v": "USD/JPY ~160.85 (early Asia; Wed high 161.47) · DXY 105.01 Wed · EUR, GBP, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 18.38 Wed cl (-4.6%) · ES +0.1% NQ +0.6% (Asia) · VIX3M, skew, gamma n/v"
+   "v": "VIX 18.38 Wed cl (-4.6%) · VIX3M, skew, dealer gamma n/v"
   }
  ],
- "sources": "Newsquawk/StockNow·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
+ "sources": "Reuters/Investing.com·BigGo·piQ·Newsquawk/StockNow·Rio Times·investingLive·TradingPedia·RTTNews/finanzen·Rio Times·AP/Yahoo·IC Markets·TradingKey·UnusualWhales·Senate Banking·ONS·ESRI·BoC·Broadcom IR·CBA"
 }
