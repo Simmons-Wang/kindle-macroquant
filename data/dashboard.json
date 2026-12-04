@@ -1,14 +1,22 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T16:37Z",
+ "generated_utc": "2026-12-04T17:37Z",
  "summary": {
-  "regime": "Payrolls -6k trims 2027 Fed hike bets, Dec hike still expected; AI scare hits Nasdaq futures",
+  "regime": "Payrolls -6k trims 2027 Fed hike bets, Dec hike still priced; AI scare sinks chips",
   "alert": "Japan GDP Mon 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 16:37 GMT",
+  "date": "Fri 4 Dec · as of 17:37 GMT",
   "rows": [
+   {
+    "when": "16:31",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "AI sell-off: chips lead US lower",
+    "result": "OpenAI revenue ~20% below internal outlook (WSJ); NVDA, AMD ~-8%",
+    "impact": "As of 16:31 (11:31 NY): Nasdaq -2.0%, S&P -1.0%, Dow -0.1%; Europe: FTSE +0.8%, ASML -1.3%"
+   },
    {
     "when": "15:00",
     "cat": "ECO",
@@ -47,13 +55,6 @@
     "event": "RBI surprise 50bp hike",
     "result": "Rate 6.00% vs 25bp expected; 5-1 vote on stance",
     "impact": "FY27 CPI f/c 5.3% (5.2%), GDP 7.5% (7.1%); rupee, India rates reaction n/v"
-   },
-   {
-    "when": "Thu–Fri",
-    "cat": "RISK",
-    "event": "Quantum alert hits crypto",
-    "result": "NSA urges post-quantum shift; FT: RSA-2048 not compromised",
-    "impact": "BTC fell up to 14% Thu to 2-yr low; Fri ~$51.7k -3.7%, ETH -4.5%; spot gold -2.3% (Asia)"
    }
   ]
  },
@@ -113,7 +114,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "FOMC decision + SEP",
-     "notes": "3.75-4.00%; 25bp hike fully priced, ~10% 50bp; presser 19:30/14:30; SPX impl ~1.7%"
+     "notes": "3.75-4.00%; 25bp hike fully priced, ~5% 50bp; presser 19:30/14:30; SPX impl ~1.7%"
     },
     {
      "ldn": "AMC",
@@ -168,16 +169,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(09:50 NY) UST 10Y 5.04% · (14:15) 2Y 4.83% -3bp · 2s10s, gilts, 10Y real n/v"
+   "v": "(16:25 UTC) UST 2Y 4.82% -7bp · 10Y 5.04% -10bp · 30Y 5.39% · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "(14:15) DXY 104.86 -0.2% · (13:20, pre-NFP) EUR/USD 1.0808 · USD/JPY 161.06 · GBP, AUD n/v"
+   "v": "(15:20) day ranges: DXY 104.65-105.31 · GBP/USD 1.2918-1.3014 · USD/JPY 160.38-161.17"
   },
   {
    "k": "VOL",
-   "v": "(14:45) VIX 19.76 +7.0% vs 18.46 Thu close · term, SKEW, dealer gamma n/v"
+   "v": "VIX latest n/v · term structure, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "US open: UCapital (09:45 ET)·Investing.com (10:05 ET) · UMich: ROIC.ai (15:01) · US open: Finexus (09:50 ET) · NFP: PiQ/Reuters (14:15)·LePrivateBanker (14:04)·Yahoo live (14:13) · NFP: PANews·iux24/Reuters (13:38)·Breitbart · AP/WPTF (08:20 ET) · earlier: Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
+ "sources": "US midday: Motley Fool (11:31 ET)·EurasiaBusinessNews (16:25 UTC) · Newsquawk Europe wrap (15:20 UTC) · US open: Investing.com (10:05 ET) · UMich: ROIC.ai (15:01) · US open: Finexus (09:50 ET) · NFP: PiQ/Reuters (14:15)·LePrivateBanker (14:04)·Yahoo live (14:13) · NFP: PANews·iux24/Reuters (13:38)·Breitbart · AP/WPTF (08:20 ET) · earlier: Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
 }
