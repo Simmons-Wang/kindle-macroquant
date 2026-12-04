@@ -1,14 +1,22 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T12:37Z",
+ "generated_utc": "2026-12-04T13:42Z",
  "summary": {
-  "regime": "AI scare (OpenAI revenue below plan) hits tech; USD at YTD high into NFP. Fed 25bp Dec hike seen locked in; Iran claims Hormuz mine hits",
-  "alert": "NFP today 13:30/08:30 (cons ~90-93k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
+  "regime": "Payrolls -6k (jobless 4.0%) just before FOMC; AI scare (OpenAI revenue below plan) hits Nasdaq futures",
+  "alert": "UMich today 15:00/10:00 · US cash open 14:30/09:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 12:37 GMT",
+  "date": "Fri 4 Dec · as of 13:42 GMT",
   "rows": [
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US payrolls (Nov): jobs fall",
+    "result": "-6k vs ~90k cons | 144k (rev from 165k); UR 4.0% vs 4.1%; AHE n/v",
+    "impact": "Sep-Oct revised -78k. As of 13:38: ES -0.4%, NQ -1.4%, Dow fut +0.2%; yields, FX reaction n/v"
+   },
    {
     "when": "Fri a.m.",
     "cat": "RISK",
@@ -47,14 +55,6 @@
     "event": "US close: chips offset Dow",
     "result": "S&P 7,405.98 +0.06%, Nasdaq 24,773.02 +0.34%, Dow 51,156.87 -0.20%",
     "impact": "UST 10Y 5.08% ~flat; DXY 105.03 +0.26%, EUR/USD 1.0811; Brent -2.5%; VIX 18.46; R2K -0.09%"
-   },
-   {
-    "when": "Thu 15:00",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "US ISM services (Nov)",
-    "result": "55.8 vs 54.5 cons | 54.5; orders 61.9, prices 68.5, empl 48.9",
-    "impact": "Fastest in 9 months; Fed 25bp hike fully priced, ~10% odds of 50bp (Reuters); USD 6th daily gain"
    }
   ]
  },
@@ -63,14 +63,6 @@
    "date": "Fri, Dec 4",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "13:30",
-     "ny": "08:30",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "US payrolls (Nov)",
-     "notes": "Cons 90-92k | 165k; UR 4.1% | 4.1%; AHE 0.3% m/m | 0.4%, 3.0% y/y; last pre-FOMC"
-    },
     {
      "ldn": "15:00",
      "ny": "10:00",
@@ -189,16 +181,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(10:45) UST 10Y 5.06% · Bund 10Y 3.24% · gilts firmer, yield n/v · 2Y n/v"
+   "v": "(10:45, pre-NFP) UST 10Y 5.06% · Bund 10Y 3.24% · post-NFP 2Y/10Y n/v"
   },
   {
    "k": "FX",
-   "v": "(10:45) EUR/USD 1.0796 · GBP/USD 1.2929 · USD/JPY 161.02 · AUD 0.6555 low · DXY 105.25"
+   "v": "(13:20, pre-NFP) EUR/USD 1.0808 · USD/JPY 161.06 · DXY (10:45) 105.25 · GBP, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.92 +13% pre-mkt (Yahoo) vs 18.46 Thu close · term, SKEW, dealer gamma n/v"
+   "v": "VIX 20.92 +13% pre-mkt, pre-NFP vs 18.46 Thu close · term, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · earlier: Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
+ "sources": "NFP: PANews·iux24/Reuters (13:38)·Breitbart · AP/WPTF (08:20 ET) · earlier: Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
 }
