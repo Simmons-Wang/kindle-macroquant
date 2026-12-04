@@ -1,14 +1,21 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T08:07Z",
+ "generated_utc": "2026-12-04T08:37Z",
  "summary": {
   "regime": "O/N AI scare (WSJ: OpenAI sales stalled): NQ fut down up to 2%, ES -0.8%, Topix -1%. Fed hike fully priced; RBI +50bp to 6%; USD at 20-mth high, UST 10Y 5.07%",
   "alert": "NFP today 13:30/08:30 (cons ~90k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 08:07 GMT",
+  "date": "Fri 4 Dec · as of 08:37 GMT",
   "rows": [
+   {
+    "when": "Fri 08:00",
+    "cat": "RISK",
+    "event": "Europe opens lower on tech",
+    "result": "STOXX 600 -0.25% to 654.91, six-day win streak ends (Reuters)",
+    "impact": "Tech -1.24%, ASML -4.4%, Swiss Re -5.3%, insurers -0.4% (as of 08:00)"
+   },
    {
     "when": "Fri 06:15",
     "cat": "RISK",
@@ -26,6 +33,13 @@
     "impact": "FY27 CPI f/c 5.3% (5.2%), GDP 7.5% (7.1%); rupee, India rates reaction n/v"
    },
    {
+    "when": "Thu–Fri",
+    "cat": "RISK",
+    "event": "Quantum alert hits crypto",
+    "result": "NSA urges post-quantum shift; FT: RSA-2048 not compromised",
+    "impact": "BTC fell up to 14% Thu to 2-yr low; Fri ~$51.7k -3.7%, ETH -4.5%; spot gold -2.3% (Asia)"
+   },
+   {
     "when": "Thu 21:00",
     "cat": "RISK",
     "imp": "H",
@@ -40,20 +54,6 @@
     "event": "US ISM services (Nov)",
     "result": "55.8 vs 54.5 cons | 54.5; orders 61.9, prices 68.5, empl 48.9",
     "impact": "Fastest in 9 months; Fed 25bp hike fully priced, ~10% odds of 50bp (Reuters); USD 6th daily gain"
-   },
-   {
-    "when": "Thu 15:00",
-    "cat": "RISK",
-    "event": "Huang at Senate; chips rally",
-    "result": "Testified on AI chip exports to China; NVDA 150.57 -0.76%",
-    "impact": "SOX +3.9%, AMD/MU >+5%; META -2.9%, MSFT ~-2%; CRM sold off on soft guide"
-   },
-   {
-    "when": "Thu AMC",
-    "cat": "RISK",
-    "event": "Anthropic to join Nasdaq-100",
-    "result": "Fast entry; effective before open Mon Dec 21 (Nasdaq)",
-    "impact": "Index-flow event alongside annual recon (results Fri Dec 11 AMC); weight n/v"
    }
   ]
  },
@@ -199,5 +199,5 @@
    "v": "VIX 18.46 (Thu close) · term, SKEW, dealer gamma n/v · BTC ~$51.6k -3.7%"
   }
  ],
- "sources": "Newsquawk·MarketScreener/Reuters·Morning Bid·TradingPedia·RioTimes · earlier: Bloomberg/Swissinfo·Reuters/Bus. Standard·Investing.com·IC Markets·The Library·FinScans·finwire·Statesman/Upstox·Yahoo·OpenPress·TradingEconomics·Cboe·Nasdaq IR·Broadcom IR·RBA·FinanceCalendar·NBS·ESRI·SNB·ONS·Continuum·Jorgai·CBA"
+ "sources": "Reuters/Wolf·Swissinfo/Bloomberg wrap·Newsquawk·MarketScreener/Reuters·Morning Bid·TradingPedia·RioTimes · earlier: Bloomberg/Swissinfo·Reuters/Bus. Standard·Investing.com·IC Markets·The Library·FinScans·finwire·Statesman/Upstox·Yahoo·OpenPress·TradingEconomics·Cboe·Nasdaq IR·Broadcom IR·RBA·FinanceCalendar·NBS·ESRI·SNB·ONS·Continuum·Jorgai·CBA"
 }
