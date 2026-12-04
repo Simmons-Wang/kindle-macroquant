@@ -1,28 +1,29 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T10:37Z",
+ "generated_utc": "2026-12-04T11:37Z",
  "summary": {
-  "regime": "AI scare (OpenAI revenue below plan): NQ fut -2%, Europe tech hit. Fed 25bp Dec hike seen locked in; USD at 21-mth high, USD/JPY ~161 into NFP",
+  "regime": "AI scare (OpenAI revenue below plan) hits tech; USD at YTD high into NFP. Fed 25bp Dec hike seen locked in; Iran claims Hormuz mine hits",
   "alert": "NFP today 13:30/08:30 (cons ~90k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 10:37 GMT",
+  "date": "Fri 4 Dec · as of 11:37 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
     "cat": "RISK",
-    "event": "Europe slips on tech, AI doubts",
-    "result": "STOXX 600 -0.25% to 654.91 at 08:00, six-day win streak ends (Reuters)",
-    "impact": "Tech -1.24%, ASML -4.4% (08:00); STOXX -0.2% (08:36); NQ fut -2.2%, ES -1.0%"
+    "imp": "H",
+    "event": "Iran: 3 tankers hit Hormuz mines",
+    "result": "IRGC claim, not independently verified (AP); 2 others turned back",
+    "impact": "As of 10:45: Brent ~$91 -2.3%, WTI <$83 -2.2%; no clear risk-premium bid"
    },
    {
     "when": "Fri 06:15",
     "cat": "RISK",
     "imp": "H",
-    "event": "AI scare hits Asia, futures",
-    "result": "OpenAI revenue ~20% below internal outlook (reports); KOSPI ~-5%",
-    "impact": "Nikkei -2.6%, HSI -1.0%; NQ fut -2.3%, ES -1.1%, SX5E fut -0.5%; UST 10Y 5.06% (as of 06:15)"
+    "event": "AI scare: Asia, tech, futures",
+    "result": "OpenAI revenue ~20% below internal target (WSJ); KOSPI ~-5%",
+    "impact": "As of 10:45: NQ -1.8%, SX600 flat; DXY 105.25 YTD high; GBP/USD 2026 low; gold -2.3%"
    },
    {
     "when": "Fri 04:30",
@@ -188,16 +189,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(a.m.) UST 10Y 5.06% -3bp · Bund 10Y 3.25% -5bp · gilt 10Y 5.21% -5bp · 2Y n/v"
+   "v": "(10:45) UST 10Y 5.06% · Bund 10Y 3.24% · gilts firmer, yield n/v · 2Y n/v"
   },
   {
    "k": "FX",
-   "v": "(a.m.) EUR/USD 1.0814 · GBP/USD 1.2951 · USD/JPY 161.02 · DXY, AUD n/v"
+   "v": "(10:45) EUR/USD 1.0796 · GBP/USD 1.2929 · USD/JPY 161.02 · AUD 0.6555 low · DXY 105.25"
   },
   {
    "k": "VOL",
    "v": "VIX 18.46 Thu close · intraday, term, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters/Wolf·Swissinfo/Bloomberg wrap·Newsquawk·MarketScreener/Reuters·Morning Bid·TradingPedia·RioTimes · earlier: Bloomberg/Swissinfo·Reuters/Bus. Standard·Investing.com·IC Markets·The Library·FinScans·finwire·Statesman/Upstox·Yahoo·OpenPress·TradingEconomics·Cboe·Nasdaq IR·Broadcom IR·RBA·FinanceCalendar·NBS·ESRI·SNB·ONS·Continuum·Jorgai·CBA"
+ "sources": "Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · earlier: Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
 }
