@@ -1,13 +1,13 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T18:37Z",
+ "generated_utc": "2026-12-04T19:37Z",
  "summary": {
   "regime": "Payrolls -6k trims 2027 Fed hike bets, Dec hike still priced; AI scare sinks chips",
   "alert": "Japan GDP Mon 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 18:37 GMT",
+  "date": "Fri 4 Dec · as of 19:37 GMT",
   "rows": [
    {
     "when": "16:31",
@@ -169,16 +169,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(16:25 UTC) UST 2Y 4.82% -7bp · 10Y 5.04% -10bp · 30Y 5.39% · gilts, real n/v"
+   "v": "(16:31) UST 10Y ~5.08% · 2Y, gilts, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "(15:20) day ranges: DXY 104.65-105.31 · GBP/USD 1.2918-1.3014 · USD/JPY 160.38-161.17"
+   "v": "Afternoon FX: DXY, EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v"
   },
   {
    "k": "VOL",
    "v": "VIX latest n/v · term structure, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "US midday: Motley Fool (11:31 ET)·EurasiaBusinessNews (16:25 UTC) · Newsquawk Europe wrap (15:20 UTC) · US open: Investing.com (10:05 ET) · UMich: ROIC.ai (15:01) · US open: Finexus (09:50 ET) · NFP: PiQ/Reuters (14:15)·LePrivateBanker (14:04)·Yahoo live (14:13) · NFP: PANews·iux24/Reuters (13:38)·Breitbart · AP/WPTF (08:20 ET) · earlier: Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
+ "sources": "Motley Fool (11:31 ET)·Yahoo live·TheStreet Pro (12:00 ET) · earlier: US midday: Motley Fool (11:31 ET)·EurasiaBusinessNews (16:25 UTC) · Newsquawk Europe wrap (15:20 UTC) · US open: Investing.com (10:05 ET) · UMich: ROIC.ai (15:01) · US open: Finexus (09:50 ET) · NFP: PiQ/Reuters (14:15)·LePrivateBanker (14:04)·Yahoo live (14:13) · NFP: PANews·iux24/Reuters (13:38)·Breitbart · AP/WPTF (08:20 ET) · earlier: Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
 }
