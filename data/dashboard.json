@@ -1,20 +1,20 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T09:37Z",
+ "generated_utc": "2026-12-04T10:37Z",
  "summary": {
   "regime": "AI scare (OpenAI revenue below plan): NQ fut -2%, Europe tech hit. Fed 25bp Dec hike seen locked in; USD at 21-mth high, USD/JPY ~161 into NFP",
   "alert": "NFP today 13:30/08:30 (cons ~90k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 09:37 GMT",
+  "date": "Fri 4 Dec · as of 10:37 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
     "cat": "RISK",
     "event": "Europe slips on tech, AI doubts",
     "result": "STOXX 600 -0.25% to 654.91 at 08:00, six-day win streak ends (Reuters)",
-    "impact": "Tech -1.24%, ASML -4.4% (08:00); later DAX -0.5%, CAC -0.1%, FTSE +0.2% (as of 09:37)"
+    "impact": "Tech -1.24%, ASML -4.4% (08:00); STOXX -0.2% (08:36); NQ fut -2.2%, ES -1.0%"
    },
    {
     "when": "Fri 06:15",
@@ -188,16 +188,16 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(09:37) UST 2Y 4.85% -1bp · 10Y ~5.07% · gilts, Bunds, 2s10s, 10Y real n/v"
+   "v": "(a.m.) UST 10Y 5.06% -3bp · Bund 10Y 3.25% -5bp · gilt 10Y 5.21% -5bp · 2Y n/v"
   },
   {
    "k": "FX",
-   "v": "(09:37) DXY ~105.2 · EUR/USD 1.0817 · GBP/USD 1.2966 · USD/JPY ~161.0 · AUD n/v"
+   "v": "(a.m.) EUR/USD 1.0814 · GBP/USD 1.2951 · USD/JPY 161.02 · DXY, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "(09:37, delayed) VIX 21.00 +13.8% vs 18.46 Thu · term, SKEW, dealer gamma n/v"
+   "v": "VIX 18.46 Thu close · intraday, term, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters/Wolf·Swissinfo/Bloomberg wrap·Newsquawk·MarketScreener/Reuters·Morning Bid·TradingPedia·RioTimes · earlier: Bloomberg/Swissinfo·Reuters/Bus. Standard·Investing.com·IC Markets·The Library·FinScans·finwire·Statesman/Upstox·Yahoo·OpenPress·TradingEconomics·Cboe·Nasdaq IR·Broadcom IR·RBA·FinanceCalendar·NBS·ESRI·SNB·ONS·Continuum·Jorgai·CBA"
+ "sources": "Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · Reuters/Wolf·Swissinfo/Bloomberg wrap·Newsquawk·MarketScreener/Reuters·Morning Bid·TradingPedia·RioTimes · earlier: Bloomberg/Swissinfo·Reuters/Bus. Standard·Investing.com·IC Markets·The Library·FinScans·finwire·Statesman/Upstox·Yahoo·OpenPress·TradingEconomics·Cboe·Nasdaq IR·Broadcom IR·RBA·FinanceCalendar·NBS·ESRI·SNB·ONS·Continuum·Jorgai·CBA"
 }
