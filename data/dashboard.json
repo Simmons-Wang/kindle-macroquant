@@ -1,20 +1,20 @@
 {
  "session": "FRI 04 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-04T11:37Z",
+ "generated_utc": "2026-12-04T12:37Z",
  "summary": {
   "regime": "AI scare (OpenAI revenue below plan) hits tech; USD at YTD high into NFP. Fed 25bp Dec hike seen locked in; Iran claims Hormuz mine hits",
-  "alert": "NFP today 13:30/08:30 (cons ~90k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
+  "alert": "NFP today 13:30/08:30 (cons ~90-93k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 Dec · as of 11:37 GMT",
+  "date": "Fri 4 Dec · as of 12:37 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
     "cat": "RISK",
     "imp": "H",
     "event": "Iran: 3 tankers hit Hormuz mines",
-    "result": "IRGC claim, not independently verified (AP); 2 others turned back",
+    "result": "IRGC claim unverified (AP) · Saudi intercepts Houthi missile on Riyadh",
     "impact": "As of 10:45: Brent ~$91 -2.3%, WTI <$83 -2.2%; no clear risk-premium bid"
    },
    {
@@ -23,7 +23,7 @@
     "imp": "H",
     "event": "AI scare: Asia, tech, futures",
     "result": "OpenAI revenue ~20% below internal target (WSJ); KOSPI ~-5%",
-    "impact": "As of 10:45: NQ -1.8%, SX600 flat; DXY 105.25 YTD high; GBP/USD 2026 low; gold -2.3%"
+    "impact": "Pre-mkt: NQ fut -2.0%, ES -0.9%, VIX 20.92 +13%; 10:45: DXY 105.25 YTD high; SX600 flat"
    },
    {
     "when": "Fri 04:30",
@@ -197,8 +197,8 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 18.46 Thu close · intraday, term, SKEW, dealer gamma n/v"
+   "v": "VIX 20.92 +13% pre-mkt (Yahoo) vs 18.46 Thu close · term, SKEW, dealer gamma n/v"
   }
  ],
- "sources": "Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · earlier: Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
+ "sources": "Yahoo live·Gulf News · Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · earlier: Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA"
 }
