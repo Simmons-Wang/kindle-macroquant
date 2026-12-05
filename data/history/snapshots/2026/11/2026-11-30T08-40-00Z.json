@@ -1,0 +1,225 @@
+{
+ "session": "MON 30 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-30T08:40Z",
+ "summary": {
+  "regime": "Hawkish-CB regime: Fed Dec 9 hike 97.4% (FedWatch, Fri); BoJ Dec hike ~75% to >85% (sources differ); UST 10Y ~4.92-4.94% Fri. Europe seen higher; Hormuz mine risk.",
+  "alert": "Today DE CPI 13:00/08:00 · Lagarde 14:30/09:30 · Tue HICP 10:00/05:00 LDN/NY"
+ },
+ "review": {
+  "date": "Fri 27 + overnight · as of 08:40 GMT",
+  "rows": [
+   {
+    "when": "Mon am",
+    "cat": "CB",
+    "imp": "H",
+    "event": "BoJ Ueda speech, Nagoya",
+    "result": "Weighs hike each meeting incl. Dec 17-18; later said no Dec signal meant",
+    "impact": "Yen pared gains, USD/JPY ~159.5 (FXBrokerTrust); Dec hike ~75% there vs >85% (Saxo)"
+   },
+   {
+    "when": "Mon 01:30",
+    "cat": "ECO",
+    "event": "China NBS PMIs (Nov)",
+    "result": "Mfg 49.4 vs 49.5 GS est | 49.3; non-mfg 49.7 | 49.7; composite 50.0 | 49.7",
+    "impact": "Shanghai -0.4%, HSI +0.2% (Bloomberg, Tokyo am); CNH 6.6547; AUD/USD -0.3% to 0.6630"
+   },
+   {
+    "when": "Sun",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz: mines, US strike",
+    "result": "IRGC claims 2 more tankers hit mines; CENTCOM says it hit mine-laying drone",
+    "impact": "Tanker claim not independently confirmed (ABC); share of oil move due to this n/v"
+   },
+   {
+    "when": "Sun",
+    "cat": "RISK",
+    "event": "Spain general election",
+    "result": "80% counted: PP 133, Vox 51, UPN 2 = 186 vs 176 majority; PSOE 117",
+    "impact": "At 08:16: IBEX +1.1%, Euro Stoxx +0.8%, DAX +0.6%; NDX fut +1.2%; Bono spread n/v"
+   },
+   {
+    "when": "Sun",
+    "cat": "RISK",
+    "event": "OPEC+ meeting",
+    "result": "Q1 2027 targets unchanged; 2027 quota decision deferred to June",
+    "impact": "Am: Brent Feb $92.2 +1.5%, WTI $84.40 +1.6%; gold ~$3,665 off $3,704 high (Saxo)"
+   },
+   {
+    "when": "19:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US bond early close",
+    "result": "2Y 4.69% +8bp, 10Y 4.94% +9bp, 30Y 5.33% +9bp; bear flattener",
+    "impact": "DXY 104.04 +0.36%, EUR/USD 1.0939 -0.36%, USD/JPY 159.55 +0.26%; FedWatch Dec hike 97.4%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Nov 30",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "14:30",
+     "ny": "09:30",
+     "cat": "CB",
+     "event": "Lagarde at EP ECON",
+     "notes": "ESRB 16:30 LDN; ECB Dec 17 hike framing; EUR, Bund"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Cons 4.0% | 4.0% (CMC); ECB Dec 17 'final hike' pricing"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM mfg (Nov) + JOLTS (Oct)",
+     "notes": "ISM cons 55.0 | 55.5; JOLTS cons 7.5m | 7.52m (BLS 10:00 ET)",
+     "imp": "H"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Marvell Q3 FY27",
+     "notes": "Call 16:30 ET (IR); AI custom-silicon read for SOXX; EPS cons, implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Cons 80k | 86k"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Salesforce / Snowflake Q3 FY27",
+     "notes": "Calls 17:00 ET (IR); CRM EPS cons $3.44, rev $11.5bn, implied ~9.9% (CMC)"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons 54.6 | 54.5"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; last NFP pre-FOMC",
+     "imp": "H"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "Date per Edge; time n/v; cash 4.85% after Nov hike; AUD"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "Date per Edge; time, pricing n/v this run; CAD"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "event": "FOMC decision + SEP",
+     "notes": "25bp hike 97.4% FedWatch / 94.5% Polymarket; Waller floats 50bp; dots",
+     "imp": "H"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Call 17:00 ET (IR); post-FOMC AI-semis read; cons, implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "Date per Edge; time n/v; Swiss CPI 1.5% Oct; CapEcon sees hold; CHF"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US CPI (Nov)",
+     "notes": "BLS 08:30 ET; cons n/v; day after FOMC",
+     "imp": "H"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST Fri 2Y 4.685% 10Y 4.918% · long end +3bp early Mon (Saxo) · gilts, real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "Early Mon: USD/JPY to 159.70, EUR near 1.09 (Saxo) · GBP, AUD live n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 23.81 (Fri) · VIX3M 23.82, Dec fut 22.50 (Saxo ~04:00 LDN) · SKEW, gamma n/v"
+  }
+ ],
+ "sources": "Saxo·Newsquawk·ABC News·FXBrokerTrust·AsiaDaily·SquawkNews·TheLibrary·BLS·Marvell/CRM/SNOW/AVGO IR·AP·CMC·Edge·Bloomberg·investingLive·ICMarkets",
+ "_meta": {
+  "source_commit": "5271de2aac88c55bb702e3f6b808cb7391c3da94",
+  "committed_utc": "2026-11-30T08:40:38+00:00"
+ }
+}

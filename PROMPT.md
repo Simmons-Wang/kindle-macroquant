@@ -28,14 +28,16 @@ Goal: keep the board current between the two full builds at minimum cost. Budget
    a 2Y/10Y move > 8bp, a G10 FX move > 0.8%, oil > 3%, VIX > +15%. One quick scan of a live markets blog is enough.
 4. **Review is a rolling log, newest first, max 6 rows.** When full, drop the oldest rows first (older days before
    today). Set `review.date` to e.g. `Fri 13 Nov · as of 10:36 GMT`.
-5. Refresh `levels` (sourced quotes; mark the time, e.g. `(10:30)`) and `summary.alert` (the next volatility
-   window). Rewrite `summary.regime` only if the regime has materially changed.
+5. Refresh `levels` and `levels_data` (sourced quotes; mark the time, e.g. `(10:30)`) and `summary.alert` (the next
+   volatility window). Rewrite `summary.regime` only if the regime has materially changed.
 6. Do not research or extend the future calendar (the AM/PM builds do that), except to add a newly announced
    high-impact event (emergency meeting, unscheduled speech) or fix a time that a source shows has changed.
 7. Set `edition` to `LIVE`, `generated_utc` to now, keep `session` unless the London date rolled over.
 8. Render, check, commit `dashboard: <session> LIVE HH:MM`, push. If the push is rejected because another run
-   pushed first: `git fetch origin main`, take the remote `data/dashboard.json`, re-apply only your own review/levels
-   changes that are not already there, re-render, commit, push once more. Never force-push. If that also fails, stop.
+   pushed first: `git fetch origin main`, take the remote `data/dashboard.json` and `data/history/macroquant.db`
+   (`git checkout origin/main -- data/dashboard.json data/history/macroquant.db`), re-apply only your own
+   review/levels changes that are not already there, re-render (this re-adds your snapshot and rebuilds the db),
+   commit, push once more. Never force-push. If that also fails, stop.
 
 ## Hard rules
 1. **Search and verify before writing.** Every release time, consensus, prior, central-bank date, earnings date and
@@ -89,15 +91,24 @@ The five analytical modules are folded into this one board:
 - `levels` — exactly three rows: `RATES` (UST & gilt 2Y/10Y, 2s10s, 10Y real yield), `FX` (EUR/USD, GBP/USD,
   USD/JPY, AUD/USD; JPY crosses if notable), `VOL` (VIX, term structure, skew, dealer gamma) — each ≤ 95 chars,
   numbers sourced or `n/v`. Quant / ETF / liquidity commentary goes in the relevant row's `notes`.
+- `levels_data` — the same numbers in machine-readable form for the history database (not shown on screen):
+  a list of `{"k": <code>, "v": <number>, "u": "%" | "bp" | null, "as_of": "<label, e.g. 14:41 or Thu close>"}`.
+  Codes: UST2Y UST10Y UST30Y UST2S10S UST10Y_REAL GILT2Y GILT10Y BUND10Y JGB10Y EURUSD GBPUSD USDJPY AUDUSD
+  USDCNH DXY VIX VIX3M SKEW MOVE WTI BRENT GOLD SPX NDX. Include only values you sourced in this run (never
+  estimates, never ranges, never `n/v` items) — omit the rest. Keep it in step with `levels`.
 Also set `session` (e.g. `FRI 06 NOV 2026`), `edition` (`AM`/`PM`), `generated_utc` (ISO, now), `sources`.
 
 ## Build & publish
 ```bash
 python3 render/render.py            # writes out/dashboard.png, out/meta.txt; exit 2 = does not fit
 ```
+  It also appends this edition to the SQLite history: a snapshot file under `data/history/snapshots/` and a rebuilt
+  `data/history/macroquant.db` (see `data/history/README.md`). Never edit those by hand; if the db is ever in a
+  merge/rebase conflict, run `python3 render/history.py build` and `git add data/history/macroquant.db`.
 - If it exits 2, or the printed `scale` is below 0.90, shorten the longest strings and re-render.
 - Open `out/dashboard.png` with Read and check: nothing clipped, no overlapping labels, footer readable.
-- Commit `data/dashboard.json`, `out/dashboard.png`, `out/dashboard.html`, `out/meta.txt` to `main` with message
+- Commit `data/` (dashboard.json **and** history/), `out/dashboard.png`, `out/dashboard.html`, `out/meta.txt` to
+  `main` with message
   `dashboard: <session> <edition>` and `git push origin main`. The Kindle pulls
   `https://raw.githubusercontent.com/Simmons-Wang/kindle-macroquant/main/out/dashboard.png`.
 - Do not change `render/`, `kindle/` or the schedule unless asked.

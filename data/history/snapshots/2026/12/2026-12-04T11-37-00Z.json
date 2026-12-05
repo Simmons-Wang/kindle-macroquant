@@ -1,0 +1,208 @@
+{
+ "session": "FRI 04 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-04T11:37Z",
+ "summary": {
+  "regime": "AI scare (OpenAI revenue below plan) hits tech; USD at YTD high into NFP. Fed 25bp Dec hike seen locked in; Iran claims Hormuz mine hits",
+  "alert": "NFP today 13:30/08:30 (cons ~90k) · UMich 15:00/10:00 · FOMC Wed 19:00/14:00"
+ },
+ "review": {
+  "date": "Fri 4 Dec · as of 11:37 GMT",
+  "rows": [
+   {
+    "when": "Fri a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Iran: 3 tankers hit Hormuz mines",
+    "result": "IRGC claim, not independently verified (AP); 2 others turned back",
+    "impact": "As of 10:45: Brent ~$91 -2.3%, WTI <$83 -2.2%; no clear risk-premium bid"
+   },
+   {
+    "when": "Fri 06:15",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "AI scare: Asia, tech, futures",
+    "result": "OpenAI revenue ~20% below internal target (WSJ); KOSPI ~-5%",
+    "impact": "As of 10:45: NQ -1.8%, SX600 flat; DXY 105.25 YTD high; GBP/USD 2026 low; gold -2.3%"
+   },
+   {
+    "when": "Fri 04:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "RBI surprise 50bp hike",
+    "result": "Rate 6.00% vs 25bp expected; 5-1 vote on stance",
+    "impact": "FY27 CPI f/c 5.3% (5.2%), GDP 7.5% (7.1%); rupee, India rates reaction n/v"
+   },
+   {
+    "when": "Thu–Fri",
+    "cat": "RISK",
+    "event": "Quantum alert hits crypto",
+    "result": "NSA urges post-quantum shift; FT: RSA-2048 not compromised",
+    "impact": "BTC fell up to 14% Thu to 2-yr low; Fri ~$51.7k -3.7%, ETH -4.5%; spot gold -2.3% (Asia)"
+   },
+   {
+    "when": "Thu 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: chips offset Dow",
+    "result": "S&P 7,405.98 +0.06%, Nasdaq 24,773.02 +0.34%, Dow 51,156.87 -0.20%",
+    "impact": "UST 10Y 5.08% ~flat; DXY 105.03 +0.26%, EUR/USD 1.0811; Brent -2.5%; VIX 18.46; R2K -0.09%"
+   },
+   {
+    "when": "Thu 15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US ISM services (Nov)",
+    "result": "55.8 vs 54.5 cons | 54.5; orders 61.9, prices 68.5, empl 48.9",
+    "impact": "Fastest in 9 months; Fed 25bp hike fully priced, ~10% odds of 50bp (Reuters); USD 6th daily gain"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Fri, Dec 4",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons 90-92k | 165k; UR 4.1% | 4.1%; AHE 0.3% m/m | 0.4%, 3.0% y/y; last pre-FOMC"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment prelim (Dec)",
+     "notes": "Cons 53.1 | 51.5; 1Y infl exp prior 3.7%, 5Y 3.3%"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Dec 7",
+   "rows": [
+    {
+     "ldn": "23:50",
+     "ny": "18:50",
+     "cat": "ECO",
+     "event": "Japan GDP Q3 2nd prelim",
+     "notes": "Tue 08:50 JST (ESRI); cons n/v; USD/JPY ~160.9, MoF intervention warnings"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon NY; 14:30 AEDT, presser 15:30 (RBA); CBA: pause likely; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US trade balance (Oct)",
+     "notes": "Plus Q3 productivity rev.; cons n/v; FOMC day 1; 10Y auction"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China CPI / PPI (Nov)",
+     "notes": "*Tue NY; 09:30 Beijing (NBS); cons n/v"
+    },
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "Overnight rate 2.50% after Oct +25bp hike; cons n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "3.75-4.00%; 25bp hike fully priced, ~10% 50bp; presser 19:30/14:30; SPX impl ~1.7%"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Call 22:00/17:00 (Broadcom IR); AI-revenue read-through; cons, implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "09:30 CET, presser 10:00 CET (SNB); policy rate 0%; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "Day after FOMC; Continuum f/c 0.0% m/m, 3.9% y/y; core 0.3%, 3.0% y/y"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "07:00 (ONS); cons n/v; gilt 10Y 5.26%, BoE Dec hike priced"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Nasdaq-100 recon results",
+     "notes": "Annual reconstitution, effective Mon Dec 21 (Nasdaq); Anthropic added; MOC n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "(10:45) UST 10Y 5.06% · Bund 10Y 3.24% · gilts firmer, yield n/v · 2Y n/v"
+  },
+  {
+   "k": "FX",
+   "v": "(10:45) EUR/USD 1.0796 · GBP/USD 1.2929 · USD/JPY 161.02 · AUD 0.6555 low · DXY 105.25"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 18.46 Thu close · intraday, term, SKEW, dealer gamma n/v"
+  }
+ ],
+ "sources": "Newsquawk US Opening (11:12 UTC)·AP/News4Jax·Yahoo live·RioTimes · Bloomberg/Swissinfo wrap (a.m.)·Yahoo live·Investing.com/Reuters·Saxo Morning Brew·FinScans·RioTimes · earlier: Reuters·Swissinfo/Bloomberg·FinScans·TradingPedia·Cboe·Nasdaq IR·Broadcom IR·RBA·NBS·ESRI·SNB·ONS·Continuum·CBA",
+ "_meta": {
+  "source_commit": "a856c7f4d91191d7b757be5d82da853312dd7192",
+  "committed_utc": "2026-12-04T11:37:45+00:00"
+ }
+}

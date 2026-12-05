@@ -1,0 +1,212 @@
+{
+ "session": "WED 25 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-25T13:38Z",
+ "summary": {
+  "regime": "AI unwind hits Asia: Kospi -4.6%, Taiex -8% intraday after SOX -8%; NQ fut -1.2%. Dec Fed 25bp hike ~96% priced; PCE/GDP set size. Sec 301 tariffs due.",
+  "alert": "15:00/10:00 new home sales · 19:00/14:00 Beige Book · 20:00/15:00 SIFMA early close · Thu US shut"
+ },
+ "review": {
+  "date": "Tue, Nov 24 (close) + Asia o/n + PCE · as of 13:40 GMT",
+  "rows": [
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US PCE (Oct)",
+    "result": "Core 3.3% y/y vs 3.2% cons | 3.1%; core 0.3% m/m in line; headline 3.8% y/y in line | 3.6%; income +0.7%, saving rate 4.1%",
+    "impact": "Core +0.1pt hot; SPY -0.19%, QQQ -0.28%, IWM -0.07% vs pre-print (08:30 ET; SPY -2.0%, QQQ -3.0% vs Tue close); TLT flat; Dec 25bp hike 94% (Polymarket)"
+   },
+   {
+    "when": "O/N",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia chip rout",
+    "result": "Kospi -4.6% to 4,777 (halt at open); Nikkei -3.2%, Taiex -8.2% (early)",
+    "impact": "TSMC -8.3%, SK Hynix -9%, TEL/Advantest -11%; NQ fut -1.17% (21:51 ET); USD/JPY 159.22; AUD -0.12%"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Dell Q3 FY27",
+    "result": "Record rev $54.9B, adj EPS beat; FY guide raised; AI backlog $132.3B",
+    "impact": "DELL -11.8% in session pre-print; AH move conflicting (+4% Cappnotes, <+1% Saxo) n/v; AMBA -37% AH"
+   },
+   {
+    "when": "Close",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Chip rout, Dow > 50k",
+    "result": "S&P 7,201 -0.50%, NDX -1.99%, Dow 50,019 +0.85%, R2K +0.57%",
+    "impact": "SOXX -8.3%, NVDA -5.9%, MU -11%, AMD -8.9%; XLK -3.3%, XLV +3.0%; 10Y 4.904% -1.4bp; DXY -0.47%"
+   },
+   {
+    "when": "BMO",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Analog Devices FQ4",
+    "result": "EPS $4.06 vs $3.88; rev $4.37B vs $4.32B; Q1 rev guide $4.4B vs $4.31B",
+    "impact": "ADI -17.4% despite beat; Semtech -17.0%; HPE -16.3% (Mon AMC margin warning)"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "Conf. Board confidence (Nov)",
+    "result": "103.3 vs 92.2-92.5 cons | 91.9 rev; highest since Jan 2025",
+    "impact": "FedWatch Dec 25bp hike 96.4%, 50bp 3.6%; 2Y 4.63% unch; VIX 26.36 -1.0%; gold -2.5%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Nov 25",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Q3 GDP 2nd est + claims, durables",
+     "notes": "Released 13:30; actuals not verified (n/v). Cons: GDP 3.5% | 3.4% (XTB); claims 200k | 203k; durables 0.7% | 1.9%"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US new home sales (Oct)",
+     "notes": "Cons 650k | 676k; EIA crude 15:30/10:30, prior +3.38M"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "event": "Fed Beige Book",
+     "notes": "Last before Dec 8-9 FOMC; 7Y auction time conflicting (11:30 vs 13:00 ET) n/v"
+    },
+    {
+     "ldn": "20:00",
+     "ny": "15:00",
+     "cat": "RISK",
+     "event": "SIFMA early bond close",
+     "notes": "Pre-Thanksgiving thin liquidity (Market Math); Sec 301 tariff unveil 'this week'"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US Thanksgiving: NYSE/Nasdaq shut",
+     "notes": "US cash markets closed; Europe-only liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US stocks early close",
+     "notes": "13:00 ET (Cappnotes); bond/CME times n/v; month-end flows into thin tape"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 30",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*Sun",
+     "cat": "ECO",
+     "event": "China official PMIs (Nov)",
+     "notes": "NY 20:30 Sun; cons n/v; Caixin mfg Tue 01:45 LDN"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Prior 4.0% y/y; cons n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM mfg + JOLTS (Oct)",
+     "notes": "JOLTS prior 7.52M; cons n/v; SharkNinja joins S&P 500 pre-open Dec 2 (MOC)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Prior +165k, UR 4.1%, AHE 0.4%; cons n/v; last NFP before Dec 8-9 FOMC"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.63% unch · 10Y 4.904% (-1.4bp) · 2s10s +27bp · gilt 10Y ~5.23% (Nov 23) · real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 103.83 (-0.47%) · USD/JPY 159.22 · EUR/USD 1.097 · AUD/USD -0.12% o/n · GBP/USD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX n/v · SPY 704.25 / QQQ 619.06 pre-mkt (08:30 ET) · term, skew, gamma n/v · Brent/WTI n/v"
+  }
+ ],
+ "sources": "Cappnotes·Investrade·Yahoo/Fool·VistaP·Saxo·KotakNeo·Stocktwits·Investing·MarketMath·TradingEcon·WickCheck·FedRateCalc·FinanceCalendar",
+ "_meta": {
+  "source_commit": "ce1ad14bf4e29dd40e999f4a3d3bd0540bd286a2",
+  "committed_utc": "2026-11-25T13:38:11+00:00"
+ }
+}

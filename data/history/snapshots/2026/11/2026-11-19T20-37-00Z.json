@@ -1,0 +1,172 @@
+{
+ "session": "THU 19 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-19T20:37Z",
+ "summary": {
+  "regime": "Hawkish Fed (Dec hike fully priced, 50bp 8%) + DXY at 19-mo high vs AI bid: ANT opened $111.50 (+34%), faded to $95.80; QQQ -1.1%, DIA -1.5% (13:04 ET); Asia mixed (HSI -1.9%, Taiex -3.1%); WMT beat/raise; AU jobs -43.5k. Claims 203k vs 200k; Philly Fed six-month low.",
+  "alert": "INTU/ROST AMC 21:15/16:15 · Fri OPEX · UMich 15:00/10:00"
+ },
+ "review": {
+  "date": "Thu, Nov 19 · as of 20:40 GMT",
+  "rows": [
+   {
+    "when": "19:15",
+    "cat": "CB",
+    "imp": "M",
+    "event": "Fed Barr (AI remarks)",
+    "result": "Content n/v (no sourced text this run)",
+    "impact": "Reaction n/v as of 20:10"
+   },
+   {
+    "when": "18:04",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US equities fade into afternoon",
+    "result": "Dow -1,000 pts, S&P/Nasdaq tank (Yahoo live headline); QQQ -1.14% at 13:04 ET (+2.06% at 10:04)",
+    "impact": "Close, VIX, 2Y/10Y n/v as of 20:40; AP: \"indexes drop\" despite ANT debut; ANT $95.80 (13:04 ET)"
+   },
+   {
+    "when": "19:00",
+    "cat": "CB",
+    "imp": "M",
+    "event": "Fed Barkin",
+    "result": "Remarks content n/v (no sourced page dated today this run)",
+    "impact": "Reaction n/v as of 19:10"
+   },
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "imp": "M",
+    "event": "US 10Y TIPS auction $19B",
+    "result": "Results n/v (no sourced page this run) | prior 2.653%",
+    "impact": "Real-yield reaction n/v as of 18:10"
+   },
+   {
+    "when": "Open",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Anthropic (ANT) Nasdaq debut",
+    "result": "Opened $111.50 (11:48 ET, +34% vs $83 IPO), high $114.99; $95.80 at 13:04 ET (StockTitan)",
+    "impact": "QQQ -1.14% / DIA -1.53% at 13:04 ET (was QQQ +2.06% at 10:04); VIX n/v"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "M",
+    "event": "Conf. Board LEI (Oct)",
+    "result": "Actual n/v (release page not fetchable this run) vs cons 0.0% | prior 0.0%",
+    "impact": "Reaction n/v as of 15:40"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 19",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Intuit (INTU), Ross (ROST)",
+     "notes": "After close; cons n/v; software sentiment read vs ANT debut"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 20",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment (Nov final)",
+     "notes": "Cons n/v; infl. expectations focus with Dec hike fully priced"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Monthly OPEX",
+     "notes": "Monthly options expiry (TheStreet); VIX 24.6 into expiry; gamma n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 24",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "Conf. Board confidence (Nov)",
+     "notes": "Cons n/v; Germany Ifo 09:30/04:30"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 25",
+   "rows": [
+    {
+     "ldn": "00:30",
+     "ny": "*19:30",
+     "cat": "ECO",
+     "event": "Australia CPI (Oct, monthly)",
+     "notes": "*Tue NY. Cons n/v; AU jobs -43.5k, unemp 4.9% (Oct) cuts against RBA hawks"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Oct) + GDP Q3 2nd",
+     "notes": "Prior PCE 3.6% y/y, core 3.1% (core +0.3% m/m); cons n/v; new home sales same day"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "US Thanksgiving: markets shut",
+     "notes": "NYSE/Nasdaq closed; thin global liquidity; claims day n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "US post-holiday session",
+     "notes": "Early close expected; exact stock/bond close times n/v this run"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 5.07 (-4bp, pre-open) · 2Y ~4.80 · real 10Y n/v · Gilt 10Y ~5.30 (Wed)"
+  },
+  {
+   "k": "FX",
+   "v": "USD/JPY >159.5 · EUR ~1.095 · GBP near 1.3136 2026 low (early Thu) · AUD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 22.32 (pre-open, ~12:00 GMT) · Brent ~$92 · gold 3,694 15-mo low (Asia) · term, skew, gamma n/v"
+  }
+ ],
+ "sources": "TheStreet Pro·AP/ClickOnDetroit·Reuters/Yahoo·CNBC TV18·Investing.com·Mitrade·TradingEconomics·Zacks·Business Wire/Finviz·Coinotag·SoFi·FinanceCalendar·Business Wire·Saxo·StockTitan",
+ "_meta": {
+  "source_commit": "2e0bdac961767efc29ff1d17d23e87f353f344e4",
+  "committed_utc": "2026-11-19T20:37:21+00:00"
+ }
+}

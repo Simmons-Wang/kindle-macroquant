@@ -1,0 +1,219 @@
+{
+ "session": "TUE 01 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-30T22:38Z",
+ "summary": {
+  "regime": "Hawkish CBs: Fed Dec 9 25bp hike 98.9% priced, 65.9% ≥50bp by Jan (FedWatch, Nov 27); EZ HICP 4.0%. AI-chip rebound; Tesla-SpaceX talk.",
+  "alert": "Tue: EZ HICP · ISM mfg + JOLTS 15:00/10:00 · Huang House briefing · MRVL AMC"
+ },
+ "review": {
+  "date": "Mon, Nov 30 · as of 22:38 GMT",
+  "rows": [
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: AI/chips lead",
+    "result": "S&P 7,344.73 +0.65%, Nasdaq +1.45%, Dow +0.10%; Nov: S&P -3.10%, Nasdaq -3.77%",
+    "impact": "VIX 21.72 (-8.8%, Vista); AVGO +3.8%, PANW ~+11%; software (CRM, NOW, ADBE) lower"
+   },
+   {
+    "when": "Mon",
+    "cat": "RISK",
+    "event": "UST bear-flattening, USD bid",
+    "result": "2Y 4.74% vs 4.69%; 10Y 4.93% vs 4.94% (Treasury par curve); 30Y 5.31%",
+    "impact": "2s10s ~6bp flatter; DXY ~104.60 +0.5% (16:58 UTC); WTI ~$82.61 -0.6%"
+   },
+   {
+    "when": "Mon",
+    "cat": "RISK",
+    "event": "Tesla-SpaceX merger committees",
+    "result": "Committees explore all-stock deal, $3.2-3.5T (Vista); none announced",
+    "impact": "TSLA $413.73 +3.4%; SPCX +3.2% (Chronicle) / +4.8% (Vista)"
+   },
+   {
+    "when": "14:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Lagarde at EP ECON",
+    "result": "No pre-set rate path; S&P cut France outlook to negative",
+    "impact": "EUR/USD 1.0884 -0.46%, GBP/USD 1.3026 -0.54% (Reuters); move tied to broad USD strength"
+   },
+   {
+    "when": "Mon am",
+    "cat": "CB",
+    "event": "BoJ Ueda speech, Nagoya",
+    "result": "Hike weighed each meeting incl. Dec 17-18",
+    "impact": "USD/JPY 159.72 +0.11% (Reuters, NY am), ~159.80 pm (FXStreet)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Dec 1",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Cons 3.9% | 4.0%; core prior 2.5%; ECB Dec 17 hike pricing; time n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM mfg (Nov) + JOLTS (Oct)",
+     "notes": "ISM 55.0 | 55.5; JOLTS 7.435m-7.5m | 7.52m; Bowman testifies 10:00 ET"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Huang closed-door House briefing",
+     "notes": "China AI-chip leakage; NVDA $152.55 (+1.4%); time n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Marvell Q3 FY27",
+     "notes": "Call 13:30 PT / 16:30 ET (IR); +7% Mon into print; cons, implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Cons +80k | +86k"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Salesforce Q3 FY27",
+     "notes": "Date per IR; software lagged Mon; call time, cons, implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons 54.6 | 54.5"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Huang at Senate Banking (public)",
+     "notes": "Export-control testimony; NVDA/semis headline risk; time n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; last NFP pre-FOMC"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon Dec 7 NY; 14:30 AEDT (financecalendar); AUD"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "09:45 ET (BoC); CAD"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "Range 3.75-4.00%; 25bp hike 98.9% (FedWatch); Waller floats 50bp; presser 14:30 ET"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Call 17:00 ET (IR); post-FOMC AI-semis read; cons, implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "09:30 CET (financecalendar); CHF"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "BLS 08:30; day after FOMC; cons n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.76% (+6bp) · 10Y 4.95% (+2bp) · 2s10s ~19bp · 30Y 5.33% (21:41) · gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0884 · GBP 1.3038 · JPY 159.58 · AUD 0.6611 (21:41) · DXY n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 21.72 close (-8.8%, Vista; sources differ) · term, skew, gamma n/v"
+  }
+ ],
+ "sources": "Treasury·CompanyChronicle·Vista·investingLive·MarketAlleys·Reuters·FXStreet·ZeroHedge·Univest·Substack·financecalendar·BoC·BLS·IR(MRVL·AVGO·CRM)",
+ "_meta": {
+  "source_commit": "51e2bd8b9d00ef99345b52636bcfb5d91f00aed8",
+  "committed_utc": "2026-11-30T22:38:37+00:00"
+ }
+}

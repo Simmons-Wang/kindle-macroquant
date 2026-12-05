@@ -1,0 +1,197 @@
+{
+ "session": "WED 02 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-02T15:38Z",
+ "summary": {
+  "regime": "UST 10Y ~5.08%; Fed Dec 9 25bp hike ~88% (~12% 50bp). Hormuz mine claim lifts oil; Nasdaq lags at open; USD/JPY ~161.4, intervention watch",
+  "alert": "CRM call 22:00/17:00 · Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30"
+ },
+ "review": {
+  "date": "Tue, Dec 1 + today · as of 15:40 GMT",
+  "rows": [
+   {
+    "when": "14:41",
+    "cat": "RISK",
+    "event": "US open: Nasdaq lags, Dow up",
+    "result": "Nasdaq -0.80%, S&P -0.16%, Dow +0.53%, R2000 +0.54%; AI/chips weigh",
+    "impact": "US10Y 5.080% +2.6bp; DXY 104.79; WTI 87.50 +1.3% (as of 14:41, JournalArta)"
+   },
+   {
+    "when": "13:15",
+    "cat": "ECO",
+    "event": "US ADP employment (Nov)",
+    "result": "+76k vs +80k cons | Oct +67k (rev from +86k)",
+    "impact": "Pay: stayers 3.0%, changers 4.8% y/y (ADP); post-release market move n/v"
+   },
+   {
+    "when": "08:18",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz mine claim lifts oil",
+    "result": "IRGC: two tankers hit mines, burned (Saxo: unverified)",
+    "impact": "Brent Feb +1.2% (94.62-96.47), WTI Jan +1.2% (Newsquawk, as of 10:30)"
+   },
+   {
+    "when": "Wed 00:30",
+    "cat": "ECO",
+    "event": "Australia GDP Q3",
+    "result": "0.3% q/q vs 0.5% | 0.5%r; 1.9% y/y vs 2.1%",
+    "impact": "AUD/USD 0.6610 -0.24% (Mitrade); RBA Dec 8 hold expected (CBA)"
+   },
+   {
+    "when": "Overnight",
+    "cat": "RISK",
+    "event": "Warren Buffett dies, aged 96",
+    "result": "Berkshire announced death of its Chairman Emeritus (Euronews, Fortune)",
+    "impact": "Berkshire shares fell (ABC); size of move n/v"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Marvell Q3 FY27",
+    "result": "Rev $3.16B rec (+52%); Q4 guide ~$3.9B vs $3.75B; FY >$22B",
+    "impact": "MRVL -6%, Lumentum -6%, NVDA -1% (24/7 Wall St, 09:02 NY); Jefferies cuts MRVL PT"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Dec 2",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Salesforce Q3 FY27",
+     "notes": "EPS $3.45, rev $11.46B (TipRanks); call 22:00/17:00 (IR); implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons 54.5 | 54.5 (SignalPro); claims 13:30 cons 195k | 189k"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; last NFP pre-FOMC (BLS)"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment prelim (Dec)",
+     "notes": "Cons 53 | 51; 1Y infl exp prior 4.3% (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon Dec 7 NY; 14:30 AEDT (RBA); cash 4.85%, CBA expects hold"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "09:45 ET (BoC); CAD; cons n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "Dec 8-9 (Fed); 25bp ~88%, 50bp ~12% (FXStreet); presser 19:30/14:30"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Call 22:00 / 17:00 (IR); AVGO +5.4% Tue; cons, implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "09:30 CET (SignalPro); policy rate 0% (SNB Sep 24); date not on SNB page"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "BLS 08:30 ET, day after FOMC; cons 3.9% | 3.7% y/y, core 2.7% | 2.6% (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "ONS 07:00; prior 0.2% m/m (SignalPro); cons n/v; BoE Dec hike ~86% (TE)"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 5.080 (14:41) · Bund 10Y 3.329 (10:30) · UST 2Y ~4.85 (Tue) · gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 104.79 (14:41) · EUR 1.0862 · JPY 161.41 (13:12) · GBP 1.3018 (10:30) · AUD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 19.76 +2.6% (09:43) · 19.26 Tue cl · VIX3M, SKEW, MOVE, gamma n/v"
+  }
+ ],
+ "sources": "ADP·Reuters·Newsquawk·Saxo·Mitrade·ABC·Euronews·Fortune·TE·SignalPro·Fed·BLS·IR·FXEmpire·JournalArta·24/7WallSt·BNN",
+ "_meta": {
+  "source_commit": "3222e08fa1120b0a18422fd84ea7a5385892acc5",
+  "committed_utc": "2026-12-02T15:38:08+00:00"
+ }
+}

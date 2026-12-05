@@ -1,0 +1,205 @@
+{
+ "session": "THU 03 DEC 2026",
+ "edition": "PM",
+ "generated_utc": "2026-12-02T21:50Z",
+ "summary": {
+  "regime": "UST 10Y 5.08%; 25bp Fed hike Dec 9 ~90% priced. Hormuz attacks hold Brent ~$95; Nvidia probe drags chips; CRM -10% AH on soft Q4 guide",
+  "alert": "Thu ISM svcs 15:00/10:00 · Fri NFP 13:30/08:30 · FOMC Dec 9 19:00/14:00"
+ },
+ "review": {
+  "date": "Wed, Dec 2",
+  "rows": [
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Salesforce Q3 FY27",
+    "result": "Rev $11.63B vs 11.47B; adj EPS $4.14 vs 3.44 (incl 47c gains); Q4 guide miss",
+    "impact": "CRM ~-10% after hours; Q4 rev $12.14-12.29B vs 12.34B, EPS $3.39-3.41 vs 3.55; implied was ±8.1%"
+   },
+   {
+    "when": "Day",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Nvidia DOJ subpoena, chips lag",
+    "result": "NVDA subpoenaed as witness in chip-smuggling probe; Hill criticism of Huang",
+    "impact": "NVDA ~-2.5%; Nasdaq -0.2% 24,752, S&P +0.15% 7,415, Dow +0.8% 51,346; tech lag, health care led"
+   },
+   {
+    "when": "Day",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz tanker attacks",
+    "result": "Shipping attacks near Hormuz raise supply concerns; Brent touched $96.55",
+    "impact": "Brent settles $95.30 +0.5% (AP); FTSE 100 record close 10,924 +1.3%"
+   },
+   {
+    "when": "Day",
+    "cat": "CB",
+    "event": "Fed hike bets firm, UST cheaper",
+    "result": "Futures ~90% for 25bp hike at Dec 9 FOMC (Yahoo); FFR 3.75-4.00%",
+    "impact": "10Y 5.08% vs 5.06 Tue (AP); 30Y 5.42; USD/JPY 160.88 (+0.3%), EUR 1.0844 (-0.2%) LDN cl"
+   },
+   {
+    "when": "13:15",
+    "cat": "ECO",
+    "event": "US ADP employment (Nov)",
+    "result": "+76k vs +80k cons | Oct revised down to +67k",
+    "impact": "VIX 18.35 pm vs 19.26 Tue cl; isolated post-release move n/v"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Dec 3",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US initial jobless claims",
+     "notes": "Cons 195k | 189k (SignalPro)"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons 54.5 | 54.5; factory orders 0.4% | 1.8% same time (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; CA UR 6.6% | 6.7%"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment prelim (Dec)",
+     "notes": "Cons 53 | 51 (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Dec 7",
+   "rows": [
+    {
+     "ldn": "23:50",
+     "ny": "18:50",
+     "cat": "ECO",
+     "event": "Japan GDP Q3 final",
+     "notes": "Prior 0.4% q/q, 1.7% ann. (SignalPro); cons n/v; USD/JPY ~161"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:00",
+     "ny": "*22:00",
+     "cat": "ECO",
+     "event": "China trade (Nov)",
+     "notes": "*Mon NY; exports prior 35.2% y/y (SignalPro, verify); cons n/v"
+    },
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon NY; cash 4.85%, forecast hold 4.85% (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "09:45 ET (BoC); cons n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "Dec 8-9; 3.75-4.00%, 25bp hike ~90% (Yahoo); Warsh presser 19:30/14:30"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26",
+     "notes": "Date per Broadcom IR release; cons, implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "Policy rate 0% (SignalPro); cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "Day after FOMC; cons 3.9% | 3.7% y/y, core 2.7% | 2.6%, m/m 0.0% | 0.4%"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "Prior 0.2% m/m, 3m 0.7% (SignalPro); cons n/v; BoE pricing n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 5.08 (+2bp cl) · 30Y 5.42 · 2Y 4.86 (13:00Z) · 2s10s ~22bp · real, gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0844 · GBP 1.3013 · JPY 160.88 (LDN cl) · DXY 104.73 (pre-open) · AUD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 18.35 (pm) vs 19.26 Tue cl · CRM implied ±8.1% · VIX3M, skew, gamma n/v"
+  }
+ ],
+ "sources": "AP·Yahoo·SEC 8-K·MarketSpeaker·UnusualWhales·MarketScreener·FinScans·SignalPro·BoC·Broadcom IR·Moomoo",
+ "_meta": {
+  "source_commit": "5f95a0b3cfe9725071fffe8540cf4c21d699e240",
+  "committed_utc": "2026-12-02T21:50:49+00:00"
+ }
+}

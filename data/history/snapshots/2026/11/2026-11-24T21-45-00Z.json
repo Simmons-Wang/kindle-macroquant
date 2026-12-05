@@ -1,0 +1,167 @@
+{
+ "session": "WED 25 NOV 2026",
+ "edition": "PM",
+ "generated_utc": "2026-11-24T21:45Z",
+ "summary": {
+  "regime": "AI unwind day 2: NVDA -5.9%, MU -11%, ADI -17%; Nasdaq -1.5% vs Dow +0.9% rotation; 10Y 4.90%; Dec 25bp hike ~95% priced. Dell AMC big beat; PCE Wed.",
+  "alert": "Wed 13:30/08:30 PCE + GDP + claims · Beige Book Wed · Thu US shut"
+ },
+ "review": {
+  "date": "Tue, Nov 24 (close)",
+  "rows": [
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Dell Q3 FY27",
+    "result": "Rev $54.94B vs $49.27B; adj EPS $9.45 vs $6.55; FY rev guide $202B (from $192B)",
+    "impact": "AI backlog $132.3B; Q4 guide $56.3B; AH move n/v; DELL -12.0% in session pre-print; implied ±13.1%"
+   },
+   {
+    "when": "Close",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Chip rout, Dow rotation",
+    "result": "S&P 7,201 -0.49%, Nasdaq 23,733 -1.48%, Dow 50,021 +0.86%, R2K +0.57%",
+    "impact": "NVDA -5.9% $155.38, MU -11.0%, AMD -8.9%; XLK -3.3% last hr; 10Y 4.904% (-1.4bp); Brent $91.40 +2.3%"
+   },
+   {
+    "when": "BMO",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Analog Devices FQ4",
+    "result": "EPS $4.06 vs $3.88; rev $4.37B (+42%); Q1 rev guide $4.4B vs $4.31B",
+    "impact": "ADI -17.4% at close despite beat; chip-sector read-across; Semtech -17.0%"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "Conf. Board confidence (Nov)",
+    "result": "103.3 vs 92.5 cons | 91.9 rev; big upside surprise",
+    "impact": "Dec FOMC: 95% odds 25bp hike, 5% 50bp (Yahoo); VIX 27.05 +1.6% (15:29 ET); 2Y n/v"
+   },
+   {
+    "when": "Mon AMC",
+    "cat": "EARN",
+    "event": "HPE FQ4",
+    "result": "Rev +50% y/y, orders +88%, beat; FY27 rev view $59.4-63.1B",
+    "impact": "HPE -16.3% to $40.18; Cloud & AI margin guide ~14% vs 18.4% cited"
+   },
+   {
+    "when": "BMO",
+    "cat": "EARN",
+    "event": "Medtronic FQ2",
+    "result": "EPS $1.34 vs $1.33; rev $9.36B vs $9.48B; FY27 EPS $5.94-6.00 kept",
+    "impact": "MDT move n/v; Health Care sector +2.2% (untimed); Insmed +14.1% on Sanofi $175/sh bid"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Nov 25",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Oct)",
+     "notes": "Core 0.3% m/m, ~3.2% y/y | 3.1%; headline 0.3% m/m, 3.8% y/y | 3.6%; OxEc nowcast 3.8%"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Q3 GDP 2nd est + jobless claims",
+     "notes": "GDP 3.1% (FactSet) | adv 3.4%; claims ~200k | 203k (moved to Wed); durables 0.4% | 1.8%"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US new home sales (Oct)",
+     "notes": "Cons 0.65M | 0.676M"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "event": "Fed Beige Book; UST 7Y auction",
+     "notes": "Beige Book Nov 25 per Fed (time n/v); 7Y auction Wed, time/size n/v; FOMC Dec 8-9 (SEP)"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US Thanksgiving: NYSE/Nasdaq shut",
+     "notes": "Cash bonds shut; CME futures early close 12:00 CT; Europe-only liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "US post-holiday half-day",
+     "notes": "SIFMA bonds & CME early close (times n/v this run); thin liquidity, month-end flows"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US JOLTS (Oct)",
+     "notes": "BLS 10:00 ET; cons n/v; ISM mfg time/cons n/v; EZ flash HICP date n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "BLS 08:30 ET; cons n/v; last NFP before Dec 8-9 FOMC; CPI Dec 10 (BLS); RBA Dec 7-8"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.904% (-1.4bp, Investrade close) · 2Y, 2s10s, 10Y real, gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR/USD 1.097 (+0.0066) · USD/JPY 159.18 (+0.20) (Investrade, untimed) · GBP/USD, AUD/USD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 27.05 (+1.6%, 15:29 ET) · term structure, skew, gamma n/v · Brent $91.40, WTI $82.05 settle"
+  }
+ ],
+ "sources": "Investrade·StockTitan·Yahoo·247WallSt·Panabee·TipRanks·Newsquawk·FinanceCalendar·ForexFundamentals·OxfordEcon·RioTimes·BLS·Fed·ECB·RBA·BoC",
+ "_meta": {
+  "source_commit": "d87f6a2db317d3b899d81d977d44349cb9775ad9",
+  "committed_utc": "2026-11-24T21:41:18+00:00"
+ }
+}

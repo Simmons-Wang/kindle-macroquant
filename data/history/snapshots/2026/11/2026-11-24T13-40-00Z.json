@@ -1,0 +1,208 @@
+{
+ "session": "TUE 24 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-24T13:40Z",
+ "summary": {
+  "regime": "AI relief rally extends to Asia (Taiex +9%, Kospi +7%, Nikkei +4%) after S&P +4.7% on Huang's return. Dec Fed hike ~fully priced, USD at 19-mth high. PCE Wed.",
+  "alert": "15:00/10:00 Conf Board · 18:00/13:00 5Y auction · 21:05/16:05 Dell · Wed 13:30 PCE"
+ },
+ "review": {
+  "date": "Tue, Nov 24 · as of 13:40 GMT (prev: Mon 23)",
+  "rows": [
+   {
+    "when": "02:00-08:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia follows Nvidia/Huang rally",
+    "result": "Nikkei +3.9% 58,654; Kospi +6.5% 5,014; Taiex >+9%; ASX200 +1.7%; HSI +0.2%; CSI SH +0.7%",
+    "impact": "Tokyo Electron +10.5%, Advantest +14.1%, SK Hynix +8.6%; US futures 'edged higher' (AP, early Tue); Brent -0.5% $86.27"
+   },
+   {
+    "when": "13:55",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Nvidia reinstates Huang as CEO",
+    "result": "NVDA +31.5% to ~$165.05; SOXX +13.6%, TSM +14.1%, MU +19.0%, DELL +20.5%",
+    "impact": "S&P +4.73% 7,237, Comp +6.51%, NDX +6.86%, Dow +3.01%; Tech +8.97%, Energy -1.06%; VIX 26.62 (-25.8%)"
+   },
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Cross-asset close: USD bid",
+    "result": "UST 10Y 4.92% (~flat), 2Y 4.63%, 2s10s ~29bp, 30Y 5.29% (-2bp)",
+    "impact": "DXY 104.35 (+0.5%); EUR/USD 1.0904 (-0.6%), GBP 1.3029 (-0.4%), USD/JPY 158.94 (+0.3%); gold +3.4%, WTI -3.9% $80.17"
+   },
+   {
+    "when": "14:45",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US flash PMIs (Nov)",
+    "result": "Composite 54.6 vs 55.9 prior (lowest since Jul); svcs 54.7 vs 55.7 exp; mfg 54.5",
+    "impact": "CME: Dec 9 25bp hike ~98% (from ~88% Fri), 50bp largely priced out; Williams: Fed has 'work to do'"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "HPE FQ4 + FY27 guide",
+    "result": "Beat; guide above ests; +$5B buyback",
+    "impact": "HPE ~-5% after hours, after +17.4% in session"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Zoom FQ3",
+    "result": "Rev $1.290B (+4.9%); FY27 adj EPS guide 6.24-6.25 (was 6.08-6.12)",
+    "impact": "ZM -0.96% after hours at $85.20"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Nov 24",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Medtronic, ADI, Best Buy, DLTR",
+     "notes": "EPS cons MDT 1.33 (06:45 ET), ADI 3.89, BBY 1.49 (07:00), DLTR 0.91 (06:30); implied n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "Conf. Board confidence (Nov)",
+     "notes": "Cons 92.5 | 91.7; Richmond Fed 10:00 ET; Case-Shiller 09:00 ET"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "UST 5Y auction $70B",
+     "notes": "Tests demand after 2Y; 2Y yld 4.69% in Asia vs 4.63% close; 7Y $44B Wed"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Dell, Workday, HP, Autodesk",
+     "notes": "EPS cons DELL 6.62 (16:05 ET), WDAY 2.74, ADSK 3.07 (16:00), HPQ 0.75 (16:15)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 25",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Oct)",
+     "notes": "Core 0.3% m/m, 3.2% y/y | 0.3%, 3.1%; headline 0.3%, 3.8% | 0.5%, 3.6%"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "Q3 GDP 2nd est + durables",
+     "notes": "GDP cons n/v | adv 3.4%; durables 0.4% | 1.8%; claims day (Wed/Fri srcs differ)"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "UST 7Y auction $44B",
+     "notes": "Fed Beige Book also Wed (time n/v); Deere BMO EPS 4.07"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US Thanksgiving: markets shut",
+     "notes": "US stocks & bonds closed; thin liquidity, Europe-only session"
+    },
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "event": "Tokyo CPI (Nov)",
+     "notes": "08:30 JST *Fri; cons n/v | 2.8% y/y, core ex F&E 2.4%; USD/JPY ~159"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US early close (stocks 13:00 ET)",
+     "notes": "Bonds 14:00 ET; trade bal 08:30 ET cons -$131bn | -$134.9bn"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Cons n/v | 4.0% y/y; ECB calendar shows a different time (n/v)"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "JOLTS (Oct) + ISM mfg (Nov)",
+     "notes": "JOLTS 10:00 ET per BLS; ISM time/cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "BLS 08:30 ET; cons n/v; last NFP before Dec 9 FOMC; CPI Dec 10 (BLS)"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.93% (AP early Tue; 4.94% Mon 13:21 ET) · 2Y 4.66-4.72 (Mon) · 2s10s, real yld, gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "USD/JPY 158.92 · EUR/USD 1.0913 (AP early Tue) · DXY 104.1-104.3 Mon · GBP, AUD n/v"
+  },
+  {
+   "k": "VOL/OIL",
+   "v": "VIX 27.2 (Mon 13:21 ET) · Brent $86.27, WTI $79.90 (AP early Tue) · term structure, skew, gamma n/v"
+  }
+ ],
+ "sources": "AP/Yahoo·CappNotes·STL·Reuters·ABC·RTTNews·Newsquawk·AskTraders·Investrade·Letters·LiteFinance·BLS·ForexFundamentals",
+ "_meta": {
+  "source_commit": "1dec60400c618185fb081fa4a054184ed05a743e",
+  "committed_utc": "2026-11-24T13:37:17+00:00"
+ }
+}

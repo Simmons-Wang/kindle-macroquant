@@ -1,0 +1,209 @@
+{
+ "session": "FRI 27 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-26T17:44Z",
+ "summary": {
+  "regime": "Relief rally in Europe on benign tariffs; US shut. Gulf escalation (Kuwait, Ras Tanura) lifts oil.",
+  "alert": "Tokyo CPI 23:30/18:30 · US shut · Fri early close 18:00/13:00"
+ },
+ "review": {
+  "date": "Thu 26 Nov · as of 17:44 GMT",
+  "rows": [
+   {
+    "when": "15:17",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Europe relief rally in cash",
+    "result": "Intraday; close n/v: benign tariffs, US shut; STOXX 600 +1.66% ~14:04",
+    "impact": "FTSE 100 +1.88%, DAX +2.23%, CAC +1.83%, FTSE MIB +2.46% (HKEJ/Longbridge 15:17)"
+   },
+   {
+    "when": "14:05",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Ras Tanura loadings reported halted",
+    "result": "CNN sources via Newsquawk, after Wed attack; restart timing unclear",
+    "impact": "Brent up ~1.7% in Newsquawk 15:20 wrap (range $89.75-92.08, contract not named)"
+   },
+   {
+    "when": "13:01",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Kuwait: Iran drone attack reported",
+    "result": "Kuwait Army: drones targeted vital sites; blasts per Saberen News",
+    "impact": "Brent $91.30 to $91.90 within minutes (Newsquawk; contract not named)"
+   },
+   {
+    "when": "12:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "ECB account (Oct 28-29)",
+    "result": "Many could have backed a hike then; 25bp on Dec 17 since signalled",
+    "impact": "Futures price 90% for 25bp Dec hike (~14:04); EUR, Bund reaction n/v"
+   },
+   {
+    "when": "10:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "BoE FSR: capital rules eased",
+    "result": "-60bp for big UK-focused banks, -30bp major-bank aggregate; CCyB 2%",
+    "impact": "UK banks (NatWest, Lloyds, Barclays) +3% on news (Reuters); gilt, GBP reaction n/v"
+   },
+   {
+    "when": "Wed cl",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "AI rout reverses into close",
+    "result": "S&P 7,183 -0.25% (low -3.2%); Nasdaq -0.62% (low -4.6%); Dow +0.33%",
+    "impact": "NVDA -3.9%, MU -4.5%; R2K +0.7%; VIX 28.29 +7.3% (>30 AM)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 26",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US Thanksgiving: stocks & bonds shut",
+     "notes": "UK & Japan USD desks shut too; Europe-only liquidity"
+    },
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "event": "Tokyo CPI (Nov)",
+     "notes": "08:30 JST Fri; cons/prior n/v; BoJ read"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US stocks early close",
+     "notes": "Month-end rebal; bonds close 19:00/14:00; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 30",
+   "rows": [
+    {
+     "ldn": "01:05",
+     "ny": "*Sun",
+     "cat": "CB",
+     "event": "BoJ Gov Ueda speech",
+     "notes": "NY 20:05 Sun; Dec BoJ hike signal watch"
+    },
+    {
+     "ldn": "01:30",
+     "ny": "*Sun",
+     "cat": "ECO",
+     "event": "China official PMIs (Nov)",
+     "notes": "NY 20:30 Sun; cons/prior n/v; RatingDog mfg Tue 01:45 LDN"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Time conflict (ECB cal 15:00); cons/prior n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM mfg (Nov)",
+     "notes": "Cons/prior n/v; JOLTS (Oct) same time"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Marvell / CrowdStrike Q3 FY27",
+     "notes": "Calls 16:30 / 17:00 ET; EPS cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Prior +86k; cons n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Salesforce / Snowflake Q3 FY27",
+     "notes": "Calls 17:00 ET; cons n/v; AI-software read"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Prior 54.5; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Prior +165k, UR 4.1%, AHE 0.4%; cons n/v; pre-FOMC"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "(Newsquawk 15:20) UST fut -4 ticks · Bund fut -45 ticks · cash yields, 2s10s, real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "(ranges ~15:20) EUR 1.0957-89 · JPY 158.95-159.33 · DXY 103.62-84 · GBP, AUD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX, term, skew, gamma n/v · Brent +1.7%, range $89.75-92.08 (15:20); close n/v"
+  }
+ ],
+ "sources": "Reuters(BoE FSR, ECB acct)/Newsquawk/Longbridge/PiQ·WHBL/KFGO·AP·SIFMA·BLS·ISM·NBS·co IR",
+ "_meta": {
+  "source_commit": "16ffe57ff954f3d280aacd17265a340b10c7d390",
+  "committed_utc": "2026-11-26T17:44:23+00:00"
+ }
+}

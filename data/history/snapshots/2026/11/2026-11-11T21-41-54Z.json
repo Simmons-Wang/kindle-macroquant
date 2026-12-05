@@ -1,0 +1,198 @@
+{
+ "session": "THU 12 NOV 2026",
+ "edition": "PM",
+ "generated_utc": "2026-11-11T21:41:54Z",
+ "summary": {
+  "regime": "Hot CPI keeps Dec Fed hike ~92% priced (50bp ~9%); USD bid, USD/JPY ~159.9 near intervention zone. CoreWeave sparks AI-infra rebound: SPX +1.3%, VIX 17.5. UST cash reopens Thu.",
+  "alert": "UK GDP 07:00/02:00 · Claims 13:30/08:30 · CSCO+AMAT AMC, call 21:30/16:30"
+ },
+ "review": {
+  "date": "Wed, Nov 11",
+  "rows": [
+   {
+    "cat": "EARN",
+    "imp": "H",
+    "event": "CoreWeave Q3 reaction",
+    "result": "Rev $3.7B +168% y/y; FY26 guide $13.0-13.3B; adj op-inc guide above est",
+    "impact": "CRWV +24.2% $60.51; AI-infra rally: SNDK +13.3%, BE +12.5%, DELL & ARM +11.9%"
+   },
+   {
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Equities rebound, tech-led",
+    "result": "SPX +1.31% 7,619.40; Nasdaq +1.60% 25,466.19; Dow +0.49%; R2K +0.88%",
+    "impact": "VIX -9.9% to 17.54. Tech +3.0% at 10:30 ET (close n/v). NVDA +2.92% $173.73, snaps 2-day slide"
+   },
+   {
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed hike pricing firms",
+    "result": "FedWatch Dec: 25bp hike 91.9% (from 84%), 50bp 9.1% (Asia a.m.)",
+    "impact": "USD bid late: DXY ~102.94 +0.7%, USD/JPY ~159.86 +0.70%, EUR/USD ~1.1087 -0.69% (TE; time n/v)"
+   },
+   {
+    "cat": "RISK",
+    "event": "Veterans Day: UST cash shut",
+    "result": "No cash Treasury trade; last 2Y 4.74%, 10Y 4.99% (Tue close)",
+    "impact": "Wed rates move n/v. Gold -0.9% ~$3,995; WTI Dec +0.4% $86.4 (Hormuz headlines)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 12",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK GDP Q3 1st est",
+     "notes": "ONS; exp 0.7% q/q (PA) vs Q2 0.5%; Sep m/m cons n/v; GBP ~1.327; BoE path"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US jobless claims (wk Nov 7)",
+     "notes": "Cons n/v; UST cash reopens after holiday; 30Y auction today (time n/v)"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Cisco (CSCO) Q1 FY27",
+     "notes": "Call 21:30/16:30 (IR); AI networking read; cons & implied move n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Applied Materials (AMAT)",
+     "notes": "AMC per Saxo; WFE/AI capex read after memory-chip rally; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 13",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PPI (Oct)",
+     "notes": "Cons n/v; SPX implied move 1.21% into PPI (Saxo). EZ Q3 GDP 2nd est (time n/v)"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 16",
+   "rows": [
+    {
+     "ldn": "02:00",
+     "ny": "*21:00",
+     "cat": "ECO",
+     "event": "China IP + retail sales (Oct)",
+     "notes": "*NY time is Sun Nov 15; cons & prior n/v; Singles' Day read"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 17",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK labour market",
+     "notes": "Unemp (Jul-Sep) exp 4.7%; AWE cons n/v; BoE"
+    },
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Home Depot (HD)",
+     "notes": "Housing read amid 7.3% mortgage rates; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US retail sales (Oct)",
+     "notes": "Census advance; prior +0.8%; cons n/v; NRF monitor +0.2% m/m"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "NVIDIA (NVDA) FQ3",
+     "notes": "CEO-probe overhang, -12% MTD; SPX/SMH beta; cons & implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 18",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK CPI (Oct)",
+     "notes": "Prior Sep 3.5% y/y, core 2.8%; cons n/v; BoE path"
+    },
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "TGT, LOW, TJX",
+     "notes": "Retail trio, all BMO; consumer health read; cons n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC minutes (Oct 27-28)",
+     "notes": "Hike-bias detail ahead of Dec 8-9 FOMC; 50bp debate after Waller"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 19",
+   "rows": [
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Walmart (WMT) Q3",
+     "notes": "Consumer bellwether; cons n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.74% · 10Y 4.99% · 2s10s ~25bp (Tue; cash shut Wed) · gilts n/v · real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR/USD ~1.1087 · GBP/USD ~1.3272 · USD/JPY ~159.86 · AUD/USD ~0.6847 · DXY ~102.94 (TE)"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 17.54 (-9.9%) · MOVE 92.44 (Tue) · PPI implied 1.21% · term, skew, gamma n/v"
+  }
+ ],
+ "sources": "Vista·Yahoo/Reuters·247WallSt·TheStreet·Saxo·ATFX·TradingEcon·PA·Cisco IR·fedratecalc·LiteFinance·EarningsWhispers·Delta",
+ "_meta": {
+  "source_commit": "127f030162bb2253ed34021658d478c2fe732a0d",
+  "committed_utc": "2026-11-11T21:42:02+00:00"
+ }
+}

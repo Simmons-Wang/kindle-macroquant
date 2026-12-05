@@ -1,0 +1,258 @@
+{
+ "session": "FRI 06 NOV 2026",
+ "edition": "PM",
+ "generated_utc": "2026-11-05T17:44:47Z",
+ "summary": {
+  "regime": "Energy-shock re-tightening: BoE +25bp → 4.00% today (8–1, Mann 50bp); Fed 3.75–4.00% w/ 2 hike dissents; RBA 4.85%; BoJ eyes Dec. Midterm risk cleared → VIX 16.6, WTI $88.",
+  "alert": "VOL WINDOW Fri 13:30 GMT / 08:30 EST — US NFP · SPX Fri expiry implies ±0.87%"
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 5",
+   "tag": "Tonight",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "ABNB, BKNG, NET, LITE, TEAM (AMC)",
+     "notes": "Gap risk at Fri 14:30/09:30 open; ABNB EPS est $2.89"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 6",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "MRNA, ENB (BMO)",
+     "notes": "No mega-cap prints; index sensitivity low"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Non-Farm Payrolls (Oct)",
+     "notes": "Cons +59k (rng +50–95k), UR 4.2%; Sep +29k. Hot → 2Y↑ USD↑; cold → bull-steepener"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "Canada Labour Force Survey",
+     "notes": "Same print as NFP; CAD crosses gap together"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 9",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "20:30*",
+     "cat": "ECO",
+     "event": "China CPI / PPI (Oct)",
+     "notes": "*Sun. AUD/USD & CNH read; RBA carry"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 10",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Oct)",
+     "notes": "Core vs Dec Fed hike risk; front-end duration"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 11",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Veterans Day: USD bond mkts closed",
+     "notes": "SIFMA US/UK/JP; equities open → bond-ETF NAVs stale, prem/disc & TE widen"
+    },
+    {
+     "ldn": "—",
+     "ny": "",
+     "cat": "RISK",
+     "event": "MSCI Nov Index Review announced",
+     "notes": "Time n/v. Effective 1 Dec → 30 Nov MOC volume spike"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 12",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP Q3 (prelim)",
+     "notes": "Post-hike gilts; BoE Dec ~50% priced"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "CSCO (AMC)",
+     "notes": "Call 21:30/16:30"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 13",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "event": "Eurozone GDP flash Q3",
+     "notes": "ECB depo 2.50% on hold"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Oct)",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 16",
+   "rows": [
+    {
+     "ldn": "23:50*",
+     "ny": "18:50*",
+     "cat": "ECO",
+     "event": "Japan GDP Q3",
+     "notes": "*Sun 15. BoJ Dec hike odds; USD/JPY ~157"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 17",
+   "rows": [
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "HD, DIS (BMO)",
+     "notes": "HD call 14:00/09:00"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US Retail Sales (Oct)",
+     "notes": ""
+    },
+    {
+     "ldn": "~21:20",
+     "ny": "~16:20",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "NVDA Q3 FY27 (AMC)",
+     "notes": "Call 22:00/17:00; SPX/NDX/SMH beta; IV n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 18",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK CPI (Oct)",
+     "notes": "BoE projects ~5% by Q2'27"
+    },
+    {
+     "ldn": "14:30",
+     "ny": "09:30",
+     "cat": "RISK",
+     "event": "VIX Nov expiry (SOQ at open)",
+     "notes": ""
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC Minutes (Oct 27–28)",
+     "notes": "Hike bias; Cook & Hammack dissented"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 19",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "EARN",
+     "event": "WMT (BMO)",
+     "notes": "US consumer read"
+    },
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "event": "Japan CPI (Oct)",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 20",
+   "rows": [
+    {
+     "ldn": "01:00",
+     "ny": "20:00*",
+     "cat": "CB",
+     "event": "PBoC Loan Prime Rate",
+     "notes": "*Thu 19"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Monthly OPEX",
+     "notes": "Quad witching 18 Dec"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.51 / 10Y 4.85 (2s10s +34bp) · 10Y real 2.62% · Gilts 2Y 4.79 / 10Y 5.17"
+  },
+  {
+   "k": "FX",
+   "v": "GBP/USD 1.346 (R 1.3503 / S 1.3450) · USD/JPY ~157 · EUR/USD, AUD/USD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 16.61 · VIX3M/VIX 1.13 · SKEW 150.9 (median 146) · dealer gamma n/v"
+  }
+ ],
+ "sources": "BoE·Fed·BLS·FRED·SIFMA·MSCI·co. IR·Kiplinger·Saxo·TE·IG",
+ "_meta": {
+  "source_commit": "a72003d4b652801181d6087a4f92b12ce8578afa",
+  "committed_utc": "2026-11-05T17:44:48+00:00"
+ }
+}

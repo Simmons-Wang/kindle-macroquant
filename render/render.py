@@ -192,6 +192,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data/dashboard.json")
     ap.add_argument("--out", default="out")
+    ap.add_argument("--no-history", action="store_true", help="do not snapshot into data/history (tests)")
     a = ap.parse_args()
     d = json.loads(pathlib.Path(a.data).read_text(encoding="utf-8"))
     out = pathlib.Path(a.out)
@@ -229,6 +230,15 @@ def main():
     if not fitted:
         print("ERROR: content does not fit on one screen even at 0.80 scale — shorten text.", file=sys.stderr)
         sys.exit(2)
+    if not a.no_history:  # append this edition to the SQLite history (data/history); never block publishing
+        try:
+            sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+            import history
+            snap = history.save(d)
+            stats = history.build()
+            print(f"history: {'snapshot ' + snap.name if snap else 'unchanged'}; db {stats}")
+        except Exception as e:  # noqa: BLE001
+            print(f"WARNING: history update failed: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":

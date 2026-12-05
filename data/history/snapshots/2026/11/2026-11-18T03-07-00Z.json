@@ -1,0 +1,206 @@
+{
+ "session": "WED 18 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-18T03:07Z",
+ "summary": {
+  "regime": "Risk-off into NVDA: Dow -955pts, SPX -1.05%, VIX ~25.5; 10Y ~5.10% with Dec hike priced. NVDA beat & $130B guide lift AH ~+2-3%; UK CPI, FOMC minutes next.",
+  "alert": "UK CPI 07:00/02:00 · FOMC minutes 19:00/14:00 · ANT debut Thu"
+ },
+ "review": {
+  "date": "Wed 18 Nov · as of 03:10 GMT",
+  "rows": [
+   {
+    "when": "03:10",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia opens: NVDA beat lifts tech",
+    "result": "KOSPI hi +3.3%, Nikkei +0.6%, MSCI APxJ +0.9%; ES fut +0.5% (Reuters)",
+    "impact": "as of 03:10: 10Y 5.123% (+2.2bp), DXY 103.66, USDJPY 159.49, Brent $93.00 (-0.2%); NVDA ~+4.7% AH"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "NVIDIA FQ3 FY27",
+    "result": "Rev $115.8B vs ~$109B; EPS $2.68 vs $2.47; DC $107.6B vs $101.9B",
+    "impact": "Q4 guide $130B±3% vs $125.3B cons, GM 71-72%; NVDA +2.4% AH (16:26 ET), ~+3% 16:39 ET; impl. ~7%"
+   },
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: 2nd day of selling",
+    "result": "SPX -1.05%, Dow -1.85% (-955pts), Nasdaq -0.91%, R2K -1.33% (24/7 Wall St)",
+    "impact": "VIX 25.46 (+11%); software led losers (CRM -9.6%, NOW -6.8%, INTU -7.1%); 10Y ~5.10% (-2bp, late)"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US retail sales (Oct)",
+    "result": "+0.2% m/m vs +0.1% cons (Yahoo) | prior 0.8%; ex-autos & gas +0.5%",
+    "impact": "Solid consumer; Treasuries steady, 10Y ~5.10%; Dec Fed hike still fully priced (TheStreet/CME)"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "event": "US NAHB housing index (Nov)",
+    "result": "25 vs 29 cons | 29; lowest since Apr 2012",
+    "impact": "Rate-driven housing stress; reaction n/v"
+   },
+   {
+    "when": "All day",
+    "cat": "RISK",
+    "event": "FX: dollar at 19-month high",
+    "result": "DXY hit 103.69 (hi since Apr 2025), eased ~103.4-103.5",
+    "impact": "EUR/USD low 1.0983, ~1.1008; GBP/USD low 1.3169, ~1.319; USD/JPY 159.3-159.4 (Tokyo 17:00)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Nov 18",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK CPI (Oct)",
+     "notes": "Cons 3.6% | 3.5% (Pantheon); core/services cons n/v; tobacco & fuel +21bp; GBP ~1.319"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Target (TGT), TJX, PANW",
+     "notes": "Retail read-through after +0.2% retail sales; times & cons n/v (Newsquawk: Wed)"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "ECO",
+     "event": "US 20Y bond auction $16B",
+     "notes": "Demand test with 10Y ~5.10%; housing starts (Oct) also Wed, time n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC minutes (Oct 27-28)",
+     "notes": "Held 3.75-4.00% (10-2; Cook, Hammack for +25bp); Dec 8-9 hike priced. ANT IPO prices"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 19",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Walmart (WMT) FQ3",
+     "notes": "Date per TIKR; time n/v. Guide adj EPS $0.62-0.64, sales +3.0-3.75% cc; cons n/v"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Anthropic (ANT) IPO debut",
+     "notes": "Range $70-78, up to $64.4B (Admirals/Newsquawk); AI-chip rule in Fed Register 19 Nov"
+    },
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "event": "Japan CPI (Oct) *Fri JST",
+     "notes": "08:30 JST Fri; cons n/v; prior n/v (src conflict); USD/JPY ~159.3"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 20",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "UMich sentiment (Nov final)",
+     "notes": "Cons 52 | 51 (Helious); UK retail sales (Oct), China LPR also Fri (times n/v)"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 23",
+   "rows": [
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "ECO",
+     "event": "US S&P Global flash PMIs (Nov)",
+     "notes": "Cons n/v (Hyperstocks); 2Y note auction 18:00/13:00"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 24",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "Conf. Board confidence (Nov)",
+     "notes": "Cons 92 | 91.7 (Hyperstocks); 5Y note auction 18:00/13:00"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 25",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Oct) + GDP Q3 2nd",
+     "notes": "Core PCE 0.3% m/m | 0.3%, 3.2% y/y | 3.1%; GDP cons 3.4%; durables 0% | 1.8%"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "US Thanksgiving: markets shut",
+     "notes": "Stocks & bonds closed; Fri 27 early close 18:00/13:00; claims date conflict (Wed/Fri)"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 5.123% (+2.2bp, 03:10) · 2Y n/v · gilts n/v · real 10Y n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 103.66 (03:10; hi since Apr 2025) · EUR n/v · GBP n/v · JPY 159.49"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 25.46 (Tue cls) · Brent $93.00 · term structure, skew, gamma n/v"
+  }
+ ],
+ "sources": "NVIDIA 8-K (SEC)·CoinDesk·Coinpaper·TipRanks·24/7 Wall St·Yahoo Finance·FX Empire/Yahoo·TheStreet·BigGo·ONS·BritBrief·Newsquawk·Helious·Hyperstocks·FinanceCalendar·TIKR·Admirals·Reuters/Yahoo",
+ "_meta": {
+  "source_commit": "ab8cef3f3c0b67e76ff1e43e3bb264469ec5dd11",
+  "committed_utc": "2026-11-18T03:07:16+00:00"
+ }
+}

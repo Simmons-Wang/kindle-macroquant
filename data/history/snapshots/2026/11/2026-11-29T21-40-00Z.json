@@ -1,0 +1,209 @@
+{
+ "session": "MON 30 NOV 2026",
+ "edition": "PM",
+ "generated_utc": "2026-11-29T21:40Z",
+ "summary": {
+  "regime": "Hawkish-CB regime: Fed hike Dec 9 ~94.5% priced (Polymarket), 10Y ~4.93%. Tech rebound into payrolls week; OPEC+ defers 2027 quotas.",
+  "alert": "China PMIs Mon 01:30 LDN / Sun 20:30 NY · Tue ISM+JOLTS 15:00 / 10:00"
+ },
+ "review": {
+  "date": "Fri, Nov 27 (half day) + Sun",
+  "rows": [
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks half-day close",
+    "result": "S&P 7,297.49 +1.6%, NDX +2.6%, Dow 50,775 +1.18% (+592)",
+    "impact": "AI trade rebound; week: S&P +1.3%, NDX +0.3%; VIX 23.81 (last); sector % n/v"
+   },
+   {
+    "when": "19:00",
+    "cat": "RISK",
+    "event": "US bond early close",
+    "result": "UST 10Y 4.934% (last quote); 2Y and bp change n/v",
+    "impact": "DXY 103.99 (last); EUR, GBP, JPY % n/v; Fed Dec hike ~94.5% (Polymarket, Sun)"
+   },
+   {
+    "when": "Sun",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "OPEC+ 7-country meeting",
+    "result": "Defers 2027 quota + capacity calls: capacity review to Mar, levels by Jun",
+    "impact": "Brent 90.76 -0.99%, WTI 83.33 (Fri last); Q1 targets status unclear (Reuters)"
+   },
+   {
+    "when": "Sun",
+    "cat": "RISK",
+    "event": "Spain general election",
+    "result": "Exit poll (Sigma Dos): PP 131-136, Vox 44-48, PSOE 119-124; majority 176",
+    "impact": "PP+Vox at/above majority in central case; official count pending; EUR/Bono move n/v"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Nov 30",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*Sun",
+     "cat": "ECO",
+     "event": "China NBS PMIs (Nov)",
+     "notes": "NY 20:30 Sun; mfg cons 49.4 | 49.3; non-mfg prior 49.7; composite 49.7"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Time, cons n/v | prior 4.0%; ECB Q4 fcst 3.6%; ECB Dec 17 hike pricing"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM mfg (Nov) + JOLTS (Oct)",
+     "notes": "ISM cons 55.2 (NQ) / 55.0 | 55.5; JOLTS cons 7.5m | 7.52m"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Marvell Q3 FY27",
+     "notes": "Call 16:30 ET; EPS cons $0.79; rev guide ~$3.15bn; AI-semis read; implied n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Salesforce / Snowflake Q3 FY27",
+     "notes": "Calls 17:00 ET; EPS cons CRM $2.41, SNOW -$0.32; AI-software read"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Cons 54.6 | 54.5"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "RISK",
+     "event": "Huang Senate Banking testimony",
+     "notes": "Per Newsquawk 'next Thursday' 10:00 ET (date inferred); NVDA/semis risk"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Cons +90k | +165k; UR 4.1% | 4.1%; AHE 0.3% | 0.4%; last NFP pre-FOMC"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:30",
+     "ny": "*Mon",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "NY 22:30 Mon; cash 4.85% after Nov hike; Westpac sees pause; AUD"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "~85% priced for 25bp hike (Newsquawk); CAD"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "Range 3.75-4.00%; 25bp hike ~94.5% (Polymarket); dots, 2Y, USD"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "Prior hold at 0%; CHF; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "BLS 08:30 ET; cons n/v; day after FOMC"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Broadcom / Costco (est.)",
+     "notes": "Dates unconfirmed (TipRanks est.); AVGO EPS $3.83, rev $34.9bn; COST AMC $4.93"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.934% (Fri last) · 2Y, 2s10s, gilts, 10Y real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 103.99 (Fri last) · EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v this run"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 23.81 (Fri last) · term structure, skew, dealer gamma n/v"
+  }
+ ],
+ "sources": "BLS·NBS·Newsquawk·Rio Times·Jolt Journal·StockTitan·TheStreet/TipRanks·FinanceCalendar·ForexFundamentals·Investing/Reuters·Pollar·ColombiaOne·TradingEconomics",
+ "_meta": {
+  "source_commit": "870ccff69f8c11f1558710ed11eab94c3517a326",
+  "committed_utc": "2026-11-29T21:41:11+00:00"
+ }
+}

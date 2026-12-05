@@ -1,0 +1,111 @@
+{
+ "session": "FRI 06 NOV 2026",
+ "edition": "PM",
+ "generated_utc": "2026-11-05T20:44:00Z",
+ "summary": {
+  "regime": "AI/chip unwind after Dem midterm sweep: SPX -4.1%, Nasdaq -5.3%, SOX -11% intraday, VIX ~26. BoE +25bp to 4.00% (8-1, dissent wanted more); Fed 3.75-4.00%; Brent ~$98.",
+  "alert": "VOL WINDOW Fri 13:30 GMT / 08:30 EST - US NFP after rout"
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 5",
+   "tag": "Tonight",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "NET, LITE, MCHP, IONQ (AMC)",
+     "notes": "AI/semis read-through after SOX -11% intraday; gap risk at Fri 14:30/09:30 open"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "ABNB, TEAM, MNST, SPG (AMC)",
+     "notes": "Consumer / software check; EPS consensus n/v this run"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 6",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Non-Farm Payrolls (Oct)",
+     "notes": "Cons +65k (FactSet; rng +50-125k), UR 4.2% | Sep +29k, 4.2%. Hot -> 2Y up, USD up"
+    },
+    {
+     "ldn": "14:30",
+     "ny": "09:30",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US open after -4% SPX day",
+     "notes": "Chip/AI de-gross follow-through; Challenger Oct cuts 43,994 (-71% y/y) = low-fire backdrop"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 10",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Oct)",
+     "notes": "BLS sched. Consensus n/v. Core drives Dec 9 FOMC hike odds; front-end duration"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 11",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Veterans Day: USD bond mkts closed",
+     "notes": "SIFMA full close US/UK/JP; equities open -> bond-ETF NAVs stale, prem/disc widen"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 13",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Oct)",
+     "notes": "BLS schedule. Consensus n/v. Pipeline read after Brent ~$98"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.83% (4.89 prior) · Gilt 2Y 4.76% (+2bp) · UST 2Y, 2s10s, real, gilt 10Y n/v"
+  },
+  {
+   "k": "FX",
+   "v": "USD/JPY 157.69 · AUD/USD 0.6943 (-0.9%) · GBP/USD 1.3477 · DXY 101.5 · EUR n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 25.76 intraday (+55%; Wed 16.61) · term str, skew, gamma n/v"
+  }
+ ],
+ "sources": "SIFMA·BLS·FactSet·Kiplinger·Reuters/Euronext·AP·Yahoo·JournalArta·MarketDaily·StockTitan·SA",
+ "_meta": {
+  "source_commit": "f213fc42bec6e514b7cef1752bfc4c8d78cbeadf",
+  "committed_utc": "2026-11-05T20:44:31+00:00"
+ }
+}

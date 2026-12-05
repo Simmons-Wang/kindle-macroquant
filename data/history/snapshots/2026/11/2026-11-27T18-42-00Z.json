@@ -1,0 +1,204 @@
+{
+ "session": "FRI 27 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-27T18:42Z",
+ "summary": {
+  "regime": "Holiday-thin half day: tech rebound lifts US stocks and VIX falls; 10Y yield up; ECB minutes hawkish.",
+  "alert": "Next: US bonds early close 19:00/14:00 · Sun OPEC+ meeting (time n/v)"
+ },
+ "review": {
+  "date": "Thu 26 Nov (US shut) + Fri · as of 18:42 GMT",
+  "rows": [
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks half-day close",
+    "result": "S&P 7,297.49 +1.60%, Nasdaq +2.31%, Dow +1.18% (Yahoo close)",
+    "impact": "SOX nearly +5%, Micron >7%; VIX 23.81 -11.1%, 10Y 4.94% +8.8bp (Yahoo, unstamped, as of 18:42)"
+   },
+   {
+    "when": "16:30",
+    "cat": "RISK",
+    "event": "Europe closes higher; ECB minutes",
+    "result": "STOXX 600 643.85 +1.0%, DAX +0.9%, CAC +0.6%, FTSE +0.8%",
+    "impact": "Minutes hawkish: further tightening likely necessary; front-end EUR yields up, more hikes priced; bp n/v"
+   },
+   {
+    "when": "09:20",
+    "cat": "RISK",
+    "event": "OPEC+ deal in principle",
+    "result": "Q1 2027 output targets to stay unchanged (3 sources); not yet final",
+    "impact": "At 11:00: Brent $92 +1.5%, WTI $85.39 +2.0% (SquawkNews); not attributed to OPEC+"
+   },
+   {
+    "when": "09:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "ECB consumer survey (Oct)",
+    "result": "1y CPI expectations 3.5% vs 3.1% prior; 3y 3.0% | 2.9%; 5y 2.5% unch",
+    "impact": "Perceived CPI 4.1% | 3.6%; Reuters: Dec 17 hike all but promised; market reaction n/v"
+   },
+   {
+    "when": "Fri",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "France + Spain flash CPI",
+    "result": "HICP y/y: FR 3.2% vs 3.6% cons; ES 4.1% vs 4.7% | 4.9%",
+    "impact": "ES core 2.6%; FR CPI 2.9% vs 3.2% cons; EUR reaction n/v"
+   },
+   {
+    "when": "Fri",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "China pledges market support",
+    "result": "State Council backs bigger 'national team' role; Huijin to stabilise",
+    "impact": "Close: Shanghai +3.3%, CSI 300 nearly +4%, STAR 50 ~+12% (XTB)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Fri, Nov 27",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "RISK",
+     "event": "US bond market early close",
+     "notes": "SIFMA 2pm ET; Fed blackout from Sat ahead of Dec FOMC"
+    }
+   ]
+  },
+  {
+   "date": "Sun, Nov 29",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "OPEC+ 7-country meeting",
+     "notes": "Reported deal in principle: Q1 2027 targets unch; capacity review too; time n/v"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 30",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*Sun",
+     "cat": "ECO",
+     "event": "China NBS PMIs (Nov)",
+     "notes": "NY 20:30 Sun; prior mfg 49.3, non-mfg 49.7; cons n/v"
+    },
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "ECO",
+     "event": "Germany flash CPI (Nov)",
+     "notes": "Destatis time n/v; Oct 2.8% y/y; cons n/v; EZ HICP lead"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Cons 3.9% | prior 4.0%; core n/v; ECB Dec 17 pricing"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM mfg (Nov) + JOLTS (Oct)",
+     "notes": "ISM cons/prior n/v; JOLTS prior 7.523m, cons n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Marvell Q3 FY27",
+     "notes": "Call 16:30 ET; AI-semis read; cons, implied move n/v (CRWD reported Nov 23)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "00:30",
+     "ny": "*Tue",
+     "cat": "ECO",
+     "event": "Australia Q3 GDP",
+     "notes": "NY 19:30 Tue; prior, cons n/v"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Cons, prior n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Salesforce / Snowflake Q3 FY27",
+     "notes": "Both calls 17:00 ET; cons n/v; AI-software read"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Prior 54.5 (Oct, cons was 54.8); cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Prior +165k, UR 4.1%; cons n/v; last print before Dec FOMC"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.94% +8.8bp (Yahoo, seen 18:42) · 2Y, 2s10s, real, gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "Fri pre-US: EUR/USD 1.0955-85 range, AUD >0.668 (Marc) · DXY, GBP, JPY n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 23.81 -11.1% (Yahoo, seen 18:42) · term, skew, gamma n/v"
+  }
+ ],
+ "sources": "Saxo·Yahoo·Investing·XTB·Newsquawk(StockNow)·Bloomberg via swissinfo·NYSE·SIFMA·OPEC·NBS·company IR·SquawkNews·TMGM·JBizNews·TradingEconomics·TipRanks·investingLive·Fool·Investing PH·MarcToMarket",
+ "_meta": {
+  "source_commit": "1ed385d731f0ecd31a5511b0d9a2479d62ba183a",
+  "committed_utc": "2026-11-27T18:42:48+00:00"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "session": "FRI 20 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-20T17:36Z",
+ "summary": {
+  "regime": "AI-led selloff spreads: Nikkei -5.1%, Kospi -5.2%, DAX -1.3% (11:48); S&P fut -0.2%. UST10Y ~5.05% (Thu) with Dec Fed hike fully priced; USD/JPY 159.1. OPEX today.",
+  "alert": "US close 21:00/16:00 · Mon EZ flash PMIs 09:00/04:00 · Wed PCE 13:30/08:30"
+ },
+ "review": {
+  "date": "Fri 20 Nov · as of 17:36 GMT",
+  "rows": [
+   {
+    "when": "17:15",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed Cook speaks",
+    "result": "Remarks and any policy signal n/v (no source page retrieved this run)",
+    "impact": "Yield/USD/equity reaction n/v (as of 17:36)"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "UMich sentiment (Nov final)",
+    "result": "51.5 vs cons 51.5 | prelim 51.0, prior 48.0; 3m high, infl expectations lower (Kitco; detail n/v)",
+    "impact": "Gold ~$3,568/oz after print (Kitco); 2Y/10Y, USD, equity reaction n/v (as of 15:36)"
+   },
+   {
+    "when": "Asia",
+    "cat": "RISK",
+    "event": "Taiwan stocks -6.2%, worst week since 1991",
+    "result": "Taiwan -6.2% · Kospi -5.2% · Nikkei -5.1% in AI chip selloff (24/7 Wall St headline)",
+    "impact": "US cash-session levels n/v (as of 17:36)"
+   },
+   {
+    "when": "14:30",
+    "cat": "RISK",
+    "event": "Monthly OPEX (SPX AM settle)",
+    "result": "Settlement and expiry flows n/v",
+    "impact": "Post-expiry price action n/v (as of 15:36)"
+   },
+   {
+    "when": "13:25",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed Waller speaks",
+    "result": "Today's remarks n/v. Earlier: floated 50bp Dec hike, 'shock people' (Seoul Econ Daily)",
+    "impact": "CME Dec 50bp odds 10.0% (3.1%), 25bp 90.0%; reading time n/v. Yield/USD reaction n/v (as of 13:42)"
+   },
+   {
+    "when": "Asia/EU",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia AI rout, Europe lower",
+    "result": "Nikkei -5.1% to 56,436.65 · Kospi -5.2% to 4,869.96 · DAX -1.3% · FTSE -0.3% (AP, 11:48)",
+    "impact": "S&P fut -0.2% to 7,181 (as of 11:48) · USD/JPY 159.08 (159.60) · EUR/USD 1.0979 · Brent 92.06 · WTI 83.70"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Nov 23",
+   "rows": [
+    {
+     "ldn": "09:00",
+     "ny": "04:00",
+     "cat": "ECO",
+     "event": "EZ flash PMIs (Nov)",
+     "notes": "DE 08:30, UK 09:30 LDN; cons n/v; EUR/USD 1.098 on French political risk"
+    },
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "ECO",
+     "event": "US S&P Global flash PMIs (Nov)",
+     "notes": "Cons n/v; 2Y note auction 18:00/13:00"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Nov 24",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "Conf. Board confidence (Nov)",
+     "notes": "Cons 92 | prior 91.7; 5Y note auction 18:00/13:00"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Nov 25",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Oct)",
+     "notes": "Core cons 0.3% m/m, 3.2% y/y | prior 3.1%; headline prior 3.6% y/y; claims Wed"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "GDP Q3 2nd est + durables (Oct)",
+     "notes": "GDP cons 3.4% (adv 3.4%); durables cons 0.0% | prior 1.8%; 7Y auction 18:00/13:00"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "event": "Fed Beige Book",
+     "notes": "Last read before Dec FOMC; Philly Fed 6.3 shows regional softening"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Nov 26",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US Thanksgiving: markets shut",
+     "notes": "NYSE/Nasdaq and bond market closed (LiteFinance); thin global liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US early close (stocks)",
+     "notes": "Bond early close n/v; goods trade & inventories 13:30/08:30"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.78 · 10Y 5.05 (-1.4bp) · 2s10s +27bp · 10Y TIPS auct 2.90% · JGB10 2.80 · gilts n/v"
+  },
+  {
+   "k": "FX",
+   "v": "USD/JPY 159.08 (11:48) · EUR/USD 1.0979 (11:48) · AUD/USD 0.666 (Thu) · GBP/USD n/v · USD/CNY fix 6.7131"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX ~28.3 late Thu · MOVE 96.0 (Thu) · Brent 92.06 · WTI 83.70 (11:48) · gold ~$3,568 (15:36) · term, skew, gamma n/v"
+  }
+ ],
+ "sources": "The Weekend Spread·investingLive·ONS·ForexFundamentals·FinanceCalendar·Hyperstocks·LiteFinance·Intuit IR·Ross IR·Investing.com·ForexFundamentals (UK retail)·Seoul Econ Daily·Kitco·investingLive·24/7 Wall St",
+ "_meta": {
+  "source_commit": "8e15b27ef54b4a5b4fd04c1c8e918d89e1937e6f",
+  "committed_utc": "2026-11-20T17:36:57+00:00"
+ }
+}

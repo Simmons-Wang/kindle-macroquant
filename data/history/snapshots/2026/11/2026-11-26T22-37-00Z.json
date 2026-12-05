@@ -1,0 +1,218 @@
+{
+ "session": "FRI 27 NOV 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-11-26T22:37Z",
+ "summary": {
+  "regime": "US shut; Europe ~+2% as tech rebounds and WSJ says new US tariffs on EU/JP/KR may be ≤15%. Hormuz vessel hits keep oil bid; Fed hike odds high into Dec 9 FOMC.",
+  "alert": "Tokyo CPI 23:30/18:30 · Fri US early close 18:00/13:00 · Fed blackout Sat"
+ },
+ "review": {
+  "date": "Thu 26 Nov (US Thanksgiving) · as of 22:37 GMT",
+  "rows": [
+   {
+    "when": "15:17",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Europe rallies, US shut",
+    "result": "FTSE +1.88%, DAX +2.23%, CAC +1.83%, MIB +2.46% late intraday; close n/v",
+    "impact": "S&P fut +0.5% (AP); Wed: SPX -0.25%, NDX -0.64%, Nvidia -3.9%"
+   },
+   {
+    "when": "Thu",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Gulf scare lifts oil",
+    "result": "IRGC claims mines hit 2 tankers; Houthis claim Ras Tanura hit (Wed)",
+    "impact": "Brent settled $96.57, +$1.96 (Reuters); WTI $84.84 +1.39% at 18:21, no settle"
+   },
+   {
+    "when": "Thu",
+    "cat": "CB",
+    "imp": "H",
+    "event": "ECB account (Oct 28-29)",
+    "result": "Officials unanimously agreed inflation outlook deteriorated; AI-growth doubts",
+    "impact": "EUR/USD 1.0968 vs 1.0974 early (AP); Bund, Dec ECB pricing reaction n/v"
+   },
+   {
+    "when": "Thu",
+    "cat": "CB",
+    "event": "De Cos picked as next ECB pres",
+    "result": "EU summit nod; formal appointment Dec, Lagarde leaves Feb 7 2027 (Xinhua)",
+    "impact": "EUR, Bund reaction n/v"
+   },
+   {
+    "when": "Thu",
+    "cat": "CB",
+    "event": "BoE FSR: bank capital cut",
+    "result": "Capital requirements -30bp; warns further cuts risk instability",
+    "impact": "UK banks, gilt and GBP reaction n/v this run"
+   },
+   {
+    "when": "Asia",
+    "cat": "RISK",
+    "event": "Asia rebounds on AI names",
+    "result": "Nikkei +0.9% 57,499 (SoftBank +7.3%), HSI +1.2%, Kospi +0.3% after -6.2%",
+    "impact": "USD/JPY 159.30 from 159.16 (AP); Taiex +2.5%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Nov 26",
+   "tag": "Tonight",
+   "rows": [
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Tokyo CPI (Nov)",
+     "notes": "08:30 JST Fri; core cons 3.0% | prior 2.6%; BoJ Dec 17-18 hike read"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Nov 27",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US stocks early close",
+     "notes": "Bonds 19:00/14:00 (SIFMA); Fed blackout from Sat; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Sun, Nov 29",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "OPEC+ 7-country meeting",
+     "notes": "Output policy amid Gulf disruption; time n/v"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Nov 30",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*Sun",
+     "cat": "ECO",
+     "event": "China NBS PMIs (Nov)",
+     "notes": "NY 20:30 Sun; prior mfg 49.3, non-mfg 49.7; cons n/v"
+    },
+    {
+     "ldn": "21:00",
+     "ny": "16:00",
+     "cat": "RISK",
+     "event": "MSCI Nov review effective",
+     "notes": "At close: MOC volume distortion; index weights n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 1",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ flash HICP (Nov)",
+     "notes": "Prior 4.0%, core 2.5%; cons n/v; ECB Dec 17 hike pricing"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM mfg (Nov) + JOLTS",
+     "notes": "Prior 55.5, prices 75.2; JOLTS prior ~7.5m; cons n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "CrowdStrike / Marvell Q3 FY27",
+     "notes": "Calls 17:00 ET / 16:30 ET; EPS cons, implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 2",
+   "rows": [
+    {
+     "ldn": "00:30",
+     "ny": "*Tue",
+     "cat": "ECO",
+     "event": "Australia Q3 GDP",
+     "notes": "NY 19:30 Tue; prior +0.4% q/q, 2.1% y/y; RBA Dec 8"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP employment (Nov)",
+     "notes": "Prior +86k; cons n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Salesforce / Snowflake Q3 FY27",
+     "notes": "Calls 17:00 ET; cons n/v; AI-software read"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 3",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM services (Nov)",
+     "notes": "Date unconfirmed by ISM; prior 54.5, prices 73.0; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 4",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US payrolls (Nov)",
+     "notes": "Prior +165k, UR 4.1%, AHE 0.4%; cons n/v; last print pre-FOMC Dec 9"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "US cash shut · UST/gilt 2Y/10Y, 2s10s, real n/v · ECB depo 2.50% · Fed hike odds n/v (fresh)"
+  },
+  {
+   "k": "FX",
+   "v": "(AP early) EUR/USD 1.0968 · USD/JPY 159.30 · GBP/USD, AUD/USD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX/term/skew/gamma n/v (US shut) · Brent settle $96.57 · WTI $84.84 (18:21)"
+  }
+ ],
+ "sources": "AP(BNN/ABC/ClickOnDetroit)/Longbridge/Newsquawk/Xinhua·ICE·SIFMA·FINRA·BLS·ISM·NBS·ABS·Eurostat via FinanceCal·INSEE·OPEC·MSCI·Fed·RBA·co IR/investingLive·Reuters via Investing.com",
+ "_meta": {
+  "source_commit": "fb8ad1f6062d265491075431a3e7b2031fbb63c0",
+  "committed_utc": "2026-11-26T22:37:57+00:00"
+ }
+}
