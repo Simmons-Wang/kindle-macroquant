@@ -24,22 +24,20 @@ FOOTER_H = 14            # bottom strip left for the Kindle's own battery / fetc
 LDN = ZoneInfo("Europe/London")
 NY = ZoneInfo("America/New_York")
 
-# Publishing schedule (London time) — keep in sync with the scheduled tasks.
-#   Mon–Fri: LIVE :06 & :36 from 08:06 to 23:06 (no :36 at 21, 23), night LIVE 01:06 03:06 05:06,
-#            full AM 06:06, full PM 21:36 (Mon–Thu).
-#   Sat–Sun: LIVE every 2 h at odd hours :06; Sun also full PM 21:36.
+# Publishing schedule (London time) — keep in sync with the scheduled tasks (as changed on 2026-11-20).
+#   Mon–Fri: full AM 06:06, LIVE 08:06, LIVE :36 hourly 08:36–20:36 and 22:36, full PM 21:36 (Mon–Thu).
+#   Sat: none.  Sun: full PM 21:36.
 def runs_for(day):
     """List of (hh, mm) run start times (London) on a given date."""
     wd = day.weekday()
     if wd <= 4:
-        runs = [(1, 6), (3, 6), (5, 6), (6, 6)] + [(h, 6) for h in range(8, 24)]
-        runs += [(h, 36) for h in range(8, 23) if h != 21]
+        runs = [(6, 6), (8, 6)] + [(h, 36) for h in range(8, 21)] + [(22, 36)]
         if wd <= 3:
             runs.append((21, 36))
+    elif wd == 6:
+        runs = [(21, 36)]
     else:
-        runs = [(h, 6) for h in range(1, 24, 2)]
-        if wd == 6:
-            runs.append((21, 36))
+        runs = []
     return sorted(runs)
 
 

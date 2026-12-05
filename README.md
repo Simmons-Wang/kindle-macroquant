@@ -10,5 +10,5 @@ MacroQuant Intelligence：每日宏观与市场结构看板，显示在越狱 Ki
   - `mq.sh` → `/mnt/us/macroquant/mq.sh`
   - `MacroQuant_Test.sh`、`MacroQuant_Start.sh` → `/mnt/us/documents/`（在书库里点开运行）
 
-发布时间（伦敦）：工作日 08:06–23:06 每 30 分钟 LIVE 增量更新（Sonnet）；夜间 01:06/03:06/05:06 与周末每 2 小时 LIVE；全量重建 AM 06:06（周一至五）、PM 21:36（周日至周四，美股收盘后）。
+发布时间（伦敦）：工作日 06:06 AM 全量、08:06 与 08:36–20:36 每小时、22:36 LIVE 增量；周日至周四 21:36 PM 全量；周六不更新。每次发布同时写入 data/history（SQLite）。
 Kindle 在每次发布后约 15 分钟唤醒拉图；电池模式下其余时间深度休眠。退出：长按电源键 20–40 秒重启。
