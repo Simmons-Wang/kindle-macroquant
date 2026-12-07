@@ -1,0 +1,307 @@
+{
+ "session": "MON 07 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-07T10:45Z",
+ "summary": {
+  "regime": "Fed week: 25bp hike to 4.00-4.25% ~95% priced despite -6k payrolls; AI/Nvidia sell-off (SOX -6.4%) meets Brent $93 on Gulf tanker strikes; USD/JPY 160.9 into BoJ",
+  "alert": "Japan GDP 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
+ },
+ "review": {
+  "date": "Fri, Dec 4 + Mon Asia · as of 10:45 GMT",
+  "rows": [
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: AI-led sell-off",
+    "result": "NVDA -7.8% (10-Q delay, probe); OpenAI revenue miss report; SOX -6.4%",
+    "impact": "S&P -1.47%, Nasdaq -2.37%, Dow -0.77%; tech -3.8%, health +1.6%; VIX 21.67 (+3.21), VXN 31.0"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US payrolls (Nov): jobs fall",
+    "result": "-6k vs ~86-90k cons; UR 4.0%; AHE 0.2% m/m vs 0.3%",
+    "impact": "2Y 4.79% -7.5bp, 10Y 5.01% -6bp; DXY 104.86 -0.2%; Dec hike still ~95%, Jan 65% (70%)"
+   },
+   {
+    "when": "Mon Asia",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia: AI caution, oil bid",
+    "result": "Nikkei -0.5%, KOSPI -0.1%, TAIEX >-4% a.m.; DOJ: no evidence vs Nvidia/Huang",
+    "impact": "04:30: ES -0.3%, NQ -0.6%; Brent ~$93 +1.4% (Fri $91) on Iran strike at Fujairah; 10Y 5.03%"
+   },
+   {
+    "when": "Weekend",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Kyodo: BoJ to hike to 1.5%",
+    "result": "Report: hike at Dec 17-18 meeting, 2% in sight by June; not a decision",
+    "impact": "Mon Asia: USD/JPY 160.9 (160.6 Fri); JGB 10Y 2.73% -1bp, 2Y 1.85%; no intervention seen"
+   },
+   {
+    "when": "15:00",
+    "cat": "ECO",
+    "event": "UMich sentiment beats (Dec)",
+    "result": "55.7 vs 53.0 cons | 51.5; 1Y infl exp 3.5% (3.7%), 5Y 3.2% (3.3%)",
+    "impact": "Swaps: 2 more Fed hikes in 2027 priced vs ~4 before payrolls (Bloomberg); EUR/USD 1.0834 +0.2%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Dec 7",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "23:50",
+     "ny": "18:50",
+     "cat": "ECO",
+     "event": "Japan GDP Q3 2nd prelim",
+     "notes": "Tue 08:50 JST; cons n/v; USD/JPY 160.9 near intervention zone; BoJ hike pricing"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 8",
+   "rows": [
+    {
+     "ldn": "03:30",
+     "ny": "*22:30",
+     "cat": "CB",
+     "event": "RBA decision",
+     "notes": "*Mon NY; 14:30 AEDT, presser 15:30; hold 4.85% (35/35 polled; ~97-99% priced)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "01:00",
+     "ny": "*20:00",
+     "cat": "CB",
+     "event": "RBNZ decision + MPS",
+     "notes": "*Tue NY; +25bp to 3.00% expected (25/27 economists; ~88% priced) | 2.75%"
+    },
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "+25bp to 2.75% expected | 2.50% after Oct hike"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "+25bp to 4.00-4.25% (93/93 Reuters poll; ~95% priced); Warsh presser 19:30/14:30"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26 · Adobe",
+     "notes": "AVGO call 22:00/17:00; rev cons $34.89B, AI read-through; ADBE rev cons $6.85B; impl n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "Day after FOMC; 0.0% m/m, 3.7% y/y; core 0.2%, 2.9% | 0.4%; core 0.3%, 2.6%"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "ONS; cons +0.1% m/m; gilts n/v; US gov funding expires end-day (shutdown odds ~16%)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 16",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK CPI (Nov)",
+     "notes": "ONS; day before BoE; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US retail sales (Nov)",
+     "notes": "Advance; cons n/v; PPI Tue 15th 13:30/08:30"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision",
+     "notes": "Bank Rate 4.00%; ~80% +25bp priced (18 Nov); updated pricing n/v"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision",
+     "notes": "Depo 2.50%; 71/71 Reuters poll see 2.75% (12 Nov); presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Micron Q1 FY27",
+     "notes": "Call 21:30/16:30 (Micron IR); memory/AI capex read; cons, implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25%; 61/71 Reuters poll see 1.50%, ~80% OIS (26 Nov); Kyodo: hike planned; time n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.79% (-7.5bp) 10Y 5.01% (-6bp) Fri; 2s10s +22bp; 10Y 5.03% Asia · gilts, real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "(Asia) EUR/USD 1.0820 · USD/JPY 160.9 · AUD/USD 0.6580 · GBP/USD 1.2988 Fri · DXY 104.86 Fri"
+  },
+  {
+   "k": "VOL",
+   "v": "(Fri close) VIX 21.67 (+3.21) · VXN 31.0 · term structure, SKEW, dealer gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.788,
+   "u": "%",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.03,
+   "u": "%",
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 22.4,
+   "u": "bp",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.73,
+   "u": "%",
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.082,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2988,
+   "u": null,
+   "as_of": "Fri close"
+  },
+  {
+   "k": "USDJPY",
+   "v": 160.9,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.658,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.6653,
+   "u": null,
+   "as_of": "Mon 01:10"
+  },
+  {
+   "k": "DXY",
+   "v": 104.86,
+   "u": null,
+   "as_of": "Fri close"
+  },
+  {
+   "k": "VIX",
+   "v": 21.67,
+   "u": null,
+   "as_of": "Fri close"
+  },
+  {
+   "k": "WTI",
+   "v": 84.38,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "BRENT",
+   "v": 92.98,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "GOLD",
+   "v": 3767,
+   "u": null,
+   "as_of": "Mon Asia"
+  },
+  {
+   "k": "SPX",
+   "v": 7297.07,
+   "u": null,
+   "as_of": "Fri close"
+  }
+ ],
+ "sources": "Close: The Weekend Spread · Portfolio Terminal · ATFX · Asia: investingLive (04:31) · AP/ClickOrlando · Bloomberg/Swissinfo · Investing.com (futures 01:51 GMT) · TheLibrary FX open · Week: Newsquawk Week in Focus · RegardsOfWallStreet · Admiral Markets CB calendar · fedratecalc · ONS (GDP 11 Dec, labour 15 Dec, CPI 16 Dec) · Micron IR via Finviz · Nasdaq/Finviz NDX recon"
+}
