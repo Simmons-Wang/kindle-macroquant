@@ -1,21 +1,21 @@
 {
  "session": "MON 07 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-07T14:37Z",
+ "generated_utc": "2026-12-07T15:39Z",
  "summary": {
   "regime": "Fed week: 25bp hike to 4.00-4.25% ~95% priced despite -6k payrolls; AI/Nvidia sell-off (SOX -6.4%) meets Brent $93 on Gulf tanker strikes; USD/JPY near 160 into BoJ",
   "alert": "Japan GDP 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 + Mon 7 Dec · as of 14:37 GMT",
+  "date": "Fri 4 + Mon 7 Dec · as of 15:39 GMT",
   "rows": [
    {
-    "when": "14:31",
+    "when": "14:57",
     "cat": "RISK",
     "imp": "H",
-    "event": "US open lower: Tesla, Nvidia",
-    "result": "Pre-mkt: TSLA -8.7% (SpaceX talks end), NVDA -5.4%",
-    "impact": "S&P -0.82% at 14:31; VIX 22.64, 10Y 5.01% (pre-open)"
+    "event": "US stocks: AI and Tesla slide",
+    "result": "TSLA -11.8% (SpaceX merger talks end), Micron -9.4%",
+    "impact": "14:57: S&P -0.64%, Nasdaq -1.36%, NDX -1.56%, Dow +0.02%"
    },
    {
     "when": "Fri 21:00",
@@ -208,35 +208,71 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.01% (-1bp, 13:30) · 2Y just under 4.80% (am) · 2s10s, gilts, real n/v"
+   "v": "(09:54) UST 2Y 4.81% · 10Y 5.04% · 30Y 5.39% · 2s10s +23bp · gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "(13:30) EUR/USD 1.0867 · USD/JPY near 160 · GBP/USD, AUD/USD, DXY n/v"
+   "v": "(Fri close) EUR/USD 1.0834 · GBP/USD 1.2988 · USD/JPY 160.64 · DXY 104.86 · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "(13:00) VIX 22.64 (+4.5%) · term structure, SKEW, dealer gamma n/v"
+   "v": "(11:13) VIX 22.06 (+1.8%) · term structure, SKEW, dealer gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST10Y",
-   "v": 5.01,
+   "k": "UST2Y",
+   "v": 4.808,
    "u": "%",
-   "as_of": "13:30"
+   "as_of": "09:54"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.038,
+   "u": "%",
+   "as_of": "09:54"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.391,
+   "u": "%",
+   "as_of": "09:54"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 23,
+   "u": "bp",
+   "as_of": "09:54"
   },
   {
    "k": "EURUSD",
-   "v": 1.0867,
+   "v": 1.0834,
    "u": null,
-   "as_of": "13:30"
+   "as_of": "Fri close"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2988,
+   "u": null,
+   "as_of": "Fri close"
+  },
+  {
+   "k": "USDJPY",
+   "v": 160.64,
+   "u": null,
+   "as_of": "Fri close"
+  },
+  {
+   "k": "DXY",
+   "v": 104.86,
+   "u": null,
+   "as_of": "Fri close"
   },
   {
    "k": "VIX",
-   "v": 22.64,
+   "v": 22.06,
    "u": null,
-   "as_of": "13:00"
+   "as_of": "11:13"
   },
   {
    "k": "WTI",
@@ -245,17 +281,17 @@
    "as_of": "11:13"
   },
   {
-   "k": "GOLD",
-   "v": 3760,
+   "k": "SPX",
+   "v": 7250.73,
    "u": null,
-   "as_of": "13:30"
+   "as_of": "14:57"
   },
   {
-   "k": "SPX",
-   "v": 7237.3,
+   "k": "NDX",
+   "v": 26476.05,
    "u": null,
-   "as_of": "14:31"
+   "as_of": "14:57"
   }
  ],
- "sources": "Open: MarketScreener/Reuters (14:31) · FinanceFeeds · StockTitan · Wisevoter Europe FX · Saxo Quick Take · Yahoo live (pre-mkt) · Week calendar carried from AM build"
+ "sources": "US open: Reuters/MarketScreener (14:57) · Yields: Morningbeat/CNBC · FX: The Library (Fri wraps) · VIX, WTI: Yahoo live · Week calendar carried from AM build"
 }
