@@ -1,37 +1,45 @@
 {
  "session": "MON 07 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-07T11:37Z",
+ "generated_utc": "2026-12-07T14:37Z",
  "summary": {
-  "regime": "Fed week: 25bp hike to 4.00-4.25% ~95% priced despite -6k payrolls; AI/Nvidia sell-off (SOX -6.4%) meets Brent $93 on Gulf tanker strikes; USD/JPY 160.9 into BoJ",
+  "regime": "Fed week: 25bp hike to 4.00-4.25% ~95% priced despite -6k payrolls; AI/Nvidia sell-off (SOX -6.4%) meets Brent $93 on Gulf tanker strikes; USD/JPY near 160 into BoJ",
   "alert": "Japan GDP 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri, Dec 4 + Mon Asia · as of 11:40 GMT",
+  "date": "Fri 4 + Mon 7 Dec · as of 14:37 GMT",
   "rows": [
    {
-    "when": "21:00",
+    "when": "14:31",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US open lower: Tesla, Nvidia",
+    "result": "Pre-mkt: TSLA -8.7% (SpaceX talks end), NVDA -5.4%",
+    "impact": "S&P -0.82% at 14:31; VIX 22.64, 10Y 5.01% (pre-open)"
+   },
+   {
+    "when": "Fri 21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "US close: AI-led sell-off",
     "result": "NVDA -7.8% (10-Q delay, probe); OpenAI revenue miss report; SOX -6.4%",
-    "impact": "S&P -1.47%, Nasdaq -2.37%, Dow -0.77%; tech -3.8%, health +1.6%; VIX 21.67 (+3.21), VXN 31.0"
+    "impact": "S&P -1.47%, Nasdaq -2.37%; tech -3.8%; VIX 21.67 (+3.21)"
    },
    {
-    "when": "13:30",
+    "when": "Fri 13:30",
     "cat": "ECO",
     "imp": "H",
     "event": "US payrolls (Nov): jobs fall",
     "result": "-6k vs ~86-90k cons; UR 4.0%; AHE 0.2% m/m vs 0.3%",
-    "impact": "2Y 4.79% -7.5bp, 10Y 5.01% -6bp; DXY 104.86 -0.2%; Dec hike still ~95%, Jan 65% (70%)"
+    "impact": "2Y -7.5bp, 10Y -6bp; DXY -0.2%; Dec hike ~95%, Jan 65%"
    },
    {
     "when": "Mon Asia",
     "cat": "RISK",
     "imp": "H",
     "event": "Asia: AI caution, oil bid",
-    "result": "Nikkei -0.5%, KOSPI -0.1%, TAIEX >-4% a.m.; DOJ: no evidence vs Nvidia/Huang",
-    "impact": "04:30: ES -0.3%, NQ -0.6%; Brent ~$93 +1.4% (Fri $91) on Iran strike at Fujairah; 10Y 5.03%"
+    "result": "Nikkei -0.5%, TAIEX >-4% a.m.; DOJ: no evidence vs Nvidia",
+    "impact": "04:30: NQ -0.6%; Brent ~$93 +1.4% on Iran strike at Fujairah"
    },
    {
     "when": "Weekend",
@@ -39,14 +47,14 @@
     "imp": "H",
     "event": "Kyodo: BoJ to hike to 1.5%",
     "result": "Report: hike at Dec 17-18 meeting, 2% in sight by June; not a decision",
-    "impact": "Mon Asia: USD/JPY 160.9 (160.6 Fri); JGB 10Y 2.73% -1bp, 2Y 1.85%; no intervention seen"
+    "impact": "Mon Asia: USD/JPY 160.9; JGB 10Y 2.73% -1bp"
    },
    {
-    "when": "15:00",
+    "when": "Fri 15:00",
     "cat": "ECO",
     "event": "UMich sentiment beats (Dec)",
     "result": "55.7 vs 53.0 cons | 51.5; 1Y infl exp 3.5% (3.7%), 5Y 3.2% (3.3%)",
-    "impact": "Swaps: 2 more Fed hikes in 2027 priced vs ~4 before payrolls (Bloomberg); EUR/USD 1.0834 +0.2%"
+    "impact": "2027 Fed hikes priced: 2 vs ~4 pre-payrolls (Bloomberg)"
    }
   ]
  },
@@ -60,7 +68,7 @@
      "ny": "18:50",
      "cat": "ECO",
      "event": "Japan GDP Q3 2nd prelim",
-     "notes": "Tue 08:50 JST; cons n/v; USD/JPY 160.9 near intervention zone; BoJ hike pricing"
+     "notes": "Tue 08:50 JST; cons n/v; USD/JPY near 160, intervention watch; BoJ hike pricing"
     }
    ]
   },
@@ -200,108 +208,54 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79% (-7.5bp) 10Y 5.01% (-6bp) Fri; 2s10s +22bp; 10Y 5.03% Asia · gilts, real n/v"
+   "v": "UST 10Y 5.01% (-1bp, 13:30) · 2Y just under 4.80% (am) · 2s10s, gilts, real n/v"
   },
   {
    "k": "FX",
-   "v": "(Asia) EUR/USD 1.0820 · USD/JPY 160.9 · AUD/USD 0.6580 · GBP/USD 1.2988 Fri · DXY 104.86 Fri"
+   "v": "(13:30) EUR/USD 1.0867 · USD/JPY near 160 · GBP/USD, AUD/USD, DXY n/v"
   },
   {
    "k": "VOL",
-   "v": "(Fri close) VIX 21.67 (+3.21) · VXN 31.0 · term structure, SKEW, dealer gamma n/v"
+   "v": "(13:00) VIX 22.64 (+4.5%) · term structure, SKEW, dealer gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.788,
-   "u": "%",
-   "as_of": "Fri close"
-  },
-  {
    "k": "UST10Y",
-   "v": 5.03,
+   "v": 5.01,
    "u": "%",
-   "as_of": "Mon Asia"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 22.4,
-   "u": "bp",
-   "as_of": "Fri close"
-  },
-  {
-   "k": "JGB10Y",
-   "v": 2.73,
-   "u": "%",
-   "as_of": "Mon Asia"
+   "as_of": "13:30"
   },
   {
    "k": "EURUSD",
-   "v": 1.082,
+   "v": 1.0867,
    "u": null,
-   "as_of": "Mon Asia"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.2988,
-   "u": null,
-   "as_of": "Fri close"
-  },
-  {
-   "k": "USDJPY",
-   "v": 160.9,
-   "u": null,
-   "as_of": "Mon Asia"
-  },
-  {
-   "k": "AUDUSD",
-   "v": 0.658,
-   "u": null,
-   "as_of": "Mon Asia"
-  },
-  {
-   "k": "USDCNH",
-   "v": 6.6653,
-   "u": null,
-   "as_of": "Mon 01:10"
-  },
-  {
-   "k": "DXY",
-   "v": 104.86,
-   "u": null,
-   "as_of": "Fri close"
+   "as_of": "13:30"
   },
   {
    "k": "VIX",
-   "v": 21.67,
+   "v": 22.64,
    "u": null,
-   "as_of": "Fri close"
+   "as_of": "13:00"
   },
   {
    "k": "WTI",
-   "v": 84.38,
+   "v": 83.62,
    "u": null,
-   "as_of": "Mon Asia"
-  },
-  {
-   "k": "BRENT",
-   "v": 92.98,
-   "u": null,
-   "as_of": "Mon Asia"
+   "as_of": "11:13"
   },
   {
    "k": "GOLD",
-   "v": 3767,
+   "v": 3760,
    "u": null,
-   "as_of": "Mon Asia"
+   "as_of": "13:30"
   },
   {
    "k": "SPX",
-   "v": 7297.07,
+   "v": 7237.3,
    "u": null,
-   "as_of": "Fri close"
+   "as_of": "14:31"
   }
  ],
- "sources": "Close: The Weekend Spread · Portfolio Terminal · ATFX · Asia: investingLive (04:31) · AP/ClickOrlando · Bloomberg/Swissinfo · Investing.com (futures 01:51 GMT) · TheLibrary FX open · Week: Newsquawk Week in Focus · RegardsOfWallStreet · Admiral Markets CB calendar · fedratecalc · ONS (GDP 11 Dec, labour 15 Dec, CPI 16 Dec) · Micron IR via Finviz · Nasdaq/Finviz NDX recon"
+ "sources": "Open: MarketScreener/Reuters (14:31) · FinanceFeeds · StockTitan · Wisevoter Europe FX · Saxo Quick Take · Yahoo live (pre-mkt) · Week calendar carried from AM build"
 }
