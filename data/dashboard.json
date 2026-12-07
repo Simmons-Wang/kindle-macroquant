@@ -1,21 +1,21 @@
 {
  "session": "MON 07 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-07T19:42Z",
+ "generated_utc": "2026-12-07T20:37Z",
  "summary": {
   "regime": "Fed week: 25bp hike to 4.00-4.25% ~95% priced despite -6k payrolls; AI/Nvidia sell-off (SOX -6.4%) meets Gulf oil risk (Brent ~$91); USD/JPY near 160 into BoJ",
   "alert": "Japan GDP 23:50/18:50 · RBA Tue 03:30/Mon 22:30 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Fri 4 + Mon 7 Dec · as of 19:42 GMT",
+  "date": "Fri 4 + Mon 7 Dec · as of 20:37 GMT",
   "rows": [
    {
-    "when": "19:34",
+    "when": "19:24",
     "cat": "RISK",
     "imp": "H",
     "event": "US stocks: AI and Tesla slide",
-    "result": "TSLA -10.9%, NVDA -6.5%, MU -7.7% (12:42 NY)",
-    "impact": "as of 19:34: S&P -1.25%, Nasdaq -1.78%, VIX 23.56 (+8.7%); 10Y flat at 5.02%"
+    "result": "TSLA -11% on failed SpaceX merger terms; NVDA -6.4%, MU -7.7%",
+    "impact": "as of 19:24: S&P -1.19%, Nasdaq -1.61%, VIX 23.66 (+9.2%), SOX -4.0% (18:21); 10Y 5.02%"
    },
    {
     "when": "Fri 21:00",
@@ -208,108 +208,90 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "(19:42) UST 2Y 4.82 · 10Y 5.02 · 30Y 5.38 · 2s10s +20bp · gilt 10Y 5.15"
+   "v": "UST 10Y 5.02 (19:17) · 2Y, 30Y, 2s10s n/v · gilt 10Y 5.14 (15:06)"
   },
   {
    "k": "FX",
-   "v": "(19:42) EUR/USD 1.0870 · GBP/USD 1.2998 · USD/JPY 160.39 · DXY 104.66"
+   "v": "(c.19:00) EUR/USD 1.0867 · USD/JPY 160.30 · DXY 104.60 · GBP/USD 1.2993 (15:06)"
   },
   {
    "k": "VOL",
-   "v": "(19:34) VIX 23.56 (+8.7%) · term, SKEW, gamma n/v"
+   "v": "(19:12) VIX 23.66 (+9.2%) · term, SKEW, gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.82,
-   "u": "%",
-   "as_of": "19:42"
-  },
-  {
    "k": "UST10Y",
-   "v": 5.02,
+   "v": 5.019,
    "u": "%",
-   "as_of": "19:42"
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.38,
-   "u": "%",
-   "as_of": "19:42"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 20,
-   "u": "bp",
-   "as_of": "19:42"
+   "as_of": "19:17"
   },
   {
    "k": "GILT10Y",
-   "v": 5.147,
+   "v": 5.138,
    "u": "%",
-   "as_of": "19:42"
+   "as_of": "15:06"
   },
   {
    "k": "BUND10Y",
-   "v": 3.224,
+   "v": 3.221,
    "u": "%",
-   "as_of": "19:42"
+   "as_of": "15:06"
   },
   {
    "k": "EURUSD",
-   "v": 1.087,
+   "v": 1.0867,
    "u": null,
-   "as_of": "19:42"
+   "as_of": "c.19:00"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2998,
+   "v": 1.2993,
    "u": null,
-   "as_of": "19:42"
+   "as_of": "15:06"
   },
   {
    "k": "USDJPY",
-   "v": 160.39,
+   "v": 160.3,
    "u": null,
-   "as_of": "19:42"
+   "as_of": "c.19:00"
   },
   {
    "k": "DXY",
-   "v": 104.66,
+   "v": 104.6,
    "u": null,
-   "as_of": "19:42"
+   "as_of": "18:42"
   },
   {
    "k": "VIX",
-   "v": 23.56,
+   "v": 23.66,
    "u": null,
-   "as_of": "19:34"
+   "as_of": "19:12"
   },
   {
    "k": "WTI",
-   "v": 81.83,
+   "v": 82.14,
    "u": null,
-   "as_of": "19:34"
+   "as_of": "19:10"
   },
   {
    "k": "BRENT",
-   "v": 90.61,
+   "v": 90.51,
    "u": null,
-   "as_of": "17:42"
-  },
-  {
-   "k": "SPX",
-   "v": 7205.75,
-   "u": null,
-   "as_of": "19:34"
+   "as_of": "19:04"
   },
   {
    "k": "GOLD",
-   "v": 3786.3,
+   "v": 3788.77,
    "u": null,
-   "as_of": "19:34"
+   "as_of": "19:11"
+  },
+  {
+   "k": "SPX",
+   "v": 7210.34,
+   "u": null,
+   "as_of": "19:24"
   }
  ],
- "sources": "US session: Yahoo Finance (~19:34 GMT), AP/BNN Bloomberg · Yields, FX: Trading Economics · Week calendar carried from AM build"
+ "sources": "US session: STL.News/Investing.com, StockAnalysis, Reuters (Euronext) · FX, gilts: Trading Economics · Calendar from AM build"
 }
