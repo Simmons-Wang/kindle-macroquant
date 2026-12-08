@@ -1,28 +1,35 @@
 {
  "session": "WED 09 DEC 2026",
- "edition": "PM",
- "generated_utc": "2026-12-08T21:40Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-08T22:37Z",
  "summary": {
-  "regime": "Fed eve: +25bp to 4.00-4.25% ~94-96% priced, ~65% odds of Jan follow-up; S&P +0.47% rebound led by megacaps as NVDA stalls; USD/JPY 160.6, UST 10Y ~5.0%; CPI Thu",
+  "regime": "Fed eve: +25bp to 4.00-4.25% ~94-96% priced, ~65% odds of Jan follow-up; S&P +0.48% rebound led by megacaps as NVDA stalls; USD/JPY 160.6, UST 10Y ~5.0%; CPI Thu",
   "alert": "RBNZ 01:00/*20:00 · BoC 14:45/09:45 · FOMC 19:00/14:00 · AVGO AMC"
  },
  "review": {
-  "date": "Tue, Dec 8",
+  "date": "Tue 8 Dec · as of 22:36 GMT",
   "rows": [
    {
-    "when": "21:00",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "US close: megacap rebound",
-    "result": "S&P +0.47% 7,255.6; Nasdaq +0.85% 24,028; Dow +0.62% 50,734 (prelim)",
-    "impact": "MSFT, AMZN, META, AAPL lead; SOX lags; NVDA ~flat; PHLX housing -1.8%; VIX ~21.5 (-7.6%, 14:38 ET)"
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Synopsys · AeroVironment",
+    "result": "SNPS Q4 rev $2.61B, FY above guide; AVAV EPS $0.89 vs $0.42",
+    "impact": "AH: SNPS +7%, AVAV +12% (FY guide raised), SMCI +4.5% (says not a DOJ target), as of 22:36"
    },
    {
     "when": "AMC",
     "cat": "EARN",
     "event": "Lululemon Q3",
     "result": "EPS $1.74 incl $0.56 tariff refunds; rev $2.34B (-9%); exits footwear",
-    "impact": "Rev guide cut to $10.26-10.36B; FY EPS ex-refunds ~-$0.50; LULU -5.5% AH to $90.80"
+    "impact": "Rev guide cut to $10.26-10.36B; FY EPS ex-refunds ~-$0.50; LULU ~-7% AH (as of 22:36)"
+   },
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: megacap rebound",
+    "result": "S&P +0.48% 7,257; Nasdaq +0.84% 24,026; Dow +0.63% 50,739; R2000 -0.32%",
+    "impact": "MSFT ~+4%; comms +1.7%, tech +1.5%; VIX 21.73 (-6.6%); UST 10Y 5.00% flat"
    },
    {
     "when": "18:00",
@@ -45,13 +52,6 @@
     "event": "TSLA cut · TOL · JPM probe",
     "result": "BNP cuts TSLA to underperform; Toll Bros Q4 NI lower; JPM checks breach claims",
     "impact": "TSLA ~-3% after -10.4% Mon; TOL ~-4%, DHI, LEN lower; JPM ~-2% (11:42 ET); WTI 81.46 -0.2%"
-   },
-   {
-    "when": "03:30",
-    "cat": "CB",
-    "event": "RBA holds 4.85%",
-    "result": "Hold, as expected",
-    "impact": "AUD/USD 0.6574 (-0.1%) after decision (Reuters)"
    }
   ]
  },
@@ -195,90 +195,54 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.84 (TE) · 10Y 4.996 (WSJ) · 2s10s 18.7bp (14:38 UTC) · gilts, real n/v"
+   "v": "UST 10Y 5.00 (Tue close) · 2Y, 2s10s, gilts, real yield n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0847 · GBP/USD 1.2989 · USD/JPY 160.62 · AUD 0.6574 · DXY 104.86"
+   "v": "EUR/USD 1.0846 · USD/JPY 160.66 (Tue 21:00) · GBP, AUD, DXY n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX ~21.5 (-7.6%, 14:38 ET) · WTI 81.46, Brent 89.67 · term str, skew, gamma n/v"
+   "v": "VIX 21.73 (-6.6%, close) · WTI 82.21 (+0.8%) · term str, skew, gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.84,
-   "u": "%",
-   "as_of": "Tue TE"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.996,
+   "v": 5.0,
    "u": "%",
-   "as_of": "Tue WSJ"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 18.7,
-   "u": "bp",
-   "as_of": "14:38 UTC"
+   "as_of": "Tue close"
   },
   {
    "k": "EURUSD",
-   "v": 1.0847,
+   "v": 1.0846,
    "u": null,
-   "as_of": "14:38 UTC"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.2989,
-   "u": null,
-   "as_of": "14:38 UTC"
+   "as_of": "Tue 21:00"
   },
   {
    "k": "USDJPY",
-   "v": 160.62,
+   "v": 160.66,
    "u": null,
-   "as_of": "14:38 UTC"
-  },
-  {
-   "k": "AUDUSD",
-   "v": 0.6574,
-   "u": null,
-   "as_of": "Tue post-RBA"
-  },
-  {
-   "k": "DXY",
-   "v": 104.86,
-   "u": null,
-   "as_of": "14:38 UTC"
+   "as_of": "Tue 21:00"
   },
   {
    "k": "VIX",
-   "v": 21.5,
+   "v": 21.73,
    "u": null,
-   "as_of": "14:38 ET"
+   "as_of": "Tue close"
   },
   {
    "k": "WTI",
-   "v": 81.46,
+   "v": 82.21,
    "u": null,
-   "as_of": "Tue late"
-  },
-  {
-   "k": "BRENT",
-   "v": 89.67,
-   "u": null,
-   "as_of": "Tue late"
+   "as_of": "Tue close"
   },
   {
    "k": "SPX",
-   "v": 7255.63,
+   "v": 7257.08,
    "u": null,
-   "as_of": "Tue close prelim"
+   "as_of": "Tue close"
   }
  ],
- "sources": "Reuters (Investing.com), MarketScreener, Yahoo, TradingEconomics, The Library FX, Co. Chronicle, investingLive, FXEmpire, Stocktwits, Kitco, Broadcom IR, ONS, FinanceCalendar, FXNX, PSL, WJLA"
+ "sources": "Investing.com, Vista Partners, MarketAlleys, Motley Fool, Unusual Whales, Reuters, Broadcom IR, ONS, TradingEconomics, FinanceCalendar, PSL, WJLA"
 }
