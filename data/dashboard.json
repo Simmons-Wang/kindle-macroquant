@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T09:37Z",
+ "generated_utc": "2026-12-08T10:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
-  "alert": "Bessent Iran presser 14:30/09:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
+  "alert": "US trade 13:30/08:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight · as of 09:37 GMT",
+  "date": "Mon, Dec 7 + overnight · as of 10:37 GMT",
   "rows": [
    {
     "when": "21:00",
@@ -200,27 +200,21 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79 · 10Y 5.00 · 30Y 5.37 (Mon) · 2s10s +21bp · gilt, Bund, real n/v"
+   "v": "UST 2Y 4.79 · 10Y ~5.00 · 30Y 5.37 (Mon) · JGB 30Y 3.91 · gilt, Bund, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.086 · GBP/USD 1.298 · USD/JPY 160.4 · AUD 0.656 · DXY 104.7 (early Tue)"
+   "v": "EUR/USD 1.087 · USD/JPY 160.5 (early Tue) · GBP 1.299 · AUD 0.659 · DXY 104.7 (Mon)"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.26 (Mon) · term, skew, gamma n/v · Brent 89.34 (01:15) · STOXX +0.4% (08:16)"
+   "v": "VIX 23.26 (Mon) · gamma n/v · Brent 89.40 · STOXX +0.4% (a.m.) · ES fut +0.4% (08:38)"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.794,
-   "u": "%",
-   "as_of": "Mon"
-  },
-  {
-   "k": "UST10Y",
-   "v": 5.003,
+   "v": 4.79,
    "u": "%",
    "as_of": "Mon"
   },
@@ -232,33 +226,33 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.086,
-   "u": null,
-   "as_of": "early Tue"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.298,
+   "v": 1.087,
    "u": null,
    "as_of": "early Tue"
   },
   {
    "k": "USDJPY",
-   "v": 160.4,
+   "v": 160.5,
    "u": null,
    "as_of": "early Tue"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.299,
+   "u": null,
+   "as_of": "Mon"
   },
   {
    "k": "AUDUSD",
-   "v": 0.656,
+   "v": 0.6591,
    "u": null,
-   "as_of": "early Tue"
+   "as_of": "Mon"
   },
   {
    "k": "DXY",
-   "v": 104.7,
+   "v": 104.68,
    "u": null,
-   "as_of": "early Tue"
+   "as_of": "Mon"
   },
   {
    "k": "VIX",
@@ -268,28 +262,22 @@
   },
   {
    "k": "BRENT",
-   "v": 89.34,
+   "v": 89.4,
    "u": null,
-   "as_of": "01:15"
+   "as_of": "Tue a.m."
   },
   {
    "k": "WTI",
-   "v": 81.01,
+   "v": 81.0,
    "u": null,
-   "as_of": "01:15"
+   "as_of": "Tue a.m."
   },
   {
    "k": "GOLD",
-   "v": 3785,
+   "v": 3790,
    "u": null,
    "as_of": "early Tue"
-  },
-  {
-   "k": "SPX",
-   "v": 7220,
-   "u": null,
-   "as_of": "Mon close"
   }
  ],
- "sources": "Levels: Saxo, The Library, PiQ, Investing.com · VIX: Nacionale headline · Calendar: from AM build"
+ "sources": "Levels: Saxo, Investing.com, investingLive, The Library · Calendar: from AM build"
 }
