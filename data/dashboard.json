@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T18:37Z",
+ "generated_utc": "2026-12-08T19:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.6, UST 10Y ~5.00% as AI/NVDA jitters linger",
   "alert": "RBNZ Wed 01:00/*20:00 · BoC Wed 14:45/09:45 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + today · as of 18:37 GMT",
+  "date": "Mon, Dec 7 + today · as of 19:37 GMT",
   "rows": [
    {
     "when": "18:00",
@@ -189,7 +189,7 @@
   },
   {
    "k": "VOL",
-   "v": "S&P +0.2%, Nasdaq +0.4%, Brent 89.82 (17:15) · VIX, term, skew, gamma n/v"
+   "v": "S&P +0.2%, Nasdaq +0.4%, Brent 89.82 (17:15); gold 3,801 (16:31) · VIX, skew n/v"
   }
  ],
  "levels_data": [
@@ -228,7 +228,13 @@
    "v": 89.82,
    "u": null,
    "as_of": "17:15"
+  },
+  {
+   "k": "GOLD",
+   "v": 3801.1,
+   "u": null,
+   "as_of": "16:31"
   }
  ],
- "sources": "AP (BNN Bloomberg), investingLive, Helious · Calendar: AM build"
+ "sources": "AP (BNN Bloomberg, CP24), Motley Fool, investingLive, Helious · Calendar: AM build"
 }
