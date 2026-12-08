@@ -1,14 +1,21 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T17:36Z",
+ "generated_utc": "2026-12-08T18:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.6, UST 10Y ~5.00% as AI/NVDA jitters linger",
-  "alert": "UST 10Y 18:00/13:00 · RBNZ Wed 01:00/*20:00 · FOMC Wed 19:00/14:00"
+  "alert": "RBNZ Wed 01:00/*20:00 · BoC Wed 14:45/09:45 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + today · as of 17:36 GMT",
+  "date": "Mon, Dec 7 + today · as of 18:37 GMT",
   "rows": [
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "event": "UST 10Y reopening $39B",
+    "result": "4.977% vs 4.986% WI (0.9bp through); b/c 2.64 (avg 2.60)",
+    "impact": "Indirects 73.4%, directs 22.6%, dealers 4.0%; post-auction yield move n/v"
+   },
    {
     "when": "13:30",
     "cat": "ECO",
@@ -46,30 +53,10 @@
     "event": "AI governance hit",
     "result": "NVDA material weakness, board probe; Anthropic -8.2% on AI-slowdown call",
     "impact": "MU ~-8%, AMD ~-5%, INTC ~-5%, AVGO ~-3%"
-   },
-   {
-    "when": "Mon 21:00",
-    "cat": "RISK",
-    "event": "Oil fades, dollar eases",
-    "result": "WTI $81.59 -1.88%; Brent $89.89 -1.90%",
-    "impact": "DXY -0.21% 104.68; EUR/USD +0.39% 1.0872; USD/JPY 160.37; gold +0.5%"
    }
   ]
  },
  "board": [
-  {
-   "date": "Tue, Dec 8",
-   "tag": "Next Session",
-   "rows": [
-    {
-     "ldn": "18:00",
-     "ny": "13:00",
-     "cat": "RISK",
-     "event": "UST 10Y reopening $39B",
-     "notes": "3Y Mon 4.819%, b/c 2.74, tail n/v; FOMC meeting under way; LULU AMC"
-    }
-   ]
-  },
   {
    "date": "Wed, Dec 9",
    "rows": [
@@ -194,7 +181,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 5.01 (16:31) · 2Y, 2s10s, gilts, real n/v"
+   "v": "UST 2Y 4.79 · 10Y 4.98 · 2s10s +19bp (17:15, pre-auction) · gilts, real n/v"
   },
   {
    "k": "FX",
@@ -202,27 +189,27 @@
   },
   {
    "k": "VOL",
-   "v": "S&P -0.18% 7,210 (16:31) · Brent 90.51, WTI 82.25 (15:09) · VIX, gamma n/v"
+   "v": "S&P +0.2%, Nasdaq +0.4%, Brent 89.82 (17:15) · VIX, term, skew, gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST10Y",
-   "v": 5.01,
+   "k": "UST2Y",
+   "v": 4.79,
    "u": "%",
-   "as_of": "16:31"
+   "as_of": "17:15"
   },
   {
-   "k": "SPX",
-   "v": 7210,
-   "u": null,
-   "as_of": "16:31"
+   "k": "UST10Y",
+   "v": 4.98,
+   "u": "%",
+   "as_of": "17:15"
   },
   {
-   "k": "GOLD",
-   "v": 3801.1,
-   "u": null,
-   "as_of": "16:31"
+   "k": "UST2S10S",
+   "v": 19,
+   "u": "bp",
+   "as_of": "17:15"
   },
   {
    "k": "EURUSD",
@@ -238,16 +225,10 @@
   },
   {
    "k": "BRENT",
-   "v": 90.51,
+   "v": 89.82,
    "u": null,
-   "as_of": "15:09"
-  },
-  {
-   "k": "WTI",
-   "v": 82.25,
-   "u": null,
-   "as_of": "15:09"
+   "as_of": "17:15"
   }
  ],
- "sources": "AP (CP24, Post-Gazette), Motley Fool · Calendar: AM build"
+ "sources": "AP (BNN Bloomberg), investingLive, Helious · Calendar: AM build"
 }
