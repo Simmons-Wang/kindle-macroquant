@@ -1,0 +1,247 @@
+{
+ "session": "TUE 08 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-08T16:37Z",
+ "summary": {
+  "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.6, UST 10Y ~5.00% as AI/NVDA jitters linger",
+  "alert": "UST 10Y 18:00/13:00 · RBNZ Wed 01:00/*20:00 · FOMC Wed 19:00/14:00"
+ },
+ "review": {
+  "date": "Mon, Dec 7 + today · as of 16:37 GMT",
+  "rows": [
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "event": "US trade gap · Q3 productivity",
+    "result": "Gap $120.3B vs $119.4B cons; productivity 4.9% vs 4.5% (3.6%); ULC -2.0%",
+    "impact": "SPY +0.27%, QQQ +0.43% premarket (as of 13:48); yield reaction n/v"
+   },
+   {
+    "when": "Tue a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz: tankers hit mines",
+    "result": "Iran claims mine hits on tankers (AP unverified); UKMTO: 2 struck",
+    "impact": "Brent +0.3% in $89.14-90.82 range; ES +0.4%, NQ +0.6% (as of 10:40)"
+   },
+   {
+    "when": "03:30",
+    "cat": "CB",
+    "imp": "H",
+    "event": "RBA holds 4.85%",
+    "result": "Unanimous hold, as expected; next decision 9 Feb",
+    "impact": "AUD/USD ~0.6565 dipped toward 0.655, then recovered (ABC); ASX 200 ~flat"
+   },
+   {
+    "when": "Mon 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: Tesla, chips slide",
+    "result": "TSLA -10.4% (SpaceX merger talks end); NVDA -5.7% $130.87 (10-Q delay)",
+    "impact": "S&P -1.02% 7,222.5; Nasdaq -1.49%; Dow -0.67%; R2K -1.81%; VIX 23.29 (+7.5%)"
+   },
+   {
+    "when": "Mon 21:00",
+    "cat": "RISK",
+    "event": "AI governance hit",
+    "result": "NVDA material weakness, board probe; Anthropic -8.2% on AI-slowdown call",
+    "impact": "MU ~-8%, AMD ~-5%, INTC ~-5%, AVGO ~-3%"
+   },
+   {
+    "when": "Mon 21:00",
+    "cat": "RISK",
+    "event": "Oil fades, dollar eases",
+    "result": "WTI $81.59 -1.88%; Brent $89.89 -1.90%",
+    "impact": "DXY -0.21% 104.68; EUR/USD +0.39% 1.0872; USD/JPY 160.37; gold +0.5%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Dec 8",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "UST 10Y reopening $39B",
+     "notes": "3Y Mon 4.819%, b/c 2.74, tail n/v; FOMC meeting under way; LULU AMC"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 9",
+   "rows": [
+    {
+     "ldn": "01:00",
+     "ny": "*20:00",
+     "cat": "CB",
+     "event": "RBNZ decision + MPS",
+     "notes": "*Tue NY; +25bp to 3.00% expected, >85% priced (ASB) | 2.75%"
+    },
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China CPI / PPI (Nov)",
+     "notes": "*Tue NY; NBS 09:30 CST; CPI ~0.5% y/y | 0.7%; PPI 5.7% | 5.7%"
+    },
+    {
+     "ldn": "14:45",
+     "ny": "09:45",
+     "cat": "CB",
+     "event": "Bank of Canada decision",
+     "notes": "2.50%; +25bp expected (Globicus); NVDA 10-Q deadline today"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC decision + SEP",
+     "notes": "+25bp to 4.00-4.25% (FedWatch 94-97%); Warsh presser 19:30/14:30"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Broadcom Q4 FY26 · Adobe",
+     "notes": "AVGO call 22:00/17:00, rev ~$34.9B; ADBE cons n/v; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 10",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "Policy rate 0%; presser 09:00/04:00; poll/pricing n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "-0.1% m/m | 0.4%; core 0.3% | 0.3%; y/y 3.7%, core 2.9% | 2.6% (Sep)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "ONS confirmed; cons n/v; US gov funding lapses after Fri (P.L. 119-103)"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 15",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Nov)",
+     "notes": "Cons n/v; retail sales Wed 16th (time n/v)"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision",
+     "notes": "4.00%; ~80% +25bp priced (18 Nov); 64/65 polled hold (13 Nov)"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision",
+     "notes": "Depo 2.50%; 71/71 Reuters poll see 2.75%; presser 13:45/08:45"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25%; 61/71 poll & ~80% OIS see 1.50%; time n/v (BoJ: undecided)"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y ~5.01 (15:09) · 2Y, 2s10s, gilts, real n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR/USD 1.0857 · USD/JPY 160.59 (11:24) · GBP, AUD, DXY n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 22.50 (13:31) · S&P +0.1% early · Brent 90.51, WTI 82.25 (15:09) · gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST10Y",
+   "v": 5.01,
+   "u": "%",
+   "as_of": "15:09"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0857,
+   "u": null,
+   "as_of": "11:24"
+  },
+  {
+   "k": "USDJPY",
+   "v": 160.59,
+   "u": null,
+   "as_of": "11:24"
+  },
+  {
+   "k": "VIX",
+   "v": 22.5,
+   "u": null,
+   "as_of": "13:31"
+  },
+  {
+   "k": "BRENT",
+   "v": 90.51,
+   "u": null,
+   "as_of": "15:09"
+  },
+  {
+   "k": "WTI",
+   "v": 82.25,
+   "u": null,
+   "as_of": "15:09"
+  }
+ ],
+ "sources": "AP (CP24, Post-Gazette), Yahoo, TipRanks · Calendar: AM build"
+}

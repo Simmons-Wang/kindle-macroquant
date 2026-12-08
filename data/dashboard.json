@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T15:37Z",
+ "generated_utc": "2026-12-08T16:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.6, UST 10Y ~5.00% as AI/NVDA jitters linger",
   "alert": "UST 10Y 18:00/13:00 · RBNZ Wed 01:00/*20:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + today · as of 15:37 GMT",
+  "date": "Mon, Dec 7 + today · as of 16:37 GMT",
   "rows": [
    {
     "when": "13:30",
@@ -194,7 +194,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.82 · 10Y 5.00 (latest) · 2s10s +18bp · gilts/real n/v"
+   "v": "UST 10Y ~5.01 (15:09) · 2Y, 2s10s, gilts, real n/v"
   },
   {
    "k": "FX",
@@ -202,27 +202,15 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 22.50 (13:31) · S&P +0.2% 7,235 at open · Brent ~90.03 · gamma n/v"
+   "v": "VIX 22.50 (13:31) · S&P +0.1% early · Brent 90.51, WTI 82.25 (15:09) · gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.82,
-   "u": "%",
-   "as_of": "Tue intraday"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.995,
+   "v": 5.01,
    "u": "%",
-   "as_of": "Tue intraday"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 18,
-   "u": "bp",
-   "as_of": "Tue intraday"
+   "as_of": "15:09"
   },
   {
    "k": "EURUSD",
@@ -243,17 +231,17 @@
    "as_of": "13:31"
   },
   {
-   "k": "SPX",
-   "v": 7235.29,
+   "k": "BRENT",
+   "v": 90.51,
    "u": null,
-   "as_of": "14:30"
+   "as_of": "15:09"
   },
   {
-   "k": "BRENT",
-   "v": 90.03,
+   "k": "WTI",
+   "v": 82.25,
    "u": null,
-   "as_of": "Tue intraday"
+   "as_of": "15:09"
   }
  ],
- "sources": "BNN Bloomberg, Yahoo, WHBL/Reuters, TipRanks, Trading Economics · Calendar: AM build"
+ "sources": "AP (CP24, Post-Gazette), Yahoo, TipRanks · Calendar: AM build"
 }
