@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T14:37Z",
+ "generated_utc": "2026-12-08T15:37Z",
  "summary": {
-  "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
+  "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.6, UST 10Y ~5.00% as AI/NVDA jitters linger",
   "alert": "UST 10Y 18:00/13:00 · RBNZ Wed 01:00/*20:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + today · as of 14:37 GMT",
+  "date": "Mon, Dec 7 + today · as of 15:37 GMT",
   "rows": [
    {
     "when": "13:30",
@@ -194,65 +194,47 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.81 · 10Y 5.00 (13:31) · 2s10s +19bp · gilts/real n/v"
+   "v": "UST 2Y 4.82 · 10Y 5.00 (latest) · 2s10s +18bp · gilts/real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0872 · USD/JPY 160.38 · DXY 104.68 (Mon close) · GBP 1.2990 · AUD 0.6591"
+   "v": "EUR/USD 1.0857 · USD/JPY 160.59 (11:24) · GBP, AUD, DXY n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 22.50, -3.3% (13:31) · gamma n/v · Brent ~89.95 (10:47)"
+   "v": "VIX 22.50 (13:31) · S&P +0.2% 7,235 at open · Brent ~90.03 · gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.81,
+   "v": 4.82,
    "u": "%",
-   "as_of": "14:37"
+   "as_of": "Tue intraday"
   },
   {
    "k": "UST10Y",
-   "v": 4.996,
+   "v": 4.995,
    "u": "%",
-   "as_of": "13:31"
+   "as_of": "Tue intraday"
   },
   {
    "k": "UST2S10S",
-   "v": 19,
+   "v": 18,
    "u": "bp",
-   "as_of": "14:37"
+   "as_of": "Tue intraday"
   },
   {
    "k": "EURUSD",
-   "v": 1.0872,
+   "v": 1.0857,
    "u": null,
-   "as_of": "Mon close"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.299,
-   "u": null,
-   "as_of": "Mon London"
+   "as_of": "11:24"
   },
   {
    "k": "USDJPY",
-   "v": 160.38,
+   "v": 160.59,
    "u": null,
-   "as_of": "Mon close"
-  },
-  {
-   "k": "AUDUSD",
-   "v": 0.6591,
-   "u": null,
-   "as_of": "Mon London"
-  },
-  {
-   "k": "DXY",
-   "v": 104.68,
-   "u": null,
-   "as_of": "Mon close"
+   "as_of": "11:24"
   },
   {
    "k": "VIX",
@@ -261,11 +243,17 @@
    "as_of": "13:31"
   },
   {
-   "k": "BRENT",
-   "v": 89.95,
+   "k": "SPX",
+   "v": 7235.29,
    "u": null,
-   "as_of": "10:47"
+   "as_of": "14:30"
+  },
+  {
+   "k": "BRENT",
+   "v": 90.03,
+   "u": null,
+   "as_of": "Tue intraday"
   }
  ],
- "sources": "BNN Bloomberg/Reuters, KELO/Reuters, Yahoo, 247WallSt, TipRanks, Trading Economics · Calendar: AM build"
+ "sources": "BNN Bloomberg, Yahoo, WHBL/Reuters, TipRanks, Trading Economics · Calendar: AM build"
 }
