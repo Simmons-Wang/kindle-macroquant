@@ -1,21 +1,28 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T13:37Z",
+ "generated_utc": "2026-12-08T14:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
-  "alert": "Bessent 14:30/09:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
+  "alert": "UST 10Y 18:00/13:00 · RBNZ Wed 01:00/*20:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight · as of 13:37 GMT",
+  "date": "Mon, Dec 7 + today · as of 14:37 GMT",
   "rows": [
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "event": "US trade gap · Q3 productivity",
+    "result": "Gap $120.3B vs $119.4B cons; productivity 4.9% vs 4.5% (3.6%); ULC -2.0%",
+    "impact": "SPY +0.27%, QQQ +0.43% premarket (as of 13:48); yield reaction n/v"
+   },
    {
     "when": "Tue a.m.",
     "cat": "RISK",
     "imp": "H",
     "event": "Hormuz: tankers hit mines",
     "result": "Iran claims mine hits on tankers (AP unverified); UKMTO: 2 struck",
-    "impact": "Brent +0.3% in $89.14-90.82 range; ES +0.4%, NQ +0.6% (as of 10:40); Bessent on Iran 14:30/09:30"
+    "impact": "Brent +0.3% in $89.14-90.82 range; ES +0.4%, NQ +0.6% (as of 10:40)"
    },
    {
     "when": "03:30",
@@ -46,13 +53,6 @@
     "event": "Oil fades, dollar eases",
     "result": "WTI $81.59 -1.88%; Brent $89.89 -1.90%",
     "impact": "DXY -0.21% 104.68; EUR/USD +0.39% 1.0872; USD/JPY 160.37; gold +0.5%"
-   },
-   {
-    "when": "Asia",
-    "cat": "RISK",
-    "event": "Asia: Taiwan chip rout",
-    "result": "TAIEX -5.07% 38,886; Nikkei -0.54%; Kospi -0.34%",
-    "impact": "Hang Seng +0.36%; Shanghai -0.50%; Taiex +0.7% Tue a.m."
    }
   ]
  },
@@ -62,18 +62,11 @@
    "tag": "Next Session",
    "rows": [
     {
-     "ldn": "13:30",
-     "ny": "08:30",
-     "cat": "ECO",
-     "event": "US trade bal (Oct) · Q3 productivity",
-     "notes": "Due 13:30: result not found by 13:37; trade deficit cons $119.3B; FOMC meeting starts"
-    },
-    {
      "ldn": "18:00",
      "ny": "13:00",
      "cat": "RISK",
      "event": "UST 10Y reopening $39B",
-     "notes": "3Y Mon 4.819%, b/c 2.74, tail n/v; 10Y 5.00% (Mon); LULU AMC"
+     "notes": "3Y Mon 4.819%, b/c 2.74, tail n/v; FOMC meeting under way; LULU AMC"
     }
    ]
   },
@@ -201,66 +194,78 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.82 · 10Y 5.01 · 2s10s +19bp (13:37) · 30Y 5.38 (early Tue)"
+   "v": "UST 2Y 4.81 · 10Y 5.00 (13:31) · 2s10s +19bp · gilts/real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0855 · GBP 1.2985 · USD/JPY 160.55 (10:22) · AUD n/v"
+   "v": "EUR/USD 1.0872 · USD/JPY 160.38 · DXY 104.68 (Mon close) · GBP 1.2990 · AUD 0.6591"
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · gamma n/v · Brent ~89.34, ES +0.55%, NQ +0.89% (premarket)"
+   "v": "VIX 22.50, -3.3% (13:31) · gamma n/v · Brent ~89.95 (10:47)"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.82,
+   "v": 4.81,
    "u": "%",
-   "as_of": "13:37"
+   "as_of": "14:37"
   },
   {
    "k": "UST10Y",
-   "v": 5.01,
+   "v": 4.996,
    "u": "%",
-   "as_of": "13:37"
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.38,
-   "u": "%",
-   "as_of": "early Tue"
+   "as_of": "13:31"
   },
   {
    "k": "UST2S10S",
    "v": 19,
    "u": "bp",
-   "as_of": "13:37"
+   "as_of": "14:37"
   },
   {
    "k": "EURUSD",
-   "v": 1.0855,
+   "v": 1.0872,
    "u": null,
-   "as_of": "10:22"
+   "as_of": "Mon close"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2985,
+   "v": 1.299,
    "u": null,
-   "as_of": "10:22"
+   "as_of": "Mon London"
   },
   {
    "k": "USDJPY",
-   "v": 160.55,
+   "v": 160.38,
    "u": null,
-   "as_of": "10:22"
+   "as_of": "Mon close"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6591,
+   "u": null,
+   "as_of": "Mon London"
+  },
+  {
+   "k": "DXY",
+   "v": 104.68,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "VIX",
+   "v": 22.5,
+   "u": null,
+   "as_of": "13:31"
   },
   {
    "k": "BRENT",
-   "v": 89.34,
+   "v": 89.95,
    "u": null,
-   "as_of": "early Tue"
+   "as_of": "10:47"
   }
  ],
- "sources": "Levels: Trading Economics, MQL5, Eurasia Business News · Calendar: from AM build"
+ "sources": "BNN Bloomberg/Reuters, KELO/Reuters, Yahoo, 247WallSt, TipRanks, Trading Economics · Calendar: AM build"
 }
