@@ -1,24 +1,24 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T10:37Z",
+ "generated_utc": "2026-12-08T11:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
-  "alert": "US trade 13:30/08:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
+  "alert": "US data 13:30/08:30 · Bessent 14:30/09:30 · 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight · as of 10:37 GMT",
+  "date": "Mon, Dec 7 + overnight · as of 11:37 GMT",
   "rows": [
    {
-    "when": "21:00",
+    "when": "Tue a.m.",
     "cat": "RISK",
     "imp": "H",
-    "event": "US close: Tesla, chips slide",
-    "result": "TSLA -10.4% (SpaceX merger talks end); NVDA -5.7% $130.87 (10-Q delay)",
-    "impact": "S&P -1.02% 7,222.5; Nasdaq -1.49%; Dow -0.67%; R2K -1.81%; VIX 23.29 (+7.5%)"
+    "event": "Hormuz: tankers hit mines",
+    "result": "Iran claims mine hits on tankers (AP unverified); UKMTO: 2 struck",
+    "impact": "Brent +0.3% in $89.14-90.82 range; ES +0.4%, NQ +0.6% (as of 10:40); Bessent on Iran 14:30/09:30"
    },
    {
-    "when": "Tue 03:30",
+    "when": "03:30",
     "cat": "CB",
     "imp": "H",
     "event": "RBA holds 4.85%",
@@ -26,21 +26,22 @@
     "impact": "AUD/USD ~0.6565 dipped toward 0.655, then recovered (ABC); ASX 200 ~flat"
    },
    {
-    "when": "21:00",
+    "when": "Mon 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: Tesla, chips slide",
+    "result": "TSLA -10.4% (SpaceX merger talks end); NVDA -5.7% $130.87 (10-Q delay)",
+    "impact": "S&P -1.02% 7,222.5; Nasdaq -1.49%; Dow -0.67%; R2K -1.81%; VIX 23.29 (+7.5%)"
+   },
+   {
+    "when": "Mon 21:00",
     "cat": "RISK",
     "event": "AI governance hit",
     "result": "NVDA material weakness, board probe; Anthropic -8.2% on AI-slowdown call",
     "impact": "MU ~-8%, AMD ~-5%, INTC ~-5%, AVGO ~-3%"
    },
    {
-    "when": "20:00",
-    "cat": "RISK",
-    "event": "Treasuries steady pre-FOMC",
-    "result": "2Y 4.794%, 10Y 5.003%, 30Y 5.375% (settle); 2s10s +21bp",
-    "impact": "FedWatch: +25bp 94.3%, +50bp 5.7%; LSEG fully prices 25bp hike"
-   },
-   {
-    "when": "21:00",
+    "when": "Mon 21:00",
     "cat": "RISK",
     "event": "Oil fades, dollar eases",
     "result": "WTI $81.59 -1.88%; Brent $89.89 -1.90%",
@@ -200,15 +201,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79 · 10Y ~5.00 · 30Y 5.37 (Mon) · JGB 30Y 3.91 · gilt, Bund, real n/v"
+   "v": "UST 2Y 4.79 (Mon) · 10Y ~5.00 · gilt '36 auct 5.135 · Schatz auct 3.03 (10:40)"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.087 · USD/JPY 160.5 (early Tue) · GBP 1.299 · AUD 0.659 · DXY 104.7 (Mon)"
+   "v": "EUR/USD 1.085-1.088 · GBP 1.299 · USD/JPY 160.6 · AUD low 0.655 (10:40)"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.26 (Mon) · gamma n/v · Brent 89.40 · STOXX +0.4% (a.m.) · ES fut +0.4% (08:38)"
+   "v": "VIX 23.26 / 3M 23.80 (Mon) · gamma n/v · Brent 89.1-90.8 · STOXX +0.3% (open)"
   }
  ],
  "levels_data": [
@@ -219,10 +220,10 @@
    "as_of": "Mon"
   },
   {
-   "k": "UST30Y",
-   "v": 5.37,
+   "k": "UST10Y",
+   "v": 5.0,
    "u": "%",
-   "as_of": "Mon"
+   "as_of": "10:40"
   },
   {
    "k": "EURUSD",
@@ -231,28 +232,16 @@
    "as_of": "early Tue"
   },
   {
-   "k": "USDJPY",
-   "v": 160.5,
-   "u": null,
-   "as_of": "early Tue"
-  },
-  {
    "k": "GBPUSD",
-   "v": 1.299,
+   "v": 1.2988,
    "u": null,
-   "as_of": "Mon"
+   "as_of": "10:40"
   },
   {
-   "k": "AUDUSD",
-   "v": 0.6591,
+   "k": "USDJPY",
+   "v": 160.58,
    "u": null,
-   "as_of": "Mon"
-  },
-  {
-   "k": "DXY",
-   "v": 104.68,
-   "u": null,
-   "as_of": "Mon"
+   "as_of": "10:40"
   },
   {
    "k": "VIX",
@@ -261,16 +250,16 @@
    "as_of": "Mon close"
   },
   {
-   "k": "BRENT",
-   "v": 89.4,
+   "k": "VIX3M",
+   "v": 23.8,
    "u": null,
-   "as_of": "Tue a.m."
+   "as_of": "Mon close"
   },
   {
-   "k": "WTI",
-   "v": 81.0,
+   "k": "BRENT",
+   "v": 89.6,
    "u": null,
-   "as_of": "Tue a.m."
+   "as_of": "early Tue"
   },
   {
    "k": "GOLD",
@@ -279,5 +268,5 @@
    "as_of": "early Tue"
   }
  ],
- "sources": "Levels: Saxo, Investing.com, investingLive, The Library · Calendar: from AM build"
+ "sources": "Levels: Newsquawk, Saxo, AP/OPB · Calendar: from AM build"
 }
