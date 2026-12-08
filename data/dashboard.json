@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-08T06:15Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-08T08:07Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.5, UST 10Y 4.99% as AI/NVDA jitters linger",
-  "alert": "UST 10Y auction 18:00/13:00 · FOMC Wed 19:00/14:00 · CPI Thu 13:30/08:30"
+  "alert": "Bessent Iran presser 14:30/09:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight",
+  "date": "Mon, Dec 7 + overnight · as of 08:07 GMT",
   "rows": [
    {
     "when": "21:00",
@@ -200,15 +200,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79 · 10Y 4.99 (02:26) · 30Y 5.38 · 2s10s +21bp · real n/v · JGB 30Y 3.93 · gilt n/v"
+   "v": "UST 2Y 4.79 · 10Y 5.00 · 30Y 5.37 · 2s10s +21bp (Mon) · JGB 30Y 3.91 · gilt, real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0865 · GBP/USD 1.2990 · USD/JPY 160.54 · AUD/USD 0.6562 · DXY 104.68"
+   "v": "EUR/USD 1.0865 (05:10) · GBP/USD ~1.30 · USD/JPY ~160.0 (06:15) · AUD ~0.6575 · DXY 104.68"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.29 Mon close (+7.5%) · VIX3M, SKEW, dealer gamma n/v · WTI 81.14"
+   "v": "VIX 23.26 · VIX3M 23.80 · SKEW 146.9 (Mon) · gamma n/v · Brent 89.60 · gold ~3,790"
   }
  ],
  "levels_data": [
@@ -220,15 +220,15 @@
   },
   {
    "k": "UST10Y",
-   "v": 4.987,
+   "v": 5.003,
    "u": "%",
-   "as_of": "02:26 GMT"
+   "as_of": "Mon settle"
   },
   {
    "k": "UST30Y",
-   "v": 5.375,
+   "v": 5.37,
    "u": "%",
-   "as_of": "Mon settle"
+   "as_of": "Mon close"
   },
   {
    "k": "UST2S10S",
@@ -243,22 +243,10 @@
    "as_of": "05:10 GMT"
   },
   {
-   "k": "GBPUSD",
-   "v": 1.299,
-   "u": null,
-   "as_of": "Mon close"
-  },
-  {
-   "k": "USDJPY",
-   "v": 160.54,
-   "u": null,
-   "as_of": "05:10 GMT"
-  },
-  {
    "k": "AUDUSD",
-   "v": 0.6562,
+   "v": 0.6575,
    "u": null,
-   "as_of": "02:26 GMT"
+   "as_of": "early Tue"
   },
   {
    "k": "DXY",
@@ -268,7 +256,19 @@
   },
   {
    "k": "VIX",
-   "v": 23.29,
+   "v": 23.26,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "VIX3M",
+   "v": 23.8,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "SKEW",
+   "v": 146.93,
    "u": null,
    "as_of": "Mon close"
   },
@@ -280,22 +280,10 @@
   },
   {
    "k": "BRENT",
-   "v": 89.51,
+   "v": 89.6,
    "u": null,
-   "as_of": "05:10 GMT"
-  },
-  {
-   "k": "GOLD",
-   "v": 3803.7,
-   "u": null,
-   "as_of": "Mon close"
-  },
-  {
-   "k": "SPX",
-   "v": 7222.54,
-   "u": null,
-   "as_of": "Mon close"
+   "as_of": "early Tue"
   }
  ],
- "sources": "Closes: VistaP Global, Motley Fool, Globicus/WSJ/Reuters via The Library · Asia/RBA: AP, ABC, The Edge, Reuters/finwire, GazeWire · Calendar: NBS, ONS, Broadcom IR, Admiral Markets, Fattail, MPA"
+ "sources": "Levels: Newsquawk, Saxo, AP, WSJ/Globicus via The Library · Bessent time: Treasury advisory via GSM, Newsquawk · Calendar: carried from AM build"
 }
