@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T11:37Z",
+ "generated_utc": "2026-12-08T12:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
   "alert": "US data 13:30/08:30 · Bessent 14:30/09:30 · 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight · as of 11:37 GMT",
+  "date": "Mon, Dec 7 + overnight · as of 12:37 GMT",
   "rows": [
    {
     "when": "Tue a.m.",
@@ -201,7 +201,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79 (Mon) · 10Y ~5.00 · gilt '36 auct 5.135 · Schatz auct 3.03 (10:40)"
+   "v": "UST 2Y 4.83 · 10Y 5.02 · 2s10s +19bp (12:37) · gilts flat, Bunds up (10:40)"
   },
   {
    "k": "FX",
@@ -209,25 +209,25 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 23.26 / 3M 23.80 (Mon) · gamma n/v · Brent 89.1-90.8 · STOXX +0.3% (open)"
+   "v": "VIX 21.67 (Fri, FRED) · gamma n/v · Brent 89.1-90.8 · ES +0.4%, NQ +0.6% (10:40)"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.79,
+   "v": 4.83,
    "u": "%",
-   "as_of": "Mon"
+   "as_of": "12:37"
   },
   {
    "k": "UST10Y",
-   "v": 5.0,
+   "v": 5.02,
    "u": "%",
-   "as_of": "10:40"
+   "as_of": "12:37"
   },
   {
    "k": "EURUSD",
-   "v": 1.087,
+   "v": 1.0869,
    "u": null,
    "as_of": "early Tue"
   },
@@ -244,29 +244,23 @@
    "as_of": "10:40"
   },
   {
-   "k": "VIX",
-   "v": 23.26,
-   "u": null,
-   "as_of": "Mon close"
-  },
-  {
-   "k": "VIX3M",
-   "v": 23.8,
-   "u": null,
-   "as_of": "Mon close"
-  },
-  {
    "k": "BRENT",
-   "v": 89.6,
+   "v": 89.95,
    "u": null,
-   "as_of": "early Tue"
+   "as_of": "10:47"
   },
   {
-   "k": "GOLD",
-   "v": 3790,
+   "k": "UST2S10S",
+   "v": 19,
+   "u": "bp",
+   "as_of": "12:37"
+  },
+  {
+   "k": "VIX",
+   "v": 21.67,
    "u": null,
-   "as_of": "early Tue"
+   "as_of": "Fri close"
   }
  ],
- "sources": "Levels: Newsquawk, Saxo, AP/OPB · Calendar: from AM build"
+ "sources": "Levels: Trading Economics, Newsquawk, TipRanks, FRED · Calendar: from AM build"
 }
