@@ -1,13 +1,13 @@
 {
  "session": "TUE 08 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-08T12:37Z",
+ "generated_utc": "2026-12-08T13:37Z",
  "summary": {
   "regime": "FOMC Wed: +25bp to 4.00-4.25% ~94-97% priced. Overnight: RBA held 4.85%; Japan Q3 GDP -0.8% ann.; China Nov exports +30.2%; USD/JPY 160.4, UST 10Y ~5.00% as AI/NVDA jitters linger",
-  "alert": "US data 13:30/08:30 · Bessent 14:30/09:30 · 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
+  "alert": "Bessent 14:30/09:30 · UST 10Y 18:00/13:00 · FOMC Wed 19:00/14:00"
  },
  "review": {
-  "date": "Mon, Dec 7 + overnight · as of 12:37 GMT",
+  "date": "Mon, Dec 7 + overnight · as of 13:37 GMT",
   "rows": [
    {
     "when": "Tue a.m.",
@@ -66,7 +66,7 @@
      "ny": "08:30",
      "cat": "ECO",
      "event": "US trade bal (Oct) · Q3 productivity",
-     "notes": "Trade deficit cons $119.3B (Oct); FOMC meeting starts; ADP weekly 13:15/08:15"
+     "notes": "Due 13:30: result not found by 13:37; trade deficit cons $119.3B; FOMC meeting starts"
     },
     {
      "ldn": "18:00",
@@ -201,66 +201,66 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.83 · 10Y 5.02 · 2s10s +19bp (12:37) · gilts flat, Bunds up (10:40)"
+   "v": "UST 2Y 4.82 · 10Y 5.01 · 2s10s +19bp (13:37) · 30Y 5.38 (early Tue)"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.085-1.088 · GBP 1.299 · USD/JPY 160.6 · AUD low 0.655 (10:40)"
+   "v": "EUR/USD 1.0855 · GBP 1.2985 · USD/JPY 160.55 (10:22) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 21.67 (Fri, FRED) · gamma n/v · Brent 89.1-90.8 · ES +0.4%, NQ +0.6% (10:40)"
+   "v": "VIX n/v · gamma n/v · Brent ~89.34, ES +0.55%, NQ +0.89% (premarket)"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.83,
+   "v": 4.82,
    "u": "%",
-   "as_of": "12:37"
+   "as_of": "13:37"
   },
   {
    "k": "UST10Y",
-   "v": 5.02,
+   "v": 5.01,
    "u": "%",
-   "as_of": "12:37"
+   "as_of": "13:37"
   },
   {
-   "k": "EURUSD",
-   "v": 1.0869,
-   "u": null,
+   "k": "UST30Y",
+   "v": 5.38,
+   "u": "%",
    "as_of": "early Tue"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.2988,
-   "u": null,
-   "as_of": "10:40"
-  },
-  {
-   "k": "USDJPY",
-   "v": 160.58,
-   "u": null,
-   "as_of": "10:40"
-  },
-  {
-   "k": "BRENT",
-   "v": 89.95,
-   "u": null,
-   "as_of": "10:47"
   },
   {
    "k": "UST2S10S",
    "v": 19,
    "u": "bp",
-   "as_of": "12:37"
+   "as_of": "13:37"
   },
   {
-   "k": "VIX",
-   "v": 21.67,
+   "k": "EURUSD",
+   "v": 1.0855,
    "u": null,
-   "as_of": "Fri close"
+   "as_of": "10:22"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2985,
+   "u": null,
+   "as_of": "10:22"
+  },
+  {
+   "k": "USDJPY",
+   "v": 160.55,
+   "u": null,
+   "as_of": "10:22"
+  },
+  {
+   "k": "BRENT",
+   "v": 89.34,
+   "u": null,
+   "as_of": "early Tue"
   }
  ],
- "sources": "Levels: Trading Economics, Newsquawk, TipRanks, FRED · Calendar: from AM build"
+ "sources": "Levels: Trading Economics, MQL5, Eurasia Business News · Calendar: from AM build"
 }
