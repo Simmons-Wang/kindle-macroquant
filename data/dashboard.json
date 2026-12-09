@@ -1,14 +1,22 @@
 {
  "session": "WED 09 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-09T18:36Z",
+ "generated_utc": "2026-12-09T19:40Z",
  "summary": {
-  "regime": "Fed day: +25bp to 4.00-4.25% ~95% priced (CME). Risk-off overnight: NQ fut -1.1%, Nikkei/Kospi -1.2% on NVDA filing/probe; USD/JPY ~161, near intervention zone; UST 10Y ~5%",
-  "alert": "FOMC 19:00/14:00 (30 min), Warsh 19:30/14:30 · AVGO/ADBE AMC · CPI Thu 13:30/08:30"
+  "regime": "Fed hiked +25bp to 4.00-4.25%, unanimous; dots show 50bp+ more in 2027. Equities -0.7/-0.8%, DXY 105.1, UST 10Y ~5.00%, 2s10s flattest in 2y; USD/JPY ~161 near intervention zone",
+  "alert": "Warsh presser 19:30/14:30 (n/v) · AVGO/ADBE AMC · SNB Thu 08:30/03:30 · CPI Thu 13:30/08:30"
  },
  "review": {
-  "date": "Wed 9 Dec · as of 18:36 GMT",
+  "date": "Wed 9 Dec · as of 19:36 GMT",
   "rows": [
+   {
+    "when": "19:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "FOMC +25bp to 4.00-4.25%, SEP",
+    "result": "As priced (~95%); unanimous; dots: >=50bp more hikes in 2027, 8/18 see 3rd hike; end-2027 4.6%",
+    "impact": "S&P -0.8%, Nasdaq -0.7%; 2Y 4.85% (+2.7bp), 10Y 5.00% (-1bp), 2s10s 2yr flattest; DXY 105.12 (+0.4%) (post-decision, time n/v)"
+   },
    {
     "when": "14:45",
     "cat": "CB",
@@ -46,13 +54,6 @@
     "event": "UST 10Y reopening",
     "result": "High yield 4.977%; bid-to-cover 2.64",
     "impact": "Close: 2Y 4.83% (+4bp), 10Y 5.01% (flat), 30Y 5.38% (+1bp); 2s10s 18bp, ~4bp flatter"
-   },
-   {
-    "when": "All day",
-    "cat": "CB",
-    "event": "Fed-eve positioning",
-    "result": "CME ~95% +25bp Wed, 5% 50bp; El-Erian flags ~3-hike path risk",
-    "impact": "DXY 104.69 (+0.04%, NY); EUR/USD 1.087; USD/JPY 160.65 (+0.2%); gilt 10Y 5.13%"
    }
   ]
  },
@@ -67,14 +68,6 @@
      "cat": "RISK",
      "event": "NVDA delayed 10-Q deadline",
      "notes": "Delayed 10-Q due today; board probe (Semafor); Huang testifies Thu"
-    },
-    {
-     "ldn": "19:00",
-     "ny": "14:00",
-     "cat": "CB",
-     "imp": "H",
-     "event": "FOMC decision + SEP",
-     "notes": "3.75-4.00%; +25bp ~95% (CME), 50bp 5%; Warsh presser 19:30/14:30"
     },
     {
      "ldn": "AMC",
@@ -189,15 +182,15 @@
  "levels": [
   {
    "k": "EQUITY",
-   "v": "US (~15:03): S&P +0.34% 7,282 · Nasdaq +0.40% · Dow +0.33% · Eur (11:19): DAX +0.6% FTSE +0.35%"
+   "v": "US (post-FOMC): S&P -0.8% · Nasdaq -0.7% · Eur (11:19): DAX +0.6% FTSE +0.35%"
   },
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79% (15:57); 10Y 4.98% (-2.5bp, 15:03); Tue cl 2Y 4.83 10Y 5.01 2s10s 18bp · Gilt 10Y 5.13 (Tue)"
+   "v": "UST 2Y 4.85% (+2.7bp) 10Y 5.00% (-1bp) (post-FOMC) · Gilt 10Y 5.13 (Tue)"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0874 (08:45) · USD/JPY 160.95 · AUD 0.6593 (04:34) · GBP 1.299 · DXY 104.69 (Tue cl)"
+   "v": "DXY 105.12 (+0.4%, post-FOMC) · EUR/USD 1.0874 (08:45) · USD/JPY 160.95 · GBP 1.299"
   },
   {
    "k": "VOL",
@@ -207,15 +200,15 @@
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.788,
+   "v": 4.85,
    "u": "%",
-   "as_of": "15:57"
+   "as_of": "post-FOMC"
   },
   {
    "k": "UST10Y",
-   "v": 4.979,
+   "v": 5.0,
    "u": "%",
-   "as_of": "15:03"
+   "as_of": "post-FOMC"
   },
   {
    "k": "UST30Y",
