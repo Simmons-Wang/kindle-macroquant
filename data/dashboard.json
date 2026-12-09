@@ -1,13 +1,13 @@
 {
  "session": "WED 09 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-09T08:37Z",
+ "generated_utc": "2026-12-09T09:37Z",
  "summary": {
-  "regime": "Fed day: +25bp to 4.00-4.25% ~95% priced (CME). Risk-off overnight: NQ fut -1.0%, Nikkei/Kospi -1.2% on NVDA filing/probe; USD/JPY ~161, near intervention zone; UST 10Y ~5%",
+  "regime": "Fed day: +25bp to 4.00-4.25% ~95% priced (CME). Risk-off overnight: NQ fut -1.1%, Nikkei/Kospi -1.2% on NVDA filing/probe; USD/JPY ~161, near intervention zone; UST 10Y ~5%",
   "alert": "BoC 14:45/09:45 · FOMC 19:00/14:00, Warsh 19:30/14:30 · AVGO/ADBE AMC"
  },
  "review": {
-  "date": "Tue 8 Dec + Asia overnight · as of 08:10 GMT",
+  "date": "Tue 8 Dec + Asia overnight · as of 09:40 GMT",
   "rows": [
    {
     "when": "Wed 01:00",
@@ -22,7 +22,7 @@
     "cat": "ECO",
     "event": "China CPI / PPI (Nov)",
     "result": "CPI 0.6% y/y vs 0.6% | 0.7%; core 0.8%; PPI 5.3% vs 5.2% | 5.7%",
-    "impact": "Nikkei -1.2%, Kospi -1.2%, HSI -1.2%, SSE -0.6%; TEL >-7%; ES -0.6%, NQ -1.0% (04:34 GMT)"
+    "impact": "Nikkei -1.1% (59,314), Kospi -1%, HSI -0.8%, SSE -0.6%; TEL -8.3%, Kioxia -6.3%; ES -0.6%, NQ -1.1% (08:45 GMT)"
    },
    {
     "when": "21:00",
@@ -194,12 +194,16 @@
  ],
  "levels": [
   {
+   "k": "EQUITY",
+   "v": "Eur open (08:45): FTSE 11,004 +0.5%, DAX 25,937 +0.7%, CAC 8,350 +0.5%, SX5E +0.4%; ES -0.6%, NQ -1.1%"
+  },
+  {
    "k": "RATES",
    "v": "UST 2Y 4.83 10Y 5.01 2s10s 18bp (Tue cl) · 10Y real 2.89 (Mon) · Gilt 2Y 4.88 10Y 5.13"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0865 · USD/JPY 160.95 · AUD 0.6593 (04:34) · GBP 1.299 · DXY 104.69 (Tue)"
+   "v": "EUR/USD 1.0874 (08:45) · USD/JPY 160.95 · AUD 0.6593 (04:34) · GBP 1.299 · DXY 104.69 (Tue cl)"
   },
   {
    "k": "VOL",
@@ -257,9 +261,9 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0865,
+   "v": 1.0874,
    "u": null,
-   "as_of": "Wed 04:34"
+   "as_of": "Wed 08:45"
   },
   {
    "k": "GBPUSD",
