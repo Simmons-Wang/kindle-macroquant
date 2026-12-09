@@ -1,13 +1,13 @@
 {
  "session": "WED 09 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-09T12:40Z",
+ "generated_utc": "2026-12-09T13:40Z",
  "summary": {
   "regime": "Fed day: +25bp to 4.00-4.25% ~95% priced (CME). Risk-off overnight: NQ fut -1.1%, Nikkei/Kospi -1.2% on NVDA filing/probe; USD/JPY ~161, near intervention zone; UST 10Y ~5%",
   "alert": "BoC 14:45/09:45 · FOMC 19:00/14:00, Warsh 19:30/14:30 · AVGO/ADBE AMC"
  },
  "review": {
-  "date": "Tue 8 Dec + Asia overnight · as of 12:40 GMT",
+  "date": "Tue 8 Dec + Asia overnight · as of 13:40 GMT",
   "rows": [
    {
     "when": "Wed 01:00",
@@ -195,11 +195,11 @@
  "levels": [
   {
    "k": "EQUITY",
-   "v": "Eur (11:19): FTSE +0.35% DAX +0.6% CAC +0.5% SXXP +0.2% · ES -0.6% NQ -1.1% (08:45)"
+   "v": "Eur (11:19): FTSE +0.35% DAX +0.6% CAC +0.5% SXXP +0.2% · ES -0.5% NQ -0.9% (12:19)"
   },
   {
    "k": "RATES",
-   "v": "UST 2Y 4.83 10Y 5.01 2s10s 18bp (Tue cl) · 10Y real 2.89 (Mon) · Gilt 2Y 4.88 10Y 5.13"
+   "v": "UST 10Y ~-5bp intraday (12:19); Tue cl 2Y 4.83 10Y 5.01 2s10s 18bp · Gilt 2Y 4.88 10Y 5.13"
   },
   {
    "k": "FX",
