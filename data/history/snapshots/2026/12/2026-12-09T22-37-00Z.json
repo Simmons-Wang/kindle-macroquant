@@ -1,0 +1,254 @@
+{
+ "session": "THU 10 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-09T22:37Z",
+ "summary": {
+  "regime": "Fed +25bp to 4.00-4.25% (12-0), more hikes signalled for 2027. Stocks recovered to ~flat; USD spike reversed (DXY -0.14%), 10Y ~4.96%, gold +2.3%. US CPI Thu next test",
+  "alert": "SNB Thu 08:30/03:30 · US CPI 13:30/08:30 · 30Y auction 18:00/13:00"
+ },
+ "review": {
+  "date": "Wed, Dec 9 · as of 22:36 GMT",
+  "rows": [
+   {
+    "when": "19:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "FOMC +25bp to 4.00-4.25%",
+    "result": "12-0, as priced; dots 4.6% end-2027; Warsh: 'further action' needed for Jan",
+    "impact": "2Y 4.86% then ~4.80% (-3bp), 10Y 5.00%->~4.96% (-6bp); Jan hike odds 77% (71%); USD/JPY 161.0-161.7"
+   },
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: late V-recovery",
+    "result": "S&P ~flat after post-Fed drop of up to 1.4%; Nasdaq slightly higher",
+    "impact": "10Y ~4.96% (-5.5bp); DXY 104.61 (-0.14%); gold $3,843 (+2.3%); WTI $82.68 flat; VIX close n/v"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Broadcom Q4 FY26",
+    "result": "EPS $3.91 vs $3.81; rev $35.44B vs $34.88B; Q1 guide ~$38.7B; AI rev $22.3B",
+    "impact": "AH +2.85% (16:22 ET), ~+0.4% (16:35 ET) vs ~9% implied; post-call move n/v"
+   },
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Adobe Q4 FY26",
+    "result": "Adj EPS $6.38 vs $6.32; rev $6.87B vs $6.84B; FY27 EPS $28.00-28.20",
+    "impact": "AH -8%+ on guidance (GlobalEye); software read-through n/v"
+   },
+   {
+    "when": "14:45",
+    "cat": "CB",
+    "imp": "H",
+    "event": "BoC +25bp to 2.75%",
+    "result": "As priced (>95%); 2nd straight hike; CPI 3.1% (Oct); no forward guidance, data-dependent",
+    "impact": "CAD/CA yields reaction n/v; US 10Y 4.98% (-2.5bp), S&P +0.3%, VIX 21.04 (~15:03 GMT)"
+   },
+   {
+    "when": "01:30",
+    "cat": "ECO",
+    "event": "China CPI / PPI (Nov)",
+    "result": "CPI 0.6% y/y vs 0.6% | 0.7%; core 0.8%; PPI 5.3% vs 5.2% | 5.7%",
+    "impact": "Nikkei -1.1%, Kospi -1%, HSI -0.8%; TEL -8.3%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Dec 10",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "08:30",
+     "ny": "03:30",
+     "cat": "CB",
+     "event": "SNB decision",
+     "notes": "Policy rate 0%; presser 09:00/04:00 (SNB); cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Nov)",
+     "notes": "-0.1% m/m, 3.7% y/y; core +0.3% m/m, 2.9% y/y (DJ); claims 190K"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "UST 30Y auction $22B",
+     "notes": "Post-FOMC duration test; tail/BTC n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "ONS monthly estimate; cons n/v"
+    },
+    {
+     "ldn": "*05:01",
+     "ny": "*00:01",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US gov funding lapse",
+     "notes": "*Sat 12 Dec; no CR as of 2 Dec; Iran-ops limits disputed"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 15",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK labour market",
+     "notes": "ONS; cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Nov)",
+     "notes": "Cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 16",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK CPI (Nov)",
+     "notes": "ONS; cons n/v; feeds BoE next day"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US retail sales (Nov)",
+     "notes": "Cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision",
+     "notes": "Bank Rate 4%; +25bp 'strong chance' (tastyfx); pricing n/v"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "Depo 2.50%; ~98% priced for +25bp (Pollar, 1 Dec); presser 13:45/08:45"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25%, hike to 1.50% expected (tastyfx); ~midday Tokyo, time not fixed"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Quarterly OPEX (3rd Fri)",
+     "notes": "Index/stock options & futures expiry; MOC volume; implied move n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y ~4.96% (-5.5bp, close) · 2Y close, gilts, real yield n/v"
+  },
+  {
+   "k": "FX",
+   "v": "EUR/USD 1.0893 · GBP 1.3056 · USD/JPY 161.12 · AUD 0.6601 · DXY 104.61 (NY close)"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX close n/v · gold $3,843 (+2.3%) · WTI $82.68 · skew/gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST10Y",
+   "v": 4.96,
+   "u": "%",
+   "as_of": "Wed close"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0893,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.3056,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.12,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6601,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "DXY",
+   "v": 104.61,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "WTI",
+   "v": 82.68,
+   "u": null,
+   "as_of": "Wed close"
+  },
+  {
+   "k": "GOLD",
+   "v": 3843,
+   "u": null,
+   "as_of": "Wed close"
+  }
+ ],
+ "sources": "FinWire, Investing.com, StockAnalysis, 24/7 Wall St, The New Pulse FM, Dow Jones/Morningstar, ONS, SNB, tastyfx"
+}
