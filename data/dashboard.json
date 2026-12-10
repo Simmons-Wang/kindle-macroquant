@@ -1,28 +1,36 @@
 {
  "session": "THU 10 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-10T18:37Z",
+ "generated_utc": "2026-12-10T19:37Z",
  "summary": {
   "regime": "Fed hiked to 4.00-4.25%, signals more in 2027. Nov CPI in line (3.7%, core 2.9%). AI-funding worries weigh; US funding lapses Fri night",
-  "alert": "NEXT: Huang hearing 19:00/14:00 · UK GDP Fri 07:00/02:00"
+  "alert": "NEXT: UK GDP Fri 07:00/02:00 · US funding lapse Sat 05:00/00:00"
  },
  "review": {
-  "date": "Thu 10 Dec · as of 18:36 GMT",
+  "date": "Thu 10 Dec · as of 19:36 GMT",
   "rows": [
+   {
+    "when": "19:36",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US selloff deepens",
+    "result": "S&P -2.4% 7,083; Dow -2.6%; Comp -2.5%; VIX 25.96 (+25%)",
+    "impact": "As of 19:36: 10Y 4.92% (-2bp); NVDA -4.7%; DXY up to +0.86%; BTC <$48k; Nscale pause hits AI names"
+   },
+   {
+    "when": "19:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Huang: House Intel hearing",
+    "result": "Closed-door classified session; no public readout yet",
+    "impact": "NVDA -4.7% on day (as of 19:36), page cites 10-Q risk factors; hearing-specific move n/v"
+   },
    {
     "when": "18:00",
     "cat": "RISK",
     "event": "UST 30Y $22B: average",
     "result": "5.300% high, 1.1bp tail; BTC 2.57 (avg 2.44); indirects 70.8%, dealers 8.1%",
     "impact": "Demand firmer than Nov (BTC 2.36); 30Y 5.29% (-3bp), 10Y 4.92% on day (TE); instant move n/v"
-   },
-   {
-    "when": "~17:15",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "US selloff deepens",
-    "result": "S&P -2.1% 7,107; Dow -2.4%; Comp -2.0%; VIX 24.3 (+17%)",
-    "impact": "10Y ~4.92%; Nvidia -4.3% (grand jury subpoena), Broadcom +3.4%; Bitcoin <$48k; DXY +0.8%"
    },
    {
     "when": "16:30",
@@ -46,32 +54,10 @@
     "event": "SNB holds at 0%",
     "result": "As expected; CPI fcst 2027-28 up to 0.9% (0.8%); FX action pledge kept",
     "impact": "CHF softer: EUR/CHF 0.9270 to 0.9306, USD/CHF 0.8575; SMI -0.8% (as of 08:50)"
-   },
-   {
-    "when": "Thu a.m.",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Nscale pause + Nvidia flags",
-    "result": "Nscale halts US AI site, scraps IPO; Nvidia 10-Q flags export fine risk",
-    "impact": "NQ futs -0.95%, ES -0.6% (10:51); Stoxx600 -0.5% (08:32); Nikkei +0.8% close; gold -1.3%"
    }
   ]
  },
  "board": [
-  {
-   "date": "Thu, Dec 10",
-   "tag": "Today",
-   "rows": [
-    {
-     "ldn": "19:00",
-     "ny": "14:00",
-     "cat": "RISK",
-     "imp": "H",
-     "event": "Nvidia's Huang: House Intel hearing",
-     "notes": "Closed-door; headline risk for AI/semis (Yahoo)"
-    }
-   ]
-  },
   {
    "date": "Fri, Dec 11",
    "rows": [
@@ -189,42 +175,36 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.92% · 30Y 5.29% (-3bp) · 2Y, real, gilt, Bund n/v"
+   "v": "UST 10Y 4.92% (-2bp, 19:36) · 2Y, 30Y, real, gilt, Bund n/v"
   },
   {
    "k": "FX",
-   "v": "DXY +0.8% (~17:15) · EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v"
+   "v": "DXY up to +0.86%, high since Mar 2025 · EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 24.3 (+17%, ~17:15) · gold -1.1% · term, skew, gamma n/v"
+   "v": "VIX 25.96 (+25%, 19:36) · crude $81.98 flat · term, skew, gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST10Y",
-   "v": 4.92,
+   "v": 4.919,
    "u": "%",
-   "as_of": "Thu, time n/v"
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.29,
-   "u": "%",
-   "as_of": "Thu, time n/v"
+   "as_of": "19:36"
   },
   {
    "k": "VIX",
-   "v": 24.3,
+   "v": 25.96,
    "u": null,
-   "as_of": "~17:15"
+   "as_of": "19:36"
   },
   {
    "k": "SPX",
-   "v": 7107,
+   "v": 7083.41,
    "u": null,
-   "as_of": "~17:15"
+   "as_of": "19:36"
   }
  ],
- "sources": "Helious, CryptoBriefing, FinanceFeeds, Trading Economics; earlier runs: Yahoo, mlq.ai, Reuters, SignalPro, Atlas"
+ "sources": "Yahoo Finance live, FinanceFeeds; earlier runs: Helious, Trading Economics, mlq.ai, Reuters, SignalPro, Atlas"
 }
