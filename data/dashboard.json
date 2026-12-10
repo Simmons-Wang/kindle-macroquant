@@ -1,21 +1,21 @@
 {
  "session": "THU 10 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-10T19:37Z",
+ "generated_utc": "2026-12-10T20:37Z",
  "summary": {
   "regime": "Fed hiked to 4.00-4.25%, signals more in 2027. Nov CPI in line (3.7%, core 2.9%). AI-funding worries weigh; US funding lapses Fri night",
   "alert": "NEXT: UK GDP Fri 07:00/02:00 · US funding lapse Sat 05:00/00:00"
  },
  "review": {
-  "date": "Thu 10 Dec · as of 19:36 GMT",
+  "date": "Thu 10 Dec · as of 20:37 GMT",
   "rows": [
    {
-    "when": "19:36",
+    "when": "20:37",
     "cat": "RISK",
     "imp": "H",
     "event": "US selloff deepens",
-    "result": "S&P -2.4% 7,083; Dow -2.6%; Comp -2.5%; VIX 25.96 (+25%)",
-    "impact": "As of 19:36: 10Y 4.92% (-2bp); NVDA -4.7%; DXY up to +0.86%; BTC <$48k; Nscale pause hits AI names"
+    "result": "S&P 7,064 (-2.7%, TE); SPY -2.6%, QQQ/Dow/R2K ETFs -2.7%+ at 20:02",
+    "impact": "As of 20:37: 10Y 4.93% (-3bp); DXY +1.0%; EUR/USD -1.2%; AUD/USD -1.4%; AI-funding worries"
    },
    {
     "when": "19:00",
@@ -175,36 +175,66 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.92% (-2bp, 19:36) · 2Y, 30Y, real, gilt, Bund n/v"
+   "v": "UST 10Y 4.93% (-3bp, 20:37) · 2Y, 30Y, real, gilt, Bund n/v"
   },
   {
    "k": "FX",
-   "v": "DXY up to +0.86%, high since Mar 2025 · EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v"
+   "v": "EUR 1.0765 · GBP 1.2914 · JPY 161.66 · AUD 0.6508 · DXY 105.68 (20:37)"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.96 (+25%, 19:36) · crude $81.98 flat · term, skew, gamma n/v"
+   "v": "VIX n/v · WTI $81.62 · term, skew, gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST10Y",
-   "v": 4.919,
+   "v": 4.932,
    "u": "%",
-   "as_of": "19:36"
+   "as_of": "20:37"
   },
   {
-   "k": "VIX",
-   "v": 25.96,
+   "k": "EURUSD",
+   "v": 1.07648,
    "u": null,
-   "as_of": "19:36"
+   "as_of": "20:37"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2914,
+   "u": null,
+   "as_of": "20:37"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.659,
+   "u": null,
+   "as_of": "20:37"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.65081,
+   "u": null,
+   "as_of": "20:37"
+  },
+  {
+   "k": "DXY",
+   "v": 105.678,
+   "u": null,
+   "as_of": "20:37"
+  },
+  {
+   "k": "WTI",
+   "v": 81.62,
+   "u": null,
+   "as_of": "20:37"
   },
   {
    "k": "SPX",
-   "v": 7083.41,
+   "v": 7064.38,
    "u": null,
-   "as_of": "19:36"
+   "as_of": "20:37"
   }
  ],
- "sources": "Yahoo Finance live, FinanceFeeds; earlier runs: Helious, Trading Economics, mlq.ai, Reuters, SignalPro, Atlas"
+ "sources": "Trading Economics, StockTitan, FinanceFeeds; earlier runs: Yahoo, Helious, mlq.ai, Reuters, SignalPro, Atlas"
 }
