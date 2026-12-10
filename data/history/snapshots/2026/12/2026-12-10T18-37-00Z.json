@@ -1,0 +1,230 @@
+{
+ "session": "THU 10 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-10T18:37Z",
+ "summary": {
+  "regime": "Fed hiked to 4.00-4.25%, signals more in 2027. Nov CPI in line (3.7%, core 2.9%). AI-funding worries weigh; US funding lapses Fri night",
+  "alert": "NEXT: Huang hearing 19:00/14:00 · UK GDP Fri 07:00/02:00"
+ },
+ "review": {
+  "date": "Thu 10 Dec · as of 18:36 GMT",
+  "rows": [
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "event": "UST 30Y $22B: average",
+    "result": "5.300% high, 1.1bp tail; BTC 2.57 (avg 2.44); indirects 70.8%, dealers 8.1%",
+    "impact": "Demand firmer than Nov (BTC 2.36); 30Y 5.29% (-3bp), 10Y 4.92% on day (TE); instant move n/v"
+   },
+   {
+    "when": "~17:15",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US selloff deepens",
+    "result": "S&P -2.1% 7,107; Dow -2.4%; Comp -2.0%; VIX 24.3 (+17%)",
+    "impact": "10Y ~4.92%; Nvidia -4.3% (grand jury subpoena), Broadcom +3.4%; Bitcoin <$48k; DXY +0.8%"
+   },
+   {
+    "when": "16:30",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Europe closes sharply lower",
+    "result": "Stoxx600 -1.2%; DAX -1.45%; CAC -1.4%; FTSE -0.9%; SMI -1.4%",
+    "impact": "SAP drag; EUR/USD -0.8%, GBP/USD -0.8% 1.2949; Bund 10Y 3.14% (-1bp) (mlq.ai, ~16:52)"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US CPI (Nov) + jobless claims",
+    "result": "CPI 3.7% y/y (exp 3.7); core m/m 0.2% (exp 0.3); claims 193k (exp 191k)",
+    "impact": "As of 15:12: S&P -0.85%, Dow -1.5%, Comp -0.4%, R2K -1.1%; 10Y 4.99%; VIX 20.34; NVDA -3.1%"
+   },
+   {
+    "when": "08:30",
+    "cat": "CB",
+    "event": "SNB holds at 0%",
+    "result": "As expected; CPI fcst 2027-28 up to 0.9% (0.8%); FX action pledge kept",
+    "impact": "CHF softer: EUR/CHF 0.9270 to 0.9306, USD/CHF 0.8575; SMI -0.8% (as of 08:50)"
+   },
+   {
+    "when": "Thu a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Nscale pause + Nvidia flags",
+    "result": "Nscale halts US AI site, scraps IPO; Nvidia 10-Q flags export fine risk",
+    "impact": "NQ futs -0.95%, ES -0.6% (10:51); Stoxx600 -0.5% (08:32); Nikkei +0.8% close; gold -1.3%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Thu, Dec 10",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Nvidia's Huang: House Intel hearing",
+     "notes": "Closed-door; headline risk for AI/semis (Yahoo)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 11",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK GDP (Oct)",
+     "notes": "+0.1% m/m | +0.2%; 3m 0.6% (SignalPro); Continuum 0.1-0.2%"
+    },
+    {
+     "ldn": "*05:00",
+     "ny": "*00:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US gov funding lapse",
+     "notes": "*Sat 12 Dec; House passed CR to Mar 19 (344-74); Senate bill failed 45-50"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Dec 14",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Oracle Q2 FY27",
+     "notes": "EPS est $1.56 (Atlas); AI capex/RPO read-through; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 15",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Nov)",
+     "notes": "-0.1% m/m | +0.3%; core +0.2% | +0.3% (SignalPro)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 16",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK CPI (Nov)",
+     "notes": "3.9% y/y | 3.6% (SignalPro); feeds BoE next day"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US retail sales (Nov)",
+     "notes": "Cons n/v | +0.2%; control +0.6%"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision + minutes",
+     "notes": "Bank Rate 4%; hike odds n/v"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "Depo 2.50%, +25bp to 2.75% forecast (SignalPro); presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Micron Q1 FY27",
+     "notes": "EPS est $37.95 (Atlas); stock +11% Wed; memory pricing read-through"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25% -> 1.50%: 70/70 economists (Reuters poll); ~midday Tokyo, time n/v"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Quarterly OPEX (3rd Fri)",
+     "notes": "Index/stock options & futures expiry; MOC volume; implied move n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.92% · 30Y 5.29% (-3bp) · 2Y, real, gilt, Bund n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY +0.8% (~17:15) · EUR/USD, GBP/USD, USD/JPY, AUD/USD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 24.3 (+17%, ~17:15) · gold -1.1% · term, skew, gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST10Y",
+   "v": 4.92,
+   "u": "%",
+   "as_of": "Thu, time n/v"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.29,
+   "u": "%",
+   "as_of": "Thu, time n/v"
+  },
+  {
+   "k": "VIX",
+   "v": 24.3,
+   "u": null,
+   "as_of": "~17:15"
+  },
+  {
+   "k": "SPX",
+   "v": 7107,
+   "u": null,
+   "as_of": "~17:15"
+  }
+ ],
+ "sources": "Helious, CryptoBriefing, FinanceFeeds, Trading Economics; earlier runs: Yahoo, mlq.ai, Reuters, SignalPro, Atlas"
+}
