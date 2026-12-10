@@ -1,14 +1,22 @@
 {
  "session": "THU 10 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-10T06:30Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-10T08:07Z",
  "summary": {
-  "regime": "Fed hiked to 4.00-4.25%, dots signal 2027 hikes; Jan +25bp 75% priced. Asia chip rally (Kospi +2%) but ES -0.6%; 10Y 4.94%, USD/JPY 161. CPI decides; US funding lapses Fri night",
-  "alert": "SNB 08:30/03:30 · US CPI 13:30/08:30 · 30Y auction 18:00/13:00"
+  "regime": "Fed hiked to 4.00-4.25%, dots signal 2027 hikes; Jan +25bp ~75% priced. Nasdaq futs -1.4% on Nvidia/AI worry; USD/JPY ~161. CPI decides; US funding lapses Fri night",
+  "alert": "SNB 08:30/03:30 · US CPI 13:30/08:30 (SPX implied 1.07%) · 30Y 18:00/13:00"
  },
  "review": {
-  "date": "Wed, Dec 9",
+  "date": "Wed 9 + overnight · as of 08:07 GMT",
   "rows": [
+   {
+    "when": "Thu a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Nvidia risk flags hit US futures",
+    "result": "10-Q warns of possible material export-control fines",
+    "impact": "NQ futs -1.4%, ES -0.6%; Nikkei +0.8%, Kospi +1.7% closes; gold ~$3,775"
+   },
    {
     "when": "19:00",
     "cat": "CB",
@@ -39,14 +47,6 @@
     "event": "Adobe Q4 FY26",
     "result": "EPS $6.38 vs $6.33; rev $6.87B vs $6.83B; FY27 rev $27.9-28.1B vs $29B est",
     "impact": "AH -6.5% on top of -5.66% day (Yahoo); software read-through n/v"
-   },
-   {
-    "when": "14:45",
-    "cat": "CB",
-    "imp": "H",
-    "event": "BoC +25bp to 2.75%",
-    "result": "As priced; 2nd straight hike; data-dependent, no forward guidance",
-    "impact": "CAD/CA yields reaction n/v; RBNZ also +25bp to 3.00% (01:00), as forecast"
    }
   ]
  },
@@ -196,101 +196,89 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.80% (Wed) · 10Y 4.94% (Asia) · 2s10s +16bp · gilt 2Y 4.86%/10Y 5.12% · real n/v"
+   "v": "UST 2Y 4.79% · 10Y 4.94% · 2s10s +16bp (Thu early) · gilts n/v · real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR/USD 1.0880 · GBP 1.3056 (Wed) · USD/JPY 161.01 · AUD 0.6601 (Wed) · DXY 104.64"
+   "v": "EUR/USD 1.0879 · GBP 1.30 · USD/JPY 160.98 · DXY 104.6 · AUD n/v (Thu early)"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.72 (Wed) · ES -0.6% o/n · Brent $89.58, WTI $81.91 · skew/gamma n/v"
+   "v": "VIX 20.73 · VIX3M 22.08 (Wed) · NQ -1.4% · Brent $90.07, WTI $82.15 · gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.8,
+   "v": 4.79,
    "u": "%",
-   "as_of": "Wed close"
+   "as_of": "Thu early"
   },
   {
    "k": "UST10Y",
-   "v": 4.937,
+   "v": 4.94,
    "u": "%",
-   "as_of": "Thu Asia"
+   "as_of": "Thu early"
   },
   {
    "k": "UST2S10S",
    "v": 16,
    "u": "bp",
-   "as_of": "Wed close"
-  },
-  {
-   "k": "GILT2Y",
-   "v": 4.86,
-   "u": "%",
-   "as_of": "Wed close"
-  },
-  {
-   "k": "GILT10Y",
-   "v": 5.12,
-   "u": "%",
-   "as_of": "Wed close"
+   "as_of": "Thu early"
   },
   {
    "k": "EURUSD",
-   "v": 1.088,
+   "v": 1.0879,
    "u": null,
-   "as_of": "Thu Asia"
+   "as_of": "Thu early"
   },
   {
    "k": "GBPUSD",
-   "v": 1.3056,
+   "v": 1.3,
    "u": null,
-   "as_of": "Wed close"
+   "as_of": "Thu early"
   },
   {
    "k": "USDJPY",
-   "v": 161.01,
+   "v": 160.98,
    "u": null,
-   "as_of": "Thu Asia"
+   "as_of": "Thu early"
   },
   {
-   "k": "AUDUSD",
-   "v": 0.6601,
+   "k": "DXY",
+   "v": 104.6,
+   "u": null,
+   "as_of": "Thu early"
+  },
+  {
+   "k": "VIX",
+   "v": 20.73,
    "u": null,
    "as_of": "Wed close"
   },
   {
-   "k": "DXY",
-   "v": 104.64,
-   "u": null,
-   "as_of": "Thu Asia"
-  },
-  {
-   "k": "VIX",
-   "v": 20.72,
+   "k": "VIX3M",
+   "v": 22.08,
    "u": null,
    "as_of": "Wed close"
   },
   {
    "k": "BRENT",
-   "v": 89.58,
+   "v": 90.07,
    "u": null,
-   "as_of": "Thu Asia"
+   "as_of": "Thu early"
   },
   {
    "k": "WTI",
-   "v": 81.91,
+   "v": 82.15,
    "u": null,
-   "as_of": "Thu Asia"
+   "as_of": "Thu early"
   },
   {
    "k": "GOLD",
-   "v": 3843,
+   "v": 3775,
    "u": null,
-   "as_of": "Wed close"
+   "as_of": "Thu early"
   },
   {
    "k": "SPX",
@@ -299,5 +287,5 @@
    "as_of": "Wed close"
   }
  ],
- "sources": "TheStreet Pro, BabyPips, Reuters/Business Standard, AP, Yahoo Finance, FinancialJuice, Admiral Markets, SignalPro, Fiscal Times, CBS, BoE, ECB, Atlas, TradingEconomics"
+ "sources": "Saxo, AP, FinancialJuice, Thursday Times, TheStreet Pro, BabyPips, Reuters, Yahoo Finance, SignalPro, Atlas, TradingEconomics"
 }
