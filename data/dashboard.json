@@ -1,13 +1,13 @@
 {
  "session": "THU 10 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-10T09:37Z",
+ "generated_utc": "2026-12-10T10:37Z",
  "summary": {
   "regime": "Fed hiked to 4.00-4.25%, dots signal 2027 hikes; Jan +25bp ~75% priced. Nasdaq futs ~-1% on Nvidia/AI worry; USD/JPY ~161. CPI decides; US funding lapses Fri night",
   "alert": "US CPI 13:30/08:30 (SPX implied 1.07%) · UST 30Y auction 18:00/13:00"
  },
  "review": {
-  "date": "Wed 9 + Thu · as of 09:37 GMT",
+  "date": "Wed 9 + Thu · as of 10:37 GMT",
   "rows": [
    {
     "when": "08:30",
@@ -196,53 +196,59 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.79% · 10Y ~4.95% · 2s10s +16bp (early Thu) · gilts n/v · real n/v"
+   "v": "UST 10Y 4.95% · 2s10s +16bp (10:03) · 2Y 4.79% (early) · gilts n/v · real n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 104.7 · EUR ~1.088 · GBP >1.30 · JPY 161 · AUD <0.66 (07:48) · EURCHF .9306 (08:50)"
+   "v": "DXY 104.9 · EUR 1.085 · GBP 1.302 · JPY 161.1 · AUD .657 (08:48) · EURCHF .9306"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.73 · VIX3M 22.08 (Wed) · STOXX 600 -0.3% (08:10) · Brent ~$90 · gamma n/v"
+   "v": "VIX 20.73 · VIX3M 22.08 (Wed) · ES 7,221 · NQ 26,584 (10:03) · gold ~$3,800 · gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.79,
-   "u": "%",
-   "as_of": "Thu early"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.95,
+   "v": 4.947,
    "u": "%",
-   "as_of": "07:48"
+   "as_of": "10:03"
   },
   {
    "k": "UST2S10S",
    "v": 16,
    "u": "bp",
-   "as_of": "Thu early"
+   "as_of": "10:03"
   },
   {
    "k": "EURUSD",
-   "v": 1.0883,
+   "v": 1.0849,
    "u": null,
-   "as_of": "Thu early"
+   "as_of": "08:48"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.3015,
+   "u": null,
+   "as_of": "08:48"
   },
   {
    "k": "USDJPY",
-   "v": 161.0,
+   "v": 161.15,
    "u": null,
-   "as_of": "07:48"
+   "as_of": "08:48"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.657,
+   "u": null,
+   "as_of": "08:48"
   },
   {
    "k": "DXY",
-   "v": 104.7,
+   "v": 104.94,
    "u": null,
-   "as_of": "07:48"
+   "as_of": "08:48"
   },
   {
    "k": "VIX",
@@ -257,17 +263,11 @@
    "as_of": "Wed close"
   },
   {
-   "k": "BRENT",
-   "v": 90,
-   "u": null,
-   "as_of": "Thu early"
-  },
-  {
    "k": "GOLD",
-   "v": 3775,
+   "v": 3800,
    "u": null,
-   "as_of": "Thu early"
+   "as_of": "10:03"
   }
  ],
- "sources": "FXStreet, Aktiencheck, Saxo, Reuters/Investing.com, AP, Devdiscourse, Yahoo Finance, SignalPro, Atlas"
+ "sources": "PremarketDaily, TradingEconomics, TradingPedia, Yahoo Finance, FXStreet, Aktiencheck, Saxo, Reuters, AP, SignalPro, Atlas"
 }
