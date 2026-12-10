@@ -1,13 +1,13 @@
 {
  "session": "FRI 11 DEC 2026",
- "edition": "PM",
- "generated_utc": "2026-12-10T21:45Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-10T22:37Z",
  "summary": {
   "regime": "AI-funding rout meets hawkish Fed: S&P -2.9%, VIX 26; USD best day since May 2025; ~80% odds of Jan Fed hike. BoE, ECB, BoJ all weigh hikes next week",
   "alert": "NEXT: UK GDP Fri 07:00/02:00 · Senate CR vote Fri; lapse Sat 05:00/00:00"
  },
  "review": {
-  "date": "Thu, Dec 10",
+  "date": "Thu, Dec 10 · as of 22:37 GMT",
   "rows": [
    {
     "when": "21:00",
@@ -15,7 +15,7 @@
     "imp": "H",
     "event": "US stocks: AI-funding rout",
     "result": "S&P 7,046.57 (-2.91%); Dow -1,587 (-3.13%); Comp -3.03%; NDX -3.25%",
-    "impact": "VIX 26.23 (+4.9%); NVDA -5.5%, CAT -7.8%, AMD -6.9%; AVGO +2% on AI outlook; Nscale DC pause, Fed-hike fears"
+    "impact": "VIX 26.23 (+26.5%); NVDA -5.5%, CAT -7.8%, AMD -6.9%; AVGO +2% on AI outlook; Nscale DC pause, Fed-hike fears"
    },
    {
     "when": "13:30",
@@ -198,74 +198,14 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 26.23 (+4.9%) · Jan hike ~80% · WTI $81.68 · gold $3,700 · term/skew/gamma n/v"
+   "v": "VIX 26.23 (+26.5%) · Jan hike ~80% · WTI $81.37 · gold $3,705 · term/skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.77,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.92,
+   "v": 4.929,
    "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.29,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 15,
-   "u": "bp",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "GILT2Y",
-   "v": 4.85,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "GILT10Y",
-   "v": 5.11,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "BUND10Y",
-   "v": 3.14,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "JGB10Y",
-   "v": 2.64,
-   "u": "%",
-   "as_of": "Thu close"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.0761,
-   "u": null,
-   "as_of": "Thu close"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.291,
-   "u": null,
-   "as_of": "Thu close"
-  },
-  {
-   "k": "USDJPY",
-   "v": 161.72,
-   "u": null,
    "as_of": "Thu close"
   },
   {
@@ -276,13 +216,13 @@
   },
   {
    "k": "WTI",
-   "v": 81.68,
+   "v": 81.37,
    "u": null,
    "as_of": "Thu close"
   },
   {
    "k": "GOLD",
-   "v": 3699.74,
+   "v": 3705.4,
    "u": null,
    "as_of": "Thu close"
   },
@@ -293,5 +233,5 @@
    "as_of": "Thu close"
   }
  ],
- "sources": "Trading Economics, Motley Fool, Bloomberg/Swissinfo, Reuters/Euronext, Political.org, Oracle IR, Stockti, SignalPro, Admiral Markets, Myfxbook"
+ "sources": "Yahoo Finance, ad-hoc-news (VIX), Trading Economics, Bloomberg/Swissinfo, Oracle IR, Stockti, SignalPro, Political.org"
 }
