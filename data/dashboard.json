@@ -1,14 +1,22 @@
 {
  "session": "THU 10 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-10T15:37Z",
+ "generated_utc": "2026-12-10T16:37Z",
  "summary": {
   "regime": "Fed hiked to 4.00-4.25%, signals more in 2027. Nov CPI in line (3.7%, core 2.9%). AI-funding worries weigh; US funding lapses Fri night",
-  "alert": "NEXT: UST 30Y auction 18:00/13:00 · UK GDP Fri 07:00/02:00"
+  "alert": "NEXT: UST 30Y 18:00/13:00 · Huang hearing 19:00/14:00"
  },
  "review": {
-  "date": "Wed 9 + Thu · as of 15:37 GMT",
+  "date": "Wed 9 + Thu · as of 16:37 GMT",
   "rows": [
+   {
+    "when": "~16:30",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US selloff deepens",
+    "result": "S&P -1.7% 7,133; Dow -2.2%; Nasdaq -1.65%; R2K -1.9%; VIX 23.64 (+14%)",
+    "impact": "10Y 4.93%; Bitcoin -6%; Nvidia 10-Q risks, Oracle CDS wider than avg junk spread (Yahoo)"
+   },
    {
     "when": "13:30",
     "cat": "ECO",
@@ -47,13 +55,6 @@
     "event": "Broadcom Q4 FY26",
     "result": "EPS $3.91 vs $3.81; rev $35.44B vs $34.88B; Q1 guide ~$38.7B; AI $22.3B",
     "impact": "Thu +5.1% (15:12) vs Nasdaq -0.4%; Asia chips bid: SK Hynix +4.4%, Samsung +3.3% (AP)"
-   },
-   {
-    "when": "Wed AMC",
-    "cat": "EARN",
-    "event": "Adobe Q4 FY26",
-    "result": "EPS $6.38 vs $6.33; rev $6.87B vs $6.83B; FY27 rev $27.9-28.1B vs $29B est",
-    "impact": "AH -6.5% on top of -5.66% day (Yahoo); software read-through n/v"
    }
   ]
  },
@@ -68,6 +69,14 @@
      "cat": "RISK",
      "event": "UST 30Y reopening $22B",
      "notes": "Post-FOMC duration test; settles 15 Dec; tail/BTC n/v"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Nvidia's Huang: House Intel hearing",
+     "notes": "Closed-door; headline risk for AI/semis (Yahoo)"
     }
    ]
   },
@@ -188,72 +197,60 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.99% (15:12) · 2Y 4.81% (time n/v) · gilt n/v · Bund n/v · real n/v"
+   "v": "UST 10Y 4.93% (~16:30) · 2Y ~4.80% (Thu) · gilt n/v · Bund n/v · real n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 105.0 · EUR 1.0843 · JPY 161.0 · AUD <0.66 (14:00) · GBP n/v"
+   "v": "DXY 105.54, +0.85% (15:12) · EUR n/v · GBP n/v · JPY n/v · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 20.34 · WTI $82.71 · gold fut $3,785 (15:12) · gamma n/v"
+   "v": "VIX 23.64 · WTI $81.69 · gold $3,774 (~16:30) · gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST10Y",
-   "v": 4.99,
+   "v": 4.931,
    "u": "%",
-   "as_of": "15:12"
+   "as_of": "~16:30"
   },
   {
    "k": "UST2Y",
-   "v": 4.81,
+   "v": 4.8,
    "u": "%",
    "as_of": "Thu intraday"
   },
   {
    "k": "DXY",
-   "v": 105.0,
+   "v": 105.54,
    "u": null,
-   "as_of": "14:00"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.0843,
-   "u": null,
-   "as_of": "14:00"
-  },
-  {
-   "k": "USDJPY",
-   "v": 161.0,
-   "u": null,
-   "as_of": "14:00"
+   "as_of": "15:12"
   },
   {
    "k": "VIX",
-   "v": 20.34,
+   "v": 23.64,
    "u": null,
-   "as_of": "15:12"
+   "as_of": "~16:30"
   },
   {
    "k": "WTI",
-   "v": 82.71,
+   "v": 81.69,
    "u": null,
-   "as_of": "15:12"
+   "as_of": "~16:30"
   },
   {
    "k": "GOLD",
-   "v": 3785.3,
+   "v": 3774.0,
    "u": null,
-   "as_of": "15:12"
+   "as_of": "~16:30"
   },
   {
    "k": "SPX",
-   "v": 7196.6,
+   "v": 7132.79,
    "u": null,
-   "as_of": "15:12"
+   "as_of": "~16:30"
   }
  ],
- "sources": "Around Prague, FXStreet, Trading Economics, Yahoo Finance; earlier runs: FXEmpire, Reuters, Saxo, AP, SignalPro, Atlas"
+ "sources": "Yahoo Finance, Around Prague, Trading Economics; earlier runs: FXStreet, FXEmpire, Reuters, Saxo, AP, SignalPro, Atlas"
 }
