@@ -1,27 +1,28 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T14:37Z",
+ "generated_utc": "2026-12-11T15:37Z",
  "summary": {
-  "regime": "AI-funding rout hit Asia, Europe; US futures steady into open; oil ~-5%; USD and UST yields ease. BoE, ECB, BoJ decide next week",
-  "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
+  "regime": "AI-funding rout hit Asia, Europe; US steadier at open as oil slides. BoE, ECB, BoJ decide next week",
+  "alert": "NEXT: Senate CR vote ~16:45/11:45 · lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 14:37 GMT",
+  "date": "Fri 11 Dec · as of 15:37 GMT",
   "rows": [
+   {
+    "when": "15:13",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Oil plunges; US steadier",
+    "result": "WTI ~76.04 (-7.2%); Brent ~84.85 (~-5.9%)",
+    "impact": "S&P flat 7,047; Nasdaq +0.2%; VIX 25.47 (-2.9%); 10Y ~4.88%; XOM -5.1% (as of 15:13)"
+   },
    {
     "when": "Fri a.m.",
     "cat": "RISK",
     "event": "Gilts rally as energy falls",
     "result": "30Y 5.516% (-3bp+, 08:10), low since Jul 6; 10Y touched 5.046%",
     "impact": "10Y lowest since Aug 28; Reuters ties drop in borrowing costs to weaker energy prices"
-   },
-   {
-    "when": "Fri",
-    "cat": "RISK",
-    "event": "Oil slides, Brent ~-5%",
-    "result": "Brent low 85.50, ~-5%; WTI Jan low 77.50 (as of 10:55)",
-    "impact": "House vote to curb Iran war; Eisenkot is PM; IRGC says 2 tankers hit mines near Hormuz"
    },
    {
     "when": "Fri a.m.",
@@ -68,7 +69,7 @@
      "cat": "RISK",
      "imp": "H",
      "event": "US gov funding lapse",
-     "notes": "*Sat 12 Dec; Senate seen on track to pass House CR (to Mar 19); vote time n/v"
+     "notes": "*Sat 12 Dec; Senate vote on House CR (to Mar 19) expected ~11:45 ET today"
     },
     {
      "ldn": "AMC",
@@ -191,78 +192,66 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.73 (-4bp) · 10Y 4.90 (-3bp) · 2s10s +17bp (13:20) · gilts, real yld n/v"
+   "v": "UST 10Y ~4.88 (15:13) · 2Y -4bp (10:55) · 2s10s, gilts, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0820 · GBP 1.2952 · USD/JPY 161.11 · AUD 0.6529 · USD/CHF -0.7% (13:20)"
+   "v": "USD/JPY ~161.0 · DXY 105.15 (10:55) · EUR >1.08 (09:43) · GBP, AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 26.2 (Thu close) · WTI 77.67 -5.2% · gold 3,722 +1.1% (13:20) · gamma n/v"
+   "v": "VIX 25.47 -2.9% · WTI 76.04 -7.2% · gold fut 3,707 -1.0% (15:13) · gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.729,
-   "u": "%",
-   "as_of": "13:20"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.899,
+   "v": 4.88,
    "u": "%",
-   "as_of": "13:20"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 17.0,
-   "u": "bp",
-   "as_of": "13:20"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.082,
-   "u": null,
-   "as_of": "13:20"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.2952,
-   "u": null,
-   "as_of": "13:20"
+   "as_of": "15:13"
   },
   {
    "k": "USDJPY",
-   "v": 161.11,
+   "v": 161.0,
    "u": null,
-   "as_of": "13:20"
+   "as_of": "10:55"
   },
   {
-   "k": "AUDUSD",
-   "v": 0.6529,
+   "k": "DXY",
+   "v": 105.15,
    "u": null,
-   "as_of": "13:20"
-  },
-  {
-   "k": "WTI",
-   "v": 77.67,
-   "u": null,
-   "as_of": "13:20"
-  },
-  {
-   "k": "GOLD",
-   "v": 3722.36,
-   "u": null,
-   "as_of": "13:20"
+   "as_of": "10:55"
   },
   {
    "k": "VIX",
-   "v": 26.2,
+   "v": 25.47,
    "u": null,
-   "as_of": "Thu close"
+   "as_of": "15:13"
+  },
+  {
+   "k": "WTI",
+   "v": 76.04,
+   "u": null,
+   "as_of": "15:13"
+  },
+  {
+   "k": "BRENT",
+   "v": 84.85,
+   "u": null,
+   "as_of": "15:13"
+  },
+  {
+   "k": "GOLD",
+   "v": 3707.3,
+   "u": null,
+   "as_of": "15:13"
+  },
+  {
+   "k": "SPX",
+   "v": 7046.56,
+   "u": null,
+   "as_of": "15:13"
   }
  ],
- "sources": "InvestingLive, Reuters via CryptoBriefing/WTBX, Aktiencheck, Oninvest, Newsquawk, Saxo, Yahoo Finance, ONS, BLS, Oracle IR, FXStreet polls"
+ "sources": "AroundPrague, Yahoo Finance, Newsquawk, FinScans, InvestingLive, Reuters, ONS, BLS, Oracle IR, FXStreet polls"
 }
