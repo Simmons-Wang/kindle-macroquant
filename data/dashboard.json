@@ -1,19 +1,27 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T08:07Z",
+ "generated_utc": "2026-12-11T08:39Z",
  "summary": {
-  "regime": "AI-funding rout spreads to Asia (Nikkei -3.2%, Kospi -4.5%) and Europe futures (-1.2%); USD firm after Fed hike; oil ~-4%. BoE, ECB, BoJ all decide next week",
+  "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; oil ~-5%. BoE, ECB, BoJ all decide next week",
   "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 08:07 GMT",
+  "date": "Fri 11 Dec · as of 08:39 GMT",
   "rows": [
+   {
+    "when": "Fri a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Europe joins AI rout",
+    "result": "STOXX 600 -1.6% (Thu -1.3%); DAX -2.1%; CAC, IBEX, FTSE over -1.3%",
+    "impact": "Tech/chips lead, ASML hit; staples, healthcare hold up; sovereign bonds rally (as of 08:39)"
+   },
    {
     "when": "Fri",
     "cat": "RISK",
-    "event": "Oil slides ~4%",
-    "result": "WTI 78.61 (-4.03%), Brent 86.65 (-3.91%); quote time n/v",
+    "event": "Oil slide deepens to ~5%",
+    "result": "WTI 77.79 (-5.03%), Brent 85.85 (-4.80%); quote time n/v",
     "impact": "Iran navy reports tanker hit mine east of Hormuz; link to price move n/v"
    },
    {
@@ -46,14 +54,6 @@
     "event": "US stocks: AI-funding rout",
     "result": "S&P 7,047 (-2.91%); NDX ~-3%; SOX -4.6%; Dow: 29 of 30 lower",
     "impact": "VIX 26.22 (+26.5%); UST bid: 10Y back to 4.92%; gold -3.4% $3,694; BTC -6.0%"
-   },
-   {
-    "when": "Thu 21:00",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Dollar: best day of the year",
-    "result": "DXY 105.76 (+1.12%); EUR 1.0758 (-1.25%); GBP 1.2904 (-1.10%)",
-    "impact": "USD/JPY 161.71 (+0.42%); AUD 0.6503 (-1.47%); NZD 0.5354 (-1.49%); USD/CHF +1.50%"
    }
   ]
  },
@@ -191,108 +191,48 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.73 · 10Y 4.88 · 2s10s +15bp · gilt10Y 5.11 · Bund10Y 3.12 (time n/v)"
+   "v": "UST 2Y n/v · 5Y 4.71 · 10Y 4.88 · 30Y 5.27 (time n/v) · gilt/Bund/real n/v"
   },
   {
    "k": "FX",
-   "v": "GBP 1.2920 (07:30) · EUR 1.0766 · JPY 161.53 · AUD .6490 · CNH 6.6827 · DXY 105.63 (Asia)"
+   "v": "GBP ~1.2910 (Asia) · EUR sub-1.08 · USD/JPY 161 area · AUD n/v · DXY near 21-month high"
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · SX5E fut -1.2% (06:15) · WTI 78.6 Brent 86.7 · gold ~$3,663 · skew/gamma n/v"
+   "v": "VIX n/v · STOXX -1.6% (a.m.) · WTI 77.8 Brent 85.9 · gold below $3,700 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.727,
-   "u": "%",
-   "as_of": "Fri, time n/v"
-  },
-  {
    "k": "UST10Y",
-   "v": 4.877,
+   "v": 4.879,
    "u": "%",
    "as_of": "Fri, time n/v"
   },
   {
-   "k": "UST2S10S",
-   "v": 15,
-   "u": "bp",
-   "as_of": "Fri, time n/v"
-  },
-  {
-   "k": "GILT10Y",
-   "v": 5.109,
+   "k": "UST30Y",
+   "v": 5.269,
    "u": "%",
    "as_of": "Fri, time n/v"
-  },
-  {
-   "k": "BUND10Y",
-   "v": 3.123,
-   "u": "%",
-   "as_of": "Fri, time n/v"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.292,
-   "u": null,
-   "as_of": "07:30"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.0766,
-   "u": null,
-   "as_of": "Fri Asia"
-  },
-  {
-   "k": "USDJPY",
-   "v": 161.53,
-   "u": null,
-   "as_of": "03:54"
-  },
-  {
-   "k": "AUDUSD",
-   "v": 0.649,
-   "u": null,
-   "as_of": "03:54"
-  },
-  {
-   "k": "USDCNH",
-   "v": 6.6827,
-   "u": null,
-   "as_of": "03:54"
-  },
-  {
-   "k": "DXY",
-   "v": 105.63,
-   "u": null,
-   "as_of": "03:54"
   },
   {
    "k": "WTI",
-   "v": 78.61,
+   "v": 77.79,
    "u": null,
    "as_of": "Fri, time n/v"
   },
   {
    "k": "BRENT",
-   "v": 86.65,
+   "v": 85.85,
    "u": null,
    "as_of": "Fri, time n/v"
   },
   {
-   "k": "GOLD",
-   "v": 3663,
+   "k": "GBPUSD",
+   "v": 1.291,
    "u": null,
-   "as_of": "Fri early"
-  },
-  {
-   "k": "SPX",
-   "v": 7047,
-   "u": null,
-   "as_of": "Thu close"
+   "as_of": "Fri Asia"
   }
  ],
- "sources": "ONS via Reuters/GlobalBanking&Finance, FinScans, Newsquawk (StockNow), Investing.com, Saxo, TraderFactor, ONS, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, FXStreet/Reuters polls"
+ "sources": "Investing.com (Europe open, ticker), TradingPedia, ONS via Reuters, Newsquawk (StockNow), Saxo, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, FXStreet polls"
 }
