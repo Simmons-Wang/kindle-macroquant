@@ -1,13 +1,13 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T09:37Z",
+ "generated_utc": "2026-12-11T10:37Z",
  "summary": {
   "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; oil ~-4%. BoE, ECB, BoJ all decide next week",
   "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 09:37 GMT",
+  "date": "Fri 11 Dec · as of 10:37 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
@@ -19,8 +19,8 @@
    {
     "when": "Fri",
     "cat": "RISK",
-    "event": "Oil down ~4%, week ~-3%",
-    "result": "Brent 86.58 (~-4%), WTI 78.56 (-4.09%) at 07:49 (The National)",
+    "event": "Oil slides, WTI -5%",
+    "result": "WTI 77.75 (-5%, 08:25); Brent 87.41 (-3%, 06:05)",
     "impact": "Cited: US House 213-208 vote to curb Iran war; Eisenkot replaces Netanyahu; Hormuz risk remains"
    },
    {
@@ -191,15 +191,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y ~4.73 10Y 4.88 30Y 5.28 (a.m.) · gilt 10Y low 5.046 30Y 5.516 · Bund n/v"
+   "v": "UST 2Y ~4.73 10Y ~4.875 2s10s ~15bp (early Fri) · gilts, Bund, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "GBP ~1.2910 · EUR ~1.0775 · AUD ~0.6500 (early Fri) · USD/JPY 161 area (Asia)"
+   "v": "GBP ~1.2910 · EUR ~1.0775 · AUD ~0.6500 (early Fri) · USD/JPY n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 26.23, 3M 25.83 (early Fri) · STOXX -1.6% (08:07) · Brent 86.6 (07:49) · gamma n/v"
+   "v": "VIX 26.23, 3M 25.83, skew 140 (early Fri) · FTSE -1.4% (08:15) · WTI 77.75 · gamma n/v"
   }
  ],
  "levels_data": [
@@ -208,18 +208,6 @@
    "v": 4.73,
    "u": "%",
    "as_of": "early Fri"
-  },
-  {
-   "k": "UST10Y",
-   "v": 4.881,
-   "u": "%",
-   "as_of": "Fri a.m."
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.28,
-   "u": "%",
-   "as_of": "Fri a.m."
   },
   {
    "k": "EURUSD",
@@ -252,17 +240,35 @@
    "as_of": "early Fri"
   },
   {
-   "k": "WTI",
-   "v": 78.56,
+   "k": "UST10Y",
+   "v": 4.875,
+   "u": "%",
+   "as_of": "early Fri"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 15,
+   "u": "bp",
+   "as_of": "early Fri"
+  },
+  {
+   "k": "SKEW",
+   "v": 140.11,
    "u": null,
-   "as_of": "07:49"
+   "as_of": "early Fri"
+  },
+  {
+   "k": "WTI",
+   "v": 77.75,
+   "u": null,
+   "as_of": "08:25"
   },
   {
    "k": "BRENT",
-   "v": 86.58,
+   "v": 87.41,
    "u": null,
-   "as_of": "07:49"
+   "as_of": "06:05"
   }
  ],
- "sources": "Reuters via Euronext/Investing.com, The National, FXBrokerTrust, TradingPedia, ONS via Reuters, Newsquawk, Saxo, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
+ "sources": "Reuters via WHBL, Saxo, Yahoo UK, SquawkNews, The National, Investing.com, ONS via Reuters, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
 }
