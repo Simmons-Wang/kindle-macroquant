@@ -1,13 +1,13 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T11:37Z",
+ "generated_utc": "2026-12-11T12:37Z",
  "summary": {
   "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; Brent ~-5%. BoE, ECB, BoJ all decide next week",
   "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 11:37 GMT",
+  "date": "Fri 11 Dec · as of 12:37 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
@@ -68,7 +68,7 @@
      "cat": "RISK",
      "imp": "H",
      "event": "US gov funding lapse",
-     "notes": "*Sat 12 Dec; Senate vote Fri on House CR to Mar 19 (passed 344-74), needs 60; time n/v"
+     "notes": "*Sat 12 Dec; Senate vote Fri on House CR, needs 60; senators see shutdown avoidable; time n/v"
     },
     {
      "ldn": "AMC",
@@ -191,77 +191,47 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y ~4.73 10Y ~4.875 2s10s ~15bp (early Fri) · gilt, Bund yields, real yld n/v"
+   "v": "UST 10Y 4.93 (09:33) · 2Y -4.4bp (11:10) · OAT-Bund ~132bp · 2s10s, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 105.15 (10:55) · USD/JPY low 160.96 · GBP ~1.2910 EUR ~1.0775 AUD ~0.6500 (early)"
+   "v": "DXY 105.15, off 105.70 · USD/JPY low 160.96 (11:10) · EUR 1.0773 GBP 1.2905 (early) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 26.23, 3M 25.83, skew 140 (early Fri) · Brent low 85.50 · gold >3,700 (10:55) · gamma n/v"
+   "v": "VIX 27.28 · ES -0.6% NQ -0.8% (09:33) · Brent low 85.50 · gold >3,700 (11:10) · gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.73,
+   "k": "UST10Y",
+   "v": 4.929,
    "u": "%",
-   "as_of": "early Fri"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.0775,
-   "u": null,
-   "as_of": "early Fri"
-  },
-  {
-   "k": "GBPUSD",
-   "v": 1.291,
-   "u": null,
-   "as_of": "early Fri"
-  },
-  {
-   "k": "AUDUSD",
-   "v": 0.65,
-   "u": null,
-   "as_of": "early Fri"
+   "as_of": "09:33"
   },
   {
    "k": "VIX",
-   "v": 26.23,
+   "v": 27.28,
    "u": null,
-   "as_of": "early Fri"
-  },
-  {
-   "k": "VIX3M",
-   "v": 25.83,
-   "u": null,
-   "as_of": "early Fri"
-  },
-  {
-   "k": "UST10Y",
-   "v": 4.875,
-   "u": "%",
-   "as_of": "early Fri"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 15,
-   "u": "bp",
-   "as_of": "early Fri"
-  },
-  {
-   "k": "SKEW",
-   "v": 140.11,
-   "u": null,
-   "as_of": "early Fri"
+   "as_of": "09:33"
   },
   {
    "k": "DXY",
    "v": 105.15,
    "u": null,
-   "as_of": "10:55"
+   "as_of": "11:10"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0773,
+   "u": null,
+   "as_of": "early Fri"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2905,
+   "u": null,
+   "as_of": "early Fri"
   }
  ],
  "sources": "Newsquawk, Reuters via WHBL, Saxo, Yahoo UK, SquawkNews, The National, Investing.com, ONS via Reuters, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
