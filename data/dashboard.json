@@ -1,14 +1,28 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T08:39Z",
+ "generated_utc": "2026-12-11T09:37Z",
  "summary": {
-  "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; oil ~-5%. BoE, ECB, BoJ all decide next week",
+  "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; oil ~-4%. BoE, ECB, BoJ all decide next week",
   "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 08:39 GMT",
+  "date": "Fri 11 Dec · as of 09:37 GMT",
   "rows": [
+   {
+    "when": "Fri a.m.",
+    "cat": "RISK",
+    "event": "Gilts rally as energy falls",
+    "result": "30Y 5.516% (-3bp+, 08:10), low since Jul 6; 10Y touched 5.046%",
+    "impact": "10Y lowest since Aug 28; Reuters ties drop in borrowing costs to weaker energy prices"
+   },
+   {
+    "when": "Fri",
+    "cat": "RISK",
+    "event": "Oil down ~4%, week ~-3%",
+    "result": "Brent 86.58 (~-4%), WTI 78.56 (-4.09%) at 07:49 (The National)",
+    "impact": "Cited: US House 213-208 vote to curb Iran war; Eisenkot replaces Netanyahu; Hormuz risk remains"
+   },
    {
     "when": "Fri a.m.",
     "cat": "RISK",
@@ -16,13 +30,6 @@
     "event": "Europe joins AI rout",
     "result": "STOXX 600 -1.6% (Thu -1.3%); DAX -2.1%; CAC, IBEX, FTSE over -1.3%",
     "impact": "Tech/chips lead, ASML hit; staples, healthcare hold up; sovereign bonds rally (as of 08:39)"
-   },
-   {
-    "when": "Fri",
-    "cat": "RISK",
-    "event": "Oil slide deepens to ~5%",
-    "result": "WTI 77.79 (-5.03%), Brent 85.85 (-4.80%); quote time n/v",
-    "impact": "Iran navy reports tanker hit mine east of Hormuz; link to price move n/v"
    },
    {
     "when": "07:00",
@@ -39,13 +46,6 @@
     "event": "Asia follows Wall St lower",
     "result": "Nikkei -3.2% 57,890; Kospi -4.5% 5,110 (sidecar); HSI -1.1%; SSE -1.0%",
     "impact": "JGB10Y -8bp 2.56%; AUD 0.6490 1-yr low; Katayama ready to intervene, JPY 161.5; HKMA base 4.50%"
-   },
-   {
-    "when": "Thu AMC",
-    "cat": "EARN",
-    "event": "Costco Q1 FY27",
-    "result": "EPS $5.66 (yr ago $4.50); revenue $75.77B",
-    "impact": "After-hours move n/v"
    },
    {
     "when": "Thu 21:00",
@@ -191,48 +191,78 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y n/v · 5Y 4.71 · 10Y 4.88 · 30Y 5.27 (time n/v) · gilt/Bund/real n/v"
+   "v": "UST 2Y ~4.73 10Y 4.88 30Y 5.28 (a.m.) · gilt 10Y low 5.046 30Y 5.516 · Bund n/v"
   },
   {
    "k": "FX",
-   "v": "GBP ~1.2910 (Asia) · EUR sub-1.08 · USD/JPY 161 area · AUD n/v · DXY near 21-month high"
+   "v": "GBP ~1.2910 · EUR ~1.0775 · AUD ~0.6500 (early Fri) · USD/JPY 161 area (Asia)"
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · STOXX -1.6% (a.m.) · WTI 77.8 Brent 85.9 · gold below $3,700 · skew/gamma n/v"
+   "v": "VIX 26.23, 3M 25.83 (early Fri) · STOXX -1.6% (08:07) · Brent 86.6 (07:49) · gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST10Y",
-   "v": 4.879,
+   "k": "UST2Y",
+   "v": 4.73,
    "u": "%",
-   "as_of": "Fri, time n/v"
+   "as_of": "early Fri"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.881,
+   "u": "%",
+   "as_of": "Fri a.m."
   },
   {
    "k": "UST30Y",
-   "v": 5.269,
+   "v": 5.28,
    "u": "%",
-   "as_of": "Fri, time n/v"
+   "as_of": "Fri a.m."
   },
   {
-   "k": "WTI",
-   "v": 77.79,
+   "k": "EURUSD",
+   "v": 1.0775,
    "u": null,
-   "as_of": "Fri, time n/v"
-  },
-  {
-   "k": "BRENT",
-   "v": 85.85,
-   "u": null,
-   "as_of": "Fri, time n/v"
+   "as_of": "early Fri"
   },
   {
    "k": "GBPUSD",
    "v": 1.291,
    "u": null,
-   "as_of": "Fri Asia"
+   "as_of": "early Fri"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.65,
+   "u": null,
+   "as_of": "early Fri"
+  },
+  {
+   "k": "VIX",
+   "v": 26.23,
+   "u": null,
+   "as_of": "early Fri"
+  },
+  {
+   "k": "VIX3M",
+   "v": 25.83,
+   "u": null,
+   "as_of": "early Fri"
+  },
+  {
+   "k": "WTI",
+   "v": 78.56,
+   "u": null,
+   "as_of": "07:49"
+  },
+  {
+   "k": "BRENT",
+   "v": 86.58,
+   "u": null,
+   "as_of": "07:49"
   }
  ],
- "sources": "Investing.com (Europe open, ticker), TradingPedia, ONS via Reuters, Newsquawk (StockNow), Saxo, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, FXStreet polls"
+ "sources": "Reuters via Euronext/Investing.com, The National, FXBrokerTrust, TradingPedia, ONS via Reuters, Newsquawk, Saxo, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
 }
