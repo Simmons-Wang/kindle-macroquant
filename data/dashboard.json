@@ -1,21 +1,21 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T15:37Z",
+ "generated_utc": "2026-12-11T16:39Z",
  "summary": {
-  "regime": "AI-funding rout hit Asia, Europe; US steadier at open as oil slides. BoE, ECB, BoJ decide next week",
-  "alert": "NEXT: Senate CR vote ~16:45/11:45 · lapse Sat 05:00/00:00 · NDX recon AMC"
+  "regime": "US bounces as oil slides after AI-funding rout hit Asia, Europe. BoE, ECB, BoJ decide next week",
+  "alert": "NEXT: Senate CR vote pending · lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 15:37 GMT",
+  "date": "Fri 11 Dec · as of 16:39 GMT",
   "rows": [
    {
-    "when": "15:13",
+    "when": "15:51",
     "cat": "RISK",
     "imp": "H",
-    "event": "Oil plunges; US steadier",
-    "result": "WTI ~76.04 (-7.2%); Brent ~84.85 (~-5.9%)",
-    "impact": "S&P flat 7,047; Nasdaq +0.2%; VIX 25.47 (-2.9%); 10Y ~4.88%; XOM -5.1% (as of 15:13)"
+    "event": "US rebounds as oil slides",
+    "result": "S&P 7,122 (+1.07%); Nasdaq +1.6%; Dow +0.7%; WTI 76.66 (-6.4%)",
+    "impact": "VIX 23.76 (-9.4%); 10Y 4.867% (-6bp); gold 3,737 (-0.2%); BTC -1.7% (as of 15:51)"
    },
    {
     "when": "Fri a.m.",
@@ -69,7 +69,7 @@
      "cat": "RISK",
      "imp": "H",
      "event": "US gov funding lapse",
-     "notes": "*Sat 12 Dec; Senate vote on House CR (to Mar 19) expected ~11:45 ET today"
+     "notes": "*Sat 12 Dec; Senate vote on House CR (to Mar 19) due today; no result seen yet"
     },
     {
      "ldn": "AMC",
@@ -192,66 +192,78 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y ~4.88 (15:13) · 2Y -4bp (10:55) · 2s10s, gilts, real yld n/v"
+   "v": "UST 10Y 4.87 (-6bp, 15:51) · 2Y, 2s10s, gilts, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "USD/JPY ~161.0 · DXY 105.15 (10:55) · EUR >1.08 (09:43) · GBP, AUD n/v"
+   "v": "DXY 105.46 · EUR 1.0786 · GBP 1.2919 · JPY 161.26 · AUD 0.6527 (Fri)"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.47 -2.9% · WTI 76.04 -7.2% · gold fut 3,707 -1.0% (15:13) · gamma n/v"
+   "v": "VIX 23.76 -9.4% · WTI 76.66 -6.4% · gold 3,737 (15:51) · gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST10Y",
-   "v": 4.88,
+   "v": 4.867,
    "u": "%",
-   "as_of": "15:13"
-  },
-  {
-   "k": "USDJPY",
-   "v": 161.0,
-   "u": null,
-   "as_of": "10:55"
-  },
-  {
-   "k": "DXY",
-   "v": 105.15,
-   "u": null,
-   "as_of": "10:55"
+   "as_of": "15:51"
   },
   {
    "k": "VIX",
-   "v": 25.47,
+   "v": 23.76,
    "u": null,
-   "as_of": "15:13"
+   "as_of": "15:51"
   },
   {
    "k": "WTI",
-   "v": 76.04,
+   "v": 76.66,
    "u": null,
-   "as_of": "15:13"
-  },
-  {
-   "k": "BRENT",
-   "v": 84.85,
-   "u": null,
-   "as_of": "15:13"
+   "as_of": "15:51"
   },
   {
    "k": "GOLD",
-   "v": 3707.3,
+   "v": 3737.0,
    "u": null,
-   "as_of": "15:13"
+   "as_of": "15:51"
   },
   {
    "k": "SPX",
-   "v": 7046.56,
+   "v": 7122.24,
    "u": null,
-   "as_of": "15:13"
+   "as_of": "15:51"
+  },
+  {
+   "k": "DXY",
+   "v": 105.46,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.07855,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.29193,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.264,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.65271,
+   "u": null,
+   "as_of": "Fri intraday"
   }
  ],
- "sources": "AroundPrague, Yahoo Finance, Newsquawk, FinScans, InvestingLive, Reuters, ONS, BLS, Oracle IR, FXStreet polls"
+ "sources": "Yahoo Finance, TradingEconomics, TBS News, AroundPrague, Newsquawk, InvestingLive, Reuters, ONS, BLS, Oracle IR"
 }
