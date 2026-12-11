@@ -1,58 +1,59 @@
 {
  "session": "FRI 11 DEC 2026",
- "edition": "LIVE",
- "generated_utc": "2026-12-10T22:37Z",
+ "edition": "AM",
+ "generated_utc": "2026-12-11T06:14Z",
  "summary": {
-  "regime": "AI-funding rout meets hawkish Fed: S&P -2.9%, VIX 26; USD best day since May 2025; ~80% odds of Jan Fed hike. BoE, ECB, BoJ all weigh hikes next week",
-  "alert": "NEXT: UK GDP Fri 07:00/02:00 · Senate CR vote Fri; lapse Sat 05:00/00:00"
+  "regime": "AI-funding rout spreads to Asia (Nikkei -3.2%, Kospi -4.5%) after S&P -2.9%; USD near highs after Fed hike; ES -0.25%. BoE, ECB, BoJ all decide next week",
+  "alert": "NOW: UK GDP 07:00/02:00 · Senate CR vote Fri; lapse Sat 05:00/00:00"
  },
  "review": {
-  "date": "Thu, Dec 10 · as of 22:37 GMT",
+  "date": "Thu, Dec 10 + Fri Asia",
   "rows": [
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "US stocks: AI-funding rout",
-    "result": "S&P 7,046.57 (-2.91%); Dow -1,587 (-3.13%); Comp -3.03%; NDX -3.25%",
-    "impact": "VIX 26.23 (+26.5%); NVDA -5.5%, CAT -7.8%, AMD -6.9%; AVGO +2% on AI outlook; Nscale DC pause, Fed-hike fears"
+    "result": "S&P 7,047 (-2.91%); NDX ~-3%; SOX -4.6%; Dow: 29 of 30 lower",
+    "impact": "VIX 26.22 (+26.5%); UST bid: 10Y back to 4.92%; gold -3.4% $3,694; BTC -6.0%"
    },
    {
     "when": "13:30",
     "cat": "ECO",
     "imp": "H",
     "event": "US CPI (Nov) + claims",
-    "result": "CPI -0.1% m/m, 3.7% y/y (in line); core 2.9% y/y; claims 193k (exp 191k)",
-    "impact": "10Y hit 4.99% then closed 4.92% (-4bp); 2Y 4.77% (-4bp); Jan Fed hike odds 78% (from 74%, FedWatch)"
+    "result": "CPI -0.1% m/m (+0.1% exp), 3.7% y/y (3.8%); core 0.2%/2.9% in line; claims 193k",
+    "impact": "10Y spiked to 4.99% then closed 4.92% (-4bp); 2Y ~4.78%; mkts price two more Fed hikes in 2027 (TE)"
    },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
-    "event": "Dollar: biggest jump since May",
-    "result": "BBG $ index +0.9%, highest since April; EUR -1.2% 1.0761; GBP -1.1% 1.2910",
-    "impact": "USD/JPY 161.72 (+0.4%), weakest yen since late-July intervention; EM FX worst day since May; gold -3.5%"
+    "event": "Dollar: best day of the year",
+    "result": "DXY 105.76 (+1.12%); EUR 1.0758 (-1.25%); GBP 1.2904 (-1.10%)",
+    "impact": "USD/JPY 161.71 (+0.42%); AUD 0.6503 (-1.47%); NZD 0.5354 (-1.49%); USD/CHF +1.50%"
    },
    {
-    "when": "19:00",
+    "when": "Fri Asia",
     "cat": "RISK",
-    "event": "Huang: House Intel hearing",
-    "result": "Closed-door; filing: salary cut to $1, chip-diversion scrutiny",
-    "impact": "NVDA -5.5% close (TE), near Nov low; hearing-specific move n/v"
+    "imp": "H",
+    "event": "Asia follows Wall St lower",
+    "result": "Nikkei -3.2% 57,890; Kospi -4.5% 5,110 (sidecar); HSI -1.1%; SSE -1.0%",
+    "impact": "JGB10Y -8bp 2.56%; AUD 0.6490 1-yr low; Katayama ready to intervene, JPY 161.5; HKMA base 4.50%"
    },
    {
-    "when": "18:00",
-    "cat": "RISK",
-    "event": "UST 30Y $22B: average",
-    "result": "5.300% high, 1.1bp tail; BTC 2.57 (avg 2.44); indirects 70.8%, dealers 8.1%",
-    "impact": "Demand firmer than Nov (BTC 2.36); 30Y 5.29% (-3bp), 10Y 4.92% on day (TE); instant move n/v"
+    "when": "AMC",
+    "cat": "EARN",
+    "event": "Costco Q1 FY27",
+    "result": "EPS $5.66 (yr ago $4.50); revenue $75.77B",
+    "impact": "After-hours move n/v; ES -0.25%, NQ -0.53% at 04:30 GMT"
    },
    {
     "when": "08:30",
     "cat": "CB",
     "event": "SNB holds at 0%",
-    "result": "As expected; CPI fcst 2027-28 up to 0.9% (0.8%); FX action pledge kept",
-    "impact": "CHF softer: EUR/CHF 0.9270 to 0.9306, USD/CHF 0.8575; SMI -0.8% (as of 08:50)"
+    "result": "As expected (statement 08:30 GMT)",
+    "impact": "USD/CHF 0.8664 (+1.50% on day, dollar-led); SNB-specific move n/v"
    }
   ]
  },
@@ -66,7 +67,7 @@
      "ny": "02:00",
      "cat": "ECO",
      "event": "UK GDP (Oct)",
-     "notes": "+0.1% m/m | +0.2%; 3m 0.6% | 0.7%; IP 0.0% (SignalPro); BoE hike odds 80-90%"
+     "notes": "+0.1% m/m | +0.2%; 3m 0.6% | 0.7%; IP prior +0.7% (ONS 07:00)"
     },
     {
      "ldn": "*05:00",
@@ -74,7 +75,14 @@
      "cat": "RISK",
      "imp": "H",
      "event": "US gov funding lapse",
-     "notes": "*Sat 12 Dec; Senate cloture vote Fri on House CR to Mar 19, needs 60; time n/v"
+     "notes": "*Sat 12 Dec; Senate vote Fri on House CR to Mar 19 (passed 344-74), needs 60; time n/v"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Nasdaq-100 recon announcement",
+     "notes": "Effective pre-open Mon Dec 21; Anthropic (ANT) fast entry; MOC flows Dec 18"
     }
    ]
   },
@@ -86,7 +94,7 @@
      "ny": "*18:50",
      "cat": "ECO",
      "event": "Japan Tankan (Q4)",
-     "notes": "*Sun 13 Dec; large mfg prior 24, cons n/v; BoJ hike input"
+     "notes": "*Sun 13 Dec; large mfg prior +24, firms saw +21; Reuters Tankan +23"
     },
     {
      "ldn": "AMC",
@@ -94,7 +102,7 @@
      "cat": "EARN",
      "imp": "H",
      "event": "Oracle Q2 FY27",
-     "notes": "Call 22:00/17:00; EPS est $1.56-1.93 (sources differ); AI capex/RPO; move n/v"
+     "notes": "Call 22:00/17:00; AI capex/RPO read-through; EPS cons n/v; move n/v"
     }
    ]
   },
@@ -106,14 +114,14 @@
      "ny": "02:00",
      "cat": "ECO",
      "event": "UK labour market",
-     "notes": "Unemployment cons n/v | 4.6%; pay ex-bonus | 3.5%"
+     "notes": "Unemployment 4.6% exp (Aug-Oct); pay cons n/v"
     },
     {
      "ldn": "13:30",
      "ny": "08:30",
      "cat": "ECO",
      "event": "US PPI (Nov)",
-     "notes": "-0.1% m/m | +0.3%; core +0.2% | +0.3% (SignalPro)"
+     "notes": "BLS 08:30 ET; cons n/v; Empire State same day"
     }
    ]
   },
@@ -126,14 +134,14 @@
      "cat": "ECO",
      "imp": "H",
      "event": "UK CPI (Nov)",
-     "notes": "3.9% y/y | 3.6% (SignalPro); last print before BoE"
+     "notes": "Cons n/v | 3.6% y/y, +0.5% m/m; last print before BoE"
     },
     {
      "ldn": "13:30",
      "ny": "08:30",
      "cat": "ECO",
      "event": "US retail sales (Nov)",
-     "notes": "Cons n/v | +0.2%; ex-autos | +0.6%; flash PMIs same day"
+     "notes": "Cons n/v | +0.2%; flash PMIs EZ 09:00, UK 09:30, US 14:45"
     }
    ]
   },
@@ -146,7 +154,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoE decision + minutes",
-     "notes": "Bank Rate 4%; mkt 80-90% +25bp (LSEG/TE); Reuters poll slim hold majority"
+     "notes": "Bank Rate 4%; Reuters poll 30/56 hold, 26 hike; mkt ~80% hike (mid-Nov)"
     },
     {
      "ldn": "13:15",
@@ -154,7 +162,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "ECB decision + projections",
-     "notes": "Depo 2.50% -> 2.75% forecast (SignalPro); presser 13:45/08:45"
+     "notes": "Depo 2.50% -> 2.75%: 73/73 (Reuters poll); presser 13:45/08:45"
     },
     {
      "ldn": "AMC",
@@ -162,7 +170,7 @@
      "cat": "EARN",
      "imp": "H",
      "event": "Micron Q1 FY27",
-     "notes": "EPS est $39.39 (Stockti); memory pricing / AI capex read-through; move n/v"
+     "notes": "Call 21:30/16:30; memory pricing / AI capex read-through; cons n/v"
     }
    ]
   },
@@ -175,14 +183,14 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoJ decision",
-     "notes": "1.25% -> 1.50%: 61/71 economists (Reuters poll); time 'undecided' per BoJ"
+     "notes": "1.25% -> 1.50%: 70/70 (Reuters poll); presser 06:30/01:30; time n/v"
     },
     {
      "ldn": "All day",
      "ny": "",
      "cat": "RISK",
      "event": "Quarterly OPEX (3rd Fri)",
-     "notes": "Index/stock options & futures expiry; MOC volume; implied move n/v"
+     "notes": "Index/stock options & futures expiry + NDX recon MOC; implied move n/v"
     }
    ]
   }
@@ -190,48 +198,108 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.77 · 10Y 4.92 (-4bp) · 30Y 5.29 · 2s10s +15bp · Gilt 2Y 4.85 10Y 5.11 · Bund 3.14"
+   "v": "UST 2Y 4.73 · 10Y 4.88 · 30Y 5.26 · 2s10s +15bp (Asia) · JGB10Y 2.56 · gilt/Bund n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0761 · GBP 1.2910 · JPY 161.72 · AUD n/v · BBG $ +0.9% (close)"
+   "v": "EUR 1.0771 · GBP 1.2906 · JPY 161.53 · AUD 0.6490 · CNH 6.6827 · DXY 105.63"
   },
   {
    "k": "VOL",
-   "v": "VIX 26.23 (+26.5%) · Jan hike ~80% · WTI $81.37 · gold $3,705 · term/skew/gamma n/v"
+   "v": "VIX 26.22 (Thu) · ES -0.25% · WTI 79.9 Brent 88.2 · gold ~$3,650 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST10Y",
-   "v": 4.929,
+   "k": "UST2Y",
+   "v": 4.73,
    "u": "%",
-   "as_of": "Thu close"
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.88,
+   "u": "%",
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.26,
+   "u": "%",
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 15,
+   "u": "bp",
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.56,
+   "u": "%",
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0771,
+   "u": null,
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2906,
+   "u": null,
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.53,
+   "u": null,
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.649,
+   "u": null,
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.6827,
+   "u": null,
+   "as_of": "Fri Asia"
+  },
+  {
+   "k": "DXY",
+   "v": 105.63,
+   "u": null,
+   "as_of": "Fri Asia"
   },
   {
    "k": "VIX",
-   "v": 26.23,
-   "u": null,
-   "as_of": "Thu close"
-  },
-  {
-   "k": "WTI",
-   "v": 81.37,
-   "u": null,
-   "as_of": "Thu close"
-  },
-  {
-   "k": "GOLD",
-   "v": 3705.4,
+   "v": 26.22,
    "u": null,
    "as_of": "Thu close"
   },
   {
    "k": "SPX",
-   "v": 7046.57,
+   "v": 7047,
    "u": null,
    "as_of": "Thu close"
+  },
+  {
+   "k": "WTI",
+   "v": 79.9,
+   "u": null,
+   "as_of": "04:30 GMT"
+  },
+  {
+   "k": "BRENT",
+   "v": 88.19,
+   "u": null,
+   "as_of": "04:30 GMT"
   }
  ],
- "sources": "Yahoo Finance, ad-hoc-news (VIX), Trading Economics, Bloomberg/Swissinfo, Oracle IR, Stockti, SignalPro, Political.org"
+ "sources": "ONS, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, Babypips, TheStreet, Trading Economics, Investing.com, FXStreet/Reuters polls, InvestingLive, SquawkNews, aktiencheck, LiteFinance, Yahoo/NewsLantern"
 }
