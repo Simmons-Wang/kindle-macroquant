@@ -1,13 +1,13 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T12:37Z",
+ "generated_utc": "2026-12-11T13:37Z",
  "summary": {
-  "regime": "AI-funding rout hits Europe (STOXX 600 -1.6%, DAX -2.1%) after Asia; USD firm after Fed hike; Brent ~-5%. BoE, ECB, BoJ all decide next week",
+  "regime": "AI-funding rout hit Asia, Europe (STOXX 600 -1.6% a.m.); US futures steady pre-open; Brent ~-5%; USD firm after Fed hike. BoE, ECB, BoJ decide next week",
   "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 12:37 GMT",
+  "date": "Fri 11 Dec · as of 13:36 GMT",
   "rows": [
    {
     "when": "Fri a.m.",
@@ -191,15 +191,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.93 (09:33) · 2Y -4.4bp (11:10) · OAT-Bund ~132bp · 2s10s, real yld n/v"
+   "v": "UST 10Y 4.93, -1bp (~13:00) · 2Y -4.4bp (11:10) · OAT-Bund ~132bp · 2s10s, real yld n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 105.15, off 105.70 · USD/JPY low 160.96 (11:10) · EUR 1.0773 GBP 1.2905 (early) · AUD n/v"
+   "v": "DXY 105.15 (11:10) · EUR 1.0793 GBP 1.2930 USD/JPY 161.33 AUD 0.6507 (07:31)"
   },
   {
    "k": "VOL",
-   "v": "VIX 27.28 · ES -0.6% NQ -0.8% (09:33) · Brent low 85.50 · gold >3,700 (11:10) · gamma n/v"
+   "v": "VIX 25.74 · ES +0.1% NQ +0.2% (~13:00) · WTI 77.81 -5% · gold >3,700 (11:10) · gamma n/v"
   }
  ],
  "levels_data": [
@@ -207,13 +207,19 @@
    "k": "UST10Y",
    "v": 4.929,
    "u": "%",
-   "as_of": "09:33"
+   "as_of": "13:00"
   },
   {
    "k": "VIX",
-   "v": 27.28,
+   "v": 25.74,
    "u": null,
-   "as_of": "09:33"
+   "as_of": "13:00"
+  },
+  {
+   "k": "WTI",
+   "v": 77.81,
+   "u": null,
+   "as_of": "13:00"
   },
   {
    "k": "DXY",
@@ -223,16 +229,28 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0773,
+   "v": 1.0793,
    "u": null,
-   "as_of": "early Fri"
+   "as_of": "07:31"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2905,
+   "v": 1.293,
    "u": null,
-   "as_of": "early Fri"
+   "as_of": "07:31"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.326,
+   "u": null,
+   "as_of": "07:31"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6507,
+   "u": null,
+   "as_of": "07:31"
   }
  ],
- "sources": "Newsquawk, Reuters via WHBL, Saxo, Yahoo UK, SquawkNews, The National, Investing.com, ONS via Reuters, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
+ "sources": "Newsquawk, Reuters via WHBL, Saxo, Yahoo Finance, The Library FX wrap, SquawkNews, The National, Investing.com, ONS via Reuters, BLS, Oracle IR, Nasdaq/Finviz, FXStreet polls"
 }
