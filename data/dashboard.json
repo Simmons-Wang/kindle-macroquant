@@ -1,13 +1,13 @@
 {
  "session": "FRI 11 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-11T20:38Z",
+ "generated_utc": "2026-12-11T22:37Z",
  "summary": {
   "regime": "US bounces as oil slides after AI-funding rout hit Asia, Europe. BoE, ECB, BoJ decide next week",
-  "alert": "NEXT: Senate final CR vote · lapse Sat 05:00/00:00 · NDX recon AMC"
+  "alert": "NEXT: Senate final CR vote n/v · lapse Sat 05:00/00:00 · NDX recon list n/v"
  },
  "review": {
-  "date": "Fri 11 Dec · as of 20:38 GMT",
+  "date": "Fri 11 Dec · as of 22:36 GMT",
   "rows": [
    {
     "when": "Fri p.m.",
@@ -76,7 +76,7 @@
      "ny": "",
      "cat": "RISK",
      "event": "Nasdaq-100 recon announcement",
-     "notes": "Effective pre-open Mon Dec 21; Anthropic (ANT) fast entry; MOC flows Dec 18"
+     "notes": "Due AMC; list n/v as of 22:36; effective pre-open Mon Dec 21; Anthropic (ANT) fast entry"
     }
    ]
   },

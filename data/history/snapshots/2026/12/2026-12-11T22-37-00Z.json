@@ -1,0 +1,269 @@
+{
+ "session": "FRI 11 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-11T22:37Z",
+ "summary": {
+  "regime": "US bounces as oil slides after AI-funding rout hit Asia, Europe. BoE, ECB, BoJ decide next week",
+  "alert": "NEXT: Senate final CR vote n/v · lapse Sat 05:00/00:00 · NDX recon list n/v"
+ },
+ "review": {
+  "date": "Fri 11 Dec · as of 22:36 GMT",
+  "rows": [
+   {
+    "when": "Fri p.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Senate advances stopgap CR",
+    "result": "Cloture 85-14 (60 needed); final-passage timing unclear as of 13:09 ET",
+    "impact": "Brief lapse after midnight ET possible if no unanimous consent; mkt impact n/v"
+   },
+   {
+    "when": "15:51",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US rebounds as oil slides",
+    "result": "S&P 7,122 (+1.07%); Nasdaq +1.6%; Dow +0.7%; WTI 76.66 (-6.4%)",
+    "impact": "VIX 23.76 (-9.4%); 10Y 4.867% (-6bp); gold 3,737 (-0.2%); BTC -1.7% (as of 15:51)"
+   },
+   {
+    "when": "Fri a.m.",
+    "cat": "RISK",
+    "event": "Gilts rally as energy falls",
+    "result": "30Y 5.516% (-3bp+, 08:10), low since Jul 6; 10Y touched 5.046%",
+    "impact": "10Y lowest since Aug 28; Reuters ties drop in borrowing costs to weaker energy prices"
+   },
+   {
+    "when": "Fri a.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Europe joins AI rout",
+    "result": "STOXX 600 -1.6% (Thu -1.3%); DAX -2.1%; CAC, IBEX, FTSE over -1.3%",
+    "impact": "Tech/chips lead; ES briefly under 7,000; CHF +1.1%; DXY 105.15, off 105.70 high (as of 10:55)"
+   },
+   {
+    "when": "07:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "UK GDP (Oct) misses",
+    "result": "0.0% m/m (+0.1% exp, prior +0.2%); IP +0.3% (0.0%); mfg -0.4% (-0.1%)",
+    "impact": "GBP/USD ~1.2920 (07:30), 20-month low area; BoE hike seen near 90% (Reuters); gilt move n/v"
+   },
+   {
+    "when": "Fri Asia",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia follows Wall St lower",
+    "result": "Nikkei -3.2% 57,890; Kospi -4.5% 5,110 (sidecar); HSI -1.1%; SSE -1.0%",
+    "impact": "JGB10Y -8bp 2.56%; AUD 0.6490 1-yr low; Katayama ready to intervene, JPY 161.5; HKMA base 4.50%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Fri, Dec 11",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "*05:00",
+     "ny": "*00:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "US gov funding lapse",
+     "notes": "*Sat 12 Dec; Senate vote on House CR (to Mar 19) due today; no result seen yet"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Nasdaq-100 recon announcement",
+     "notes": "Due AMC; list n/v as of 22:36; effective pre-open Mon Dec 21; Anthropic (ANT) fast entry"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Dec 14",
+   "rows": [
+    {
+     "ldn": "*23:50",
+     "ny": "*18:50",
+     "cat": "ECO",
+     "event": "Japan Tankan (Q4)",
+     "notes": "*Sun 13 Dec; large mfg prior +24, firms saw +21; Reuters Tankan +23"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Oracle Q2 FY27",
+     "notes": "Call 22:00/17:00; AI capex/RPO read-through; EPS cons n/v; move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 15",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK labour market",
+     "notes": "Unemployment 4.6% exp (Aug-Oct); pay cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PPI (Nov)",
+     "notes": "BLS 08:30 ET; cons n/v; Empire State same day"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 16",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK CPI (Nov)",
+     "notes": "Cons n/v | 3.6% y/y, +0.5% m/m; last print before BoE"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US retail sales (Nov)",
+     "notes": "Cons n/v | +0.2%; flash PMIs EZ 09:00, UK 09:30, US 14:45"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision + minutes",
+     "notes": "Bank Rate 4%; Reuters poll 30/56 hold, 26 hike; mkt ~80% hike (mid-Nov)"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "Depo 2.50% -> 2.75%: 73/73 (Reuters poll); presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Micron Q1 FY27",
+     "notes": "Call 21:30/16:30; memory pricing / AI capex read-through; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25% -> 1.50%: 70/70 (Reuters poll); presser 06:30/01:30; time n/v"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Quarterly OPEX (3rd Fri)",
+     "notes": "Index/stock options & futures expiry + NDX recon MOC; implied move n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 10Y 4.87 (-6bp, 15:51) · 2Y, 2s10s, gilts, real yld n/v"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 105.46 · EUR 1.0786 · GBP 1.2919 · JPY 161.26 · AUD 0.6527 (Fri)"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 23.76 -9.4% · WTI 76.66 -6.4% · gold 3,737 (15:51) · gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST10Y",
+   "v": 4.867,
+   "u": "%",
+   "as_of": "15:51"
+  },
+  {
+   "k": "VIX",
+   "v": 23.76,
+   "u": null,
+   "as_of": "15:51"
+  },
+  {
+   "k": "WTI",
+   "v": 76.66,
+   "u": null,
+   "as_of": "15:51"
+  },
+  {
+   "k": "GOLD",
+   "v": 3737.0,
+   "u": null,
+   "as_of": "15:51"
+  },
+  {
+   "k": "SPX",
+   "v": 7122.24,
+   "u": null,
+   "as_of": "15:51"
+  },
+  {
+   "k": "DXY",
+   "v": 105.46,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.07855,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.29193,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.264,
+   "u": null,
+   "as_of": "Fri intraday"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.65271,
+   "u": null,
+   "as_of": "Fri intraday"
+  }
+ ],
+ "sources": "Yahoo Finance, TradingEconomics, TBS News, AroundPrague, Newsquawk, InvestingLive, Reuters, ONS, BLS, Oracle IR, ABC News"
+}
