@@ -1,37 +1,28 @@
 {
  "session": "FRI 11 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-11T06:14Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-11T08:07Z",
  "summary": {
-  "regime": "AI-funding rout spreads to Asia (Nikkei -3.2%, Kospi -4.5%) after S&P -2.9%; USD near highs after Fed hike; ES -0.25%. BoE, ECB, BoJ all decide next week",
-  "alert": "NOW: UK GDP 07:00/02:00 · Senate CR vote Fri; lapse Sat 05:00/00:00"
+  "regime": "AI-funding rout spreads to Asia (Nikkei -3.2%, Kospi -4.5%) and Europe futures (-1.2%); USD firm after Fed hike; oil ~-4%. BoE, ECB, BoJ all decide next week",
+  "alert": "NEXT: Senate CR vote Fri (time n/v); lapse Sat 05:00/00:00 · NDX recon AMC"
  },
  "review": {
-  "date": "Thu, Dec 10 + Fri Asia",
+  "date": "Fri 11 Dec · as of 08:07 GMT",
   "rows": [
    {
-    "when": "21:00",
+    "when": "Fri",
     "cat": "RISK",
-    "imp": "H",
-    "event": "US stocks: AI-funding rout",
-    "result": "S&P 7,047 (-2.91%); NDX ~-3%; SOX -4.6%; Dow: 29 of 30 lower",
-    "impact": "VIX 26.22 (+26.5%); UST bid: 10Y back to 4.92%; gold -3.4% $3,694; BTC -6.0%"
+    "event": "Oil slides ~4%",
+    "result": "WTI 78.61 (-4.03%), Brent 86.65 (-3.91%); quote time n/v",
+    "impact": "Iran navy reports tanker hit mine east of Hormuz; link to price move n/v"
    },
    {
-    "when": "13:30",
+    "when": "07:00",
     "cat": "ECO",
     "imp": "H",
-    "event": "US CPI (Nov) + claims",
-    "result": "CPI -0.1% m/m (+0.1% exp), 3.7% y/y (3.8%); core 0.2%/2.9% in line; claims 193k",
-    "impact": "10Y spiked to 4.99% then closed 4.92% (-4bp); 2Y ~4.78%; mkts price two more Fed hikes in 2027 (TE)"
-   },
-   {
-    "when": "21:00",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Dollar: best day of the year",
-    "result": "DXY 105.76 (+1.12%); EUR 1.0758 (-1.25%); GBP 1.2904 (-1.10%)",
-    "impact": "USD/JPY 161.71 (+0.42%); AUD 0.6503 (-1.47%); NZD 0.5354 (-1.49%); USD/CHF +1.50%"
+    "event": "UK GDP (Oct) misses",
+    "result": "0.0% m/m (+0.1% exp, prior +0.2%); IP +0.3% (0.0%); mfg -0.4% (-0.1%)",
+    "impact": "GBP/USD ~1.2920 (07:30), 20-month low area; BoE hike seen near 90% (Reuters); gilt move n/v"
    },
    {
     "when": "Fri Asia",
@@ -42,33 +33,35 @@
     "impact": "JGB10Y -8bp 2.56%; AUD 0.6490 1-yr low; Katayama ready to intervene, JPY 161.5; HKMA base 4.50%"
    },
    {
-    "when": "AMC",
+    "when": "Thu AMC",
     "cat": "EARN",
     "event": "Costco Q1 FY27",
     "result": "EPS $5.66 (yr ago $4.50); revenue $75.77B",
-    "impact": "After-hours move n/v; ES -0.25%, NQ -0.53% at 04:30 GMT"
+    "impact": "After-hours move n/v"
    },
    {
-    "when": "08:30",
-    "cat": "CB",
-    "event": "SNB holds at 0%",
-    "result": "As expected (statement 08:30 GMT)",
-    "impact": "USD/CHF 0.8664 (+1.50% on day, dollar-led); SNB-specific move n/v"
+    "when": "Thu 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks: AI-funding rout",
+    "result": "S&P 7,047 (-2.91%); NDX ~-3%; SOX -4.6%; Dow: 29 of 30 lower",
+    "impact": "VIX 26.22 (+26.5%); UST bid: 10Y back to 4.92%; gold -3.4% $3,694; BTC -6.0%"
+   },
+   {
+    "when": "Thu 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Dollar: best day of the year",
+    "result": "DXY 105.76 (+1.12%); EUR 1.0758 (-1.25%); GBP 1.2904 (-1.10%)",
+    "impact": "USD/JPY 161.71 (+0.42%); AUD 0.6503 (-1.47%); NZD 0.5354 (-1.49%); USD/CHF +1.50%"
    }
   ]
  },
  "board": [
   {
    "date": "Fri, Dec 11",
-   "tag": "Next Session",
+   "tag": "Today",
    "rows": [
-    {
-     "ldn": "07:00",
-     "ny": "02:00",
-     "cat": "ECO",
-     "event": "UK GDP (Oct)",
-     "notes": "+0.1% m/m | +0.2%; 3m 0.6% | 0.7%; IP prior +0.7% (ONS 07:00)"
-    },
     {
      "ldn": "*05:00",
      "ny": "*00:00",
@@ -198,57 +191,57 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.73 · 10Y 4.88 · 30Y 5.26 · 2s10s +15bp (Asia) · JGB10Y 2.56 · gilt/Bund n/v"
+   "v": "UST 2Y 4.73 · 10Y 4.88 · 2s10s +15bp · gilt10Y 5.11 · Bund10Y 3.12 (time n/v)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0771 · GBP 1.2906 · JPY 161.53 · AUD 0.6490 · CNH 6.6827 · DXY 105.63"
+   "v": "GBP 1.2920 (07:30) · EUR 1.0766 · JPY 161.53 · AUD .6490 · CNH 6.6827 · DXY 105.63 (Asia)"
   },
   {
    "k": "VOL",
-   "v": "VIX 26.22 (Thu) · ES -0.25% · WTI 79.9 Brent 88.2 · gold ~$3,650 · skew/gamma n/v"
+   "v": "VIX n/v · SX5E fut -1.2% (06:15) · WTI 78.6 Brent 86.7 · gold ~$3,663 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.73,
+   "v": 4.727,
    "u": "%",
-   "as_of": "Fri Asia"
+   "as_of": "Fri, time n/v"
   },
   {
    "k": "UST10Y",
-   "v": 4.88,
+   "v": 4.877,
    "u": "%",
-   "as_of": "Fri Asia"
-  },
-  {
-   "k": "UST30Y",
-   "v": 5.26,
-   "u": "%",
-   "as_of": "Fri Asia"
+   "as_of": "Fri, time n/v"
   },
   {
    "k": "UST2S10S",
    "v": 15,
    "u": "bp",
-   "as_of": "Fri Asia"
+   "as_of": "Fri, time n/v"
   },
   {
-   "k": "JGB10Y",
-   "v": 2.56,
+   "k": "GILT10Y",
+   "v": 5.109,
    "u": "%",
-   "as_of": "Fri Asia"
+   "as_of": "Fri, time n/v"
   },
   {
-   "k": "EURUSD",
-   "v": 1.0771,
-   "u": null,
-   "as_of": "Fri Asia"
+   "k": "BUND10Y",
+   "v": 3.123,
+   "u": "%",
+   "as_of": "Fri, time n/v"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2906,
+   "v": 1.292,
+   "u": null,
+   "as_of": "07:30"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0766,
    "u": null,
    "as_of": "Fri Asia"
   },
@@ -256,50 +249,50 @@
    "k": "USDJPY",
    "v": 161.53,
    "u": null,
-   "as_of": "Fri Asia"
+   "as_of": "03:54"
   },
   {
    "k": "AUDUSD",
    "v": 0.649,
    "u": null,
-   "as_of": "Fri Asia"
+   "as_of": "03:54"
   },
   {
    "k": "USDCNH",
    "v": 6.6827,
    "u": null,
-   "as_of": "Fri Asia"
+   "as_of": "03:54"
   },
   {
    "k": "DXY",
    "v": 105.63,
    "u": null,
-   "as_of": "Fri Asia"
+   "as_of": "03:54"
   },
   {
-   "k": "VIX",
-   "v": 26.22,
+   "k": "WTI",
+   "v": 78.61,
    "u": null,
-   "as_of": "Thu close"
+   "as_of": "Fri, time n/v"
+  },
+  {
+   "k": "BRENT",
+   "v": 86.65,
+   "u": null,
+   "as_of": "Fri, time n/v"
+  },
+  {
+   "k": "GOLD",
+   "v": 3663,
+   "u": null,
+   "as_of": "Fri early"
   },
   {
    "k": "SPX",
    "v": 7047,
    "u": null,
    "as_of": "Thu close"
-  },
-  {
-   "k": "WTI",
-   "v": 79.9,
-   "u": null,
-   "as_of": "04:30 GMT"
-  },
-  {
-   "k": "BRENT",
-   "v": 88.19,
-   "u": null,
-   "as_of": "04:30 GMT"
   }
  ],
- "sources": "ONS, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, Babypips, TheStreet, Trading Economics, Investing.com, FXStreet/Reuters polls, InvestingLive, SquawkNews, aktiencheck, LiteFinance, Yahoo/NewsLantern"
+ "sources": "ONS via Reuters/GlobalBanking&Finance, FinScans, Newsquawk (StockNow), Investing.com, Saxo, TraderFactor, ONS, BLS, Oracle IR, Micron/Finviz, Nasdaq/Finviz, FXStreet/Reuters polls"
 }
