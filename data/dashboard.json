@@ -1,13 +1,13 @@
 {
  "session": "MON 14 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-14T14:37Z",
+ "generated_utc": "2026-12-14T15:37Z",
  "summary": {
   "regime": "Tankan +27 beat; oil +1.7% on Houthi attack and Hormuz mine claims (US denies). Oracle AMC tests AI debt; BoE/ECB/BoJ hikes seen Thu-Fri",
   "alert": "NEXT: Oracle AMC, call 22:00/17:00 · China data Tue 02:00/21:00*Mon"
  },
  "review": {
-  "date": "Fri, Dec 11 + overnight · as of 14:37 GMT",
+  "date": "Fri, Dec 11 + overnight · as of 15:37 GMT",
   "rows": [
    {
     "when": "Sun-Mon",
@@ -70,7 +70,7 @@
      "cat": "EARN",
      "imp": "H",
      "event": "Oracle Q2 FY27",
-     "notes": "Call 22:00/17:00; EPS cons $1.88, rev $21.3B (Zacks); ORCL +2.8% pre-mkt; move n/v"
+     "notes": "Call 22:00/17:00; EPS cons $1.88, rev $21.3B (Zacks); ORCL +5.4% (15:14); move n/v"
     }
    ]
   },
@@ -199,7 +199,7 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.76 · 10Y 4.89 · 2s10s +13bp (Fri) · gilt 10Y 5.03 (12:01)"
+   "v": "UST 2Y 4.75 (14:06) · 10Y 4.89 · 2s10s +12bp · gilt 10Y 5.03 (12:01)"
   },
   {
    "k": "FX",
@@ -207,39 +207,45 @@
   },
   {
    "k": "VOL",
-   "v": "VIX 23.54 +1.3% (11:13) · VIX3M 24.22 Fri · skew/gamma n/v · WTI 78.28 (12:01)"
+   "v": "VIX 22.73 -2.2% (15:14) · VIX3M 24.22 Fri · skew/gamma n/v · WTI 78.17 +1.3%"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.759,
+   "v": 4.753,
    "u": "%",
-   "as_of": "Fri close"
+   "as_of": "14:06"
   },
   {
    "k": "UST10Y",
-   "v": 4.893,
+   "v": 4.889,
    "u": "%",
-   "as_of": "Fri close"
+   "as_of": "15:14"
   },
   {
    "k": "UST2S10S",
-   "v": 13.4,
+   "v": 12,
    "u": "bp",
-   "as_of": "Fri close"
+   "as_of": "14:06"
   },
   {
    "k": "VIX",
-   "v": 23.54,
+   "v": 22.73,
    "u": null,
-   "as_of": "11:13"
+   "as_of": "15:14"
   },
   {
-   "k": "BRENT",
-   "v": 85.95,
+   "k": "SPX",
+   "v": 7104.98,
    "u": null,
-   "as_of": "11:29"
+   "as_of": "15:14"
+  },
+  {
+   "k": "WTI",
+   "v": 78.17,
+   "u": null,
+   "as_of": "15:14"
   }
  ],
  "sources": "Reuters/Investing, Saxo, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge, TipRanks, Yahoo Finance, TradingEconomics, SquawkNews, Baird Maritime, The National, PreMarketDaily, HK MoneyClub, EnergyNow, ATFX, 247WallSt"
