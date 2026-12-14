@@ -1,0 +1,282 @@
+{
+ "session": "MON 14 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-14T12:37Z",
+ "summary": {
+  "regime": "Tankan +27 beat; oil +1.7% on Houthi attack and Hormuz mine claims (US denies). Oracle AMC tests AI debt; BoE/ECB/BoJ hikes seen Thu-Fri",
+  "alert": "NEXT: Oracle AMC, call 22:00/17:00 · China data Tue 02:00/21:00*Mon"
+ },
+ "review": {
+  "date": "Fri, Dec 11 + overnight · as of 12:37 GMT",
+  "rows": [
+   {
+    "when": "Sun-Mon",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz mine claims, US denies",
+    "result": "Iran: 5 tankers ablaze after mines; CENTCOM: no ships hit (unverified)",
+    "impact": "Oil up modestly: WTI 78.28 +1.7% (12:01), Houthi claims also cited; gold -1.1%; UST 10Y 4.89"
+   },
+   {
+    "when": "Sun 23:50",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "BoJ Tankan Q4 beats",
+    "result": "Lg mfg +27 vs +26 exp | +24; lg non-mfg +36 vs +35",
+    "impact": "Nikkei +1.9%, Kospi +1.7% (Asia a.m.); USD/JPY 161.42 muted; JGBs fell; backs Dec 18 BoJ hike"
+   },
+   {
+    "when": "Fri",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Oil craters",
+    "result": "WTI 77.24 (-5.7%), Brent 84.82 (-6.0%); WTI lowest since early Aug",
+    "impact": "XLE -4.8%; UST 2Y 4.74 (-4bp), 10Y 4.88 (-5bp), 30Y 5.26; VIX 23.3 (-11%); DXY -0.16%"
+   },
+   {
+    "when": "Fri",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Chips rebound, breadth thin",
+    "result": "SPX 7,066 +0.28%; NDX +1.28%; Dow -0.31%; AVGO +8.7%, META +5.9%, MU +6.6%",
+    "impact": "SMH +3.3%, XLK +1.2%, XLC +1.3%; XLU -2.5%, staples -0.7%; RSP -0.2%, R2K -0.3%"
+   },
+   {
+    "when": "07:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "UK GDP (Oct) flat",
+    "result": "0.0% m/m vs +0.1% exp; services output -0.1%",
+    "impact": "Gilt 2Y -8bp to 4.757%, 30Y 5.503% (Jul low); BoE Dec hike odds 77% from 90%; GBP +0.3% (pm)"
+   },
+   {
+    "when": "Fri p.m.",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Senate passes CR 82-14",
+    "result": "Funds govt to Mar 19; Trump signed, no lapse",
+    "impact": "Removes weekend lapse risk; market reaction n/v"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Dec 14",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Oracle Q2 FY27",
+     "notes": "Call 22:00/17:00; EPS cons $1.88, rev $21.3B (Zacks); AI capex/debt test; move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 15",
+   "rows": [
+    {
+     "ldn": "02:00",
+     "ny": "*21:00",
+     "cat": "ECO",
+     "event": "China Nov activity data",
+     "notes": "*Mon NY; IP, retail sales, FAI, jobless; cons n/v; Trump-Xi dinner Tue night"
+    },
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK labour market",
+     "notes": "Unemp 4.6% exp | 4.6%; last jobs data before BoE; wages cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PPI (Nov)",
+     "notes": "Hdl -0.1/-0.2% m/m exp | +0.3%; core +0.2% | +0.3%; Empire 10.3 | 7.8"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 16",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK CPI (Nov)",
+     "notes": "Cons n/v (nowcast 3.9%) | 3.6% y/y; flash PMIs EZ/UK/US same day (US 14:45/09:45)"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US retail sales (Nov)",
+     "notes": "0.0% m/m exp | +0.2%; ex-autos -0.1% | +0.6%; IP 14:15/09:15"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision + minutes",
+     "notes": "Bank Rate 4.00% -> 4.25% exp; ~77-80% priced Fri (from 90%); CPI print decisive"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "Depo 2.50% -> 2.75%: 73/73 Reuters poll; presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Micron Q1 FY27",
+     "notes": "Call 21:30/16:30; memory pricing/AI capex; Nike AMC too; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25% -> 1.50%: 70/70 Reuters poll, 82% priced; time TBC; Japan CPI same day"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Quad witching + NDX recon",
+     "notes": "Quarterly expiry; NDX recon (eff. Mon Dec 21) MOC flows; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 23",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US PCE (Nov) + GDP",
+     "notes": "PCE + GDP Q3 3rd est, both 08:30 ET (BEA); PCE prior 3.8% y/y; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 24",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "RISK",
+     "event": "US bond early close",
+     "notes": "SIFMA 2pm ET; US/UK/JP shut Fri 25 Dec, UK also Mon 28; thin liquidity"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.76 (Fri) 10Y 4.89 · 2s10s +12bp (Fri) · gilt 10Y 5.03 (12:01)"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0756 -0.25% · GBP 1.2886 -0.2% · JPY 161.96 +0.4% (12:01) · AUD n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 23.54 +1.3% (11:13) · skew/gamma n/v · WTI 78.28 +1.7% (12:01)"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.76,
+   "u": "%",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.887,
+   "u": "%",
+   "as_of": "12:01"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 12,
+   "u": "bp",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.025,
+   "u": "%",
+   "as_of": "12:01"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.116,
+   "u": "%",
+   "as_of": "12:01"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.07559,
+   "u": null,
+   "as_of": "12:01"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.28856,
+   "u": null,
+   "as_of": "12:01"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.964,
+   "u": null,
+   "as_of": "12:01"
+  },
+  {
+   "k": "VIX",
+   "v": 23.54,
+   "u": null,
+   "as_of": "11:13"
+  },
+  {
+   "k": "WTI",
+   "v": 78.28,
+   "u": null,
+   "as_of": "12:01"
+  },
+  {
+   "k": "GOLD",
+   "v": 3704.5,
+   "u": null,
+   "as_of": "12:01"
+  }
+ ],
+ "sources": "Reuters/Investing, Saxo, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge, TipRanks, Yahoo Finance, TradingEconomics, SquawkNews, Baird Maritime, The National"
+}
