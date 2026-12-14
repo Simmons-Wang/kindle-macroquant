@@ -1,21 +1,21 @@
 {
  "session": "MON 14 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-14T19:37Z",
+ "generated_utc": "2026-12-14T20:37Z",
  "summary": {
-  "regime": "Dollar near YTD high; early stock rally fades (S&P -0.3% midday); Oracle AMC tests AI debt; BoE/ECB/BoJ Thu-Fri",
+  "regime": "Dollar near YTD high; early stock rally fades (S&P -0.5% midday); Oracle AMC tests AI debt; BoE/ECB/BoJ Thu-Fri",
   "alert": "NEXT: Oracle AMC, call 22:00/17:00 · China data Tue 02:00/21:00*Mon"
  },
  "review": {
-  "date": "Fri, Dec 11 + Mon · as of 19:37 GMT",
+  "date": "Fri, Dec 11 + Mon · as of 20:37 GMT",
   "rows": [
    {
-    "when": "17:00",
+    "when": "17:21",
     "cat": "RISK",
     "imp": "H",
     "event": "US early rally reverses",
-    "result": "S&P high 7,113, then 7,043 -0.3% (12:00 NY); AI capex worries",
-    "impact": "NDX -0.3% (had been >+1%); Dow -0.5%; 10Y 4.86; EUR -0.4%, GBP -0.5%; gold -1.8%; VIX 23.0"
+    "result": "S&P high 7,113, then ~7,030 -0.5% (12:21 NY); AI capex worries",
+    "impact": "NDX -0.6%; Dow -0.6%; 10Y 4.85 -5bp; DXY +0.4%; gold -1.7%; banks KRE -0.9% (19:43)"
    },
    {
     "when": "Sun-Mon",
@@ -70,7 +70,7 @@
      "cat": "EARN",
      "imp": "H",
      "event": "Oracle Q2 FY27",
-     "notes": "Call 22:00/17:00; EPS cons $1.88, rev $21.3B (Zacks); ORCL +3.7% (17:00); move n/v"
+     "notes": "Call 22:00/17:00; EPS cons $1.88, rev $21.3B (Zacks); ORCL +3.1% (17:38); move n/v"
     }
    ]
   },
@@ -199,23 +199,29 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 10Y 4.86 -3bp · gilt 10Y 4.98 -5bp · Bund 3.09 -3bp (17:00) · 2Y n/v"
+   "v": "UST 2Y 4.74 · 10Y 4.85 -5bp (17:21) · gilt 10Y 4.98 · Bund 3.09 (16:53)"
   },
   {
    "k": "FX",
-   "v": "DXY 105.8 (am) · EUR 1.0747 · GBP 1.2863 · JPY 161.75 (16:53) · AUD n/v"
+   "v": "DXY 105.92 (17:21) · EUR 1.0747 · GBP 1.2863 · JPY 161.75 (16:53) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.0 · S&P 7,043 -0.3% (17:00) · WTI 77.60 · skew/gamma n/v"
+   "v": "VIX 23.0 (17:00) · S&P ~7,030 -0.5% · WTI 77.93 (17:21) · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
-   "k": "UST10Y",
-   "v": 4.857,
+   "k": "UST2Y",
+   "v": 4.74,
    "u": "%",
-   "as_of": "17:00"
+   "as_of": "Mon"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.85,
+   "u": "%",
+   "as_of": "17:21"
   },
   {
    "k": "UST30Y",
@@ -237,9 +243,9 @@
   },
   {
    "k": "DXY",
-   "v": 105.8,
+   "v": 105.92,
    "u": null,
-   "as_of": "early Mon"
+   "as_of": "17:21"
   },
   {
    "k": "EURUSD",
@@ -267,22 +273,22 @@
   },
   {
    "k": "SPX",
-   "v": 7043,
+   "v": 7030,
    "u": null,
-   "as_of": "17:00"
+   "as_of": "17:21"
   },
   {
    "k": "WTI",
-   "v": 77.6,
+   "v": 77.93,
    "u": null,
-   "as_of": "16:53"
+   "as_of": "17:21"
   },
   {
    "k": "GOLD",
-   "v": 3663.23,
+   "v": 3682,
    "u": null,
-   "as_of": "16:53"
+   "as_of": "17:21"
   }
  ],
- "sources": "FXStreet, AP/BNN Bloomberg, Finexus, Saxo, Newsquawk, Reuters/Investing, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge, TipRanks, Yahoo Finance, TradingEconomics, SquawkNews, Baird Maritime, The National, PreMarketDaily, HK MoneyClub, EnergyNow, ATFX, 247WallSt, Motley Fool, StockNow/Newsquawk, SwissInfo/Bloomberg, EasternHerald, CapWolf"
+ "sources": "FXStreet, AP/BNN Bloomberg, Finexus, Saxo, Newsquawk, Reuters/Investing, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge, TipRanks, Yahoo Finance, TradingEconomics, SquawkNews, Baird Maritime, The National, PreMarketDaily, HK MoneyClub, EnergyNow, ATFX, 247WallSt, Motley Fool, StockNow/Newsquawk, SwissInfo/Bloomberg, EasternHerald, CapWolf, TheStreet, TradingEconomics"
 }
