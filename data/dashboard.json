@@ -1,13 +1,13 @@
 {
  "session": "MON 14 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-14T10:37Z",
+ "generated_utc": "2026-12-14T11:37Z",
  "summary": {
   "regime": "Tankan +27 beat; oil +1% off 4-month low on Houthi claims. Oracle AMC tests AI debt; BoE/ECB/BoJ all seen hiking Thu-Fri",
   "alert": "NEXT: Oracle AMC, call 22:00/17:00 · China data Tue 02:00/21:00*Mon"
  },
  "review": {
-  "date": "Fri, Dec 11 + overnight · as of 10:37 GMT",
+  "date": "Fri, Dec 11 + overnight · as of 11:37 GMT",
   "rows": [
    {
     "when": "Sun 23:50",
@@ -198,83 +198,83 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.76 10Y 4.89 · 2s10s +13bp · gilt 2Y 4.74 10Y 5.03 · Bund 3.12 (09:06)"
+   "v": "UST 2Y 4.76 10Y 4.90 (Fri) · 2s10s +12bp · gilt 2Y 4.75 10Y 5.04 (09:46)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0766 -0.1% · GBP 1.2891 -0.2% (09:35) · JPY >161.50 · AUD 0.6521 (Asia)"
+   "v": "EUR 1.0763 -0.2% · GBP 1.2886 -0.3% · JPY 161.87 +0.3% (09:46) · AUD n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 23.25 / 3M 24.22 (Fri) · skew/gamma n/v · Brent 85.97 +1.4% (09:06)"
+   "v": "VIX 23.25 / 3M 24.22 (Fri) · skew/gamma n/v · Brent 85.89 +1.3% (10:40)"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.761,
+   "v": 4.76,
    "u": "%",
-   "as_of": "09:06"
+   "as_of": "Fri close"
   },
   {
    "k": "UST10Y",
-   "v": 4.889,
+   "v": 4.9,
    "u": "%",
-   "as_of": "09:06"
+   "as_of": "Fri close"
   },
   {
    "k": "UST2S10S",
-   "v": 13,
+   "v": 12,
    "u": "bp",
-   "as_of": "09:06"
+   "as_of": "Fri close"
   },
   {
    "k": "GILT2Y",
-   "v": 4.742,
+   "v": 4.75,
    "u": "%",
-   "as_of": "09:06"
+   "as_of": "09:46"
   },
   {
    "k": "GILT10Y",
-   "v": 5.033,
+   "v": 5.04,
    "u": "%",
-   "as_of": "09:06"
-  },
-  {
-   "k": "BUND10Y",
-   "v": 3.115,
-   "u": "%",
-   "as_of": "09:06"
+   "as_of": "09:46"
   },
   {
    "k": "EURUSD",
-   "v": 1.0766,
+   "v": 1.0763,
    "u": null,
-   "as_of": "09:35"
+   "as_of": "09:46"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2891,
+   "v": 1.2886,
    "u": null,
-   "as_of": "09:35"
+   "as_of": "09:46"
   },
   {
-   "k": "AUDUSD",
-   "v": 0.6521,
+   "k": "USDJPY",
+   "v": 161.87,
    "u": null,
-   "as_of": "Asia a.m."
+   "as_of": "09:46"
+  },
+  {
+   "k": "DXY",
+   "v": 105.7,
+   "u": null,
+   "as_of": "09:46"
   },
   {
    "k": "BRENT",
-   "v": 85.97,
+   "v": 85.89,
    "u": null,
-   "as_of": "09:06"
+   "as_of": "10:40"
   },
   {
    "k": "WTI",
-   "v": 77.57,
+   "v": 78.21,
    "u": null,
-   "as_of": "09:06"
+   "as_of": "10:40"
   },
   {
    "k": "VIX",
@@ -290,10 +290,10 @@
   },
   {
    "k": "GOLD",
-   "v": 3705,
+   "v": 3706,
    "u": null,
-   "as_of": "early Mon"
+   "as_of": "09:45"
   }
  ],
- "sources": "Reuters/Investing, Saxo, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge"
+ "sources": "Reuters/Investing, Saxo, FinScans, AsianMarketSense, Strategitz, Vistap, IUX, InvestingLive, ENR, Quiver/Nasdaq, Yardeni, HeyGoTrade, ForexFundamentals, Scanalytics, NBS, BEA, BoE, ECB, BoJ, SIFMA, Oracle/Micron IR, FinanceCalendar, Newsquawk, Daily Star, DailyMarket, Business Recorder, FXStreet, portfolio-terminal, Euronews, Longbridge, TipRanks, Yahoo Finance, TradingEconomics"
 }
