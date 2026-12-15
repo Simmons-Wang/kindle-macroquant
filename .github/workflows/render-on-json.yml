@@ -1,0 +1,66 @@
+name: Render MacroQuant on JSON
+
+on:
+  push:
+    branches:
+      - gemini
+      - main
+    paths:
+      - 'data/dashboard.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: macroquant-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - name: Checkout triggering branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install fonts and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core fonts-dejavu-extra
+          pip install -q pillow
+
+      - name: Validate JSON and render
+        run: |
+          python3 -c "import json; d=json.load(open('data/dashboard.json')); assert d.get('board') and d.get('levels'), 'empty board or levels'"
+          python3 render/render.py
+
+      - name: Commit rendered outputs and history
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "macroquant-bot"
+          git config user.email "macroquant-bot@users.noreply.github.com"
+          git add out data/history
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          META=$(python3 -c "import json; d=json.load(open('data/dashboard.json')); print(f\"{d['session']} {d.get('edition', '')}\".strip())")
+          git commit -q -m "render: ${META}"
+          for i in 1 2 3; do
+            if git pull -q --rebase origin "${BRANCH}"; then :; else
+              python3 render/history.py build && git add data/history/macroquant.db && GIT_EDITOR=true git rebase --continue
+            fi
+            git push -q origin "HEAD:${BRANCH}" && exit 0
+            sleep 5
+          done
+          exit 1
