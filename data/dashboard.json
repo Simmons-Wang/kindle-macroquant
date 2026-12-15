@@ -1,21 +1,21 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T13:37Z",
+ "generated_utc": "2026-12-15T14:36Z",
  "summary": {
   "regime": "Risk-off: SPX -1.15%, Kospi -4.3%, China Nov data misses; DXY 105.9 near 21m high, 10Y 4.84; ES +0.5%. PPI -0.1% m/m in line; UK CPI Wed, BoE/ECB hikes Thu, BoJ Fri",
   "alert": "NEXT: Williams 18:15/13:15 · UK CPI Wed 07:00/02:00 · BoE/ECB Thu"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 13:40 GMT",
+  "date": "Tue 15 Dec · as of 13:50 GMT",
   "rows": [
    {
     "when": "13:30",
     "cat": "ECO",
     "imp": "H",
     "event": "US PPI (Nov)",
-    "result": "-0.1% m/m (in line) | +0.1%; y/y +5.7%; core ex food/energy/trade +0.4% m/m, 4.9% y/y",
-    "impact": "Cross-asset reaction n/v (not sourced as of 13:40); Williams 18:15/13:15 next"
+    "result": "-0.1% m/m (in line) | +0.1%; core ex food/energy +0.4% vs 0.2% exp; y/y +5.7%; core trade-ex +0.4% m/m, 4.9% y/y",
+    "impact": "Muted: 2Y 4.74 (+0.8bp), 10Y 4.875 (+0.8bp), DXY 106.03 flat; gold ~3,687-3,701, silver 42.99 (as of 13:50); fut: Dow +386, ES +86 pre-data"
    },
    {
     "when": "07:00",
@@ -192,35 +192,35 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.71 · 10Y 4.84 · 30Y 5.23 · 2s10s +13bp · JGB 2.535 · AU 4.65 · gilt/real n/v"
+   "v": "UST 2Y 4.74 · 10Y 4.875 · 30Y 5.26 (13:50) · 2s10s +13bp · JGB 2.535 · AU 4.65 · gilt/real n/v"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0738 · GBP 1.2833 (07:30) · JPY 161.82 · AUD 0.6440 · DXY 105.90 · CNH 6.706"
+   "v": "EUR 1.0722-46 · GBP 1.2814-57 · JPY 161.75-162.08 · AUD 0.6440 · DXY 106.03 (13:50) · CNH 6.706"
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · ES +0.5% (Tokyo) · Stoxx600 -0.2% (open) · WTI 77.72 · Brent 84.85 · gold 3,694 · skew/gamma n/v"
+   "v": "VIX n/v · fut: Dow +386, S&P +86, NDX +320 (pre-PPI) · WTI 77.72 · Brent 84.85 · gold ~3,690 (13:50) · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.711,
+   "v": 4.74,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:50"
   },
   {
    "k": "UST10Y",
-   "v": 4.843,
+   "v": 4.875,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:50"
   },
   {
    "k": "UST30Y",
-   "v": 5.23,
+   "v": 5.258,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:50"
   },
   {
    "k": "UST2S10S",
@@ -266,9 +266,9 @@
   },
   {
    "k": "DXY",
-   "v": 105.9,
+   "v": 106.03,
    "u": null,
-   "as_of": "Mon close"
+   "as_of": "13:50"
   },
   {
    "k": "WTI",
