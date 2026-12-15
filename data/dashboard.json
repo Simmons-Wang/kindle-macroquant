@@ -1,13 +1,13 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T15:18:00Z",
+ "generated_utc": "2026-12-15T16:46:00Z",
  "summary": {
-  "regime": "Sticky core PPI (+0.4% m/m, services +0.5%) & strong Empire Mfg (15.9) cap rebound: SPX fades to 6,967 (-0.25%), 10Y 4.87%, VIX 23.9. Williams 18:15; UK CPI Wed, BoE/ECB Thu, BoJ Fri",
-  "alert": "NEXT: Fed Williams 18:15/13:15 · UK CPI Wed 07:00/02:00 · US Retail Wed 13:30/08:30"
+  "regime": "Post-PPI fade: sticky core PPI (+0.4%, svcs +0.5%) & Empire 15.9 cap ORCL bounce; SPX 6,955 (-0.43%), NDX +0.28%, VIX 24.5, 10Y 4.87%. Williams 18:15, Trump-Xi 22:30; UK CPI Wed",
+  "alert": "NEXT: Fed Williams 18:15/13:15 · Trump-Xi G20 22:30/17:30 · UK CPI Wed 07:00"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 15:18 GMT",
+  "date": "Tue 15 Dec · as of 16:46 GMT",
   "rows": [
    {
     "when": "13:30",
@@ -15,7 +15,7 @@
     "imp": "H",
     "event": "US PPI (Nov) + Empire Mfg",
     "result": "PPI -0.1% m/m (5.7% y/y), core +0.4% (svcs +0.5%); Empire 15.9 vs 9.5",
-    "impact": "10Y +1bp to 4.87%, 2Y 4.73%; SPX fades open to 6,967 (-0.25% as of 15:16); EUR 1.0751, JPY 161.90"
+    "impact": "10Y 4.87% (+2bp), DXY 106.05; SPX fades to 6,955 (-0.43%), NDX +0.28%, VIX 24.52 as of 16:45"
    },
    {
     "when": "10:05",
@@ -23,7 +23,7 @@
     "imp": "H",
     "event": "German ZEW sentiment (Dec)",
     "result": "24.0 vs 30.8 cons | 35.6 prior; current -38.1 vs -33.2",
-    "impact": "EUR/USD dipped to 1.0733 then bounced to 1.0751 (15:15); 10Y Bund 3.093% (-3.1bp); EU stocks lower"
+    "impact": "EUR/USD rebounded to 1.0754 (+0.11%, 16:45); 10Y Bund 3.093% (-3.1bp); Stoxx 600 -0.62% early"
    },
    {
     "when": "07:00",
@@ -31,7 +31,7 @@
     "imp": "H",
     "event": "UK labour market (Oct)",
     "result": "Unemp 4.7% vs 4.6% exp; regular AWE 3.4% vs 3.6%; claimants +16.5K",
-    "impact": "GBP/USD 1.2828 (-0.16% as of 15:16); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
+    "impact": "GBP/USD 1.2838 (-0.08%, 16:45); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
    },
    {
     "when": "02:00",
@@ -70,6 +70,14 @@
      "cat": "CB",
      "event": "Fed's Williams speaks",
      "notes": "First NY Fed view since Dec 9 hike; focus on sticky services PPI"
+    },
+    {
+     "ldn": "22:30",
+     "ny": "17:30",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Trump-Xi G20 dinner",
+     "notes": "Private dinner at Florida G20; US-China trade/tariff & CNH headline risk"
     }
    ]
   },
@@ -192,15 +200,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.73 · 10Y 4.87 · 30Y 5.25 · 2s10s +14bp · real 2.77 · Gilt 4.69/4.99 (15:16)"
+   "v": "UST 2Y 4.73 · 10Y 4.87 (+2bp) · 30Y 5.25 · 2s10s +14bp · real 2.77 · Gilt 4.69/4.99 (14:00)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0751 · GBP 1.2828 · JPY 161.90 · AUD 0.6434 (15:16) · DXY/CNH n/v"
+   "v": "EUR 1.0754 · GBP 1.2838 · JPY 161.96 · AUD 0.6440 (16:45) · DXY 106.05 (14:00) · CNH n/v"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,967 (-0.25%, 15:16) · VIX 23.89 · WTI 77.22 · Brent 84.17 · term/skew/gamma n/v"
+   "v": "SPX 6,955 (-0.43%) · NDX 26,023 (+0.28%) · VIX 24.52 (16:35) · WTI 76.68 · Gold 3,696 · skew/gamma n/v"
   }
  ],
  "levels_data": [
@@ -208,25 +216,25 @@
    "k": "UST2Y",
    "v": 4.73,
    "u": "%",
-   "as_of": "15:16"
+   "as_of": "Dec 15"
   },
   {
    "k": "UST10Y",
    "v": 4.87,
    "u": "%",
-   "as_of": "15:16"
+   "as_of": "14:00"
   },
   {
    "k": "UST30Y",
    "v": 5.251,
    "u": "%",
-   "as_of": "15:16"
+   "as_of": "Dec 15"
   },
   {
    "k": "UST2S10S",
    "v": 14,
    "u": "bp",
-   "as_of": "15:16"
+   "as_of": "Dec 15"
   },
   {
    "k": "UST10Y_REAL",
@@ -254,88 +262,82 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0751,
+   "v": 1.0754,
    "u": null,
-   "as_of": "15:15"
+   "as_of": "16:45"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2828,
+   "v": 1.2838,
    "u": null,
-   "as_of": "15:16"
+   "as_of": "16:45"
   },
   {
    "k": "USDJPY",
-   "v": 161.9,
+   "v": 161.96,
    "u": null,
-   "as_of": "15:16"
+   "as_of": "16:45"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6434,
+   "v": 0.644,
    "u": null,
-   "as_of": "15:16"
+   "as_of": "16:45"
+  },
+  {
+   "k": "DXY",
+   "v": 106.05,
+   "u": null,
+   "as_of": "14:00"
   },
   {
    "k": "SPX",
-   "v": 6967.34,
+   "v": 6954.61,
    "u": null,
-   "as_of": "15:16"
+   "as_of": "16:45"
+  },
+  {
+   "k": "NDX",
+   "v": 26023.42,
+   "u": null,
+   "as_of": "16:45"
   },
   {
    "k": "VIX",
-   "v": 23.89,
+   "v": 24.52,
    "u": null,
-   "as_of": "Dec 15"
+   "as_of": "16:35"
   },
   {
    "k": "WTI",
-   "v": 77.22,
+   "v": 76.68,
    "u": null,
-   "as_of": "Dec 15"
-  },
-  {
-   "k": "BRENT",
-   "v": 84.17,
-   "u": null,
-   "as_of": "Dec 15"
+   "as_of": "14:00"
   },
   {
    "k": "GOLD",
-   "v": 3700.72,
+   "v": 3695.6,
    "u": null,
-   "as_of": "Dec 15"
+   "as_of": "14:00"
   }
  ],
- "sources": "BLS, NY Fed/StockAnalysis, Zacks, TokenPost, Trading Economics, Investing.com, STL.News",
+ "sources": "Google Finance, StockTitan, TheStreet, Fortune, BLS, Zacks, Trading Economics",
  "source_log": [
   {
-   "item": "US PPI (Nov 2026) official release",
-   "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+   "item": "SPX, NDX, VIX, G10 FX live quotes",
+   "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
   },
   {
-   "item": "NY Fed Empire State Mfg (Dec 2026)",
-   "url": "https://stockanalysis.com/news/empire-state-manufacturing-index-december-2026/"
+   "item": "US midday equity fade & ORCL +8.8%",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
   },
   {
-   "item": "PPI & Empire Mfg wrap, UST 2Y/10Y/30Y",
-   "url": "https://www.zacks.com/stock/news/3045643/ppi-advances-slower-empire-state-stronger"
+   "item": "UST 10Y 4.87%, DXY 106.05, WTI 76.68, Gold 3,695.60, Trump-Xi 17:30 ET",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
   },
   {
-   "item": "UST 10Y +1bp to 4.87% post-PPI",
-   "url": "https://www.tokenpost.com/news/investing/75588"
-  },
-  {
-   "item": "UST yields & 10Y TIPS",
-   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-  },
-  {
-   "item": "VIX Dec 15",
-   "url": "https://www.investing.com/indices/volatility-s-p-500-historical-data"
-  },
-  {
-   "item": "WTI, Brent, Gold, Asia/EU benchmarks",
-   "url": "https://www.stl.news/stock-market-today-update-december-15-2026-830-am-et/"
+   "item": "Stoxx 600 -0.62% & FTSE 100 -0.67% early",
+   "url": "https://fortune.com/2026/12/15/companies-targeted-in-ai-cyber-attacks/"
   }
  ]
 }
