@@ -7,31 +7,45 @@ Layout: header · regime/alert banner · previous-session review · date-grouped
 Usage: python3 render/render.py [--data data/dashboard.json] [--out out]
 Writes out/dashboard.png, out/dashboard.html and out/meta.txt.
 Auto-shrinks the type scale until everything fits on one screen; exits 2 if it cannot.
+Uses Playwright when installed, and falls back to local Chromium/Chrome via CDP otherwise.
 """
 import argparse
+import base64
 import datetime as dt
 import html
 import json
+import os
 import pathlib
+import shutil
+import socket
+import struct
+import subprocess
 import sys
+import tempfile
+import time
+import urllib.request
 from zoneinfo import ZoneInfo
 
 from PIL import Image
-from playwright.sync_api import sync_playwright
+
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:
+    sync_playwright = None
 
 W, H = 600, 800
 FOOTER_H = 14            # bottom strip left for the Kindle's own battery / fetch-time overlay
 LDN = ZoneInfo("Europe/London")
 NY = ZoneInfo("America/New_York")
 
-# Publishing schedule (London time) — keep in sync with the scheduled tasks (as changed on 2026-11-20).
-#   Mon–Fri: full AM 06:06, LIVE 08:06, LIVE :36 hourly 08:36–20:36 and 22:36, full PM 21:36 (Mon–Thu).
+# Publishing schedule (London time) — keep in sync with the Gemini scheduled tasks.
+#   Mon–Fri: full AM 06:06, LIVE every 2h 08:36–22:36, full PM 21:36 (Mon–Thu).
 #   Sat: none.  Sun: full PM 21:36.
 def runs_for(day):
     """List of (hh, mm) run start times (London) on a given date."""
     wd = day.weekday()
     if wd <= 4:
-        runs = [(6, 6), (8, 6)] + [(h, 36) for h in range(8, 21)] + [(22, 36)]
+        runs = [(6, 6)] + [(h, 36) for h in range(8, 23, 2)]
         if wd <= 3:
             runs.append((21, 36))
     elif wd == 6:
@@ -41,7 +55,7 @@ def runs_for(day):
     return sorted(runs)
 
 
-FETCH_LAG_MIN = 15       # Kindle wakes this long after a scheduled run starts
+FETCH_LAG_MIN = 25       # Kindle wakes this long after a scheduled run starts (buffer for approx trigger + Actions render)
 
 
 # Monochrome stand-ins for the colour dots: shape + label
@@ -186,6 +200,157 @@ def next_fetch_epoch(now_utc):
     return int((now_utc + dt.timedelta(hours=12)).timestamp())
 
 
+def _render_playwright(doc, png_tmp):
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
+        pg.set_content(doc, wait_until="load")
+        s, fitted, h = 1.32, False, 0  # grow type when there is room, shrink until it fits
+        while s >= 0.80:
+            pg.evaluate(f"document.documentElement.style.setProperty('--s','{s:.2f}')")
+            h = pg.evaluate("document.getElementById('root').scrollHeight")
+            if h <= H - FOOTER_H:
+                fitted = True
+                break
+            s -= 0.02
+        pg.screenshot(path=str(png_tmp), clip={"x": 0, "y": 0, "width": W, "height": H})
+        b.close()
+    return s, h, fitted
+
+
+def _render_cdp(doc, png_tmp):
+    """Zero-dependency headless Chromium renderer via Chrome DevTools Protocol."""
+    chrome = shutil.which("chromium") or shutil.which("google-chrome") or shutil.which("chromium-browser")
+    if not chrome:
+        raise RuntimeError("Neither playwright nor chromium/google-chrome is available")
+    with socket.socket() as sock_probe:
+        sock_probe.bind(("127.0.0.1", 0))
+        port = sock_probe.getsockname()[1]
+    tmpdir = tempfile.mkdtemp(prefix="mq_chrome_")
+    html_path = os.path.join(tmpdir, "dashboard.html")
+    pathlib.Path(html_path).write_text(doc, encoding="utf-8")
+    proc = subprocess.Popen(
+        [chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage",
+         f"--remote-debugging-port={port}", f"--user-data-dir={tmpdir}/profile",
+         f"--window-size={W},{H}", "--hide-scrollbars", f"file://{html_path}"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+    )
+    try:
+        ws_url = None
+        for _ in range(50):
+            try:
+                with urllib.request.urlopen(f"http://127.0.0.1:{port}/json", timeout=1) as r:
+                    for t in json.loads(r.read().decode()):
+                        if t.get("type") == "page" and t.get("webSocketDebuggerUrl"):
+                            ws_url = t["webSocketDebuggerUrl"]
+                            break
+                if ws_url:
+                    break
+            except Exception:
+                time.sleep(0.1)
+        if not ws_url:
+            raise RuntimeError("Chromium CDP endpoint did not start")
+
+        host_port, path = ws_url.replace("ws://", "").split("/", 1)
+        host, p_str = host_port.split(":")
+        sock = socket.create_connection((host, int(p_str)), timeout=20)
+        key = base64.b64encode(os.urandom(16)).decode()
+        sock.sendall((
+            f"GET /{path} HTTP/1.1\r\nHost: {host_port}\r\nUpgrade: websocket\r\n"
+            f"Connection: Upgrade\r\nSec-WebSocket-Key: {key}\r\nSec-WebSocket-Version: 13\r\n\r\n"
+        ).encode())
+        buf = b""
+        while b"\r\n\r\n" not in buf:
+            buf += sock.recv(4096)
+        rem = buf.split(b"\r\n\r\n", 1)[1]
+
+        def recv_exact(n):
+            nonlocal rem
+            while len(rem) < n:
+                chunk = sock.recv(65536)
+                if not chunk:
+                    raise EOFError("WebSocket closed")
+                rem += chunk
+            out_b, rem = rem[:n], rem[n:]
+            return out_b
+
+        def ws_send(obj):
+            data = json.dumps(obj).encode()
+            mask = os.urandom(4)
+            hdr = bytearray([0x81])
+            n = len(data)
+            if n < 126:
+                hdr.append(0x80 | n)
+            elif n < 65536:
+                hdr.append(0x80 | 126)
+                hdr += struct.pack("!H", n)
+            else:
+                hdr.append(0x80 | 127)
+                hdr += struct.pack("!Q", n)
+            hdr += mask
+            sock.sendall(bytes(hdr) + bytes(b ^ mask[i % 4] for i, b in enumerate(data)))
+
+        def ws_recv():
+            chunks = []
+            while True:
+                b1, b2 = recv_exact(2)
+                fin = bool(b1 & 0x80)
+                opcode = b1 & 0x0F
+                n = b2 & 0x7F
+                if n == 126:
+                    n = struct.unpack("!H", recv_exact(2))[0]
+                elif n == 127:
+                    n = struct.unpack("!Q", recv_exact(8))[0]
+                payload = recv_exact(n)
+                if opcode in (0x01, 0x00):
+                    chunks.append(payload)
+                    if fin:
+                        return json.loads(b"".join(chunks).decode())
+                elif opcode == 0x08:
+                    raise EOFError("WebSocket closed by Chromium")
+
+        mid = 0
+        def cdp(method, params=None):
+            nonlocal mid
+            mid += 1
+            ws_send({"id": mid, "method": method, "params": params or {}})
+            while True:
+                msg = ws_recv()
+                if msg.get("id") == mid:
+                    if "error" in msg:
+                        raise RuntimeError(f"CDP error: {msg['error']}")
+                    return msg.get("result", {})
+
+        cdp("Emulation.setDeviceMetricsOverride", {"width": W, "height": H, "deviceScaleFactor": 1, "mobile": False})
+        for _ in range(30):
+            st = cdp("Runtime.evaluate", {"expression": "document.readyState", "returnByValue": True})
+            if st.get("result", {}).get("value") == "complete":
+                break
+            time.sleep(0.05)
+
+        s, fitted, h = 1.32, False, 0
+        while s >= 0.80:
+            cdp("Runtime.evaluate", {"expression": f"document.documentElement.style.setProperty('--s','{s:.2f}')"})
+            res = cdp("Runtime.evaluate", {"expression": "document.getElementById('root').scrollHeight", "returnByValue": True})
+            h = int(res["result"]["value"])
+            if h <= H - FOOTER_H:
+                fitted = True
+                break
+            s -= 0.02
+
+        shot = cdp("Page.captureScreenshot", {"format": "png", "clip": {"x": 0, "y": 0, "width": W, "height": H, "scale": 1}})
+        pathlib.Path(png_tmp).write_bytes(base64.b64decode(shot["data"]))
+        sock.close()
+        return s, h, fitted
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=3)
+        except Exception:
+            proc.kill()
+        shutil.rmtree(tmpdir, ignore_errors=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data/dashboard.json")
@@ -198,21 +363,11 @@ def main():
     doc = build_html(d)
     (out / "dashboard.html").write_text(doc, encoding="utf-8")
 
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
-        pg.set_content(doc, wait_until="load")
-        s, fitted = 1.32, False  # grow type when there is room, shrink until it fits
-        while s >= 0.80:
-            pg.evaluate(f"document.documentElement.style.setProperty('--s','{s:.2f}')")
-            h = pg.evaluate("document.getElementById('root').scrollHeight")
-            if h <= H - FOOTER_H:
-                fitted = True
-                break
-            s -= 0.02
-        png_tmp = out / "_raw.png"
-        pg.screenshot(path=str(png_tmp), clip={"x": 0, "y": 0, "width": W, "height": H})
-        b.close()
+    png_tmp = out / "_raw.png"
+    if sync_playwright is not None:
+        s, h, fitted = _render_playwright(doc, png_tmp)
+    else:
+        s, h, fitted = _render_cdp(doc, png_tmp)
 
     img = Image.open(png_tmp).convert("L")
     img = img.point(lambda v: min(255, round(v / 17) * 17))  # 16 grey levels, no dithering
