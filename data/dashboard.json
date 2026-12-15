@@ -1,14 +1,22 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T10:37Z",
+ "generated_utc": "2026-12-15T13:37Z",
  "summary": {
-  "regime": "Risk-off: SPX -1.15%, Kospi -4.3%, China Nov data misses; DXY 105.9 near 21m high, 10Y 4.84; ES +0.5%. PPI today, UK CPI Wed, BoE/ECB hikes Thu, BoJ Fri",
-  "alert": "NEXT: US PPI 13:30/08:30 · Williams 18:15/13:15 · UK CPI Wed 07:00/02:00"
+  "regime": "Risk-off: SPX -1.15%, Kospi -4.3%, China Nov data misses; DXY 105.9 near 21m high, 10Y 4.84; ES +0.5%. PPI -0.1% m/m in line; UK CPI Wed, BoE/ECB hikes Thu, BoJ Fri",
+  "alert": "NEXT: Williams 18:15/13:15 · UK CPI Wed 07:00/02:00 · BoE/ECB Thu"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 10:40 GMT",
+  "date": "Tue 15 Dec · as of 13:40 GMT",
   "rows": [
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US PPI (Nov)",
+    "result": "-0.1% m/m (in line) | +0.1%; y/y +5.7%; core ex food/energy/trade +0.4% m/m, 4.9% y/y",
+    "impact": "Cross-asset reaction n/v (not sourced as of 13:40); Williams 18:15/13:15 next"
+   },
    {
     "when": "07:00",
     "cat": "ECO",
@@ -48,13 +56,6 @@
     "event": "Oracle Q2 FY27 beats",
     "result": "Rev $22.09B vs $21.31B; EPS $2.04 vs $1.89; OCI ~$10B vs $9.06B est",
     "impact": "ORCL +1.7% AH (AP) to ~+6% (Saxo) after +1.5% session; S&P fut +0.5% by Tokyo a.m."
-   },
-   {
-    "when": "Intraday",
-    "cat": "EARN",
-    "event": "BMY stroke-trial miss",
-    "result": "Milvexian stroke trial disappointed; BMY closed -8.4%",
-    "impact": "Pharma drag alongside banks (JPM -2.9%, 18.7% below summer high) in broad selloff"
    }
   ]
  },
@@ -63,14 +64,6 @@
    "date": "Tue, Dec 15",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "13:30",
-     "ny": "08:30",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "US PPI (Nov)",
-     "notes": "-0.2% m/m exp | +0.3%; y/y 5.9% | 6.5%; core +0.2% | +0.3%; Empire 10.3 | 7.8"
-    },
     {
      "ldn": "18:15",
      "ny": "13:15",
