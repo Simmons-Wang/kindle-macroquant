@@ -32,11 +32,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install fonts and Pillow
+      - name: Install fonts, Pillow and Playwright
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-dejavu-core fonts-dejavu-extra
-          pip install -q pillow
+          pip install -q pillow playwright
+          python -m playwright install --with-deps chromium
 
       - name: Validate JSON and render
         run: |
