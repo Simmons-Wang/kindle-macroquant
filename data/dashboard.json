@@ -1,21 +1,29 @@
 {
- "session": "TUE 15 DEC 2026",
- "edition": "LIVE",
- "generated_utc": "2026-12-15T20:43:00Z",
+ "session": "WED 16 DEC 2026",
+ "edition": "PM",
+ "generated_utc": "2026-12-15T22:32:00Z",
  "summary": {
-  "regime": "Pre-close: hawkish Williams ('further tightening' in 2027, 2% CPI in 2029) & core PPI keep US stocks red: SPX 6,929 (-0.79%), Dow -1.17%, NDX -0.13%, VIX eases to 24.28; FTSE -1.4%. Trump-Xi 22:30",
-  "alert": "NEXT: Trump-Xi G20 dinner 22:30/17:30 · UK CPI Wed 07:00/02:00 · US retail sales Wed 13:30"
+  "regime": "Tue close: hawkish Williams ('further tightening' in 2027) & sticky core PPI sink stocks into bell — SPX 6,893 (-1.3%), Dow -1.6% (YTD erased), VIX 25.4; 2s10s +16bp. Wed: UK CPI, PMIs, US retail sales",
+  "alert": "NEXT: UK CPI 07:00/02:00 · Flash PMIs 09:00-14:45 · US retail sales 13:30/08:30 · Trump-Xi dinner ongoing"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 20:43 GMT",
+  "date": "Tue 15 Dec · US close (22:32 GMT)",
   "rows": [
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks sink into close",
+    "result": "SPX 6,893.46 (-1.30%); Dow 47,713.51 (-1.62%, YTD erased); NDX -0.86%; R2K -1.34%",
+    "impact": "VIX jumps to 25.40 (+3.2%); NVDA hits annual low despite ORCL ~10% jump; Trump-Xi dinner 22:30"
+   },
    {
     "when": "18:15",
     "cat": "CB",
     "imp": "H",
-    "event": "Fed's Williams speaks",
-    "result": "Signals 'some further tightening' in 2027; 2% CPI not until 2029 (2.5% in '27); GDP 2.75-3.0%",
-    "impact": "Pre-close (20:38): SPX 6,929 (-0.79%), Dow -1.17%, NDX -0.13%; VIX eases to 24.28 (-1.3%)"
+    "event": "Fed's Williams signals 2027 hikes",
+    "result": "Sees 'some further tightening' in 2027; 2% CPI not until 2029 (2.5% in '27); GDP 2.75-3.0%",
+    "impact": "UST 10Y closes 4.873% (+1.4bp), 2Y 4.713% (-2.3bp), 2s10s +16bp; EUR 1.0763 (+0.2%)"
    },
    {
     "when": "16:35",
@@ -23,7 +31,7 @@
     "imp": "H",
     "event": "European stocks close >1% lower",
     "result": "FTSE 100 10,604.86 (-1.42%); STOXX 600 634.71 (-1.16%)",
-    "impact": "Post-PPI/ZEW drag; EUR/USD firmer at 1.0771 (+0.26%), GBP flat 1.2849 at 20:40"
+    "impact": "10Y Bund 3.093% (-3.1bp); UK 2Y/10Y gilt 4.69%/4.99%; GBP flat 1.2849 at 22:30"
    },
    {
     "when": "13:30",
@@ -31,23 +39,15 @@
     "imp": "H",
     "event": "US PPI (Nov) + Empire Mfg",
     "result": "PPI -0.1% m/m (5.7% y/y), core +0.4% (svcs +0.5%); Empire 15.9 vs 9.5",
-    "impact": "2Y 4.74% (+1bp), 10Y 4.86-4.88%, DXY 106.03; early ORCL (+10.8%) bounce fades"
+    "impact": "Sticky services PPI capped early ORCL bounce; DXY steady 106.03; gold ~$3,696-3,701"
    },
    {
     "when": "10:05",
     "cat": "ECO",
     "imp": "H",
-    "event": "German ZEW sentiment (Dec)",
-    "result": "24.0 vs 30.8 cons | 35.6 prior; current -38.1 vs -33.2",
-    "impact": "10Y Bund 3.093% (-3.1bp); EUR/USD recovers to 1.0771 (+0.26%, 20:40)"
-   },
-   {
-    "when": "07:00",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "UK labour market (Oct)",
-    "result": "Unemp 4.7% vs 4.6% exp; regular AWE 3.4% vs 3.6%; claimants +16.5K",
-    "impact": "GBP/USD 1.2849 (flat, 20:40); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
+    "event": "German ZEW + UK labour (Oct)",
+    "result": "ZEW 24.0 vs 30.8 (prior 35.6); UK unemp 4.7% vs 4.6%, AWE 3.4% vs 3.6%",
+    "impact": "Soft EU/UK data kept Bund/gilt bids; BoE Thu 25bp hike ~72% priced ahead of Wed UK CPI"
    },
    {
     "when": "02:00",
@@ -61,21 +61,8 @@
  },
  "board": [
   {
-   "date": "Tue, Dec 15",
-   "tag": "Today",
-   "rows": [
-    {
-     "ldn": "22:30",
-     "ny": "17:30",
-     "cat": "RISK",
-     "imp": "H",
-     "event": "Trump-Xi G20 dinner",
-     "notes": "Private dinner at Florida G20; US-China trade/tariff & CNH headline risk"
-    }
-   ]
-  },
-  {
    "date": "Wed, Dec 16",
+   "tag": "Today",
    "rows": [
     {
      "ldn": "07:00",
@@ -83,7 +70,14 @@
      "cat": "ECO",
      "imp": "H",
      "event": "UK CPI (Nov)",
-     "notes": "3.7% y/y exp | 3.6%; last print before BoE; flash PMIs same day (time n/v)"
+     "notes": "3.7% y/y exp | 3.6%; core 2.9% | 2.8%; last print before BoE Thu"
+    },
+    {
+     "ldn": "09:00",
+     "ny": "04:00",
+     "cat": "ECO",
+     "event": "EZ / UK / US Flash PMIs (Dec)",
+     "notes": "EZ 09:00 (51.9 prior), UK 09:30, US 14:45/09:45 (53.7 prior); cons n/v"
     },
     {
      "ldn": "13:30",
@@ -92,6 +86,13 @@
      "imp": "H",
      "event": "US retail sales (Nov)",
      "notes": "0.0% m/m exp | +0.2%; ex-autos -0.1% | +0.6%; control +0.4% | +0.6%"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Lennar Q4 FY26",
+     "notes": "After close (call Thu 11:00 ET); housing/high-rate bellwether; est n/v"
     }
    ]
   },
@@ -193,27 +194,27 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.74 · 10Y 4.86 · 30Y 5.25 · 2s10s +12bp · real 2.77 · Gilt 4.69/4.99 (Dec 15)"
+   "v": "UST 2Y 4.71 (-2bp) · 10Y 4.87 (+1bp) · 30Y 5.25 · 2s10s +16bp · real 2.77 · Gilt 4.69/4.99"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0771 · GBP 1.2849 · JPY 161.78 · AUD 0.6440 (20:40) · DXY 106.03 · CNH n/v"
+   "v": "EUR 1.0763 · GBP 1.2849 · JPY 161.82 · AUD 0.6439 (22:30) · DXY 106.03 · CNH n/v"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,929 (-0.8%) · NDX 25,918 (-0.1%) · VIX 24.28 (20:21) · Brent 83.52 · skew/gamma n/v"
+   "v": "SPX 6,893 (-1.3%) · NDX 25,728 (-0.9%) · VIX 25.40 (+3.2%) · Brent 83.52 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.74,
+   "v": 4.713,
    "u": "%",
    "as_of": "Dec 15"
   },
   {
    "k": "UST10Y",
-   "v": 4.862,
+   "v": 4.873,
    "u": "%",
    "as_of": "Dec 15"
   },
@@ -225,7 +226,7 @@
   },
   {
    "k": "UST2S10S",
-   "v": 12,
+   "v": 16,
    "u": "bp",
    "as_of": "Dec 15"
   },
@@ -255,27 +256,27 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0771,
+   "v": 1.0763,
    "u": null,
-   "as_of": "20:40"
+   "as_of": "22:30"
   },
   {
    "k": "GBPUSD",
    "v": 1.2849,
    "u": null,
-   "as_of": "20:40"
+   "as_of": "22:30"
   },
   {
    "k": "USDJPY",
-   "v": 161.78,
+   "v": 161.82,
    "u": null,
-   "as_of": "20:40"
+   "as_of": "22:30"
   },
   {
    "k": "AUDUSD",
-   "v": 0.644,
+   "v": 0.6439,
    "u": null,
-   "as_of": "20:40"
+   "as_of": "22:30"
   },
   {
    "k": "DXY",
@@ -285,39 +286,45 @@
   },
   {
    "k": "SPX",
-   "v": 6929.06,
+   "v": 6893.46,
    "u": null,
-   "as_of": "20:38"
+   "as_of": "Dec 15"
   },
   {
    "k": "NDX",
-   "v": 25918.15,
+   "v": 25728.48,
    "u": null,
-   "as_of": "20:40"
+   "as_of": "Dec 15"
   },
   {
    "k": "DJI",
-   "v": 47932.89,
+   "v": 47713.51,
    "u": null,
-   "as_of": "20:31"
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "RUT",
+   "v": 2585.55,
+   "u": null,
+   "as_of": "Dec 15"
   },
   {
    "k": "VIX",
-   "v": 24.28,
+   "v": 25.4,
    "u": null,
-   "as_of": "20:21"
+   "as_of": "Dec 15"
   },
   {
    "k": "FTSE100",
    "v": 10604.86,
    "u": null,
-   "as_of": "16:35"
+   "as_of": "Dec 15"
   },
   {
    "k": "STOXX600",
    "v": 634.71,
    "u": null,
-   "as_of": "17:00"
+   "as_of": "Dec 15"
   },
   {
    "k": "BRENT",
@@ -329,44 +336,48 @@
    "k": "WTI",
    "v": 76.68,
    "u": null,
-   "as_of": "14:00"
+   "as_of": "Dec 15"
   },
   {
    "k": "GOLD",
    "v": 3695.6,
    "u": null,
-   "as_of": "14:00"
+   "as_of": "Dec 15"
   }
  ],
- "sources": "Google Finance, Reuters/StreetInsider, BreakingTheNews, StockTitan, FXEmpire, Investing.com, OilPriceAPI, Fidelity/Reuters",
+ "sources": "Google Finance, AP, Motley Fool, Reuters/StreetInsider, Investing.com, S&P Global, TIOmarkets, ScanX",
  "source_log": [
+  {
+   "item": "US equity close Dec 15: SPX 6,893.46 (-1.30%), Dow 47,713.51 (-1.62%, YTD erased), NVDA annual low",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/"
+  },
+  {
+   "item": "AP US stock index closes Dec 15",
+   "url": "https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-12152026/616-558a4f8e-6ccf-40b6-8cbb-cc9eca4ebaa3"
+  },
+  {
+   "item": "UST 10Y close 4.873% (+1.4bp) Dec 15",
+   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+  },
+  {
+   "item": "UST 2Y close 4.713% (-2.3bp) Dec 15",
+   "url": "https://www.investing.com/rates-bonds/u.s.-2-year-bond-yield-historical-data"
+  },
   {
    "item": "Fed's Williams remarks on 2027 tightening, 2% CPI by 2029, GDP 2.75-3.0%",
    "url": "https://www.streetinsider.com/Reuters/Feds+Williams+says+some+further+tightening+of+US+monetary+policy+likely/27478186.html"
   },
   {
-   "item": "Williams prepared remarks at GIC Symposium",
-   "url": "https://breakingthenews.net/Article/Fed's-Williams-signals-further-rate-hikes-in-2027/67779908"
+   "item": "UK CPI Nov 2026 preview (3.7% headline, 2.9% core)",
+   "url": "https://tiomarkets.com/article/uk-cpi-report-preview-november-2026"
   },
   {
-   "item": "US afternoon equities & ORCL +10.8% live updates",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
+   "item": "S&P Global Flash PMI Dec 16 schedule (EZ 09:00, UK 09:30, US 14:45 UTC)",
+   "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
   },
   {
-   "item": "UST 2Y 4.74%, DXY 106.03 post-PPI",
-   "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502"
-  },
-  {
-   "item": "UST 10Y 4.862% Dec 15",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
-  },
-  {
-   "item": "Brent crude $83.52/bbl Dec 15",
-   "url": "https://www.oilpriceapi.com/live/brent-crude-oil-price"
-  },
-  {
-   "item": "Trump-Xi G20 dinner & summit trade backdrop",
-   "url": "https://www.fidelity.com/news/article/top-news/202612150749RTRSNEWSCOMBINED_KCN3XK0QJ-OUSBS_1"
+   "item": "Lennar Q4 2026 earnings AMC Dec 16",
+   "url": "https://scanx.trade/stock-market-news/companies/lennar-release-q4-2026-earnings-december-16-host-call-next-day/57793127"
   }
  ]
 }
