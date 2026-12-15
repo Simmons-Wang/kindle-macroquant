@@ -1,0 +1,383 @@
+{
+ "session": "WED 16 DEC 2026",
+ "edition": "PM",
+ "generated_utc": "2026-12-15T22:32:00Z",
+ "summary": {
+  "regime": "Tue close: hawkish Williams ('further tightening' in 2027) & sticky core PPI sink stocks into bell — SPX 6,893 (-1.3%), Dow -1.6% (YTD erased), VIX 25.4; 2s10s +16bp. Wed: UK CPI, PMIs, US retail sales",
+  "alert": "NEXT: UK CPI 07:00/02:00 · Flash PMIs 09:00-14:45 · US retail sales 13:30/08:30 · Trump-Xi dinner ongoing"
+ },
+ "review": {
+  "date": "Tue 15 Dec · US close (22:32 GMT)",
+  "rows": [
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US stocks sink into close",
+    "result": "SPX 6,893.46 (-1.30%); Dow 47,713.51 (-1.62%, YTD erased); NDX -0.86%; R2K -1.34%",
+    "impact": "VIX jumps to 25.40 (+3.2%); NVDA hits annual low despite ORCL ~10% jump; Trump-Xi dinner 22:30"
+   },
+   {
+    "when": "18:15",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed's Williams signals 2027 hikes",
+    "result": "Sees 'some further tightening' in 2027; 2% CPI not until 2029 (2.5% in '27); GDP 2.75-3.0%",
+    "impact": "UST 10Y closes 4.873% (+1.4bp), 2Y 4.713% (-2.3bp), 2s10s +16bp; EUR 1.0763 (+0.2%)"
+   },
+   {
+    "when": "16:35",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "European stocks close >1% lower",
+    "result": "FTSE 100 10,604.86 (-1.42%); STOXX 600 634.71 (-1.16%)",
+    "impact": "10Y Bund 3.093% (-3.1bp); UK 2Y/10Y gilt 4.69%/4.99%; GBP flat 1.2849 at 22:30"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US PPI (Nov) + Empire Mfg",
+    "result": "PPI -0.1% m/m (5.7% y/y), core +0.4% (svcs +0.5%); Empire 15.9 vs 9.5",
+    "impact": "Sticky services PPI capped early ORCL bounce; DXY steady 106.03; gold ~$3,696-3,701"
+   },
+   {
+    "when": "10:05",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "German ZEW + UK labour (Oct)",
+    "result": "ZEW 24.0 vs 30.8 (prior 35.6); UK unemp 4.7% vs 4.6%, AWE 3.4% vs 3.6%",
+    "impact": "Soft EU/UK data kept Bund/gilt bids; BoE Thu 25bp hike ~72% priced ahead of Wed UK CPI"
+   },
+   {
+    "when": "02:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "China Nov activity misses",
+    "result": "IP +4.6% vs 5.0% exp; retail +0.5% vs 0.7%; FAI ytd -8.9%",
+    "impact": "KOSPI -4% (<5,000, SK Hynix), Asia ex-JP -1.9%; Brent slides to $83.52 (lowest since Aug)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Dec 16",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK CPI (Nov)",
+     "notes": "3.7% y/y exp | 3.6%; core 2.9% | 2.8%; last print before BoE Thu"
+    },
+    {
+     "ldn": "09:00",
+     "ny": "04:00",
+     "cat": "ECO",
+     "event": "EZ / UK / US Flash PMIs (Dec)",
+     "notes": "EZ 09:00 (51.9 prior), UK 09:30, US 14:45/09:45 (53.7 prior); cons n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US retail sales (Nov)",
+     "notes": "0.0% m/m exp | +0.2%; ex-autos -0.1% | +0.6%; control +0.4% | +0.6%"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Lennar Q4 FY26",
+     "notes": "After close (call Thu 11:00 ET); housing/high-rate bellwether; est n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision + minutes",
+     "notes": "4.00% -> 4.25% exp; vote 8-0-1 exp | 9-0-0; ~72% priced (Barchart)"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "MRO 2.65% -> 2.90% exp (99% priced); Lagarde presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Micron Q1 FY27",
+     "notes": "16:00 ET (21:00 LDN); EPS est $38.28, rev $61.83B (Newsquawk); AI memory bellwether"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Nike Q2 FY27",
+     "notes": "16:15 ET (21:15 LDN); EPS est $0.39, rev $11.15B (Newsquawk); ACN BMO same day"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25% -> 1.50%: 97% priced; Ueda presser after; Japan CPI same day"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Quad witching",
+     "notes": "Quarterly options/futures expiry; MOC flows; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 23",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Nov) + Q3 GDP 3rd",
+     "notes": "Prior PCE 3.8% y/y; cons n/v; holiday-thin liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 24",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US stocks early close",
+     "notes": "Christmas Eve 1pm ET close; thin liquidity; bond early close n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 25",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Christmas: US markets shut",
+     "notes": "US stock markets closed; UK/EU closures n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.71 (-2bp) · 10Y 4.87 (+1bp) · 30Y 5.25 · 2s10s +16bp · real 2.77 · Gilt 4.69/4.99"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0763 · GBP 1.2849 · JPY 161.82 · AUD 0.6439 (22:30) · DXY 106.03 · CNH n/v"
+  },
+  {
+   "k": "VOL",
+   "v": "SPX 6,893 (-1.3%) · NDX 25,728 (-0.9%) · VIX 25.40 (+3.2%) · Brent 83.52 · skew/gamma n/v"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.713,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.873,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.251,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 16,
+   "u": "bp",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.77,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GILT2Y",
+   "v": 4.69,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 4.99,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.093,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0763,
+   "u": null,
+   "as_of": "22:30"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2849,
+   "u": null,
+   "as_of": "22:30"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.82,
+   "u": null,
+   "as_of": "22:30"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6439,
+   "u": null,
+   "as_of": "22:30"
+  },
+  {
+   "k": "DXY",
+   "v": 106.03,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "SPX",
+   "v": 6893.46,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "NDX",
+   "v": 25728.48,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "DJI",
+   "v": 47713.51,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "RUT",
+   "v": 2585.55,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "VIX",
+   "v": 25.4,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "FTSE100",
+   "v": 10604.86,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "STOXX600",
+   "v": 634.71,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "BRENT",
+   "v": 83.52,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "WTI",
+   "v": 76.68,
+   "u": null,
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GOLD",
+   "v": 3695.6,
+   "u": null,
+   "as_of": "Dec 15"
+  }
+ ],
+ "sources": "Google Finance, AP, Motley Fool, Reuters/StreetInsider, Investing.com, S&P Global, TIOmarkets, ScanX",
+ "source_log": [
+  {
+   "item": "US equity close Dec 15: SPX 6,893.46 (-1.30%), Dow 47,713.51 (-1.62%, YTD erased), NVDA annual low",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/"
+  },
+  {
+   "item": "AP US stock index closes Dec 15",
+   "url": "https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-12152026/616-558a4f8e-6ccf-40b6-8cbb-cc9eca4ebaa3"
+  },
+  {
+   "item": "UST 10Y close 4.873% (+1.4bp) Dec 15",
+   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+  },
+  {
+   "item": "UST 2Y close 4.713% (-2.3bp) Dec 15",
+   "url": "https://www.investing.com/rates-bonds/u.s.-2-year-bond-yield-historical-data"
+  },
+  {
+   "item": "Fed's Williams remarks on 2027 tightening, 2% CPI by 2029, GDP 2.75-3.0%",
+   "url": "https://www.streetinsider.com/Reuters/Feds+Williams+says+some+further+tightening+of+US+monetary+policy+likely/27478186.html"
+  },
+  {
+   "item": "UK CPI Nov 2026 preview (3.7% headline, 2.9% core)",
+   "url": "https://tiomarkets.com/article/uk-cpi-report-preview-november-2026"
+  },
+  {
+   "item": "S&P Global Flash PMI Dec 16 schedule (EZ 09:00, UK 09:30, US 14:45 UTC)",
+   "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates"
+  },
+  {
+   "item": "Lennar Q4 2026 earnings AMC Dec 16",
+   "url": "https://scanx.trade/stock-market-news/companies/lennar-release-q4-2026-earnings-december-16-host-call-next-day/57793127"
+  }
+ ]
+}
