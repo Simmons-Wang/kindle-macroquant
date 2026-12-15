@@ -1,21 +1,29 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T09:45Z",
+ "generated_utc": "2026-12-15T13:14:00Z",
  "summary": {
-  "regime": "Risk-off: SPX -1.15%, Kospi -4.3%, China Nov data misses; DXY 105.9 near 21m high, 10Y 4.84; ES +0.5%. PPI today, UK CPI Wed, BoE/ECB hikes Thu, BoJ Fri",
-  "alert": "NEXT: US PPI 13:30/08:30 · Williams 18:15/13:15 · UK CPI Wed 07:00/02:00"
+  "regime": "Risk-off: German ZEW drops to 24.0 (30.8 exp), UK unemp 4.7%, China misses; UST 10Y 4.87, JPY 162.05, VIX 23.9. US PPI 13:30; UK CPI Wed, BoE/ECB Thu, BoJ Fri",
+  "alert": "IMMINENT: US PPI 13:30/08:30 · Williams 18:15/13:15 · UK CPI Wed 07:00/02:00"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 09:50 GMT",
+  "date": "Tue 15 Dec · as of 13:14 GMT",
   "rows": [
+   {
+    "when": "10:05",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "German ZEW sentiment (Dec)",
+    "result": "24.0 vs 30.8 cons | 35.6 prior; current -38.1 vs -33.2",
+    "impact": "EUR/USD 1.0733 (-0.09% as of 13:10); 10Y Bund 3.093% (-3.1bp); European losses broadened"
+   },
    {
     "when": "07:00",
     "cat": "ECO",
     "imp": "H",
     "event": "UK labour market (Oct)",
-    "result": "Unemp 4.7% vs 4.6% exp; regular AWE 3.4% vs 3.6% prior; claimants +16.5K",
-    "impact": "GBP/USD 1.2833 (-0.38%, 20m low ~1.2820) as of 07:30; BoE Thu hike still expected, gilts n/v"
+    "result": "Unemp 4.7% vs 4.6% exp; regular AWE 3.4% vs 3.6%; claimants +16.5K",
+    "impact": "GBP/USD 1.2825 (-0.18% as of 13:10); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
    },
    {
     "when": "02:00",
@@ -30,31 +38,24 @@
     "cat": "RISK",
     "imp": "H",
     "event": "US stocks reverse lower",
-    "result": "SPX 6,984.58 -1.15%; Nasdaq 23,308.75 -1.18%; Dow 48,499.55 -1.01%; R2K -1.0%",
-    "impact": "NVDA -3.1%, JPM -2.9%; <30% of SPX members up; gold -1.7% to 3,665; silver -4.3%; copper -2.3%; VIX n/v"
+    "result": "SPX 6,984.58 -1.15%; NDX -1.37%; Dow -1.01%; R2K -1.0%",
+    "impact": "Chips/AI selloff (SOXX >-2%, NVDA -3.1%); VIX closed 24.61 (+5.9%); gold -1.7%"
    },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "Treasuries rally, USD firm",
-    "result": "UST 2Y 4.711% (-4.8bp), 10Y 4.843% (-5.0bp), 30Y 5.23%; 2s10s ~13bp",
-    "impact": "DXY 105.90 +0.39%; AUD -1.06% (~0.6454, 1y low), GBP -0.58%, NOK -1.1%; EUR 1.0744; JPY ~161.8 flat"
+    "result": "UST 10Y 4.849% (-4.4bp), 10Y BEI 2.086% (-1.8bp); 2Y 4.711%",
+    "impact": "DXY 105.90 +0.39%; AUD -1.06% (1y low), GBP -0.58%; FOMC Jan hike 83% priced"
    },
    {
     "when": "AMC",
     "cat": "EARN",
     "imp": "H",
     "event": "Oracle Q2 FY27 beats",
-    "result": "Rev $22.09B vs $21.31B; EPS $2.04 vs $1.89; OCI ~$10B vs $9.06B est",
-    "impact": "ORCL +1.7% AH (AP) to ~+6% (Saxo) after +1.5% session; S&P fut +0.5% by Tokyo a.m."
-   },
-   {
-    "when": "Intraday",
-    "cat": "EARN",
-    "event": "BMY stroke-trial miss",
-    "result": "Milvexian stroke trial disappointed; BMY closed -8.4%",
-    "impact": "Pharma drag alongside banks (JPM -2.9%, 18.7% below summer high) in broad selloff"
+    "result": "Rev $22.09B vs $21.31B; EPS $2.04 vs $1.89; OCI ~$10B vs $9B est",
+    "impact": "ORCL +4% AH (Barchart) after +1.5% session; boosts Nasdaq futures pre-PPI"
    }
   ]
  },
@@ -76,7 +77,7 @@
      "ny": "13:15",
      "cat": "CB",
      "event": "Fed's Williams speaks",
-     "notes": "First NY Fed view since Dec 9 hike; Bowman 12:00/07:00 & 15:00/10:00"
+     "notes": "First NY Fed view since Dec 9 hike; Bowman 15:00/10:00"
     }
    ]
   },
@@ -110,7 +111,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoE decision + minutes",
-     "notes": "4.00% -> 4.25% exp; vote 8-0-1 exp | 9-0-0; ~86% priced (Dec 15)"
+     "notes": "4.00% -> 4.25% exp; vote 8-0-1 exp | 9-0-0; ~72% priced (Barchart)"
     },
     {
      "ldn": "13:15",
@@ -118,7 +119,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "ECB decision + projections",
-     "notes": "MRO 2.65% -> 2.90% exp (depo 2.75%); Lagarde presser 13:45/08:45"
+     "notes": "MRO 2.65% -> 2.90% exp (99% priced); Lagarde presser 13:45/08:45"
     },
     {
      "ldn": "AMC",
@@ -146,7 +147,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoJ decision",
-     "notes": "1.25% -> 1.50%: 70/70 Reuters poll; Ueda presser after; Japan CPI same day"
+     "notes": "1.25% -> 1.50%: 97% priced; Ueda presser after; Japan CPI same day"
     },
     {
      "ldn": "All day",
@@ -199,108 +200,152 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.71 · 10Y 4.84 · 30Y 5.23 · 2s10s +13bp · JGB 2.535 · AU 4.65 · gilt/real n/v"
+   "v": "UST 2Y 4.73 · 10Y 4.87 · 2s10s +14bp · real 2.77 · Gilt 4.69/4.99 · Bund 3.09 (13:10)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0738 · GBP 1.2833 (07:30) · JPY 161.82 · AUD 0.6440 · DXY 105.90 · CNH 6.706"
+   "v": "EUR 1.0733 · GBP 1.2825 · JPY 162.05 · AUD 0.6442 (13:10) · DXY/CNH n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · ES +0.5% (Tokyo) · Stoxx600 -0.2% (open) · WTI 77.72 · Brent 84.85 · gold 3,694 · skew/gamma n/v"
+   "v": "VIX 23.89 (-2.9%) · WTI 77.52 · Brent 84.78 · Gold 3,694 (Dec 15) · term/skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.711,
+   "v": 4.73,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:10"
   },
   {
    "k": "UST10Y",
-   "v": 4.843,
+   "v": 4.87,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:10"
   },
   {
    "k": "UST30Y",
-   "v": 5.23,
+   "v": 5.26,
    "u": "%",
-   "as_of": "Mon close"
+   "as_of": "13:10"
   },
   {
    "k": "UST2S10S",
-   "v": 13,
+   "v": 14,
    "u": "bp",
-   "as_of": "Mon close"
+   "as_of": "13:10"
   },
   {
-   "k": "JGB10Y",
-   "v": 2.535,
+   "k": "UST10Y_REAL",
+   "v": 2.77,
    "u": "%",
-   "as_of": "Tue Tokyo"
+   "as_of": "13:10"
+  },
+  {
+   "k": "GILT2Y",
+   "v": 4.69,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 4.99,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.093,
+   "u": "%",
+   "as_of": "Dec 15"
   },
   {
    "k": "EURUSD",
-   "v": 1.0738,
+   "v": 1.0733,
    "u": null,
-   "as_of": "Tue Asia"
+   "as_of": "13:10"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2833,
+   "v": 1.2825,
    "u": null,
-   "as_of": "07:30"
+   "as_of": "13:10"
   },
   {
    "k": "USDJPY",
-   "v": 161.82,
+   "v": 162.05,
    "u": null,
-   "as_of": "Tue Asia"
+   "as_of": "13:10"
   },
   {
    "k": "AUDUSD",
-   "v": 0.644,
+   "v": 0.6442,
    "u": null,
-   "as_of": "Tue 04:49"
+   "as_of": "13:11"
   },
   {
-   "k": "USDCNH",
-   "v": 6.7059,
+   "k": "VIX",
+   "v": 23.89,
    "u": null,
-   "as_of": "Tue Asia"
-  },
-  {
-   "k": "DXY",
-   "v": 105.9,
-   "u": null,
-   "as_of": "Mon close"
+   "as_of": "Dec 15"
   },
   {
    "k": "WTI",
-   "v": 77.72,
+   "v": 77.52,
    "u": null,
-   "as_of": "Tue Asia"
+   "as_of": "Dec 15"
   },
   {
    "k": "BRENT",
-   "v": 84.85,
+   "v": 84.78,
    "u": null,
-   "as_of": "Tue Asia"
+   "as_of": "Dec 15"
   },
   {
    "k": "GOLD",
-   "v": 3693.91,
+   "v": 3694.14,
    "u": null,
-   "as_of": "Tue Asia"
-  },
-  {
-   "k": "SPX",
-   "v": 6984.58,
-   "u": null,
-   "as_of": "Mon close"
+   "as_of": "Dec 15"
   }
  ],
- "sources": "Bloomberg via SwissInfo, AP, Saxo, ABC, ATFX, FinScans, ActionForex, FXNX, Investing.com, InvestingLive, Newsquawk, Admiral Markets, MarketsUnpacked, ForexFundamentals, TMGM, FinScans"
+ "sources": "Trading Economics, Nasdaq/Barchart, Investing.com, Reuters/GBFR, Mitrade, PrimeXBT",
+ "source_log": [
+  {
+   "item": "German ZEW (Dec)",
+   "url": "https://www.globalbankingandfinance.com/german-investor-morale-falls-expected-december-zew-finds/"
+  },
+  {
+   "item": "German ZEW release time & EU equities",
+   "url": "https://www.stl.news/stock-market-today-update-december-15-2026-530-am-et/"
+  },
+  {
+   "item": "UST yields & 10Y TIPS",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "UK 10Y gilt yield",
+   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+  },
+  {
+   "item": "UK 2Y gilt yield",
+   "url": "https://tradingeconomics.com/united-kingdom/2-year-note-yield"
+  },
+  {
+   "item": "Bund 10Y, CB hike pricing, Mon equity/ORCL wrap",
+   "url": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble"
+  },
+  {
+   "item": "VIX Dec 15 & Mon close",
+   "url": "https://www.investing.com/indices/volatility-s-p-500-historical-data"
+  },
+  {
+   "item": "WTI, Brent, Gold levels",
+   "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-15-2026"
+  },
+  {
+   "item": "US PPI Nov preview",
+   "url": "https://primexbt.com/market-research/us-ppi-preview-can-producer-prices-cool-as-2026-comes-to-an-end/"
+  }
+ ]
 }
