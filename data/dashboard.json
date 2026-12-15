@@ -1,21 +1,37 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T16:46:00Z",
+ "generated_utc": "2026-12-15T19:04:00Z",
  "summary": {
-  "regime": "Post-PPI fade: sticky core PPI (+0.4%, svcs +0.5%) & Empire 15.9 cap ORCL bounce; SPX 6,955 (-0.43%), NDX +0.28%, VIX 24.5, 10Y 4.87%. Williams 18:15, Trump-Xi 22:30; UK CPI Wed",
-  "alert": "NEXT: Fed Williams 18:15/13:15 · Trump-Xi G20 22:30/17:30 · UK CPI Wed 07:00"
+  "regime": "Hawkish Williams ('further tightening' in 2027, 2% CPI in 2029) & sticky core PPI deepen selloff: SPX 6,926 (-0.83%), Dow -1.36%, NDX -0.16%, VIX 25.0; FTSE -1.4%, STOXX -1.2%. Trump-Xi 22:30",
+  "alert": "NEXT: Trump-Xi G20 dinner 22:30/17:30 · UK CPI Wed 07:00/02:00 · US retail sales Wed 13:30"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 16:46 GMT",
+  "date": "Tue 15 Dec · as of 19:04 GMT",
   "rows": [
+   {
+    "when": "18:15",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed's Williams speaks",
+    "result": "Signals 'some further tightening' in 2027; 2% CPI not until 2029 (2.5% in '27); GDP 2.75-3.0%",
+    "impact": "SPX slips to 6,926 (-0.83%), Dow -1.36%, NDX -0.16%; VIX 24.97 (+1.5%) at 19:00"
+   },
+   {
+    "when": "16:35",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "European stocks close >1% lower",
+    "result": "FTSE 100 10,604.86 (-1.42%); STOXX 600 634.71 (-1.16%)",
+    "impact": "Post-PPI/ZEW drag; EUR/USD firmer at 1.0769 (+0.24%), GBP flat 1.2849 at 19:00"
+   },
    {
     "when": "13:30",
     "cat": "ECO",
     "imp": "H",
     "event": "US PPI (Nov) + Empire Mfg",
     "result": "PPI -0.1% m/m (5.7% y/y), core +0.4% (svcs +0.5%); Empire 15.9 vs 9.5",
-    "impact": "10Y 4.87% (+2bp), DXY 106.05; SPX fades to 6,955 (-0.43%), NDX +0.28%, VIX 24.52 as of 16:45"
+    "impact": "2Y 4.74% (+1bp), 10Y 4.86-4.88%, DXY 106.03; early ORCL (+10.8%) bounce fades"
    },
    {
     "when": "10:05",
@@ -23,7 +39,7 @@
     "imp": "H",
     "event": "German ZEW sentiment (Dec)",
     "result": "24.0 vs 30.8 cons | 35.6 prior; current -38.1 vs -33.2",
-    "impact": "EUR/USD rebounded to 1.0754 (+0.11%, 16:45); 10Y Bund 3.093% (-3.1bp); Stoxx 600 -0.62% early"
+    "impact": "10Y Bund 3.093% (-3.1bp); EUR/USD recovers to 1.0769 (+0.24%, 19:00)"
    },
    {
     "when": "07:00",
@@ -31,7 +47,7 @@
     "imp": "H",
     "event": "UK labour market (Oct)",
     "result": "Unemp 4.7% vs 4.6% exp; regular AWE 3.4% vs 3.6%; claimants +16.5K",
-    "impact": "GBP/USD 1.2838 (-0.08%, 16:45); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
+    "impact": "GBP/USD 1.2849 (flat, 19:00); 2Y gilt 4.69% (-2bp), 10Y 4.99% (-3bp); BoE Thu ~72% priced"
    },
    {
     "when": "02:00",
@@ -39,23 +55,7 @@
     "imp": "H",
     "event": "China Nov activity misses",
     "result": "IP +4.6% vs 5.0% exp; retail +0.5% vs 0.7%; FAI ytd -8.9%",
-    "impact": "KOSPI -4% (<5,000, SK Hynix), Asia ex-JP -1.9%; gold +0.9%; Brent ~85 (04:42 GMT)"
-   },
-   {
-    "when": "21:00",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "US stocks reverse lower",
-    "result": "SPX 6,984.58 -1.15%; NDX -1.37%; Dow -1.01%; R2K -1.0%",
-    "impact": "Chips/AI selloff (SOXX >-2%, NVDA -3.1%); VIX closed 24.61 (+5.9%); gold -1.7%"
-   },
-   {
-    "when": "21:00",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Treasuries rally, USD firm",
-    "result": "UST 10Y 4.849% (-4.4bp), 10Y BEI 2.086% (-1.8bp); 2Y 4.711%",
-    "impact": "DXY 105.90 +0.39%; AUD -1.06% (1y low), GBP -0.58%; FOMC Jan hike 83% priced"
+    "impact": "KOSPI -4% (<5,000, SK Hynix), Asia ex-JP -1.9%; Brent slides to $83.52 (lowest since Aug)"
    }
   ]
  },
@@ -64,13 +64,6 @@
    "date": "Tue, Dec 15",
    "tag": "Today",
    "rows": [
-    {
-     "ldn": "18:15",
-     "ny": "13:15",
-     "cat": "CB",
-     "event": "Fed's Williams speaks",
-     "notes": "First NY Fed view since Dec 9 hike; focus on sticky services PPI"
-    },
     {
      "ldn": "22:30",
      "ny": "17:30",
@@ -200,29 +193,29 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.73 · 10Y 4.87 (+2bp) · 30Y 5.25 · 2s10s +14bp · real 2.77 · Gilt 4.69/4.99 (14:00)"
+   "v": "UST 2Y 4.74 · 10Y 4.86 · 30Y 5.25 · 2s10s +12bp · real 2.77 · Gilt 4.69/4.99 (Dec 15)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0754 · GBP 1.2838 · JPY 161.96 · AUD 0.6440 (16:45) · DXY 106.05 (14:00) · CNH n/v"
+   "v": "EUR 1.0769 · GBP 1.2849 · JPY 161.76 · AUD 0.6439 (19:00) · DXY 106.03 · CNH n/v"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,955 (-0.43%) · NDX 26,023 (+0.28%) · VIX 24.52 (16:35) · WTI 76.68 · Gold 3,696 · skew/gamma n/v"
+   "v": "SPX 6,926 (-0.8%) · NDX 25,910 (-0.2%) · VIX 24.97 (19:00) · Brent 83.52 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.73,
+   "v": 4.74,
    "u": "%",
    "as_of": "Dec 15"
   },
   {
    "k": "UST10Y",
-   "v": 4.87,
+   "v": 4.862,
    "u": "%",
-   "as_of": "14:00"
+   "as_of": "Dec 15"
   },
   {
    "k": "UST30Y",
@@ -232,7 +225,7 @@
   },
   {
    "k": "UST2S10S",
-   "v": 14,
+   "v": 12,
    "u": "bp",
    "as_of": "Dec 15"
   },
@@ -262,51 +255,75 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0754,
+   "v": 1.0769,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "19:00"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2838,
+   "v": 1.2849,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "19:00"
   },
   {
    "k": "USDJPY",
-   "v": 161.96,
+   "v": 161.76,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "19:00"
   },
   {
    "k": "AUDUSD",
-   "v": 0.644,
+   "v": 0.6439,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "19:00"
   },
   {
    "k": "DXY",
-   "v": 106.05,
+   "v": 106.03,
    "u": null,
-   "as_of": "14:00"
+   "as_of": "Dec 15"
   },
   {
    "k": "SPX",
-   "v": 6954.61,
+   "v": 6926.49,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "18:54"
   },
   {
    "k": "NDX",
-   "v": 26023.42,
+   "v": 25910.44,
    "u": null,
-   "as_of": "16:45"
+   "as_of": "19:00"
+  },
+  {
+   "k": "DJI",
+   "v": 47840.14,
+   "u": null,
+   "as_of": "19:00"
   },
   {
    "k": "VIX",
-   "v": 24.52,
+   "v": 24.97,
+   "u": null,
+   "as_of": "19:00"
+  },
+  {
+   "k": "FTSE100",
+   "v": 10604.86,
    "u": null,
    "as_of": "16:35"
+  },
+  {
+   "k": "STOXX600",
+   "v": 634.71,
+   "u": null,
+   "as_of": "17:00"
+  },
+  {
+   "k": "BRENT",
+   "v": 83.52,
+   "u": null,
+   "as_of": "Dec 15"
   },
   {
    "k": "WTI",
@@ -321,23 +338,31 @@
    "as_of": "14:00"
   }
  ],
- "sources": "Google Finance, StockTitan, TheStreet, Fortune, BLS, Zacks, Trading Economics",
+ "sources": "Google Finance, Reuters/StreetInsider, BreakingTheNews, StockTitan, FXEmpire, Investing.com, OilPriceAPI",
  "source_log": [
   {
-   "item": "SPX, NDX, VIX, G10 FX live quotes",
-   "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+   "item": "Fed's Williams remarks on 2027 tightening, 2% CPI by 2029, GDP 2.75-3.0%",
+   "url": "https://www.streetinsider.com/Reuters/Feds+Williams+says+some+further+tightening+of+US+monetary+policy+likely/27478186.html"
   },
   {
-   "item": "US midday equity fade & ORCL +8.8%",
+   "item": "Williams prepared remarks at GIC Symposium",
+   "url": "https://breakingthenews.net/Article/Fed's-Williams-signals-further-rate-hikes-in-2027/67779908"
+  },
+  {
+   "item": "US afternoon equities & ORCL +10.8% live updates",
    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
   },
   {
-   "item": "UST 10Y 4.87%, DXY 106.05, WTI 76.68, Gold 3,695.60, Trump-Xi 17:30 ET",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+   "item": "UST 2Y 4.74%, DXY 106.03 post-PPI",
+   "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502"
   },
   {
-   "item": "Stoxx 600 -0.62% & FTSE 100 -0.67% early",
-   "url": "https://fortune.com/2026/12/15/companies-targeted-in-ai-cyber-attacks/"
+   "item": "UST 10Y 4.862% Dec 15",
+   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+  },
+  {
+   "item": "Brent crude $83.52/bbl Dec 15",
+   "url": "https://www.oilpriceapi.com/live/brent-crude-oil-price"
   }
  ]
 }
