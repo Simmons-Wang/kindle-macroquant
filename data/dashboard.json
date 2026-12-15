@@ -1,13 +1,13 @@
 {
  "session": "TUE 15 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-15T08:07Z",
+ "generated_utc": "2026-12-15T08:36Z",
  "summary": {
   "regime": "Risk-off: SPX -1.15%, Kospi -4.3%, China Nov data misses; DXY 105.9 near 21m high, 10Y 4.84; ES +0.5%. PPI today, UK CPI Wed, BoE/ECB hikes Thu, BoJ Fri",
   "alert": "NEXT: US PPI 13:30/08:30 · Williams 18:15/13:15 · UK CPI Wed 07:00/02:00"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 08:10 GMT",
+  "date": "Tue 15 Dec · as of 08:36 GMT",
   "rows": [
    {
     "when": "07:00",
@@ -206,7 +206,7 @@
   },
   {
    "k": "VOL",
-   "v": "VIX n/v · ES +0.5% (Tokyo) · WTI 77.72 · Brent 84.85 · gold 3,694 · skew/gamma n/v"
+   "v": "VIX n/v · ES +0.5% (Tokyo) · Stoxx600 -0.2% (open) · WTI 77.72 · Brent 84.85 · gold 3,694 · skew/gamma n/v"
   }
  ],
  "levels_data": [
