@@ -1,13 +1,13 @@
 {
  "session": "WED 16 DEC 2026",
- "edition": "PM",
- "generated_utc": "2026-12-15T21:39Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-15T22:37Z",
  "summary": {
-  "regime": "Hawkish-Fed risk-off: hot core PPI + Williams keep Jan hike ~80-85% priced; Dow -1.6% erases 2026 gain, VIX 25.3. Bull steepener (2Y -2bp). UK CPI, US retail Wed; BoE/ECB Thu, BoJ Fri",
+  "regime": "Hawkish-Fed risk-off: hot core PPI + Williams keep Jan hike ~80-85% priced; Dow -1.6% erases 2026 gain, VIX 25.4. Bull steepener (2Y -5bp). UK CPI, US retail Wed; BoE/ECB Thu, BoJ Fri",
   "alert": "UK CPI 07:00/02:00 · US retail 13:30/08:30 · BoE 12:00/07:00 Thu"
  },
  "review": {
-  "date": "Tue, Dec 15 · close",
+  "date": "Tue, Dec 15 · as of 22:36 GMT",
   "rows": [
    {
     "when": "21:00",
@@ -15,7 +15,7 @@
     "imp": "H",
     "event": "US stocks: Dow erases 2026 gain",
     "result": "SPX 6,893.46 -1.30%; Dow 47,713.51 -1.62% (-786); Nasdaq -0.87%; R2K -1.34%",
-    "impact": "NVDA -3.6% (lowest close since May-25); XLE -1.8% worst; VIX 25.30 +2.8%; WTI 75.93 -2.1%; gold 3,728 +1.1%"
+    "impact": "NVDA -3.6% (Reuters: some China chip shipments halted); XLE -1.8%; VIX 25.40; WTI 76.08 -1.9%"
    },
    {
     "when": "13:30",
@@ -23,15 +23,15 @@
     "imp": "H",
     "event": "US PPI (Nov)",
     "result": "-0.1% m/m vs -0.2% exp | +0.3%; core +0.4% vs +0.2%; y/y 5.7% vs 5.9%",
-    "impact": "2Y spiked to 4.744% post-data then faded; Jan hike odds ~80-85%; DXY 105.78 -0.13% at close"
+    "impact": "2Y spiked to 4.744% post-data then faded; Jan hike odds ~80-85%"
    },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "Treasuries bull-steepen",
-    "result": "2Y 4.689% (-2.1bp), 10Y 4.839% (-0.4bp), 30Y 5.238% (+1.1bp); 2s10s +14.8bp",
-    "impact": "10Y real 2.759% (+0.8bp); EUR 1.0766 +0.22%; GBP 1.2845 flat; JPY 161.78 flat; AUD 0.6436 -0.28%"
+    "result": "2Y 4.683% (-5.3bp), 10Y 4.837% (-2.2bp), 30Y 5.243%; 2s10s +15.4bp",
+    "impact": "EUR/USD 1.0770; GBP/USD 1.2845; USD/JPY 161.77; AUD/USD 0.6435 (year low intraday)"
    },
    {
     "when": "Tue",
@@ -53,7 +53,7 @@
     "cat": "ECO",
     "event": "UK labour market (Oct)",
     "result": "Unemployment 4.7% vs 4.6% exp",
-    "impact": "GBP/USD 1.2845 (-0.02%) at NY close; gilts n/v; BoE Thu seen split hike vs hold"
+    "impact": "GBP/USD 1.2845 at NY close; gilts n/v; BoE Thu seen split hike vs hold"
    }
   ]
  },
@@ -185,57 +185,45 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.689 · 10Y 4.839 · 30Y 5.238 · 2s10s +14.8bp · 10Y real 2.759 (close) · gilts n/v"
+   "v": "UST 2Y 4.683 · 10Y 4.837 · 30Y 5.243 · 2s10s +15.4bp (close) · real/gilts n/v"
   },
   {
    "k": "FX",
-   "v": "DXY 105.78 · EUR 1.0766 · GBP 1.2845 · JPY 161.78 · AUD 0.6436 · CNY 6.707 (close)"
+   "v": "EUR 1.0770 · GBP 1.2845 · JPY 161.77 · AUD 0.6435 (close) · DXY n/v"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.30 (+2.8%) · term/skew/gamma n/v · SPX 6,893 · WTI 75.93 · gold 3,728 (close)"
+   "v": "VIX 25.40 · term/skew/gamma n/v · SPX 6,893 · WTI 76.08 · gold fut 3,730"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.689,
+   "v": 4.683,
    "u": "%",
    "as_of": "Tue close"
   },
   {
    "k": "UST10Y",
-   "v": 4.839,
+   "v": 4.837,
    "u": "%",
    "as_of": "Tue close"
   },
   {
    "k": "UST30Y",
-   "v": 5.238,
+   "v": 5.243,
    "u": "%",
    "as_of": "Tue close"
   },
   {
    "k": "UST2S10S",
-   "v": 14.8,
+   "v": 15.4,
    "u": "bp",
    "as_of": "Tue close"
   },
   {
-   "k": "UST10Y_REAL",
-   "v": 2.759,
-   "u": "%",
-   "as_of": "Tue close"
-  },
-  {
-   "k": "DXY",
-   "v": 105.78,
-   "u": null,
-   "as_of": "Tue close"
-  },
-  {
    "k": "EURUSD",
-   "v": 1.0766,
+   "v": 1.077,
    "u": null,
    "as_of": "Tue close"
   },
@@ -247,31 +235,37 @@
   },
   {
    "k": "USDJPY",
-   "v": 161.78,
+   "v": 161.77,
    "u": null,
    "as_of": "Tue close"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6436,
+   "v": 0.6435,
    "u": null,
    "as_of": "Tue close"
   },
   {
    "k": "VIX",
-   "v": 25.3,
+   "v": 25.4,
    "u": null,
    "as_of": "Tue close"
   },
   {
    "k": "WTI",
-   "v": 75.93,
+   "v": 76.08,
+   "u": null,
+   "as_of": "Tue close"
+  },
+  {
+   "k": "BRENT",
+   "v": 83.24,
    "u": null,
    "as_of": "Tue close"
   },
   {
    "k": "GOLD",
-   "v": 3728.2,
+   "v": 3730,
    "u": null,
    "as_of": "Tue close"
   },
@@ -280,7 +274,13 @@
    "v": 6893.46,
    "u": null,
    "as_of": "Tue close"
+  },
+  {
+   "k": "NDX",
+   "v": 25728.48,
+   "u": null,
+   "as_of": "Tue close"
   }
  ],
- "sources": "AP via Yahoo, Yahoo Finance live, TheStreet Pro, Longbridge, TradingEconomics, FXStreet, FXEmpire, InvestingLive, Newsquawk, Nike IR/BusinessWire, Micron via Finviz, BEA, MarketsUnpacked, rates.my"
+ "sources": "AP via Yahoo, Yahoo Finance live, TheStreet Pro, Longbridge, TradingEconomics, FXStreet, FXEmpire, InvestingLive, Newsquawk, Nike IR/BusinessWire, Micron via Finviz, BEA, MarketsUnpacked, rates.my, investingLive wrap (mirror), The Company Chronicle, ABC News"
 }
