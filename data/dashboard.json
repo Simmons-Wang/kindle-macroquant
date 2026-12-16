@@ -1,21 +1,37 @@
 {
  "session": "WED 16 DEC 2026",
- "edition": "LIVE",
- "generated_utc": "2026-12-15T22:37:00Z",
+ "edition": "AM",
+ "generated_utc": "2026-12-16T06:17:00Z",
  "summary": {
-  "regime": "Tue close: hawkish Williams ('further tightening' in 2027) & sticky core PPI sink stocks into bell — SPX 6,893 (-1.3%), Dow -1.6% (YTD erased), VIX 25.4; 2s10s +16bp. Wed: UK CPI, PMIs, US retail sales",
-  "alert": "NEXT: UK CPI 07:00/02:00 · Flash PMIs 09:00-14:45 · US retail sales 13:30/08:30 · Trump-Xi dinner ongoing"
+  "regime": "Asia reverses early tech slump after Trump-Xi G20 chip pledge (Nikkei -0.3%, KOSPI +0.5%); UST 10Y eases to 4.85%, DXY 105.96. Today: UK CPI 07:00, Flash PMIs, US retail sales",
+  "alert": "NEXT: UK CPI (Nov) 07:00/02:00 · EZ/UK/US Flash PMIs 09:00-14:45 · US retail sales 13:30/08:30 · Lennar AMC"
  },
  "review": {
-  "date": "Tue 15 Dec · as of 22:37 GMT",
+  "date": "Overnight + Tue 15 Dec · as of 06:17 GMT",
   "rows": [
+   {
+    "when": "05:50",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Asia reverses early tech slump",
+    "result": "Nikkei -0.26% (off -2.4% low), KOSPI +0.52% (off -2.9% low, SK Hynix +2.2%); HSI -0.75%, ASX -1.7%",
+    "impact": "US futures edge lower; UST 10Y 4.85%, 2Y 4.70%; Brent rebounds to ~$84"
+   },
+   {
+    "when": "00:40",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Trump-Xi G20 dinner: chip pledge",
+    "result": "US 'willing' to export more chips to China (Xinhua); Beijing silent on truce & AI",
+    "impact": "USTR Greer signals truce extended past Jan 10; yuan hits weakest since Sep (CNY 6.70)"
+   },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
-    "event": "US stocks sink into close",
+    "event": "US stocks sink into Tue close",
     "result": "SPX 6,893.46 (-1.30%); Dow 47,713.51 (-1.62%, YTD erased); NDX -0.86%; R2K -1.34%",
-    "impact": "VIX jumps to 25.40 (+3.2%); NVDA hits annual low despite ORCL ~10% jump; Trump-Xi dinner 22:30"
+    "impact": "VIX jumps to 25.40 (+3.2%); NVDA hits annual low despite ORCL ~10% jump"
    },
    {
     "when": "18:15",
@@ -23,7 +39,7 @@
     "imp": "H",
     "event": "Fed's Williams signals 2027 hikes",
     "result": "Sees 'some further tightening' in 2027; 2% CPI not until 2029 (2.5% in '27); GDP 2.75-3.0%",
-    "impact": "UST 10Y closes 4.873% (+1.4bp), 2Y 4.713% (-2.3bp), 2s10s +16bp; EUR 1.0763 (+0.2%)"
+    "impact": "DXY near 21m highs (105.96); EUR 1.0740 (-0.2%), GBP 1.2815 (-0.2%) at 06:15"
    },
    {
     "when": "16:35",
@@ -31,7 +47,7 @@
     "imp": "H",
     "event": "European stocks close >1% lower",
     "result": "FTSE 100 10,604.86 (-1.42%); STOXX 600 634.71 (-1.16%)",
-    "impact": "10Y Bund 3.093% (-3.1bp); UK 2Y/10Y gilt 4.69%/4.99%; GBP flat 1.2849 at 22:35"
+    "impact": "10Y Bund 3.093% (-3.1bp); UK 2Y/10Y gilt 4.69%/4.99% ahead of UK CPI 07:00"
    },
    {
     "when": "13:30",
@@ -39,23 +55,7 @@
     "imp": "H",
     "event": "US PPI (Nov) + Empire Mfg",
     "result": "PPI -0.1% m/m (5.7% y/y), core +0.4% (svcs +0.5%); Empire 15.9 vs 9.5",
-    "impact": "Sticky services PPI capped early ORCL bounce; DXY steady 106.03; gold ~$3,696-3,701"
-   },
-   {
-    "when": "10:05",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "German ZEW + UK labour (Oct)",
-    "result": "ZEW 24.0 vs 30.8 (prior 35.6); UK unemp 4.7% vs 4.6%, AWE 3.4% vs 3.6%",
-    "impact": "Soft EU/UK data kept Bund/gilt bids; BoE Thu 25bp hike ~72% priced ahead of Wed UK CPI"
-   },
-   {
-    "when": "02:00",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "China Nov activity misses",
-    "result": "IP +4.6% vs 5.0% exp; retail +0.5% vs 0.7%; FAI ytd -8.9%",
-    "impact": "KOSPI -4% (<5,000, SK Hynix), Asia ex-JP -1.9%; Brent slides to $83.52 (lowest since Aug)"
+    "impact": "Sticky services PPI capped early ORCL bounce; UST 2s10s at +15bp"
    }
   ]
  },
@@ -194,41 +194,41 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.71 (-2bp) · 10Y 4.87 (+1bp) · 30Y 5.25 · 2s10s +16bp · real 2.77 · Gilt 4.69/4.99"
+   "v": "UST 2Y 4.70 · 10Y 4.85 · 30Y 5.26 · 2s10s +15bp · real 2.77 · Gilt 4.69/4.99"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0763 · GBP 1.2849 · JPY 161.80 · AUD 0.6438 (22:35) · DXY 106.03 · CNH n/v"
+   "v": "EUR 1.0740 · GBP 1.2815 · JPY 161.98 · AUD 0.6417 · CNY 6.70 (06:15) · DXY 105.96"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,893 (-1.3%) · NDX 25,728 (-0.9%) · VIX 25.40 (+3.2%) · Brent 83.52 · skew/gamma n/v"
+   "v": "SPX 6,893 (-1.3%) · NDX 25,728 (-0.9%) · VIX 25.40 (+3.2%) · Brent ~84 · skew/gamma n/v"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.713,
+   "v": 4.70,
    "u": "%",
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
   },
   {
    "k": "UST10Y",
-   "v": 4.873,
+   "v": 4.85,
    "u": "%",
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
   },
   {
    "k": "UST30Y",
-   "v": 5.251,
+   "v": 5.26,
    "u": "%",
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
   },
   {
    "k": "UST2S10S",
-   "v": 16,
+   "v": 15,
    "u": "bp",
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
   },
   {
    "k": "UST10Y_REAL",
@@ -256,33 +256,57 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0763,
+   "v": 1.0740,
    "u": null,
-   "as_of": "22:35"
+   "as_of": "06:15"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2849,
+   "v": 1.2815,
    "u": null,
-   "as_of": "22:35"
+   "as_of": "06:15"
   },
   {
    "k": "USDJPY",
-   "v": 161.8,
+   "v": 161.98,
    "u": null,
-   "as_of": "22:35"
+   "as_of": "06:15"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6438,
+   "v": 0.6417,
    "u": null,
-   "as_of": "22:35"
+   "as_of": "06:15"
+  },
+  {
+   "k": "USDCNY",
+   "v": 6.7010,
+   "u": null,
+   "as_of": "06:15"
   },
   {
    "k": "DXY",
-   "v": 106.03,
+   "v": 105.963,
    "u": null,
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "NI225",
+   "v": 58048.44,
+   "u": null,
+   "as_of": "05:55"
+  },
+  {
+   "k": "KOSPI",
+   "v": 5035.99,
+   "u": null,
+   "as_of": "05:50"
+  },
+  {
+   "k": "HSI",
+   "v": 21960.92,
+   "u": null,
+   "as_of": "06:15"
   },
   {
    "k": "SPX",
@@ -328,25 +352,29 @@
   },
   {
    "k": "BRENT",
-   "v": 83.52,
+   "v": 84.0,
    "u": null,
-   "as_of": "Dec 15"
-  },
-  {
-   "k": "WTI",
-   "v": 76.68,
-   "u": null,
-   "as_of": "Dec 15"
-  },
-  {
-   "k": "GOLD",
-   "v": 3695.6,
-   "u": null,
-   "as_of": "Dec 15"
+   "as_of": "Dec 16"
   }
  ],
- "sources": "Google Finance, AP, Motley Fool, Reuters/StreetInsider, Investing.com, S&P Global, TIOmarkets, ScanX",
+ "sources": "Google Finance, SCMP, AP, investingLive, Trading Economics, Motley Fool, Reuters/StreetInsider, S&P Global, TIOmarkets, ScanX",
  "source_log": [
+  {
+   "item": "Trump-Xi G20 Miami dinner: US willing to export more chips to China, USTR Greer trade truce extension",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+  },
+  {
+   "item": "Overnight APAC session: Nikkei/KOSPI reversal, ASX -1.7%, Shanghai +0.2%, Taiex +1.5%, US futures",
+   "url": "https://www.clickorlando.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+  },
+  {
+   "item": "Asia-Pacific market news: chip sales headlines, Brent ~$84, yuan weakest since Sep",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/"
+  },
+  {
+   "item": "UST 2Y 4.70%, 10Y 4.85%, 30Y 5.26%, DXY 105.963 on Dec 16",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
   {
    "item": "US equity close Dec 15: SPX 6,893.46 (-1.30%), Dow 47,713.51 (-1.62%, YTD erased), NVDA annual low",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/"
@@ -354,14 +382,6 @@
   {
    "item": "AP US stock index closes Dec 15",
    "url": "https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-12152026/616-558a4f8e-6ccf-40b6-8cbb-cc9eca4ebaa3"
-  },
-  {
-   "item": "UST 10Y close 4.873% (+1.4bp) Dec 15",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
-  },
-  {
-   "item": "UST 2Y close 4.713% (-2.3bp) Dec 15",
-   "url": "https://www.investing.com/rates-bonds/u.s.-2-year-bond-yield-historical-data"
   },
   {
    "item": "Fed's Williams remarks on 2027 tightening, 2% CPI by 2029, GDP 2.75-3.0%",
