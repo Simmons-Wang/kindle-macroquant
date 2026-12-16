@@ -1,29 +1,37 @@
 {
  "session": "WED 16 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-16T17:24:00Z",
+ "generated_utc": "2026-12-16T19:33:00Z",
  "summary": {
-  "regime": "US tech rebounds midday (NDX +1.1%, SPX +0.6%, VIX 24.48) despite weak US PMI (51.3); FTSE closes -1.0%, EUR -0.8% (1.0673), GBP -0.8%; UST 10Y 4.88%, 2s10s +21bp",
-  "alert": "NEXT: Lennar Q4 AMC · Thu: BoE 12:00/07:00 · ECB 13:15/08:15 · Micron & Nike AMC"
+  "regime": "Wall St surges into afternoon on AI chip rebound — NDX +2.1% (26,264), SPX +1.3% (6,980), VIX -7.6% to 23.46; UST 10Y jumps to 4.90% (2s10s +23bp); EUR -0.9% (1.0665); FTSE closes -1.0%",
+  "alert": "NEXT: US close 21:00/16:00 · Lennar Q4 AMC · Thu: BoE 12:00/07:00 · ECB 13:15/08:15 · Micron & Nike AMC"
  },
  "review": {
-  "date": "Wed 16 Dec · as of 17:24 GMT",
+  "date": "Wed 16 Dec · as of 19:33 GMT",
   "rows": [
    {
-    "when": "17:20",
+    "when": "19:30",
     "cat": "RISK",
     "imp": "H",
-    "event": "US tech rebounds; EUR slides >0.8%",
-    "result": "NDX +1.09% (26,009), SPX +0.60% (6,935), Dow +0.28%; EUR/USD -0.81% to 1.0673",
-    "impact": "UST 10Y rebounds to 4.88%, 2Y eases to 4.67% (2s10s +21bp); VIX 24.48 (-3.6%); GBP 1.2743"
+    "event": "Wall St surges on AI chips; EUR -0.9%",
+    "result": "NDX +2.08% (26,264), SPX +1.26% (6,980), Dow +0.59%; EUR/USD -0.89% to 1.0665",
+    "impact": "UST 10Y rises to 4.90% (2s10s +23bp); VIX drops -7.6% to 23.46; NVDA leads chip rebound"
    },
    {
     "when": "16:35",
     "cat": "RISK",
     "imp": "H",
-    "event": "FTSE 100 closes >1% lower",
-    "result": "FTSE 100 10,496.61 (-1.02%, 5th straight EU loss); STOXX 600 close n/v",
-    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP -0.76% (1.2743), 10Y gilt 4.96%"
+    "event": "EU stocks extend slump to 5th day",
+    "result": "FTSE 100 10,496.61 (-1.02%); STOXX 600 631.22 (-0.55%)",
+    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP 1.2748 (-0.7%), 10Y gilt 4.96%"
+   },
+   {
+    "when": "16:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "Fed's Bowman flags AI financing risk",
+    "result": "Backed 25bp hike; won't commit to '27 cuts; warns on off-balance-sheet AI data-center debt",
+    "impact": "Reinforced higher-for-longer Fed stance alongside hot retail control group; DXY 106.33"
    },
    {
     "when": "14:45",
@@ -31,7 +39,7 @@
     "imp": "H",
     "event": "US Flash PMI (Dec) hits 9m low",
     "result": "Composite 51.3 (Nov 53.7); svcs 51.7 (53.8); mfg 52.2 (53.8), 10m low; cons n/v",
-    "impact": "Factory output contracted for 1st time since May '25; initial SPX dip faded into midday rally"
+    "impact": "Factory output fell 1st time since May '25; early dip faded into afternoon tech rally"
    },
    {
     "when": "13:30",
@@ -39,23 +47,15 @@
     "imp": "H",
     "event": "US retail sales (Nov) flat; core hot",
     "result": "Headline 0.0% m/m vs 0.0% exp (0.2%, gas -5.3%); control +0.7% vs +0.4%; ex-auto/gas +0.7%",
-    "impact": "Resilient control group kept Fed tightening backdrop intact; DXY near 21m highs (106.33)"
+    "impact": "Resilient core spending kept UST 2Y near 4.67% and dollar near 21m highs"
    },
    {
     "when": "09:30",
     "cat": "ECO",
     "imp": "H",
-    "event": "UK Flash PMI (Dec) slumps to 6m low",
-    "result": "Composite 50.5 (Nov 53.4); svcs 50.5 (53.3); mfg 51.5 (53.0), 9m low; cons n/v",
-    "impact": "Paired with soft Nov UK CPI (3.6% vs 3.7% exp), trimming Thu BoE 25bp hike odds"
-   },
-   {
-    "when": "09:00",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "Eurozone Flash PMI (Dec) misses",
-    "result": "Composite 51.3 vs 52.0 exp (51.9); svcs 50.9 vs 51.5; mfg 52.1 vs 52.9",
-    "impact": "10Y Bund 3.10%; EUR extends slide to 1.0673 (-0.81%) ahead of Thu ECB decision"
+    "event": "UK & EZ Flash PMIs (Dec) miss",
+    "result": "UK comp 50.5 (53.4, 6m low; cons n/v); EZ comp 51.3 vs 52.0 exp (svcs 50.9, mfg 52.1)",
+    "impact": "Followed soft UK CPI (3.6% vs 3.7%); BoE Thu hike odds trimmed; EUR -0.89%"
    }
   ]
  },
@@ -104,6 +104,7 @@
      "ldn": "AMC",
      "ny": "",
      "cat": "EARN",
+     "imp": "H",
      "event": "Nike Q2 FY27",
      "notes": "16:15 ET (21:15 LDN); EPS est $0.39, rev $11.15B (Newsquawk); ACN BMO same day"
     }
@@ -171,15 +172,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.67 · 10Y 4.88 · 30Y 5.24 · 2s10s +21bp · Bund 3.10 · Gilt 10Y 4.96"
+   "v": "UST 2Y 4.67 · 10Y 4.90 · 30Y 5.24 · 2s10s +23bp · Bund 3.10 · Gilt 10Y 4.96"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0673 (-0.8%) · GBP 1.2743 (-0.8%) · JPY 162.24 · AUD 0.6383 (-0.7%) · DXY 106.33"
+   "v": "EUR 1.0665 (-0.9%) · GBP 1.2748 (-0.7%) · JPY 162.25 · AUD 0.6386 (-0.7%) · DXY 106.33"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,935 (+0.6%) · NDX 26,009 (+1.1%) · FTSE 10,497 (-1.0%) · VIX 24.48 · Brent 83.70"
+   "v": "SPX 6,980 (+1.3%) · NDX 26,264 (+2.1%) · Dow +0.6% · VIX 23.46 (-7.6%) · Brent 83.70"
   }
  ],
  "levels_data": [
@@ -191,7 +192,7 @@
   },
   {
    "k": "UST10Y",
-   "v": 4.88,
+   "v": 4.90,
    "u": "%",
    "as_of": "Dec 16"
   },
@@ -203,7 +204,7 @@
   },
   {
    "k": "UST2S10S",
-   "v": 21,
+   "v": 23,
    "u": "bp",
    "as_of": "Dec 16"
   },
@@ -233,27 +234,27 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0673,
+   "v": 1.0665,
    "u": null,
-   "as_of": "17:21"
+   "as_of": "19:30"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2743,
+   "v": 1.2748,
    "u": null,
-   "as_of": "17:21"
+   "as_of": "19:30"
   },
   {
    "k": "USDJPY",
-   "v": 162.24,
+   "v": 162.25,
    "u": null,
-   "as_of": "17:21"
+   "as_of": "19:30"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6383,
+   "v": 0.6386,
    "u": null,
-   "as_of": "17:21"
+   "as_of": "19:30"
   },
   {
    "k": "USDCNY",
@@ -269,33 +270,39 @@
   },
   {
    "k": "SPX",
-   "v": 6934.78,
+   "v": 6980.13,
    "u": null,
-   "as_of": "17:17"
+   "as_of": "19:30"
   },
   {
    "k": "NDX",
-   "v": 26009.35,
+   "v": 26263.98,
    "u": null,
-   "as_of": "17:22"
+   "as_of": "19:24"
   },
   {
    "k": "DJI",
-   "v": 47849.07,
+   "v": 47996.42,
    "u": null,
-   "as_of": "17:12"
+   "as_of": "19:32"
   },
   {
    "k": "VIX",
-   "v": 24.48,
+   "v": 23.46,
    "u": null,
-   "as_of": "17:02"
+   "as_of": "19:20"
   },
   {
    "k": "FTSE100",
    "v": 10496.61,
    "u": null,
    "as_of": "16:35"
+  },
+  {
+   "k": "STOXX600",
+   "v": 631.22,
+   "u": null,
+   "as_of": "Dec 16"
   },
   {
    "k": "BRENT",
@@ -316,19 +323,35 @@
    "as_of": "Dec 16"
   }
  ],
- "sources": "Google Finance, S&P Global PMI, Trading Economics, Newsquawk, MLQ.ai, FXStreet, ONS, ScanX",
+ "sources": "Google Finance, Federal Reserve, AP, Investing.com, S&P Global PMI, Trading Economics, Newsquawk, FXStreet, ONS",
  "source_log": [
   {
-   "item": "S&P Global Flash US PMI Dec 2026: Composite 51.3 (53.7), Services 51.7 (53.8), Mfg 52.2 (53.8)",
-   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
+   "item": "Nvidia leads Wall St higher on US-China AI chip export comments (Dec 16)",
+   "url": "http://www.idahostatejournal.com/news/nvidia-leads-wall-street-higher-a-day-after-the-dow-lost-all-of-its-gain/article_93a003bd-cb33-5a2e-93db-21e5c388da92.html"
   },
   {
-   "item": "UST 10Y rebounds to 4.88% (+5bp off 3m low) on Dec 16",
+   "item": "STOXX 600 closes 631.22 (-0.55%) on Dec 16 (5th straight loss)",
+   "url": "https://www.investing.com/indices/stoxx-600-historical-data"
+  },
+  {
+   "item": "Fed Vice Chair Bowman speech (Dec 16): backed 25bp hike, AI data-center financing risks",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "item": "Bowman won't commit to 2027 rate cuts, flags off-balance-sheet AI financing",
+   "url": "https://ceoeconomy.com/article/feds-bowman-won-t-commit-to-2027-rate-cuts-warns-of-ai-data-center-fin"
+  },
+  {
+   "item": "UST 10Y rises to 4.90% (+5bp+ off 3m low) on Dec 16",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
-   "item": "UST 2Y eases to 4.67% on Dec 16",
+   "item": "UST 2Y at 4.67% on Dec 16",
    "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+  },
+  {
+   "item": "S&P Global Flash US PMI Dec 2026: Composite 51.3 (53.7), Services 51.7 (53.8), Mfg 52.2 (53.8)",
+   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
   },
   {
    "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%)",
