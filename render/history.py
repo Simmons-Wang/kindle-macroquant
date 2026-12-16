@@ -29,7 +29,8 @@ HIST = ROOT / "data" / "history"
 SNAP = HIST / "snapshots"
 DB = HIST / "macroquant.db"
 LDN = ZoneInfo("Europe/London")
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
+CLAUDE_LAST_UTC = "2026-12-16T10:37:00Z"   # last edition published by the Claude pipeline; Gemini after this
 
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -39,6 +40,17 @@ WD = {w: i for i, w in enumerate(["mon", "tue", "wed", "thu", "fri", "sat", "sun
 # ------------------------------------------------------------------ snapshots
 def gen_dt(d):
     return dt.datetime.fromisoformat(d["generated_utc"].replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+
+
+def producer(d):
+    """Which pipeline wrote snapshot d: an explicit 'producer' wins; Gemini editions carry
+    'source_log' and are the only ones after the cutover; everything else is Claude."""
+    p = d.get("producer") or (d.get("_meta") or {}).get("producer")
+    if p:
+        return str(p).lower()
+    if "source_log" in d or gen_dt(d) > gen_dt({"generated_utc": CLAUDE_LAST_UTC}):
+        return "gemini"
+    return "claude"
 
 
 def content_hash(d):
@@ -127,11 +139,14 @@ def weekday_on_or_before(wd, base):
     return base - dt.timedelta(days=(base.weekday() - wd) % 7)
 
 
-def review_event_date(when, base):
+def review_event_date(when, base, ref=None):
+    """Reviewed events have already happened, so a weekday resolves to the latest such day on or
+    before the snapshot's own London date (ref), not the review label's date: a 'Tue 15–Wed 16'
+    label has base Tue 15, and 'Wed 07:00' must be Wed 16, not the Wednesday before."""
     t = (when or "").lower()
     m = re.search(r"\b(mon|tue|wed|thu|fri|sat|sun)", t)
     if m:
-        return weekday_on_or_before(WD[m[1]], base), "weekday"
+        return weekday_on_or_before(WD[m[1]], ref or base), "weekday"
     return base, "review_date"
 
 
@@ -225,7 +240,7 @@ CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE snapshots(
   snapshot_id INTEGER PRIMARY KEY, generated_utc TEXT NOT NULL UNIQUE, generated_ldn TEXT,
   session TEXT, session_date TEXT, edition TEXT, regime TEXT, alert TEXT,
-  review_label TEXT, review_base_date TEXT, sources TEXT, source_commit TEXT, file TEXT);
+  review_label TEXT, review_base_date TEXT, sources TEXT, source_commit TEXT, file TEXT, producer TEXT);
 CREATE TABLE review_rows(
   snapshot_id INTEGER NOT NULL REFERENCES snapshots, pos INTEGER NOT NULL,
   event_date TEXT, date_method TEXT, when_label TEXT, cat TEXT, imp TEXT,
@@ -281,7 +296,7 @@ def build(db_path=DB, verbose=False):
     con = sqlite3.connect(tmp)
     con.executescript(DDL)
     events, sched = {}, {}
-    prev_dates = {}   # event_key -> (date, method) of the rows in the previous snapshot's review
+    prev_by = {}      # producer -> {event_key: (date, method)} of that producer's previous review
     n_rev = n_cal = n_lp = 0
     for sid, f in enumerate(files, 1):
         d = json.loads(f.read_text(encoding="utf-8"))
@@ -293,18 +308,20 @@ def build(db_path=DB, verbose=False):
         base = parse_label_date(rv.get("date"), ref) or ref
         meta = d.get("_meta") or {}
         guts = d.get("generated_utc")
-        con.execute("INSERT INTO snapshots VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+        prod = producer(d)
+        prev_dates = prev_by.get(prod, prev_by.get(None, {}))   # first edition of a producer: any previous
+        con.execute("INSERT INTO snapshots VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             sid, guts, g_ldn.isoformat(timespec="seconds"), d.get("session"), sess.isoformat(), d.get("edition"),
             (d.get("summary") or {}).get("regime"), (d.get("summary") or {}).get("alert"),
             rv.get("date"), base.isoformat() if rv else None, d.get("sources"), meta.get("source_commit"),
-            str(f.relative_to(HIST))))
+            str(f.relative_to(HIST)), prod))
         cur_dates = {}
         for pos, r in enumerate(rv.get("rows", [])):
             key = event_key(r.get("event"))
             if key in prev_dates:       # same row carried over from the previous edition: keep its date
                 ed, how = prev_dates[key][0], "carried"
             else:
-                ed, how = review_event_date(r.get("when"), base)
+                ed, how = review_event_date(r.get("when"), base, ref)
             cur_dates[key] = (ed, how)
             con.execute("INSERT INTO review_rows VALUES (?,?,?,?,?,?,?,?,?,?,?)", (
                 sid, pos, ed.isoformat(), how, r.get("when"), r.get("cat"), r.get("imp"),
@@ -318,7 +335,7 @@ def build(db_path=DB, verbose=False):
             else:
                 e.update(rec, last=guts, n=e["n"] + 1)
         if rv:
-            prev_dates = cur_dates
+            prev_by[prod] = prev_by[None] = cur_dates
         pos = 0
         for label, tag, rows in _rows(d):
             ed = parse_label_date(label, sess)
