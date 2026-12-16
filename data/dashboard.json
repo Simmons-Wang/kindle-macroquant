@@ -1,21 +1,29 @@
 {
  "session": "WED 16 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-16T08:37Z",
+ "generated_utc": "2026-12-16T09:37Z",
  "summary": {
-  "regime": "Hawkish Fed, soft UK CPI and weak DE/FR PMIs: stocks extend slide; GBP falls, BoE hike odds ~80%; USD firm",
-  "alert": "EZ PMI 09:00/04:00 · US retail 13:30/08:30 · BoE Thu 12:00/07:00"
+  "regime": "Hawkish Fed, soft UK CPI and weak EZ/UK PMIs: stocks extend slide; GBP and EUR fall; USD firm",
+  "alert": "US retail 13:30/08:30 · US PMI 14:45/09:45 · BoE Thu 12:00/07:00"
  },
  "review": {
-  "date": "Tue 15–Wed 16 · as of 08:37 GMT",
+  "date": "Tue 15–Wed 16 · as of 09:37 GMT",
   "rows": [
    {
-    "when": "Wed 08:30",
+    "when": "Wed 09:30",
     "cat": "ECO",
     "imp": "H",
-    "event": "DE/FR flash PMIs miss",
-    "result": "DE comp 53.1 vs 55.4 exp; mfg 52.1 vs 54.6; FR comp 46.0 vs 47.7",
-    "impact": "Open (08:06, pre-PMI): STOXX 600 -0.48%, CAC -0.84%, DAX -0.51%, FTSE -0.47%"
+    "event": "UK flash PMIs slump",
+    "result": "Comp 50.5 vs 53.4 prior, below all Reuters poll f'casts; svcs 50.5, mfg 51.5",
+    "impact": "Post-PMI GBP/gilt reaction n/v; before release GBP/USD was c.-0.5% on day (09:18)"
+   },
+   {
+    "when": "Wed 09:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "EZ/DE/FR flash PMIs miss",
+    "result": "EZ comp 51.3 vs 52.0 exp, mfg 52.1 vs 52.9; DE comp 53.1, FR 46.0",
+    "impact": "EUR/USD -0.48% on day, weakest major (09:18); STOXX 600 post-PMI n/v"
    },
    {
     "when": "Wed 07:00",
@@ -32,14 +40,6 @@
     "event": "US stocks: Dow erases 2026 gain",
     "result": "SPX 6,893.46 -1.30%; Dow 47,713.51 -1.62% (-786); Nasdaq 23,106 -0.87%; R2K -1.3%",
     "impact": "VIX 25.40 (+3.2%); Nasdaq now negative YTD; Dow 5th straight loss; STOXX 600 -1.1%, FTSE -1.2%"
-   },
-   {
-    "when": "Tue 13:30",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "US PPI (Nov)",
-    "result": "-0.1% m/m, in line; core +0.4% vs +0.2% exp",
-    "impact": "2Y hit ~4.74% then faded; Jan hike odds 80.4% -> 82.7%; 2 hikes by Mar 54.6%"
    },
    {
     "when": "Tue 21:00",
@@ -63,13 +63,6 @@
    "date": "Wed, Dec 16",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "09:00",
-     "ny": "04:00",
-     "cat": "ECO",
-     "event": "EZ flash PMIs (Dec)",
-     "notes": "Mfg 53.0 exp | 53.0; DE 08:30/03:30, UK 09:30/04:30; ECB hike Thu"
-    },
     {
      "ldn": "13:30",
      "ny": "08:30",
@@ -245,5 +238,5 @@
    "as_of": "07:43 GMT"
   }
  ],
- "sources": "MLQ, FXStreet, Global Banking & Finance/Reuters, iux24, Newsquawk; calendar per AM build"
+ "sources": "Devdiscourse, FXStreet, Global Banking & Finance/Reuters, PIQ, Yahoo; calendar per AM build"
 }
