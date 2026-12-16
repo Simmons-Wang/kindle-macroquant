@@ -1,16 +1,24 @@
 {
  "session": "WED 16 DEC 2026",
- "edition": "AM",
- "generated_utc": "2026-12-16T06:40Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-16T08:07Z",
  "summary": {
-  "regime": "Hawkish-Fed risk-off: core PPI hot, Jan hike ~83% priced; Dow erased 2026 gain, VIX 25.4. Asia mixed (Nikkei -1.3%), JPY 161.95; Japan Nov deficit ¥1.22tn vs ¥0.60tn exp",
-  "alert": "UK CPI 07:00/02:00 · US retail 13:30/08:30 · BoE 12:00/07:00 Thu"
+  "regime": "Hawkish Fed vs soft UK CPI: Dow erased 2026 gain (VIX 25.4 Tue); GBP slides as BoE hike odds drop to 78%; USD/JPY back above 162",
+  "alert": "EZ PMI 09:00/04:00 · US retail 13:30/08:30 · BoE Thu 12:00/07:00"
  },
  "review": {
-  "date": "Tue, Dec 15",
+  "date": "Tue 15–Wed 16 · as of 08:07 GMT",
   "rows": [
    {
-    "when": "21:00",
+    "when": "Wed 07:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "UK CPI (Nov) soft",
+    "result": "3.6% y/y vs 3.7% exp; core 2.8% vs 2.9%; m/m -0.3% vs -0.1%",
+    "impact": "GBP/USD -0.45% to 1.278, low since Apr 2025; EUR/GBP 0.8395; BoE Dec hike ~90% -> 78% (07:35)"
+   },
+   {
+    "when": "Tue 21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "US stocks: Dow erases 2026 gain",
@@ -18,7 +26,7 @@
     "impact": "VIX 25.40 (+3.2%); Nasdaq now negative YTD; Dow 5th straight loss; STOXX 600 -1.1%, FTSE -1.2%"
    },
    {
-    "when": "13:30",
+    "when": "Tue 13:30",
     "cat": "ECO",
     "imp": "H",
     "event": "US PPI (Nov)",
@@ -26,7 +34,7 @@
     "impact": "2Y hit ~4.74% then faded; Jan hike odds 80.4% -> 82.7%; 2 hikes by Mar 54.6%"
    },
    {
-    "when": "21:00",
+    "when": "Tue 21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "Treasuries bull-steepen",
@@ -41,7 +49,7 @@
     "impact": "Failed to lift tech: NVDA -3.6% to annual low, AAPL -1.5%, MSFT -1.4%"
    },
    {
-    "when": "19:30",
+    "when": "Tue 19:30",
     "cat": "RISK",
     "event": "Oil at 4-month lows",
     "result": "WTI 76.08 -1.9%, Brent 83.17 -1.9%: lowest closes since early Aug",
@@ -54,14 +62,6 @@
    "date": "Wed, Dec 16",
    "tag": "Next Session",
    "rows": [
-    {
-     "ldn": "07:00",
-     "ny": "02:00",
-     "cat": "ECO",
-     "imp": "H",
-     "event": "UK CPI (Nov)",
-     "notes": "3.7% y/y exp | 3.6%; core 2.9% | 2.8%; m/m -0.1% | +0.5%; last print pre-BoE"
-    },
     {
      "ldn": "09:00",
      "ny": "04:00",
@@ -95,7 +95,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoE decision + minutes",
-     "notes": "Bank Rate 4.00%; Reuters poll 30 hold / 26 hike +25bp; CPI Wed decides"
+     "notes": "Bank Rate 4.00%; +25bp priced 78% after soft CPI (was ~90%)"
     },
     {
      "ldn": "13:15",
@@ -181,11 +181,11 @@
   },
   {
    "k": "FX",
-   "v": "EUR 1.0747 · JPY 161.95 (04:30) · DXY 105.94 (Tue) · GBP/AUD n/v"
+   "v": "GBP 1.278 · EUR/GBP .8395 (07:35) · JPY >162 · EUR 1.07 area"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.40 (Tue) · term/skew/gamma n/v · Brent 82.19 · WTI 76.39 (early)"
+   "v": "VIX 25.40 (Tue) · term/skew/gamma n/v · Brent 83.17 · WTI 76.08 (Tue cl)"
   }
  ],
  "levels_data": [
@@ -208,46 +208,28 @@
    "as_of": "Tue 16:09 ET"
   },
   {
-   "k": "EURUSD",
-   "v": 1.0747,
+   "k": "GBPUSD",
+   "v": 1.278,
    "u": null,
-   "as_of": "04:30 GMT"
-  },
-  {
-   "k": "USDJPY",
-   "v": 161.95,
-   "u": null,
-   "as_of": "04:30 GMT"
-  },
-  {
-   "k": "DXY",
-   "v": 105.94,
-   "u": null,
-   "as_of": "Tue close"
-  },
-  {
-   "k": "VIX",
-   "v": 25.4,
-   "u": null,
-   "as_of": "Tue close"
+   "as_of": "07:35 GMT"
   },
   {
    "k": "WTI",
-   "v": 76.39,
+   "v": 76.08,
    "u": null,
-   "as_of": "04:30 GMT"
+   "as_of": "Tue close"
   },
   {
    "k": "BRENT",
-   "v": 82.19,
+   "v": 83.17,
    "u": null,
-   "as_of": "04:30 GMT"
+   "as_of": "Tue close"
   },
   {
    "k": "GOLD",
    "v": 3694.9,
    "u": null,
-   "as_of": "Tue late"
+   "as_of": "Tue close"
   },
   {
    "k": "SPX",
@@ -256,5 +238,5 @@
    "as_of": "Tue close"
   }
  ],
- "sources": "AP (news4jax), Eurasia Business News, ActionForex, Rio Times, ad-hoc-news, Investing.com, forexfundamentals, ndfxbonus, BigGo, Bloomingbit, FXStreet/Reuters poll, democrata, investingLive, Micron via Finviz, BEA, Kiplinger"
+ "sources": "FXStreet, Global Banking & Finance/Reuters, iux24, Newsquawk, Eurasia Business News; calendar per AM build"
 }
