@@ -1,21 +1,37 @@
 {
  "session": "WED 16 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-16T14:56:00Z",
+ "generated_utc": "2026-12-16T17:24:00Z",
  "summary": {
-  "regime": "US Dec Flash Composite PMI drops to 51.3 (vs 53.7), fading early Wall St rally — SPX +0.1% (off +0.5%), NDX +0.9% (off +1.5%), FTSE -1.1%; Nov retail headline 0.0% but control +0.7%; VIX 24.24",
+  "regime": "US tech rebounds midday (NDX +1.1%, SPX +0.6%, VIX 24.48) despite weak US PMI (51.3); FTSE closes -1.0%, EUR -0.8% (1.0673), GBP -0.8%; UST 10Y 4.88%, 2s10s +21bp",
   "alert": "NEXT: Lennar Q4 AMC · Thu: BoE 12:00/07:00 · ECB 13:15/08:15 · Micron & Nike AMC"
  },
  "review": {
-  "date": "Wed 16 Dec · as of 14:56 GMT",
+  "date": "Wed 16 Dec · as of 17:24 GMT",
   "rows": [
+   {
+    "when": "17:20",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US tech rebounds; EUR slides >0.8%",
+    "result": "NDX +1.09% (26,009), SPX +0.60% (6,935), Dow +0.28%; EUR/USD -0.81% to 1.0673",
+    "impact": "UST 10Y rebounds to 4.88%, 2Y eases to 4.67% (2s10s +21bp); VIX 24.48 (-3.6%); GBP 1.2743"
+   },
+   {
+    "when": "16:35",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "FTSE 100 closes >1% lower",
+    "result": "FTSE 100 10,496.61 (-1.02%, 5th straight EU loss); STOXX 600 close n/v",
+    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP -0.76% (1.2743), 10Y gilt 4.96%"
+   },
    {
     "when": "14:45",
     "cat": "ECO",
     "imp": "H",
-    "event": "US Flash PMI (Dec) drops sharply",
-    "result": "Composite 51.3 vs 53.7 prior (Mace News); mfg/svcs split & cons n/v",
-    "impact": "SPX fades +0.5% open to flat 6,897 (+0.1%); NDX trims +1.5% to +0.9%; FTSE sinks -1.12%"
+    "event": "US Flash PMI (Dec) hits 9m low",
+    "result": "Composite 51.3 (Nov 53.7); svcs 51.7 (53.8); mfg 52.2 (53.8), 10m low; cons n/v",
+    "impact": "Factory output contracted for 1st time since May '25; initial SPX dip faded into midday rally"
    },
    {
     "when": "13:30",
@@ -23,7 +39,7 @@
     "imp": "H",
     "event": "US retail sales (Nov) flat; core hot",
     "result": "Headline 0.0% m/m vs 0.0% exp (0.2%, gas -5.3%); control +0.7% vs +0.4%; ex-auto/gas +0.7%",
-    "impact": "Resilient control group kept UST 10Y at 4.86%, 2Y 4.69%; VIX eases to 24.24 (-4.6%); DXY 106.33"
+    "impact": "Resilient control group kept Fed tightening backdrop intact; DXY near 21m highs (106.33)"
    },
    {
     "when": "09:30",
@@ -31,7 +47,7 @@
     "imp": "H",
     "event": "UK Flash PMI (Dec) slumps to 6m low",
     "result": "Composite 50.5 (Nov 53.4); svcs 50.5 (53.3); mfg 51.5 (53.0), 9m low; cons n/v",
-    "impact": "GBP -0.55% to 1.2769 (14:55); 10Y gilt 4.96%; FTSE 100 10,486 (-1.12%)"
+    "impact": "Paired with soft Nov UK CPI (3.6% vs 3.7% exp), trimming Thu BoE 25bp hike odds"
    },
    {
     "when": "09:00",
@@ -39,23 +55,7 @@
     "imp": "H",
     "event": "Eurozone Flash PMI (Dec) misses",
     "result": "Composite 51.3 vs 52.0 exp (51.9); svcs 50.9 vs 51.5; mfg 52.1 vs 52.9",
-    "impact": "EUR -0.52% to 1.0705 (14:55); 10Y Bund 3.10%; DXY +0.57% to 106.33"
-   },
-   {
-    "when": "07:00",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "UK CPI (Nov) softer than exp",
-    "result": "CPI 3.6% y/y vs 3.7% exp (3.6%); core 2.8% vs 2.9% (2.8%); svcs 3.7% vs 3.8% (3.7%)",
-    "impact": "BoE Thu hike odds trimmed; GBP & gilts softened ahead of weak UK PMI"
-   },
-   {
-    "when": "05:50",
-    "cat": "RISK",
-    "imp": "H",
-    "event": "Asia reverses early tech slump",
-    "result": "Nikkei -0.26% (off -2.4% low), KOSPI +0.52% (off -2.9% low); Trump-Xi chip pledge",
-    "impact": "Brent edges up +0.6% to $83.70; JPY flat 161.86; AUD -0.52% to 0.6396"
+    "impact": "10Y Bund 3.10%; EUR extends slide to 1.0673 (-0.81%) ahead of Thu ECB decision"
    }
   ]
  },
@@ -171,27 +171,27 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.69 · 10Y 4.86 · 30Y 5.24 · 2s10s +17bp · Bund 3.10 · Gilt 10Y 4.96"
+   "v": "UST 2Y 4.67 · 10Y 4.88 · 30Y 5.24 · 2s10s +21bp · Bund 3.10 · Gilt 10Y 4.96"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0705 (-0.5%) · GBP 1.2769 (-0.6%) · JPY 161.86 · AUD 0.6396 · CNY 6.70 · DXY 106.33"
+   "v": "EUR 1.0673 (-0.8%) · GBP 1.2743 (-0.8%) · JPY 162.24 · AUD 0.6383 (-0.7%) · DXY 106.33"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,897 (+0.1%) · NDX 25,949 (+0.9%) · FTSE 10,486 (-1.1%) · VIX 24.24 · Brent 83.70"
+   "v": "SPX 6,935 (+0.6%) · NDX 26,009 (+1.1%) · FTSE 10,497 (-1.0%) · VIX 24.48 · Brent 83.70"
   }
  ],
  "levels_data": [
   {
    "k": "UST2Y",
-   "v": 4.69,
+   "v": 4.67,
    "u": "%",
    "as_of": "Dec 16"
   },
   {
    "k": "UST10Y",
-   "v": 4.86,
+   "v": 4.88,
    "u": "%",
    "as_of": "Dec 16"
   },
@@ -203,7 +203,7 @@
   },
   {
    "k": "UST2S10S",
-   "v": 17,
+   "v": 21,
    "u": "bp",
    "as_of": "Dec 16"
   },
@@ -233,27 +233,27 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0705,
+   "v": 1.0673,
    "u": null,
-   "as_of": "14:55"
+   "as_of": "17:21"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2769,
+   "v": 1.2743,
    "u": null,
-   "as_of": "14:55"
+   "as_of": "17:21"
   },
   {
    "k": "USDJPY",
-   "v": 161.86,
+   "v": 162.24,
    "u": null,
-   "as_of": "14:55"
+   "as_of": "17:21"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6396,
+   "v": 0.6383,
    "u": null,
-   "as_of": "14:55"
+   "as_of": "17:21"
   },
   {
    "k": "USDCNY",
@@ -269,51 +269,33 @@
   },
   {
    "k": "SPX",
-   "v": 6897.48,
+   "v": 6934.78,
    "u": null,
-   "as_of": "14:52"
+   "as_of": "17:17"
   },
   {
    "k": "NDX",
-   "v": 25948.89,
+   "v": 26009.35,
    "u": null,
-   "as_of": "14:55"
+   "as_of": "17:22"
+  },
+  {
+   "k": "DJI",
+   "v": 47849.07,
+   "u": null,
+   "as_of": "17:12"
   },
   {
    "k": "VIX",
-   "v": 24.24,
+   "v": 24.48,
    "u": null,
-   "as_of": "14:45"
+   "as_of": "17:02"
   },
   {
    "k": "FTSE100",
-   "v": 10485.74,
+   "v": 10496.61,
    "u": null,
-   "as_of": "14:55"
-  },
-  {
-   "k": "STOXX600",
-   "v": 631.68,
-   "u": null,
-   "as_of": "08:06"
-  },
-  {
-   "k": "NI225",
-   "v": 58048.44,
-   "u": null,
-   "as_of": "05:55"
-  },
-  {
-   "k": "KOSPI",
-   "v": 5035.99,
-   "u": null,
-   "as_of": "05:50"
-  },
-  {
-   "k": "HSI",
-   "v": 21960.92,
-   "u": null,
-   "as_of": "06:15"
+   "as_of": "16:35"
   },
   {
    "k": "BRENT",
@@ -334,11 +316,19 @@
    "as_of": "Dec 16"
   }
  ],
- "sources": "Mace News/TradingView, Newsquawk, MLQ.ai, S&P Global PMI, FXStreet, ONS, Trading Economics, Google Finance, ScanX",
+ "sources": "Google Finance, S&P Global PMI, Trading Economics, Newsquawk, MLQ.ai, FXStreet, ONS, ScanX",
  "source_log": [
   {
-   "item": "S&P Global Flash US Composite PMI Dec 2026: 51.3 vs 53.7 in Nov (Mace News)",
-   "url": "https://www.tradingview.com/news/macenews:9c0657a55094b:0-s-p-global-flash-us-composite-pmi-51-3-in-december-vs-53-7-in-november/"
+   "item": "S&P Global Flash US PMI Dec 2026: Composite 51.3 (53.7), Services 51.7 (53.8), Mfg 52.2 (53.8)",
+   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
+  },
+  {
+   "item": "UST 10Y rebounds to 4.88% (+5bp off 3m low) on Dec 16",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "UST 2Y eases to 4.67% on Dec 16",
+   "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
   },
   {
    "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%)",
@@ -361,20 +351,8 @@
    "url": "https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903"
   },
   {
-   "item": "Eurozone Flash Services PMI 50.9 vs 51.5 exp",
-   "url": "https://wmbdradio.com/2026/12/16/euro-zone-growth-slows-to-six-month-low-in-december-but-new-orders-confidence-improve-pmi-shows/"
-  },
-  {
    "item": "UK CPI Nov 2026 actual 3.6% y/y (unchanged from Oct)",
    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices"
-  },
-  {
-   "item": "UK Core CPI 2.8% y/y & Services CPI 3.7% y/y (vs 3.8% exp) Nov 2026",
-   "url": "https://tradingeconomics.com/united-kingdom/services-inflation"
-  },
-  {
-   "item": "UST 10Y 4.86%, UST 2Y 4.69%, DXY 106.326, UK 10Y Gilt 4.96%, Bund 10Y 3.10% on Dec 16",
-   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
    "item": "Lennar Q4 2026 earnings AMC Dec 16",
