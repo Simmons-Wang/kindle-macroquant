@@ -1,0 +1,362 @@
+{
+ "session": "WED 16 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-16T17:24:00Z",
+ "summary": {
+  "regime": "US tech rebounds midday (NDX +1.1%, SPX +0.6%, VIX 24.48) despite weak US PMI (51.3); FTSE closes -1.0%, EUR -0.8% (1.0673), GBP -0.8%; UST 10Y 4.88%, 2s10s +21bp",
+  "alert": "NEXT: Lennar Q4 AMC · Thu: BoE 12:00/07:00 · ECB 13:15/08:15 · Micron & Nike AMC"
+ },
+ "review": {
+  "date": "Wed 16 Dec · as of 17:24 GMT",
+  "rows": [
+   {
+    "when": "17:20",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US tech rebounds; EUR slides >0.8%",
+    "result": "NDX +1.09% (26,009), SPX +0.60% (6,935), Dow +0.28%; EUR/USD -0.81% to 1.0673",
+    "impact": "UST 10Y rebounds to 4.88%, 2Y eases to 4.67% (2s10s +21bp); VIX 24.48 (-3.6%); GBP 1.2743"
+   },
+   {
+    "when": "16:35",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "FTSE 100 closes >1% lower",
+    "result": "FTSE 100 10,496.61 (-1.02%, 5th straight EU loss); STOXX 600 close n/v",
+    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP -0.76% (1.2743), 10Y gilt 4.96%"
+   },
+   {
+    "when": "14:45",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US Flash PMI (Dec) hits 9m low",
+    "result": "Composite 51.3 (Nov 53.7); svcs 51.7 (53.8); mfg 52.2 (53.8), 10m low; cons n/v",
+    "impact": "Factory output contracted for 1st time since May '25; initial SPX dip faded into midday rally"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "US retail sales (Nov) flat; core hot",
+    "result": "Headline 0.0% m/m vs 0.0% exp (0.2%, gas -5.3%); control +0.7% vs +0.4%; ex-auto/gas +0.7%",
+    "impact": "Resilient control group kept Fed tightening backdrop intact; DXY near 21m highs (106.33)"
+   },
+   {
+    "when": "09:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "UK Flash PMI (Dec) slumps to 6m low",
+    "result": "Composite 50.5 (Nov 53.4); svcs 50.5 (53.3); mfg 51.5 (53.0), 9m low; cons n/v",
+    "impact": "Paired with soft Nov UK CPI (3.6% vs 3.7% exp), trimming Thu BoE 25bp hike odds"
+   },
+   {
+    "when": "09:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "Eurozone Flash PMI (Dec) misses",
+    "result": "Composite 51.3 vs 52.0 exp (51.9); svcs 50.9 vs 51.5; mfg 52.1 vs 52.9",
+    "impact": "10Y Bund 3.10%; EUR extends slide to 1.0673 (-0.81%) ahead of Thu ECB decision"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Dec 16",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Lennar Q4 FY26",
+     "notes": "After close (call Thu 11:00 ET); housing/high-rate bellwether; est n/v"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 17",
+   "rows": [
+    {
+     "ldn": "12:00",
+     "ny": "07:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoE decision + minutes",
+     "notes": "4.00% -> 4.25% exp; vote 8-0-1 exp | 9-0-0; hike odds trimmed post-CPI/PMI"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "CB",
+     "imp": "H",
+     "event": "ECB decision + projections",
+     "notes": "MRO 2.65% -> 2.90% exp (99% priced); Lagarde presser 13:45/08:45"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Micron Q1 FY27",
+     "notes": "16:00 ET (21:00 LDN); EPS est $38.28, rev $61.83B (Newsquawk); AI memory bellwether"
+    },
+    {
+     "ldn": "AMC",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Nike Q2 FY27",
+     "notes": "16:15 ET (21:15 LDN); EPS est $0.39, rev $11.15B (Newsquawk); ACN BMO same day"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 18",
+   "rows": [
+    {
+     "ldn": "n/v",
+     "ny": "",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ decision",
+     "notes": "1.25% -> 1.50%: 97% priced; Ueda presser after; Japan CPI same day"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Quad witching",
+     "notes": "Quarterly options/futures expiry; MOC flows; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 23",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Nov) + Q3 GDP 3rd",
+     "notes": "Prior PCE 3.8% y/y; cons n/v; holiday-thin liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 24",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US stocks early close",
+     "notes": "Christmas Eve 1pm ET close; thin liquidity; bond early close n/v"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 25",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Christmas: US markets shut",
+     "notes": "US stock markets closed; UK/EU closures n/v"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.67 · 10Y 4.88 · 30Y 5.24 · 2s10s +21bp · Bund 3.10 · Gilt 10Y 4.96"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0673 (-0.8%) · GBP 1.2743 (-0.8%) · JPY 162.24 · AUD 0.6383 (-0.7%) · DXY 106.33"
+  },
+  {
+   "k": "VOL",
+   "v": "SPX 6,935 (+0.6%) · NDX 26,009 (+1.1%) · FTSE 10,497 (-1.0%) · VIX 24.48 · Brent 83.70"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.67,
+   "u": "%",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.88,
+   "u": "%",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.24,
+   "u": "%",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 21,
+   "u": "bp",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.78,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GILT2Y",
+   "v": 4.69,
+   "u": "%",
+   "as_of": "Dec 15"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 4.96,
+   "u": "%",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.1,
+   "u": "%",
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0673,
+   "u": null,
+   "as_of": "17:21"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2743,
+   "u": null,
+   "as_of": "17:21"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.24,
+   "u": null,
+   "as_of": "17:21"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6383,
+   "u": null,
+   "as_of": "17:21"
+  },
+  {
+   "k": "USDCNY",
+   "v": 6.701,
+   "u": null,
+   "as_of": "14:55"
+  },
+  {
+   "k": "DXY",
+   "v": 106.326,
+   "u": null,
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "SPX",
+   "v": 6934.78,
+   "u": null,
+   "as_of": "17:17"
+  },
+  {
+   "k": "NDX",
+   "v": 26009.35,
+   "u": null,
+   "as_of": "17:22"
+  },
+  {
+   "k": "DJI",
+   "v": 47849.07,
+   "u": null,
+   "as_of": "17:12"
+  },
+  {
+   "k": "VIX",
+   "v": 24.48,
+   "u": null,
+   "as_of": "17:02"
+  },
+  {
+   "k": "FTSE100",
+   "v": 10496.61,
+   "u": null,
+   "as_of": "16:35"
+  },
+  {
+   "k": "BRENT",
+   "v": 83.7,
+   "u": null,
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "WTI",
+   "v": 76.34,
+   "u": null,
+   "as_of": "Dec 16"
+  },
+  {
+   "k": "GOLD",
+   "v": 3680.75,
+   "u": null,
+   "as_of": "Dec 16"
+  }
+ ],
+ "sources": "Google Finance, S&P Global PMI, Trading Economics, Newsquawk, MLQ.ai, FXStreet, ONS, ScanX",
+ "source_log": [
+  {
+   "item": "S&P Global Flash US PMI Dec 2026: Composite 51.3 (53.7), Services 51.7 (53.8), Mfg 52.2 (53.8)",
+   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
+  },
+  {
+   "item": "UST 10Y rebounds to 4.88% (+5bp off 3m low) on Dec 16",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "UST 2Y eases to 4.67% on Dec 16",
+   "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+  },
+  {
+   "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%)",
+   "url": "https://www.newsquawk.com/headlines/us-retail-sales-nov-mm-00-vs-exp-0-prev-02"
+  },
+  {
+   "item": "US Retail Sales Nov 2026 ex-autos & gas +0.7% m/m, control group +0.7% m/m",
+   "url": "https://www.tradingview.com/news/macenews:a26f2257e094b:0-us-retail-sales-ex-autos-and-gas-0-7-in-nov-from-oct-vs-0-6-expected/"
+  },
+  {
+   "item": "US Retail Sales flat 0.0% as gas station sales drop 5.3%",
+   "url": "https://mlq.ai/news/us-retail-sales-flat-in-november-as-gas-station-sales-drop-53/"
+  },
+  {
+   "item": "S&P Global Flash UK PMI Dec 2026: Composite 50.5 (53.4), Services 50.5 (53.3), Mfg 51.5 (53.0)",
+   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/2ead53d56ad948df8f8c3eaf38d03612"
+  },
+  {
+   "item": "S&P Global Flash Eurozone PMI Dec 2026: Composite 51.3 vs 52.0 exp, Mfg 52.1 vs 52.9",
+   "url": "https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903"
+  },
+  {
+   "item": "UK CPI Nov 2026 actual 3.6% y/y (unchanged from Oct)",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices"
+  },
+  {
+   "item": "Lennar Q4 2026 earnings AMC Dec 16",
+   "url": "https://scanx.trade/stock-market-news/companies/lennar-release-q4-2026-earnings-december-16-host-call-next-day/57793127"
+  }
+ ]
+}
