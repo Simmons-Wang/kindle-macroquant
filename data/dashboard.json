@@ -1,21 +1,29 @@
 {
  "session": "WED 16 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-16T08:07Z",
+ "generated_utc": "2026-12-16T08:37Z",
  "summary": {
-  "regime": "Hawkish Fed vs soft UK CPI: Dow erased 2026 gain (VIX 25.4 Tue); GBP slides as BoE hike odds drop to 78%; USD/JPY back above 162",
+  "regime": "Hawkish Fed, soft UK CPI and weak DE/FR PMIs: stocks extend slide; GBP falls, BoE hike odds ~80%; USD firm",
   "alert": "EZ PMI 09:00/04:00 · US retail 13:30/08:30 · BoE Thu 12:00/07:00"
  },
  "review": {
-  "date": "Tue 15–Wed 16 · as of 08:07 GMT",
+  "date": "Tue 15–Wed 16 · as of 08:37 GMT",
   "rows": [
+   {
+    "when": "Wed 08:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "DE/FR flash PMIs miss",
+    "result": "DE comp 53.1 vs 55.4 exp; mfg 52.1 vs 54.6; FR comp 46.0 vs 47.7",
+    "impact": "Open (08:06, pre-PMI): STOXX 600 -0.48%, CAC -0.84%, DAX -0.51%, FTSE -0.47%"
+   },
    {
     "when": "Wed 07:00",
     "cat": "ECO",
     "imp": "H",
     "event": "UK CPI (Nov) soft",
     "result": "3.6% y/y vs 3.7% exp; core 2.8% vs 2.9%; m/m -0.3% vs -0.1%",
-    "impact": "GBP/USD -0.45% to 1.278, low since Apr 2025; EUR/GBP 0.8395; BoE Dec hike ~90% -> 78% (07:35)"
+    "impact": "GBP/USD -0.58% to 1.2768 (08:21); UK 10Y -2.6bp to 4.948%; BoE Dec hike ~89% -> ~80%"
    },
    {
     "when": "Tue 21:00",
@@ -40,13 +48,6 @@
     "event": "Treasuries bull-steepen",
     "result": "2Y 4.689%, 10Y 4.838% (16:09 ET) from intraday 4.74% / 4.87%",
     "impact": "DXY 105.94 +0.41%; EUR/USD 1.0762; USD/JPY 161.77; GBP/AUD n/v"
-   },
-   {
-    "when": "Mon AMC",
-    "cat": "EARN",
-    "event": "Oracle Q2: cloud rev +80%",
-    "result": "ORCL +9.9% (intraday +10.6%)",
-    "impact": "Failed to lift tech: NVDA -3.6% to annual low, AAPL -1.5%, MSFT -1.4%"
    },
    {
     "when": "Tue 19:30",
@@ -95,7 +96,7 @@
      "cat": "CB",
      "imp": "H",
      "event": "BoE decision + minutes",
-     "notes": "Bank Rate 4.00%; +25bp priced 78% after soft CPI (was ~90%)"
+     "notes": "Bank Rate 4.00%; +25bp priced ~80% after soft CPI (was ~89%)"
     },
     {
      "ldn": "13:15",
@@ -177,15 +178,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.689 · 10Y 4.838 (Tue 16:09 ET) · 2s10s +14.9bp · real/gilts n/v"
+   "v": "UST 2Y 4.689 · 10Y 4.838 (Tue 16:09 ET) · gilt 10Y 4.948 (~08:20)"
   },
   {
    "k": "FX",
-   "v": "GBP 1.278 · EUR/GBP .8395 (07:35) · JPY >162 · EUR 1.07 area"
+   "v": "EUR 1.0741 · DXY >106 (07:43) · GBP 1.2768 (08:21) · JPY ~162"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.40 (Tue) · term/skew/gamma n/v · Brent 83.17 · WTI 76.08 (Tue cl)"
+   "v": "VIX 25.40 (Tue) · term/skew/gamma n/v · Brent 83.72 (~08:20)"
   }
  ],
  "levels_data": [
@@ -208,26 +209,8 @@
    "as_of": "Tue 16:09 ET"
   },
   {
-   "k": "GBPUSD",
-   "v": 1.278,
-   "u": null,
-   "as_of": "07:35 GMT"
-  },
-  {
    "k": "WTI",
    "v": 76.08,
-   "u": null,
-   "as_of": "Tue close"
-  },
-  {
-   "k": "BRENT",
-   "v": 83.17,
-   "u": null,
-   "as_of": "Tue close"
-  },
-  {
-   "k": "GOLD",
-   "v": 3694.9,
    "u": null,
    "as_of": "Tue close"
   },
@@ -236,7 +219,31 @@
    "v": 6893.46,
    "u": null,
    "as_of": "Tue close"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2768,
+   "u": null,
+   "as_of": "08:21 GMT"
+  },
+  {
+   "k": "BRENT",
+   "v": 83.72,
+   "u": null,
+   "as_of": "~08:20 GMT"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 4.948,
+   "u": "%",
+   "as_of": "~08:20 GMT"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0741,
+   "u": null,
+   "as_of": "07:43 GMT"
   }
  ],
- "sources": "FXStreet, Global Banking & Finance/Reuters, iux24, Newsquawk, Eurasia Business News; calendar per AM build"
+ "sources": "MLQ, FXStreet, Global Banking & Finance/Reuters, iux24, Newsquawk; calendar per AM build"
 }
