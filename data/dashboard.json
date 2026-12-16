@@ -1,29 +1,37 @@
 {
- "session": "WED 16 DEC 2026",
- "edition": "LIVE",
- "generated_utc": "2026-12-16T21:33:00Z",
+ "session": "THU 17 DEC 2026",
+ "edition": "PM",
+ "generated_utc": "2026-12-16T21:57:00Z",
  "summary": {
-  "regime": "Wall St closes sharply higher on AI chips (NDX +2.0%, SPX +1.2%, VIX 23.73); Brent jumps +4.0% ($86.53) & WTI +3.5% on EIA draw; EUR -0.9% (1.0668); UST 10Y 4.90% (2s10s +23bp)",
-  "alert": "NEXT: Lennar Q4 AMC (pending) · Thu: BoE 12:00/07:00 · ECB 13:15/08:15 · Micron & Nike AMC"
+  "regime": "Wall St closes sharply higher on AI chips (NDX +2.0%, SPX +1.2%), Brent jumps +4.0% ($86.53) on EIA draw; Lennar plunges -7.8% AH on Q4 miss; BoE/ECB & Micron/Nike Thu",
+  "alert": "NEXT: Thu BoE 12:00/07:00 · ECB 13:15/08:15 · US Claims 13:30 · MU & NKE AMC"
  },
  "review": {
-  "date": "Wed 16 Dec · as of 21:33 GMT",
+  "date": "Wed 16 Dec · Close + AMC",
   "rows": [
+   {
+    "when": "AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "Lennar Q4 misses; LEN -7.8% AH",
+    "result": "Adj EPS $0.79 (GAAP $0.06) vs $1.42 est; rev $7.65B vs $8.71B; orders -20%",
+    "impact": "LEN plunged -7.8% AH to $64.50; Q1 '27 gross margin guided ~11% (vs 12.2% Q4)"
+   },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
-    "event": "Wall St closes sharply higher; EUR -0.9%",
-    "result": "NDX 26,253 (+2.04%), SPX 6,974 (+1.17%), Dow +0.43%; EUR/USD 1.0668 (-0.86%)",
-    "impact": "AI chipmakers led rebound; VIX fell -6.6% to 23.73; UST 10Y 4.90% (2s10s +23bp)"
+    "event": "Wall St rebounds; EUR -0.9%",
+    "result": "NDX 26,253 (+2.04%), SPX 6,974 (+1.17%), Dow +0.43%; EUR 1.0668 (-0.86%)",
+    "impact": "AI chip rally snapped slide; VIX -6.6% to 23.73; UST 10Y 4.90% (2s10s +23bp)"
    },
    {
     "when": "19:30",
     "cat": "RISK",
     "imp": "H",
     "event": "Crude surges >3.5% on EIA draw",
-    "result": "Brent $86.53 (+4.04%), WTI $78.76 (+3.52%); EIA crude stocks -2.07M bbl (1st draw in 6w)",
-    "impact": "Energy rally snapped 4m lows; gold slid -1.65% to $3,643 as real 10Y rose to 2.79%"
+    "result": "Brent $86.53 (+4.04%), WTI $78.76 (+3.52%); EIA crude -2.07M bbl (1st draw in 6w)",
+    "impact": "Energy snapped 4m lows; gold slid -1.65% to $3,643 as 10Y real yield rose to 2.79%"
    },
    {
     "when": "16:35",
@@ -37,44 +45,24 @@
     "when": "16:00",
     "cat": "CB",
     "imp": "H",
-    "event": "Fed's Bowman flags AI financing risk",
-    "result": "Backed 25bp hike; won't commit to '27 cuts; warns on off-balance-sheet AI data-center debt",
+    "event": "Fed's Bowman flags AI debt risk",
+    "result": "Backed 25bp hike; won't commit to '27 cuts; warns on off-balance-sheet AI debt",
     "impact": "Reinforced higher-for-longer Fed stance alongside hot retail control group; DXY 106.33"
-   },
-   {
-    "when": "14:45",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "US Flash PMI (Dec) hits 9m low",
-    "result": "Composite 51.3 (Nov 53.7); svcs 51.7 (53.8); mfg 52.2 (53.8), 10m low; cons n/v",
-    "impact": "Factory output fell 1st time since May '25; early dip faded into chip-led close"
    },
    {
     "when": "13:30",
     "cat": "ECO",
     "imp": "H",
-    "event": "US retail sales (Nov) flat; core hot",
-    "result": "Headline 0.0% m/m vs 0.0% exp (0.2%, gas -5.3%); control +0.7% vs +0.4%; ex-auto/gas +0.7%",
-    "impact": "Resilient core spending kept UST 2Y near 4.67% and dollar near 21m highs"
+    "event": "US retail core hot; PMI 9m low",
+    "result": "Nov retail 0.0% (control +0.7% vs +0.4%); Dec US Flash PMI 51.3 (53.7; cons n/v)",
+    "impact": "Hot core spending kept UST 2Y near 4.67%; PMI dip faded into chip-led afternoon rally"
    }
   ]
  },
  "board": [
   {
-   "date": "Wed, Dec 16",
-   "tag": "Today",
-   "rows": [
-    {
-     "ldn": "AMC",
-     "ny": "",
-     "cat": "EARN",
-     "event": "Lennar Q4 FY26",
-     "notes": "Release pending (call Thu 11:00 ET); EPS est $1.42, rev $8.71B (FactSet); LEN -2.1% reg"
-    }
-   ]
-  },
-  {
    "date": "Thu, Dec 17",
+   "tag": "Next Session",
    "rows": [
     {
      "ldn": "12:00",
@@ -91,6 +79,13 @@
      "imp": "H",
      "event": "ECB decision + projections",
      "notes": "MRO 2.65% -> 2.90% exp (99% priced); Lagarde presser 13:45/08:45"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US jobless claims + Philly Fed",
+     "notes": "Claims est 195K | 193K (NFP survey wk); Dec Philly Fed & Nov housing starts"
     },
     {
      "ldn": "AMC",
@@ -132,6 +127,18 @@
    ]
   },
   {
+   "date": "Tue, Dec 22",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US Consumer Confidence (Dec)",
+     "notes": "Conf Board Dec + Richmond Fed mfg; cons n/v"
+    }
+   ]
+  },
+  {
    "date": "Wed, Dec 23",
    "rows": [
     {
@@ -140,7 +147,7 @@
      "cat": "ECO",
      "imp": "H",
      "event": "US PCE (Nov) + Q3 GDP 3rd",
-     "notes": "Prior PCE 3.8% y/y; cons n/v; holiday-thin liquidity"
+     "notes": "Prior PCE 3.8% y/y, core 3.3% (cons n/v); Durable Goods & GDP 3rd same min"
     }
    ]
   },
@@ -151,8 +158,8 @@
      "ldn": "18:00",
      "ny": "13:00",
      "cat": "RISK",
-     "event": "US stocks early close",
-     "notes": "Christmas Eve 1pm ET close; thin liquidity; bond early close n/v"
+     "event": "Christmas Eve early closes",
+     "notes": "US equities 13:00 ET (18:00 LDN); US bonds 14:00 ET (19:00 LDN, SIFMA)"
     }
    ]
   },
@@ -163,8 +170,8 @@
      "ldn": "All day",
      "ny": "",
      "cat": "RISK",
-     "event": "Christmas: US markets shut",
-     "notes": "US stock markets closed; UK/EU closures n/v"
+     "event": "Christmas: US/UK/JP shut",
+     "notes": "US/UK/JP markets closed (SIFMA); UK also shut Mon Dec 28 (Boxing Day sub)"
     }
    ]
   }
@@ -172,15 +179,15 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.67 · 10Y 4.90 · 30Y 5.24 · 2s10s +23bp · 10Y Real 2.79 · Gilt 4.96"
+   "v": "UST 2Y 4.67 · 10Y 4.90 · 30Y 5.24 · 2s10s +23bp · 10Y Real 2.79 · Gilt 4.96 (Wed)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0668 (-0.9%) · GBP 1.2757 (-0.6%) · JPY 162.20 · AUD 0.6388 (-0.6%) · DXY 106.33"
+   "v": "EUR 1.0668 (-0.9%) · GBP 1.2757 (-0.6%) · JPY 162.20 · AUD 0.6388 (-0.6%) (21:30)"
   },
   {
    "k": "VOL",
-   "v": "SPX 6,974 (+1.2%) · NDX 26,253 (+2.0%) · VIX 23.73 (-6.6%) · Brent 86.53 (+4.0%) · Gold 3,643"
+   "v": "SPX 6,974 (+1.2%) · NDX 26,253 (+2.0%) · VIX 23.73 (-6.6%) · Brent 86.53 (+4.0%) (Wed)"
   }
  ],
  "levels_data": [
@@ -272,37 +279,37 @@
    "k": "SPX",
    "v": 6974.08,
    "u": null,
-   "as_of": "21:00"
+   "as_of": "Wed close"
   },
   {
    "k": "NDX",
    "v": 26252.68,
    "u": null,
-   "as_of": "21:00"
+   "as_of": "Wed close"
   },
   {
    "k": "DJI",
    "v": 47916.42,
    "u": null,
-   "as_of": "21:00"
+   "as_of": "Wed close"
   },
   {
    "k": "VIX",
    "v": 23.73,
    "u": null,
-   "as_of": "21:08"
+   "as_of": "Wed close"
   },
   {
    "k": "FTSE100",
    "v": 10496.61,
    "u": null,
-   "as_of": "16:35"
+   "as_of": "Wed close"
   },
   {
    "k": "STOXX600",
    "v": 631.22,
    "u": null,
-   "as_of": "Dec 16"
+   "as_of": "Wed close"
   },
   {
    "k": "BRENT",
@@ -323,10 +330,18 @@
    "as_of": "Dec 16"
   }
  ],
- "sources": "Google Finance, Trading Economics, Federal Reserve, AP, Investing.com, S&P Global PMI, Newsquawk, TradingView/FactSet",
+ "sources": "Google Finance, MLQ.ai, Trading Economics, Fed, SIFMA, Investing.com",
  "source_log": [
   {
-   "item": "Brent $86.53 (+4.04%), WTI $78.76 (+3.52%), Gold $3,642.81 (-1.65%), EIA crude draw -2.074M bbl (Dec 16)",
+   "item": "Lennar Q4 FY26 actual: GAAP EPS $0.06, adj EPS $0.79, rev $7.65B, new orders -20%, Q1 '27 margin ~11%",
+   "url": "https://mlq.ai/news/lennars-q4-profit-falls-to-6-cents-a-share-as-new-orders-drop-20/"
+  },
+  {
+   "item": "Lennar Q4 FY26 consensus: EPS $1.42, rev $8.71B (FactSet via TradingView)",
+   "url": "https://www.tradingview.com/news/tradingview:f7b79648d1237:0-len-q4-26-earnings-eps-estimate-is-1-42-usd/"
+  },
+  {
+   "item": "Brent $86.53 (+4.04%), WTI $78.76 (+3.52%), Gold $3,642.81 (-1.65%), EIA crude draw -2.074M bbl",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
   {
@@ -334,8 +349,20 @@
    "url": "https://tradingeconomics.com/united-states/10-year-tips-yield"
   },
   {
-   "item": "Lennar Q4 FY26 consensus: EPS $1.42, rev $8.71B (FactSet via TradingView)",
-   "url": "https://www.tradingview.com/news/tradingview:f7b79648d1237:0-len-q4-26-earnings-eps-estimate-is-1-42-usd/"
+   "item": "Thu Dec 17 US Initial Jobless Claims est 195K vs 193K prev, Philly Fed, Housing Starts 08:30 ET",
+   "url": "https://www.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-5090743"
+  },
+  {
+   "item": "SIFMA holiday schedule: Dec 24 US bond early close 14:00 ET, Dec 25 US/UK/JP shut, Dec 28 UK shut",
+   "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+  },
+  {
+   "item": "Tue Dec 22 US Consumer Confidence & Richmond Fed 10:00 ET",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+  },
+  {
+   "item": "Wed Dec 23 US Nov PCE (prior 3.8% y/y, core 3.3%) 08:30 ET / 13:30 LDN",
+   "url": "https://www.financecalendar.com/us-pce-report/"
   },
   {
    "item": "Nvidia leads Wall St higher on US-China AI chip export comments (Dec 16)",
@@ -350,10 +377,6 @@
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
   },
   {
-   "item": "Bowman won't commit to 2027 rate cuts, flags off-balance-sheet AI financing",
-   "url": "https://ceoeconomy.com/article/feds-bowman-won-t-commit-to-2027-rate-cuts-warns-of-ai-data-center-fin"
-  },
-  {
    "item": "UST 10Y rises to 4.90% (+5bp+ off 3m low) on Dec 16",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
@@ -366,16 +389,8 @@
    "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
   },
   {
-   "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%)",
+   "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%), control +0.7%",
    "url": "https://www.newsquawk.com/headlines/us-retail-sales-nov-mm-00-vs-exp-0-prev-02"
-  },
-  {
-   "item": "US Retail Sales Nov 2026 ex-autos & gas +0.7% m/m, control group +0.7% m/m",
-   "url": "https://www.tradingview.com/news/macenews:a26f2257e094b:0-us-retail-sales-ex-autos-and-gas-0-7-in-nov-from-oct-vs-0-6-expected/"
-  },
-  {
-   "item": "US Retail Sales flat 0.0% as gas station sales drop 5.3%",
-   "url": "https://mlq.ai/news/us-retail-sales-flat-in-november-as-gas-station-sales-drop-53/"
   }
  ]
 }
