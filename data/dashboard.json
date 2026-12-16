@@ -1,13 +1,13 @@
 {
  "session": "WED 16 DEC 2026",
  "edition": "LIVE",
- "generated_utc": "2026-12-16T09:37Z",
+ "generated_utc": "2026-12-16T10:37Z",
  "summary": {
   "regime": "Hawkish Fed, soft UK CPI and weak EZ/UK PMIs: stocks extend slide; GBP and EUR fall; USD firm",
   "alert": "US retail 13:30/08:30 · US PMI 14:45/09:45 · BoE Thu 12:00/07:00"
  },
  "review": {
-  "date": "Tue 15–Wed 16 · as of 09:37 GMT",
+  "date": "Tue 15–Wed 16 · as of 10:37 GMT",
   "rows": [
    {
     "when": "Wed 09:30",
@@ -23,7 +23,7 @@
     "imp": "H",
     "event": "EZ/DE/FR flash PMIs miss",
     "result": "EZ comp 51.3 vs 52.0 exp, mfg 52.1 vs 52.9; DE comp 53.1, FR 46.0",
-    "impact": "EUR/USD -0.48% on day, weakest major (09:18); STOXX 600 post-PMI n/v"
+    "impact": "EUR/USD hit 21-month low 1.0712 (as of 09:48); STOXX 600 post-PMI n/v"
    },
    {
     "when": "Wed 07:00",
@@ -171,45 +171,27 @@
  "levels": [
   {
    "k": "RATES",
-   "v": "UST 2Y 4.689 · 10Y 4.838 (Tue 16:09 ET) · gilt 10Y 4.948 (~08:20)"
+   "v": "UST 2Y just under 4.68 · 10Y under 4.84 (early Wed) · gilt 10Y 4.948 (early)"
   },
   {
    "k": "FX",
-   "v": "EUR 1.0741 · DXY >106 (07:43) · GBP 1.2768 (08:21) · JPY ~162"
+   "v": "EUR low 1.0712 (09:48) · GBP 1.2768 (early) · JPY cycle high 162.14"
   },
   {
    "k": "VOL",
-   "v": "VIX 25.40 (Tue) · term/skew/gamma n/v · Brent 83.72 (~08:20)"
+   "v": "VIX 25.40 · VIX3M 25.83 (Tue) · skew/gamma n/v · Brent 83.72 (early)"
   }
  ],
  "levels_data": [
   {
-   "k": "UST2Y",
-   "v": 4.689,
-   "u": "%",
-   "as_of": "Tue 16:09 ET"
-  },
-  {
-   "k": "UST10Y",
-   "v": 4.838,
-   "u": "%",
-   "as_of": "Tue 16:09 ET"
-  },
-  {
-   "k": "UST2S10S",
-   "v": 14.9,
-   "u": "bp",
-   "as_of": "Tue 16:09 ET"
-  },
-  {
-   "k": "WTI",
-   "v": 76.08,
+   "k": "VIX",
+   "v": 25.4,
    "u": null,
    "as_of": "Tue close"
   },
   {
-   "k": "SPX",
-   "v": 6893.46,
+   "k": "VIX3M",
+   "v": 25.83,
    "u": null,
    "as_of": "Tue close"
   },
@@ -217,26 +199,20 @@
    "k": "GBPUSD",
    "v": 1.2768,
    "u": null,
-   "as_of": "08:21 GMT"
+   "as_of": "early Wed"
   },
   {
    "k": "BRENT",
    "v": 83.72,
    "u": null,
-   "as_of": "~08:20 GMT"
+   "as_of": "early Wed"
   },
   {
    "k": "GILT10Y",
    "v": 4.948,
    "u": "%",
-   "as_of": "~08:20 GMT"
-  },
-  {
-   "k": "EURUSD",
-   "v": 1.0741,
-   "u": null,
-   "as_of": "07:43 GMT"
+   "as_of": "early Wed"
   }
  ],
- "sources": "Devdiscourse, FXStreet, Global Banking & Finance/Reuters, PIQ, Yahoo; calendar per AM build"
+ "sources": "FXStreet, Saxo, MLQ, Edge Consultancy; calendar per AM build"
 }
