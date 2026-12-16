@@ -1,28 +1,35 @@
 {
  "session": "THU 17 DEC 2026",
- "edition": "PM",
- "generated_utc": "2026-12-16T21:57:00Z",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-16T23:12:00Z",
  "summary": {
-  "regime": "Wall St closes sharply higher on AI chips (NDX +2.0%, SPX +1.2%), Brent jumps +4.0% ($86.53) on EIA draw; Lennar plunges -7.8% AH on Q4 miss; BoE/ECB & Micron/Nike Thu",
-  "alert": "NEXT: Thu BoE 12:00/07:00 · ECB 13:15/08:15 · US Claims 13:30 · MU & NKE AMC"
+  "regime": "Wall St closes sharply higher on AI chips (NDX +2.0%, SPX +1.2%), Brent +4.0% ($86.53); Lennar -8.0% AH on Q4 miss; NZ Q3 GDP misses (+0.3% vs +0.5%); BoE/ECB & MU/NKE Thu",
+  "alert": "NEXT: AU Jobs 00:30/19:30 · Thu BoE 12:00/07:00 · ECB 13:15/08:15 · MU & NKE AMC"
  },
  "review": {
-  "date": "Wed 16 Dec · Close + AMC",
+  "date": "Wed 16 Dec · as of 23:12 GMT",
   "rows": [
+   {
+    "when": "21:45",
+    "cat": "ECO",
+    "event": "NZ Q3 GDP misses; Q2 cut to 0%",
+    "result": "+0.3% q/q vs +0.5% exp (RBNZ 0.6%); +1.7% y/y vs 2.1%; Q2 rev 0.2% -> 0.0%",
+    "impact": "Weakens Feb RBNZ hike case (OCR 3.00%); AUD 0.6385 (-0.7%) ahead of 00:30 AU jobs"
+   },
    {
     "when": "AMC",
     "cat": "EARN",
     "imp": "H",
-    "event": "Lennar Q4 misses; LEN -7.8% AH",
+    "event": "Lennar Q4 misses; LEN -8.0% AH",
     "result": "Adj EPS $0.79 (GAAP $0.06) vs $1.42 est; rev $7.65B vs $8.71B; orders -20%",
-    "impact": "LEN plunged -7.8% AH to $64.50; Q1 '27 gross margin guided ~11% (vs 12.2% Q4)"
+    "impact": "LEN dropped -8.0% AH to $64.33 (low -9.3%); Q1 '27 gross margin guided ~11% (vs 12.2%)"
    },
    {
     "when": "21:00",
     "cat": "RISK",
     "imp": "H",
     "event": "Wall St rebounds; EUR -0.9%",
-    "result": "NDX 26,253 (+2.04%), SPX 6,974 (+1.17%), Dow +0.43%; EUR 1.0668 (-0.86%)",
+    "result": "NDX 26,253 (+2.04%), SPX 6,974 (+1.17%), Dow +0.43%; EUR 1.0669 (-0.85%)",
     "impact": "AI chip rally snapped slide; VIX -6.6% to 23.73; UST 10Y 4.90% (2s10s +23bp)"
    },
    {
@@ -39,7 +46,7 @@
     "imp": "H",
     "event": "EU stocks extend slump to 5th day",
     "result": "FTSE 100 10,496.61 (-1.02%); STOXX 600 631.22 (-0.55%)",
-    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP 1.2757 (-0.6%), 10Y gilt 4.96%"
+    "impact": "Weak UK CPI/PMI & EZ PMI weighed on Europe; GBP 1.2756 (-0.7%), 10Y gilt 4.96%"
    },
    {
     "when": "16:00",
@@ -48,14 +55,6 @@
     "event": "Fed's Bowman flags AI debt risk",
     "result": "Backed 25bp hike; won't commit to '27 cuts; warns on off-balance-sheet AI debt",
     "impact": "Reinforced higher-for-longer Fed stance alongside hot retail control group; DXY 106.33"
-   },
-   {
-    "when": "13:30",
-    "cat": "ECO",
-    "imp": "H",
-    "event": "US retail core hot; PMI 9m low",
-    "result": "Nov retail 0.0% (control +0.7% vs +0.4%); Dec US Flash PMI 51.3 (53.7; cons n/v)",
-    "impact": "Hot core spending kept UST 2Y near 4.67%; PMI dip faded into chip-led afternoon rally"
    }
   ]
  },
@@ -183,7 +182,7 @@
   },
   {
    "k": "FX",
-   "v": "EUR 1.0668 (-0.9%) · GBP 1.2757 (-0.6%) · JPY 162.20 · AUD 0.6388 (-0.6%) (21:30)"
+   "v": "EUR 1.0669 (-0.9%) · GBP 1.2756 (-0.7%) · JPY 162.21 · AUD 0.6385 (-0.7%) (23:10)"
   },
   {
    "k": "VOL",
@@ -241,27 +240,27 @@
   },
   {
    "k": "EURUSD",
-   "v": 1.0668,
+   "v": 1.0669,
    "u": null,
-   "as_of": "21:30"
+   "as_of": "23:10"
   },
   {
    "k": "GBPUSD",
-   "v": 1.2757,
+   "v": 1.2756,
    "u": null,
-   "as_of": "21:30"
+   "as_of": "23:10"
   },
   {
    "k": "USDJPY",
-   "v": 162.20,
+   "v": 162.21,
    "u": null,
-   "as_of": "21:30"
+   "as_of": "23:10"
   },
   {
    "k": "AUDUSD",
-   "v": 0.6388,
+   "v": 0.6385,
    "u": null,
-   "as_of": "21:30"
+   "as_of": "23:10"
   },
   {
    "k": "USDCNY",
@@ -330,8 +329,16 @@
    "as_of": "Dec 16"
   }
  ],
- "sources": "Google Finance, MLQ.ai, Trading Economics, Fed, SIFMA, Investing.com",
+ "sources": "Google Finance, investingLive, MLQ.ai, Trading Economics, Fed, SIFMA",
  "source_log": [
+  {
+   "item": "New Zealand Q3 2026 GDP +0.3% q/q vs +0.5% exp (RBNZ 0.6%), +1.7% y/y vs 2.1%, Q2 rev 0.2% -> 0.0%",
+   "url": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/"
+  },
+  {
+   "item": "AU Nov Employment Change due 00:30 GMT (est +23.0K vs -43.5K, unemp 4.9%)",
+   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-17-december-2026-nzd-gdp-aud"
+  },
   {
    "item": "Lennar Q4 FY26 actual: GAAP EPS $0.06, adj EPS $0.79, rev $7.65B, new orders -20%, Q1 '27 margin ~11%",
    "url": "https://mlq.ai/news/lennars-q4-profit-falls-to-6-cents-a-share-as-new-orders-drop-20/"
@@ -383,14 +390,6 @@
   {
    "item": "UST 2Y at 4.67% on Dec 16",
    "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
-  },
-  {
-   "item": "S&P Global Flash US PMI Dec 2026: Composite 51.3 (53.7), Services 51.7 (53.8), Mfg 52.2 (53.8)",
-   "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c"
-  },
-  {
-   "item": "US Retail Sales Nov 2026 headline 0.0% m/m vs 0.0% exp (prev 0.2%), control +0.7%",
-   "url": "https://www.newsquawk.com/headlines/us-retail-sales-nov-mm-00-vs-exp-0-prev-02"
   }
  ]
 }
