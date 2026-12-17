@@ -1,21 +1,21 @@
 {
   "session": "THU 17 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-17T09:29:00Z",
+  "generated_utc": "2026-12-17T11:33:00Z",
   "summary": {
-    "regime": "EU stocks rebound >1% (SX5E +1.1%, FTSE +0.3%) & Asia surges (Nikkei +2.8%) ahead of BoE/ECB; Brent $88.06 (+2.2%), UST 10Y 4.93%; AU unemp 4.8%; LEN -8.0% AH",
+    "regime": "EU stocks hold >1% rebound (SX5E +1.2%, FTSE +0.4%) & Asia surges (Nikkei +2.8%) ahead of BoE (12:00)/ECB (13:15); Brent $88.07 (+2.2%), UST 10Y 4.93%; AU unemp 4.8%",
     "alert": "NEXT: BoE 12:00/07:00 · ECB 13:15/08:15 · US Claims 13:30/08:30 · MU & NKE AMC"
   },
   "review": {
-    "date": "Thu 17 Dec · as of 09:29 GMT",
+    "date": "Thu 17 Dec · as of 11:33 GMT",
     "rows": [
       {
-        "when": "09:15",
+        "when": "11:20",
         "cat": "RISK",
         "imp": "H",
         "event": "EU stocks rebound >1% pre-BoE/ECB",
-        "result": "SX5E +1.13% (6,016), FTSE +0.32% (10,530); DE Ifo 90.7 (vs 90.6); Norges held 4.5%",
-        "impact": "Snapped 5d EU slide; Brent +2.2% ($88.06), UST 10Y 4.93%, EUR 1.0704 (+0.3%)"
+        "result": "SX5E +1.19% (6,019), FTSE +0.38% (10,537); DE Ifo 90.7 (vs 90.6); Norges held 4.5%",
+        "impact": "Snapped 5d EU slide; Brent +2.2% ($88.07), UST 10Y 4.93%, EUR 1.0698, GBP 1.2782"
       },
       {
         "when": "05:50",
@@ -23,14 +23,14 @@
         "imp": "H",
         "event": "Asia surges on US AI chip rally",
         "result": "Nikkei +2.76% (59,634), KOSPI +1.5%; US futures higher",
-        "impact": "Tracked Wall St tech rebound; USD/JPY steady at 162.02 ahead of Fri BoJ decision"
+        "impact": "Tracked Wall St tech rebound; USD/JPY eased to 161.91 ahead of Fri BoJ decision"
       },
       {
         "when": "00:30",
         "cat": "ECO",
         "event": "AU unemp drops to 4.8%; jobs +18K",
         "result": "Unemp 4.8% vs 4.9% exp (4.9%); jobs +18K vs +23K (-42K FT, +60K PT)",
-        "impact": "Snapped 2m job drop; AUD +0.39% to 0.6417; NZ Q3 GDP missed (+0.3% vs +0.5%)"
+        "impact": "Snapped 2m job drop; AUD +0.36% to 0.6415; NZ Q3 GDP missed (+0.3% vs +0.5%)"
       },
       {
         "when": "AMC",
@@ -54,7 +54,7 @@
         "imp": "H",
         "event": "Crude surges >3% on draw + Gulf",
         "result": "Brent settled $86.18 (+3.62%), WTI $78.34 (+2.97%); EIA -2.07M bbl",
-        "impact": "Extended gains Thu to Brent $88.06 (+2.2%) / WTI $79.90; Wed gold -1.35% ($3,656)"
+        "impact": "Extended gains Thu to Brent $88.07 (+2.2%) / WTI $79.90; Wed gold -1.35% ($3,656)"
       }
     ]
   },
@@ -178,15 +178,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.67 · 10Y 4.93 (09:25) · 30Y 5.24 · 2s10s +26bp · 10Y Real 2.79 · Gilt 4.96"
+      "v": "UST 2Y 4.67 · 10Y 4.93 (Thu) · 30Y 5.24 · 2s10s +26bp · 10Y Real 2.79 · Gilt 4.96"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0704 (+0.3%) · GBP 1.2786 (+0.2%) · JPY 162.02 · AUD 0.6417 (+0.4%) (09:26)"
+      "v": "EUR 1.0698 (+0.3%) · GBP 1.2782 (+0.2%) · JPY 161.91 · AUD 0.6415 (+0.4%) (11:30)"
     },
     {
       "k": "VOL",
-      "v": "SX5E 6,016 (+1.1%) · FTSE 10,530 (+0.3%) · Nikkei +2.8% · Brent 88.06 (+2.2%) · VIX 23.73"
+      "v": "SX5E 6,019 (+1.2%) · FTSE 10,537 (+0.4%) · Nikkei +2.8% · Brent 88.07 (+2.2%) · VIX 23.73"
     }
   ],
   "levels_data": [
@@ -200,7 +200,7 @@
       "k": "UST10Y",
       "v": 4.931,
       "u": "%",
-      "as_of": "09:25"
+      "as_of": "Dec 17"
     },
     {
       "k": "UST30Y",
@@ -212,7 +212,7 @@
       "k": "UST2S10S",
       "v": 26,
       "u": "bp",
-      "as_of": "09:25"
+      "as_of": "Dec 17"
     },
     {
       "k": "UST10Y_REAL",
@@ -234,39 +234,39 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0704,
+      "v": 1.0698,
       "u": null,
-      "as_of": "09:26"
+      "as_of": "11:30"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2786,
+      "v": 1.2782,
       "u": null,
-      "as_of": "09:26"
+      "as_of": "11:30"
     },
     {
       "k": "USDJPY",
-      "v": 162.02,
+      "v": 161.91,
       "u": null,
-      "as_of": "09:26"
+      "as_of": "11:30"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6417,
+      "v": 0.6415,
       "u": null,
-      "as_of": "09:26"
+      "as_of": "11:30"
     },
     {
       "k": "SX5E",
-      "v": 6016.16,
+      "v": 6019.36,
       "u": null,
-      "as_of": "09:13"
+      "as_of": "11:15"
     },
     {
       "k": "FTSE100",
-      "v": 10530.32,
+      "v": 10537.01,
       "u": null,
-      "as_of": "09:27"
+      "as_of": "11:20"
     },
     {
       "k": "NI225",
@@ -300,7 +300,7 @@
     },
     {
       "k": "BRENT",
-      "v": 88.06,
+      "v": 88.07,
       "u": null,
       "as_of": "Dec 17"
     },
@@ -336,7 +336,7 @@
       "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
     },
     {
-      "item": "Brent crude rises to $88.06 (+2.18%) on Dec 17",
+      "item": "Brent crude rises to $88.07 (+2.20%) on Dec 17",
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
