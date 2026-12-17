@@ -1,29 +1,29 @@
 {
   "session": "FRI 18 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-17T21:59:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-17T22:56:00Z",
   "summary": {
-    "regime": "Wall St closes roaring (NDX +4.4%, SPX +3.2%, VIX -14.3% to 20.38) but MU -5.9% AH & NKE -2.5% AH; UST 2Y/10Y +8bp (4.81%/4.98%), Brent +3.7% ($89.32); ECB +25bp, BoE 5-4 hold; BoJ & Quad Witching Fri",
+    "regime": "Wall St closed roaring (NDX +4.4%, SPX +3.2%, VIX -14.3% to 20.38) but MU -6.2% AH & NKE -3.4% AH post-calls; UST 2Y/10Y +8bp (4.81%/4.98%), Brent +3.7%; Japan Nov CPI 23:30 GMT, BoJ & Quad Witching Fri",
     "alert": "NEXT: Japan Nov CPI (23:30/18:30) · Fri BoJ (Ueda 06:30/01:30) & Quad Witching"
   },
   "review": {
-    "date": "Thu 17 Dec · US close + AMC",
+    "date": "Thu 17 Dec · as of 22:56 GMT",
     "rows": [
       {
         "when": "AMC",
         "cat": "EARN",
         "imp": "H",
-        "event": "Micron beats Q1 & guides up; -5.9% AH",
-        "result": "Rev $63.61B (vs $62.16B), EPS $39.93 (vs $38.44); Q2 $68B; +$36B buyback",
-        "impact": "MU fell -5.85% AH ($811.43 as of 21:51) after surging +7.49% in cash session"
+        "event": "Micron beats Q1 & guides up; -6.2% AH",
+        "result": "Rev $63.61B (vs $62.16B), EPS $39.93 (vs $38.44); Q2 $68B (~87% GM); +$36B buyback",
+        "impact": "MU slid -6.20% AH ($808.46 as of 22:49) after surging +7.49% in cash session"
       },
       {
         "when": "AMC",
         "cat": "EARN",
         "imp": "H",
-        "event": "Nike Q2 misses; rev -11%; -2.5% AH",
+        "event": "Nike Q2 misses; rev -11%; -3.4% AH",
         "result": "Rev $11.02B (-11% y/y, vs $11.15B), EPS $0.37 (vs $0.39); FY27 reaffirmed",
-        "impact": "NKE dropped -2.50% AH ($33.16 as of 21:47) after +1.25% cash close"
+        "impact": "NKE extended AH drop to -3.35% ($32.87 as of 22:54) after +1.25% cash close"
       },
       {
         "when": "21:00",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "ECB hikes +25bp to 2.75%; hawkish",
         "result": "Depo 2.50%->2.75% as exp; core CPI f/c raised (2.8%/2.4%/2.3% '27-'29)",
-        "impact": "Lagarde hawkish; SX5E closed +1.71% (6,051); EUR +0.50% (1.0725); Bund 3.15%"
+        "impact": "Lagarde hawkish; SX5E closed +1.71% (6,051); EUR +0.51% (1.0726); Bund 3.15%"
       },
       {
         "when": "12:00",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "BoE surprises: 5-4 hold at 4.00%",
         "result": "Held 4.00% vs 4.25% exp (~74% priced); Bailey led 5 hold vs 4 hike (Pill/Mann)",
-        "impact": "FTSE closed +0.95% (10,596); 10Y gilt 5.00%; GBP reversed dip to 1.2792 (+0.3%)"
+        "impact": "FTSE closed +0.95% (10,596); 10Y gilt 5.00%; GBP reversed dip to 1.2785 (+0.2%)"
       }
     ]
   },
@@ -84,7 +84,7 @@
           "cat": "CB",
           "imp": "H",
           "event": "BoJ decision + Ueda presser",
-          "notes": "1.25%->1.50% (96.8% OIS priced); Ueda 06:30/01:30; USD/JPY 161.53 watch"
+          "notes": "1.25%->1.50% (96.8% OIS priced); Ueda 06:30/01:30; USD/JPY 161.50 watch"
         },
         {
           "ldn": "07:00",
@@ -179,7 +179,7 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0725 (+0.5%) · GBP 1.2792 (+0.3%) · JPY 161.53 (-0.4%) · AUD 0.6449 (+0.9%) (21:55)"
+      "v": "EUR 1.0726 (+0.5%) · GBP 1.2785 (+0.2%) · JPY 161.50 (-0.4%) · AUD 0.6446 (+0.8%) (22:55)"
     },
     {
       "k": "VOL",
@@ -237,27 +237,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0725,
+      "v": 1.0726,
       "u": null,
-      "as_of": "21:55"
+      "as_of": "22:55"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2792,
+      "v": 1.2785,
       "u": null,
-      "as_of": "21:55"
+      "as_of": "22:55"
     },
     {
       "k": "USDJPY",
-      "v": 161.53,
+      "v": 161.5,
       "u": null,
-      "as_of": "21:55"
+      "as_of": "22:55"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6449,
+      "v": 0.6446,
       "u": null,
-      "as_of": "21:55"
+      "as_of": "22:55"
     },
     {
       "k": "SPX",
@@ -317,12 +317,12 @@
   "sources": "Micron IR, Nike IR, ECB, BoE, Census, Google Finance, Trading Economics",
   "source_log": [
     {
-      "item": "Micron Q1 FY27 results: rev $63.61B, Non-GAAP EPS $39.93, Q2 rev guide $68.0B +/- $1.5B, EPS $43.50 +/- $1.00, +$36B buyback",
-      "url": "https://ceoeconomy.com/article/nyse-mu-micron-posts-record-63-61-billion-quarterly-revenue-lifts-buyb"
+      "item": "Micron Q1 FY27 official release: rev $63.61B, Non-GAAP EPS $39.93, Q2 rev $68.0B +/- $1.5B, GM ~87%, EPS $43.50 +/- $1.00",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
     },
     {
-      "item": "Micron Q1 FY27 official press release & Non-GAAP EPS $39.93",
-      "url": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027"
+      "item": "Micron +$36B stock repurchase authorization expansion",
+      "url": "https://ceoeconomy.com/article/nyse-mu-micron-posts-record-63-61-billion-quarterly-revenue-lifts-buyb"
     },
     {
       "item": "Nike Q2 FY27 results: rev $11.023B (-11% y/y), diluted EPS $0.37, GM 40.8%, FY27 adj EPS $1.15-$1.35 reaffirmed",
