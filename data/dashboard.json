@@ -1,21 +1,21 @@
 {
   "session": "THU 17 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-17T16:56:00Z",
+  "generated_utc": "2026-12-17T18:44:00Z",
   "summary": {
-    "regime": "Wall St extends surge (NDX +3.8% to 27,242, SPX +2.8% to 7,167, VIX -12.1% to 20.89); EU closes strong (SX5E +1.7%, FTSE +0.95%); UST 10Y 4.97%, Brent $88.82 (+3.1%); ECB +25bp, BoE 5-4 hold",
+    "regime": "Wall St rips higher (NDX +4.1% to 27,326, SPX +2.9% to 7,179, VIX -13.7% to 20.51); UST 10Y 4.98% (+8bp), WTI +3.6% ($81.16), Brent +3.2% ($88.93); EU closed strong; ECB +25bp, BoE 5-4 hold",
     "alert": "NEXT: Micron Q1 FY27 (21:00/16:00) · Nike Q2 FY27 (21:15/16:15) · Fri BoJ & Quad Witching"
   },
   "review": {
-    "date": "Thu 17 Dec · as of 16:56 GMT",
+    "date": "Thu 17 Dec · as of 18:44 GMT",
     "rows": [
       {
-        "when": "16:48",
+        "when": "18:41",
         "cat": "RISK",
         "imp": "H",
-        "event": "Wall St extends surge; VIX -12.1%",
-        "result": "NDX +3.77% (27,242), SPX +2.77% (7,167); VIX -12.1% (20.89); Brent +3.1% ($88.82)",
-        "impact": "NVDA/chips + 57-yr-low claims led; UST 2Y 4.79% (+7bp), 10Y 4.97% (+7bp), 30Y 5.36%"
+        "event": "NDX surges +4.1%; VIX -13.7%; Oil +3.6%",
+        "result": "NDX +4.09% (27,326), SPX +2.94% (7,179); VIX -13.7% (20.51); WTI $81.16 (+3.6%)",
+        "impact": "AI/tech rally + Persian Gulf tanker risks; UST 10Y 4.98% (+8bp); Brent $88.93 (+3.2%)"
       },
       {
         "when": "16:35",
@@ -23,15 +23,15 @@
         "imp": "H",
         "event": "EU closes strong post-BoE & ECB",
         "result": "SX5E +1.71% (6,051), FTSE +0.95% (10,596); both closed near session highs",
-        "impact": "GBP reversed post-BoE dip to 1.2776 (+0.1%); EUR 1.0713 (+0.4%); Bund 3.15%"
+        "impact": "GBP reversed post-BoE dip to 1.2774 (+0.1%); EUR 1.0714 (+0.4%); Bund 3.15%"
       },
       {
         "when": "13:30",
         "cat": "ECO",
         "imp": "H",
-        "event": "US claims 57-yr low; starts -7.1%",
-        "result": "Claims 181K vs 195K est; Nov starts 1.191M (-7.1%), permits -8.2%; Philly n/v",
-        "impact": "Tight labor print + Hammack hawkishness kept Jan Fed hike odds ~82%"
+        "event": "US claims 57-yr low; Philly & starts miss",
+        "result": "Claims 181K vs 195K; Philly Fed 2.3 vs 12.0 est; Nov starts 1.191M (-7.1%)",
+        "impact": "Tight labor + Hammack hawkishness kept Jan Fed +25bp hike odds ~82%"
       },
       {
         "when": "13:15",
@@ -39,7 +39,7 @@
         "imp": "H",
         "event": "ECB hikes +25bp to 2.75%; hawkish",
         "result": "Depo 2.50%->2.75% as exp; core CPI f/c raised (2.8%/2.4%/2.3% '27-'29)",
-        "impact": "Headline 2.0% in '29; Lagarde hawkish; EUR climbed +0.39% to 1.0713"
+        "impact": "Headline 2.0% in '29; Lagarde hawkish; EUR climbed +0.39% to 1.0714"
       },
       {
         "when": "12:00",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "BoE surprises: 5-4 hold at 4.00%",
         "result": "Held 4.00% vs 4.25% exp (~74% priced); Bailey led 5 hold vs 4 hike (Pill/Mann)",
-        "impact": "FTSE rallied +0.95% to close 10,596; 10Y gilt 5.00%; GBP recovered to 1.2776"
+        "impact": "FTSE rallied +0.95% to close 10,596; 10Y gilt 5.00%; GBP recovered to 1.2774"
       },
       {
         "when": "05:50",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "Asia surges; AU unemp drops to 4.8%",
         "result": "Nikkei +2.76% (59,634), KOSPI +1.5%; AU unemp 4.8% (jobs +18K); LEN -8% AH",
-        "impact": "USD/JPY 161.65 (-0.3%) ahead of Fri BoJ; AUD +0.66% to 0.6434"
+        "impact": "USD/JPY 161.54 (-0.4%) ahead of Fri BoJ; AUD +0.77% to 0.6441"
       }
     ]
   },
@@ -156,15 +156,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.79 · 10Y 4.97 · 30Y 5.36 · 2s10s +18bp · 10Y Real 2.82 · Gilt 5.00"
+      "v": "UST 2Y 4.79 · 10Y 4.98 (+8bp) · 30Y 5.36 · 2s10s +19bp · Gilt 5.00 · Bund 3.15"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0713 (+0.4%) · GBP 1.2776 (+0.1%) · JPY 161.65 (-0.3%) · AUD 0.6434 (+0.7%) (16:52)"
+      "v": "EUR 1.0714 (+0.4%) · GBP 1.2774 (+0.1%) · JPY 161.54 (-0.4%) · AUD 0.6441 (+0.8%) (18:41)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,167 (+2.8%) · NDX 27,242 (+3.8%) · VIX 20.89 (-12.1%) · SX5E +1.7% · Brent 88.82"
+      "v": "SPX 7,179 (+2.9%) · NDX 27,326 (+4.1%) · VIX 20.51 (-13.7%) · Brent 88.93 · Gold 3,708"
     }
   ],
   "levels_data": [
@@ -176,7 +176,7 @@
     },
     {
       "k": "UST10Y",
-      "v": 4.97,
+      "v": 4.98,
       "u": "%",
       "as_of": "Dec 17"
     },
@@ -188,7 +188,7 @@
     },
     {
       "k": "UST2S10S",
-      "v": 18,
+      "v": 19,
       "u": "bp",
       "as_of": "Dec 17"
     },
@@ -218,45 +218,45 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0713,
+      "v": 1.0714,
       "u": null,
-      "as_of": "16:52"
+      "as_of": "18:41"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2776,
+      "v": 1.2774,
       "u": null,
-      "as_of": "16:52"
+      "as_of": "18:41"
     },
     {
       "k": "USDJPY",
-      "v": 161.65,
+      "v": 161.54,
       "u": null,
-      "as_of": "16:52"
+      "as_of": "18:41"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6434,
+      "v": 0.6441,
       "u": null,
-      "as_of": "16:52"
+      "as_of": "18:41"
     },
     {
       "k": "SPX",
-      "v": 7167.19,
+      "v": 7178.96,
       "u": null,
-      "as_of": "16:48"
+      "as_of": "18:41"
     },
     {
       "k": "NDX",
-      "v": 27242.19,
+      "v": 27325.79,
       "u": null,
-      "as_of": "16:48"
+      "as_of": "18:40"
     },
     {
       "k": "VIX",
-      "v": 20.89,
+      "v": 20.51,
       "u": null,
-      "as_of": "16:32"
+      "as_of": "18:20"
     },
     {
       "k": "FTSE100",
@@ -278,28 +278,36 @@
     },
     {
       "k": "BRENT",
-      "v": 88.82,
+      "v": 88.93,
       "u": null,
       "as_of": "Dec 17"
     },
     {
       "k": "WTI",
-      "v": 79.9,
+      "v": 81.16,
       "u": null,
       "as_of": "Dec 17"
     },
     {
       "k": "GOLD",
-      "v": 3655.59,
+      "v": 3707.62,
       "u": null,
-      "as_of": "Dec 16"
+      "as_of": "Dec 17"
     }
   ],
-  "sources": "ECB, BoE, Census, Reuters, Google Finance, Trading Economics, ING, ABS, SIFMA",
+  "sources": "ECB, BoE, Census, Philly Fed, Reuters, Google Finance, Trading Economics, ING, ABS, SIFMA",
   "source_log": [
     {
-      "item": "US Treasury curve Dec 17: UST 10Y 4.97% (+6.8bp), 2Y 4.79% (+6.6bp), 30Y 5.36% (+4.5bp), 10Y Real 2.82%; Hammack hawkish remarks & ~82% Jan Fed hike odds",
+      "item": "US Treasury curve Dec 17: UST 10Y rises +8bp to 4.98%, Hammack hawkish remarks & ~82% Jan Fed hike odds",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Dec 17 commodities: WTI $81.16 (+3.60%), Brent $88.93 (+3.20%, touched $89.40), Gold $3,707.62 (+1.40%)",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+      "item": "Dec 2026 Philly Fed Manufacturing Index falls to 2.3 (prev 6.3, est 12.0)",
+      "url": "https://www.tradingview.com/news/seekingalpha:61d181cc5094b:0-philly-fed-manufacturing-index-unexpectedly-falls-in-december/"
     },
     {
       "item": "US Nov 2026 Housing Starts 1.191M (-7.1% m/m) & Building Permits 1.191M (-8.2% m/m), US Census Bureau CB26-201",
@@ -320,10 +328,6 @@
     {
       "item": "BoE Dec 2026 decision: Bank Rate maintained at 4.00% on 5-4 vote (Bailey/Breeden/Dhingra/Ramsden/Taylor hold vs Greene/Lombardelli/Mann/Pill 4.25%)",
       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-    },
-    {
-      "item": "Brent crude rises +3.06% to $88.82/bbl on Dec 17",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
       "item": "UK 10Y Gilt 5.00%, UK 2Y 4.68%, Bund 10Y 3.147% on Dec 17",
