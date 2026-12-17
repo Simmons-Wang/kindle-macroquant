@@ -371,6 +371,7 @@ def main():
 
     img = Image.open(png_tmp).convert("L")
     img = img.point(lambda v: min(255, round(v / 17) * 17))  # 16 grey levels, no dithering
+    img = img.rotate(180)  # rotated 180° for upside-down Kindle orientation
     img.save(out / "dashboard.png", optimize=True)
     png_tmp.unlink()
 
