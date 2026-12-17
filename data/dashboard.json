@@ -1,29 +1,37 @@
 {
-  "session": "THU 17 DEC 2026",
-  "edition": "LIVE",
-  "generated_utc": "2026-12-17T21:05:00Z",
+  "session": "FRI 18 DEC 2026",
+  "edition": "PM",
+  "generated_utc": "2026-12-17T21:59:00Z",
   "summary": {
-    "regime": "Wall St closes roaring (NDX +4.4% to 27,406, SPX +3.0% to 7,182, VIX -14.7% to 20.28); Brent +3.7% ($89.32), WTI +3.7% ($81.23), AUD +0.93%, UST 10Y 4.98% (+8bp); MU +7.2% into AMC print",
-    "alert": "NEXT: Micron Q1 FY27 (AMC, call 21:30/16:30) · Nike Q2 FY27 (21:15/16:15) · Fri BoJ & Quad Witching"
+    "regime": "Wall St closes roaring (NDX +4.4%, SPX +3.2%, VIX -14.3% to 20.38) but MU -5.9% AH & NKE -2.5% AH; UST 2Y/10Y +8bp (4.81%/4.98%), Brent +3.7% ($89.32); ECB +25bp, BoE 5-4 hold; BoJ & Quad Witching Fri",
+    "alert": "NEXT: Japan Nov CPI (23:30/18:30) · Fri BoJ (Ueda 06:30/01:30) & Quad Witching"
   },
   "review": {
-    "date": "Thu 17 Dec · as of 21:05 GMT",
+    "date": "Thu 17 Dec · US close + AMC",
     "rows": [
+      {
+        "when": "AMC",
+        "cat": "EARN",
+        "imp": "H",
+        "event": "Micron beats Q1 & guides up; -5.9% AH",
+        "result": "Rev $63.61B (vs $62.16B), EPS $39.93 (vs $38.44); Q2 $68B; +$36B buyback",
+        "impact": "MU fell -5.85% AH ($811.43 as of 21:51) after surging +7.49% in cash session"
+      },
+      {
+        "when": "AMC",
+        "cat": "EARN",
+        "imp": "H",
+        "event": "Nike Q2 misses; rev -11%; -2.5% AH",
+        "result": "Rev $11.02B (-11% y/y, vs $11.15B), EPS $0.37 (vs $0.39); FY27 reaffirmed",
+        "impact": "NKE dropped -2.50% AH ($33.16 as of 21:47) after +1.25% cash close"
+      },
       {
         "when": "21:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US close: NDX +4.4%, SPX +3.0%, Oil +3.7%",
-        "result": "NDX +4.39% (27,406), SPX +2.98% (7,182), VIX -14.7% (20.28); MU +7.2% into AMC",
-        "impact": "Brent $89.32 (+3.7%), WTI $81.23 (+3.7%), AUD +0.93% (0.6451), UST 10Y 4.98% (+8bp)"
-      },
-      {
-        "when": "16:35",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "EU closes strong post-BoE & ECB",
-        "result": "SX5E +1.71% (6,051), FTSE +0.95% (10,596); both closed near session highs",
-        "impact": "GBP reversed post-BoE dip to 1.2796 (+0.3%); EUR 1.0730 (+0.5%); Bund 3.15%"
+        "event": "US close: NDX +4.4%, SPX +3.2%, Oil +3.7%",
+        "result": "NDX +4.39% (27,406), SPX +3.19% (7,197), VIX -14.3% (20.38); EU strong",
+        "impact": "UST 2Y 4.81% (+8bp), 10Y 4.98% (+8bp), 30Y 5.37%; Brent $89.32 (+3.7%), AUD +0.9%"
       },
       {
         "when": "13:30",
@@ -39,7 +47,7 @@
         "imp": "H",
         "event": "ECB hikes +25bp to 2.75%; hawkish",
         "result": "Depo 2.50%->2.75% as exp; core CPI f/c raised (2.8%/2.4%/2.3% '27-'29)",
-        "impact": "Headline 2.0% in '29; Lagarde hawkish; EUR climbed +0.54% to 1.0730"
+        "impact": "Lagarde hawkish; SX5E closed +1.71% (6,051); EUR +0.50% (1.0725); Bund 3.15%"
       },
       {
         "when": "12:00",
@@ -47,51 +55,43 @@
         "imp": "H",
         "event": "BoE surprises: 5-4 hold at 4.00%",
         "result": "Held 4.00% vs 4.25% exp (~74% priced); Bailey led 5 hold vs 4 hike (Pill/Mann)",
-        "impact": "FTSE rallied +0.95% to close 10,596; 10Y gilt 5.00%; GBP recovered to 1.2796"
-      },
-      {
-        "when": "05:50",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Asia surges; AU unemp drops to 4.8%",
-        "result": "Nikkei +2.76% (59,634), KOSPI +1.5%; AU unemp 4.8% (jobs +18K); LEN -8% AH",
-        "impact": "USD/JPY 161.51 (-0.4%) ahead of Fri BoJ; AUD +0.93% to 0.6451"
+        "impact": "FTSE closed +0.95% (10,596); 10Y gilt 5.00%; GBP reversed dip to 1.2792 (+0.3%)"
       }
     ]
   },
   "board": [
     {
       "date": "Thu, Dec 17",
-      "tag": "Today",
+      "tag": "Tonight",
       "rows": [
         {
-          "ldn": "AMC",
-          "ny": "",
-          "cat": "EARN",
+          "ldn": "23:30",
+          "ny": "18:30",
+          "cat": "ECO",
           "imp": "H",
-          "event": "Micron Q1 FY27",
-          "notes": "Print imminent (call 21:30/16:30); EPS est $38.44, rev $62.16B; MU +7.2% into print"
-        },
-        {
-          "ldn": "AMC",
-          "ny": "",
-          "cat": "EARN",
-          "imp": "H",
-          "event": "Nike Q2 FY27",
-          "notes": "16:15 ET (21:15 LDN); EPS est $0.39, rev $11.15B (Newsquawk)"
+          "event": "Japan National Core CPI (Nov)",
+          "notes": "08:30 JST Fri; cons 2.6% y/y vs 2.2% prior; hours before BoJ decision"
         }
       ]
     },
     {
       "date": "Fri, Dec 18",
+      "tag": "Next Session",
       "rows": [
         {
           "ldn": "n/v",
           "ny": "",
           "cat": "CB",
           "imp": "H",
-          "event": "BoJ decision",
-          "notes": "1.25% -> 1.50%: 97% priced; Ueda presser after; Japan CPI same day"
+          "event": "BoJ decision + Ueda presser",
+          "notes": "1.25%->1.50% (96.8% OIS priced); Ueda 06:30/01:30; USD/JPY 161.53 watch"
+        },
+        {
+          "ldn": "07:00",
+          "ny": "02:00",
+          "cat": "ECO",
+          "event": "UK Retail Sales (Nov)",
+          "notes": "ONS Nov print post-BoE 5-4 hold; cons n/v"
         },
         {
           "ldn": "All day",
@@ -104,8 +104,27 @@
       ]
     },
     {
+      "date": "Mon, Dec 21",
+      "rows": [
+        {
+          "ldn": "01:00",
+          "ny": "*20:00",
+          "cat": "CB",
+          "event": "PBoC LPR (1Y/5Y)",
+          "notes": "09:00 CST Mon (*Sun NY); cons n/v"
+        }
+      ]
+    },
+    {
       "date": "Tue, Dec 22",
       "rows": [
+        {
+          "ldn": "07:00",
+          "ny": "02:00",
+          "cat": "ECO",
+          "event": "UK Q3 GDP (Final)",
+          "notes": "ONS final revision; cons n/v"
+        },
         {
           "ldn": "15:00",
           "ny": "10:00",
@@ -156,205 +175,209 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.79 · 10Y 4.98 (+8bp) · 30Y 5.36 · 2s10s +19bp · Gilt 5.00 · Bund 3.15"
+      "v": "UST 2Y 4.81 (+8bp) · 10Y 4.98 (+8bp) · 30Y 5.37 · 2s10s +17bp · 10Y Real 2.84 · Gilt 5.00"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0730 (+0.5%) · GBP 1.2796 (+0.3%) · JPY 161.51 (-0.4%) · AUD 0.6451 (+0.9%) (21:01)"
+      "v": "EUR 1.0725 (+0.5%) · GBP 1.2792 (+0.3%) · JPY 161.53 (-0.4%) · AUD 0.6449 (+0.9%) (21:55)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,182 (+3.0%) · NDX 27,406 (+4.4%) · VIX 20.28 (-14.7%) · Brent 89.32 · Gold 3,709"
+      "v": "SPX 7,197 (+3.2%) · NDX 27,406 (+4.4%) · VIX 20.38 (-14.3%) · Brent 89.32 · Gold 3,709"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.79,
+      "v": 4.81,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "UST10Y",
       "v": 4.98,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "UST30Y",
-      "v": 5.36,
+      "v": 5.37,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "UST2S10S",
-      "v": 19,
+      "v": 17,
       "u": "bp",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.82,
+      "v": 2.84,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "GILT2Y",
       "v": 4.68,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "GILT10Y",
       "v": 5.0,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "BUND10Y",
       "v": 3.147,
       "u": "%",
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "EURUSD",
-      "v": 1.073,
+      "v": 1.0725,
       "u": null,
-      "as_of": "21:01"
+      "as_of": "21:55"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2796,
+      "v": 1.2792,
       "u": null,
-      "as_of": "21:01"
+      "as_of": "21:55"
     },
     {
       "k": "USDJPY",
-      "v": 161.51,
+      "v": 161.53,
       "u": null,
-      "as_of": "21:01"
+      "as_of": "21:55"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6451,
+      "v": 0.6449,
       "u": null,
-      "as_of": "21:01"
+      "as_of": "21:55"
     },
     {
       "k": "SPX",
-      "v": 7181.82,
+      "v": 7196.6,
       "u": null,
-      "as_of": "21:00"
+      "as_of": "Thu close"
     },
     {
       "k": "NDX",
       "v": 27406.3,
       "u": null,
-      "as_of": "21:01"
+      "as_of": "Thu close"
     },
     {
       "k": "VIX",
-      "v": 20.28,
+      "v": 20.38,
       "u": null,
-      "as_of": "20:50"
+      "as_of": "Thu close"
     },
     {
       "k": "FTSE100",
       "v": 10596.25,
       "u": null,
-      "as_of": "16:35"
+      "as_of": "Thu close"
     },
     {
       "k": "SX5E",
       "v": 6050.62,
       "u": null,
-      "as_of": "16:30"
+      "as_of": "Thu close"
     },
     {
       "k": "NI225",
       "v": 59633.64,
       "u": null,
-      "as_of": "05:50"
+      "as_of": "Thu close"
     },
     {
       "k": "BRENT",
       "v": 89.32,
       "u": null,
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "WTI",
       "v": 81.23,
       "u": null,
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     },
     {
       "k": "GOLD",
       "v": 3708.78,
       "u": null,
-      "as_of": "Dec 17"
+      "as_of": "Thu close"
     }
   ],
-  "sources": "ECB, BoE, Census, Philly Fed, Reuters, Google Finance, Trading Economics, ING, ABS, SIFMA",
+  "sources": "Micron IR, Nike IR, ECB, BoE, Census, Google Finance, Trading Economics",
   "source_log": [
+    {
+      "item": "Micron Q1 FY27 results: rev $63.61B, Non-GAAP EPS $39.93, Q2 rev guide $68.0B +/- $1.5B, EPS $43.50 +/- $1.00, +$36B buyback",
+      "url": "https://ceoeconomy.com/article/nyse-mu-micron-posts-record-63-61-billion-quarterly-revenue-lifts-buyb"
+    },
+    {
+      "item": "Micron Q1 FY27 official press release & Non-GAAP EPS $39.93",
+      "url": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027"
+    },
+    {
+      "item": "Nike Q2 FY27 results: rev $11.023B (-11% y/y), diluted EPS $0.37, GM 40.8%, FY27 adj EPS $1.15-$1.35 reaffirmed",
+      "url": "https://www.tradingview.com/news/tradingview:9f33a4f67d9ec:0-nike-q2-revenue-falls-11-to-11-0-billion-diluted-eps-0-37/"
+    },
+    {
+      "item": "US Treasury closing curve Dec 17: 2Y 4.81% (+8.3bp), 10Y 4.98% (+7.9bp), 30Y 5.37% (+6.0bp), 10Y TIPS 2.84%",
+      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    },
     {
       "item": "Dec 17 commodities close: Brent $89.32 (+3.65%), WTI $81.23 (+3.69%), Gold $3,708.78 (+1.43%)",
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
-      "item": "Micron Q1 FY27 consensus: EPS $38.44, rev $62.16B (S&P Capital IQ / TheStreet); call 4:30 PM ET",
-      "url": "https://www.thestreet.com/latest-news/micron-technology-mu-q1-2027-earnings-call-stock-updates"
-    },
-    {
-      "item": "US Treasury curve Dec 17: UST 10Y rises +8bp to 4.98%, Hammack hawkish remarks & ~82% Jan Fed hike odds",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "item": "Dec 2026 Philly Fed Manufacturing Index falls to 2.3 (prev 6.3, est 12.0)",
+      "item": "Dec 2026 Philly Fed Manufacturing Index 2.3 (prev 6.3, est 12.0)",
       "url": "https://www.tradingview.com/news/seekingalpha:61d181cc5094b:0-philly-fed-manufacturing-index-unexpectedly-falls-in-december/"
     },
     {
-      "item": "US Nov 2026 Housing Starts 1.191M (-7.1% m/m) & Building Permits 1.191M (-8.2% m/m), US Census Bureau CB26-201",
+      "item": "US Nov 2026 Housing Starts 1.191M (-7.1% m/m) & Permits 1.191M (-8.2% m/m), US Census Bureau CB26-201",
       "url": "https://www.census.gov/construction/nrc/current/index.html"
     },
     {
-      "item": "US initial jobless claims fall -14,000 to 181,000 (lowest in >57 years) for week ended Dec 12",
+      "item": "US initial jobless claims 181,000 (-14K, lowest in >57 years)",
       "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711"
     },
     {
-      "item": "ECB Dec 17 monetary policy statement: headline inflation 3.1% ('26/'27), 2.3% ('28), 2.0% ('29)",
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
-    },
-    {
-      "item": "ECB hikes +25bp to 2.75% and raises core inflation forecasts to 2.8% ('27), 2.4% ('28), 2.3% ('29); hawkish Lagarde",
+      "item": "ECB Dec 17 +25bp hike to 2.75% & raised core CPI forecasts (2.8%/2.4%/2.3% '27-'29)",
       "url": "https://think.ing.com/articles/ecb-press-conference-sends-hawkish-signals/"
     },
     {
-      "item": "BoE Dec 2026 decision: Bank Rate maintained at 4.00% on 5-4 vote (Bailey/Breeden/Dhingra/Ramsden/Taylor hold vs Greene/Lombardelli/Mann/Pill 4.25%)",
+      "item": "BoE Dec 17 surprise 5-4 hold at 4.00%",
       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
     },
     {
-      "item": "UK 10Y Gilt 5.00%, UK 2Y 4.68%, Bund 10Y 3.147% on Dec 17",
-      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+      "item": "Japan Nov National Core CPI (cons 2.6% vs 2.2% prior, 08:30 JST / 23:30 GMT) & BoJ Dec 18 (1.25%->1.50%, 96.8% OIS, Ueda 06:30 UTC)",
+      "url": "https://tiomarkets.com/article/boj-interest-rate-decision-december-2026-preview"
     },
     {
-      "item": "Australia Nov 2026 Labour Force: unemp 4.8% (prev 4.9%), employment +18,000",
-      "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+      "item": "Japan Nov CPI confirmed schedule 18 Dec 08:30 JST (17 Dec 23:30 London)",
+      "url": "https://www.financecalendar.com/japan-cpi/"
     },
     {
-      "item": "Lennar Q4 FY26 miss: LEN -8.0% AH",
-      "url": "https://mlq.ai/news/lennars-q4-profit-falls-to-6-cents-a-share-as-new-orders-drop-20/"
+      "item": "Mon Dec 21 PBoC LPR 09:00 CST",
+      "url": "https://www.bizstats-dashboard.com/en/calendar/"
     },
     {
-      "item": "Tue Dec 22 US Consumer Confidence & Richmond Fed 10:00 ET",
-      "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+      "item": "Tue Dec 22 UK Q3 GDP final & US Consumer Confidence",
+      "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
     },
     {
-      "item": "Wed Dec 23 US Nov PCE (prior 3.8% y/y, core 3.3%) 08:30 ET / 13:30 LDN",
+      "item": "Wed Dec 23 US Nov PCE (prior 3.8% y/y, core 3.3%) & Q3 GDP 3rd 08:30 ET / 13:30 LDN",
       "url": "https://www.financecalendar.com/us-pce-report/"
     },
     {
-      "item": "SIFMA holiday schedule: Dec 24 US bond early close 14:00 ET, Dec 25 US/UK/JP shut, Dec 28 UK shut",
+      "item": "SIFMA Christmas holiday schedule: Dec 24 early closes, Dec 25 US/UK/JP shut, Dec 28 UK shut",
       "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
     }
   ]
