@@ -10,6 +10,11 @@
 # session (survives /mnt/us being exported over USB); never force suspend while charging/USB is connected;
 # low-battery guard; diagnostics in sys.log.
 # v2.1: flag early (non-RTC) wakes, log both RTC alarms, fsync logs, copy persistent firmware logs to prevboot/.
+# v2.2 (2026-12-17): fix charging detection. v2/v2.1 also counted the battery's own power_supply 'online=1'
+# (bd7181x_bat is always online), so it always thought it was on a charger: it never deep-slept, drained in
+# ~4 days and the low-battery guard never ran. Now: battery status Charging/Full or powerd isCharging only.
+# Also: last_step marker before each risky step, 5-min heartbeat during plain sleep, reset reason and
+# power-button events in the logs.
 
 BASE="https://raw.githubusercontent.com/Simmons-Wang/kindle-macroquant/main/out"
 DIR=/mnt/us/macroquant
@@ -46,21 +51,26 @@ battery() {
   [ -n "$b" ] || b=$(gasgauge-info -c 2>/dev/null | tr -dc '0-9')
   echo "${b:-0}"
 }
-charging() {  # 1 if on USB/charger power
-  c=$(lipc-get-prop com.lab126.powerd isCharging 2>/dev/null)
-  [ "$c" = 1 ] && { echo 1; return; }
-  for f in /sys/class/power_supply/*/online; do
-    [ -f "$f" ] && [ "$(cat "$f" 2>/dev/null)" = 1 ] && { echo 1; return; }
+charging() {  # 1 only if a charger/USB is really supplying power
+  # The battery's own power_supply entry reports online=1 at all times, so never use */online for this.
+  for s in /sys/class/power_supply/*; do
+    [ "$(cat "$s/type" 2>/dev/null)" = Battery ] || continue
+    case "$(cat "$s/status" 2>/dev/null)" in
+      Charging|Full) echo 1; return ;;
+      Discharging) echo 0; return ;;
+    esac
   done
+  [ "$(lipc-get-prop com.lab126.powerd isCharging 2>/dev/null)" = 1 ] && { echo 1; return; }
   echo 0
 }
+mark() { us_ok && echo "$(date -u '+%Y-%m-%d %H:%M:%S')Z $*" > "$DIR/last_step" && sync; }  # last step reached
 
 sysdiag() {  # sysdiag TAG  -> one compact block in sys.log
   us_ok || return
   {
     echo "== $(date -u '+%Y-%m-%d %H:%M:%S')Z $1 | up $(cut -d' ' -f1 /proc/uptime)s | bat $(battery)% chg $(charging)" \
          "| pwr $(lipc-get-prop com.lab126.powerd state 2>/dev/null)"
-    grep -iE 'reboot|reason|watchdog|panic|oops|respawn|crash|oom|killed|segfault|powerd.*(suspend|wakeup)' \
+    grep -iE 'reboot|reason|watchdog|panic|oops|respawn|crash|oom|killed|segfault|powerd.*(suspend|wakeup)|pbpress|pbigpss|statech:|LOW_BAT' \
       /var/log/messages 2>/dev/null | tail -n "${2:-12}"
     for r in /sys/class/rtc/rtc0 /sys/class/rtc/rtc1; do
       [ -r "$r/wakealarm" ] && echo "   $(basename $r) alarm=$(cat $r/wakealarm 2>/dev/null) now=$(cat $r/since_epoch 2>/dev/null)"
@@ -138,7 +148,13 @@ deep_sleep() {  # deep_sleep SECONDS
   if [ "$(charging)" = 1 ]; then          # suspending on USB power is refused or unstable: just wait
     log "sleep ${secs}s (charging: plain sleep)"
     sysdiag "pre-sleep(chg)" 4
-    sleep "$secs"
+    end=$(( $(date +%s) + secs ))
+    while [ "$(date +%s)" -lt "$end" ]; do  # 5-min heartbeat: shows when the system stopped, if it hangs
+      left=$(( end - $(date +%s) )); [ $left -gt 300 ] && left=300
+      sleep "$left"
+      mark "plain-sleep heartbeat bat=$(battery)% chg=$(charging)"
+      [ "$(charging)" = 0 ] && { log "charger removed - switching to deep sleep"; deep_sleep $(( end - $(date +%s) )); return; }
+    done
     return
   fi
   log "sleep ${secs}s"
@@ -146,9 +162,11 @@ deep_sleep() {  # deep_sleep SECONDS
   rtc=$(pick_rtc)
   if [ -n "$rtc" ]; then
     { echo 0 > "$rtc/wakealarm"; echo "+$secs" > "$rtc/wakealarm"; } 2>/dev/null
+    mark "suspending ${secs}s"
     t0=$(date +%s); sync
     echo mem > /sys/power/state 2>>/tmp/mq_err
     el=$(( $(date +%s) - t0 ))
+    mark "resumed after ${el}s"
     if [ $el -lt 60 ]; then
       log "suspend refused (elapsed ${el}s: $(tail -n1 /tmp/mq_err 2>/dev/null)) - plain sleep"
       sleep $(( secs - el ))
@@ -179,8 +197,11 @@ stop_ui() {
 }
 
 once() {  # returns: 0 new image drawn, 1 same image, 2 fetch failed
+  mark "wifi up"
   if ! wifi_up; then log "wifi not connected"; return 2; fi
+  mark "fetch"
   if ! fetch; then log "fetch failed"; return 2; fi
+  mark "draw"
   gen=$(kv GENERATED_EPOCH /tmp/mq_meta.new)
   last=$(cat /tmp/mq_last_gen 2>/dev/null || cat "$DIR/last_gen" 2>/dev/null)
   cp /tmp/mq_meta.new /tmp/mq_meta.txt
@@ -214,7 +235,10 @@ fi
 mkdir -p "$DIR"
 echo $$ > "$DIR/pid"
 rotate
-log "loop start (v2) up=$(cut -d' ' -f1 /proc/uptime)s bat=$(battery)% chg=$(charging)"
+[ -s "$DIR/last_step" ] && log "previous run's last step: $(cat "$DIR/last_step")"
+log "loop start (v2.2) up=$(cut -d' ' -f1 /proc/uptime)s bat=$(battery)% chg=$(charging)" \
+    "reset=$(dmesg 2>/dev/null | grep -o 'RESET REASONS\]: [A-Z_]*' | cut -d' ' -f3 | tr '\n' ' ')"
+mark "loop start"
 sysdiag "boot-log" 25          # whatever the last boot left in /var/log/messages
 prevboot
 stop_ui
