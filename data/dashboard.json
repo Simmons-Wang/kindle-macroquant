@@ -1,21 +1,21 @@
 {
   "session": "FRI 18 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-18T21:07:00Z",
+  "generated_utc": "2026-12-18T23:09:00Z",
   "summary": {
-    "regime": "US closed strong on record $7.6T Quad Witching (SPX +1.46% 7,302, NDX +1.32% 27,768, VIX -13.8% 17.56) despite MU -6.6%; EU closed firm (SX5E +1.15%, FTSE +0.84%); UST 10Y 4.99%, EUR 1.0668",
+    "regime": "US closed strong on record $7.6T Quad Witching (SPX +1.46% 7,301, NDX +1.53% 27,827, VIX -14.7% 17.39) despite MU -6.6%; EU firm (SX5E +1.15%); UST 10Y 4.98%, EUR 1.0674",
     "alert": "NEXT: Mon 01:00/*20:00 PBoC LPR · Tue UK Q3 GDP & PAYX · Wed US PCE"
   },
   "review": {
-    "date": "Fri 18 Dec · as of 21:07 GMT",
+    "date": "Fri 18 Dec · as of 23:09 GMT",
     "rows": [
       {
         "when": "21:00",
         "cat": "RISK",
         "imp": "H",
         "event": "US close: SPX +1.5%, Quad W.",
-        "result": "SPX +1.46% (7,302), NDX +1.32% (27,768), VIX -13.8% (17.56)",
-        "impact": "Record $7.6T expiry closed strong (AAPL +2.9%, MSFT +2.5%, MU -6.6%); UST 10Y 4.99%, EUR 1.0668"
+        "result": "SPX +1.46% (7,301), NDX +1.53% (27,827), VIX -14.7% (17.39)",
+        "impact": "Record $7.6T expiry closed strong (+3.3% wk); UST 10Y 4.98% (2s10s +17bp), EUR 1.0674, Gold -1.6%"
       },
       {
         "when": "15:00",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "MU -5.4% & NKE -3.0% pre-mkt",
         "result": "MU beat ($63.6B/$39.93, Q2 $68B); NKE missed ($11.0B/-11%, $0.37)",
-        "impact": "MU closed -6.6% (SNDK -7.1%), but big-tech bid lifted NDX +1.32% & SPX +1.46% into close"
+        "impact": "MU closed -6.6% (NKE -6.6%), but big-tech bid lifted NDX +1.53% & SPX +1.46% into close"
       }
     ]
   },
@@ -139,15 +139,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.81 · 10Y 4.99 · 30Y 5.37 · 2s10s +18bp · Gilt 5.06 · Bund 3.19 · JGB 2.70"
+      "v": "UST 2Y 4.81 · 10Y 4.98 · 30Y 5.37 · 2s10s +17bp · Gilt 5.06 · Bund 3.19 · JGB 2.70"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0668 (-0.6%) · GBP 1.2770 (-0.2%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (21:05)"
+      "v": "EUR 1.0674 (-0.5%) · GBP 1.2772 (-0.1%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (Fri close)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,302 (+1.5%) · NDX 27,768 (+1.3%) · VIX 17.56 (-14%) · SX5E +1.1% · Brent 89.97"
+      "v": "SPX 7,301 (+1.5%) · NDX 27,827 (+1.5%) · VIX 17.39 (-15%) · Gold 3,674 · Brent 89.97"
     }
   ],
   "levels_data": [
@@ -155,11 +155,11 @@
       "k": "UST2Y",
       "v": 4.81,
       "u": "%",
-      "as_of": "13:25"
+      "as_of": "Fri close"
     },
     {
       "k": "UST10Y",
-      "v": 4.99,
+      "v": 4.98,
       "u": "%",
       "as_of": "Fri close"
     },
@@ -171,7 +171,7 @@
     },
     {
       "k": "UST2S10S",
-      "v": 18,
+      "v": 17,
       "u": "bp",
       "as_of": "Fri close"
     },
@@ -201,15 +201,15 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0668,
+      "v": 1.0674,
       "u": null,
-      "as_of": "21:05"
+      "as_of": "Fri close"
     },
     {
       "k": "GBPUSD",
-      "v": 1.277,
+      "v": 1.2772,
       "u": null,
-      "as_of": "21:05"
+      "as_of": "Fri close"
     },
     {
       "k": "USDJPY",
@@ -231,19 +231,19 @@
     },
     {
       "k": "SPX",
-      "v": 7301.7,
+      "v": 7301.33,
       "u": null,
       "as_of": "Fri close"
     },
     {
       "k": "NDX",
-      "v": 27768.4,
+      "v": 27826.76,
       "u": null,
-      "as_of": "20:52"
+      "as_of": "Fri close"
     },
     {
       "k": "VIX",
-      "v": 17.56,
+      "v": 17.39,
       "u": null,
       "as_of": "Fri close"
     },
@@ -279,13 +279,29 @@
     },
     {
       "k": "GOLD",
-      "v": 3657.2,
+      "v": 3673.6,
       "u": null,
-      "as_of": "16:31"
+      "as_of": "Fri close"
     }
   ],
   "sources": "UMich, ONS, BoJ, Cboe, Saxo, Trading Economics, Google Finance",
   "source_log": [
+    {
+      "item": "US Fri Dec 18 settled close: SPX 7,301.33 (+1.46%, +3.33% wk, vol 6.80B), NDX 27,826.76 (+1.53%), VIX 17.39 (-14.67%), NKE -6.64% (Google Finance / CEO Economy / Motley Fool)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+    },
+    {
+      "item": "UST Fri Dec 18 close: 10Y 4.98%, 2Y 4.81%, 2s10s +17bp (Advisor Perspectives)",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026?topic=energy"
+    },
+    {
+      "item": "Gold Fri Dec 18 close: $3,673.60 (-1.63%) (CEO Economy)",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"
+    },
+    {
+      "item": "G10 FX Fri Dec 18 NY close (23:07 GMT): EUR/USD 1.06735 (-0.52%), GBP/USD 1.2772 (-0.15%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
     {
       "item": "US Fri Dec 18 close: SPX 7,301.70 (+1.46%, vol 5.36B), NDX 27,768.40 (+1.32%), VIX 17.56 (-13.84%) (Google Finance / Investing.com)",
       "url": "https://www.investing.com/indices/nq-100"
