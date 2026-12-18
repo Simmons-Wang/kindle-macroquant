@@ -1,14 +1,22 @@
 {
   "session": "FRI 18 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-18T15:21:00Z",
+  "generated_utc": "2026-12-18T17:32:00Z",
   "summary": {
-    "regime": "US UMich Dec final beat (56.4 vs 55.7) lifted SPX +0.4% (7,224), NDX flat (-0.1%), VIX <20 (19.53); EU rallied (SX5E +0.8%, FTSE +0.7%); USD firmed (EUR 1.0682, JPY 161.69); UST 10Y 4.98%",
-    "alert": "NEXT: Quad Witching (All day · ~0.97% impl) · Mon 01:00 PBoC LPR"
+    "regime": "Broad risk-on: SPX +1.6% (7,311), NDX +1.4% (27,784) & VIX -12.1% (17.91) on post-UMich & Quad Witching surge; EU closed strong (SX5E +1.15%, FTSE +0.84%); USD firm (EUR 1.0683); Brent $89.97",
+    "alert": "NEXT: US Quad Witching Close 21:00/16:00 · Mon 01:00 PBoC LPR"
   },
   "review": {
-    "date": "Fri 18 Dec · as of 15:21 GMT",
+    "date": "Fri 18 Dec · as of 17:32 GMT",
     "rows": [
+      {
+        "when": "17:31",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US/EU rally: SPX +1.6% midday",
+        "result": "SPX +1.59% (7,311), NDX +1.38% (27,784), VIX -12.1% (17.91) at 17:31",
+        "impact": "2-day surge post-UMich beat & Quad Witching; SX5E closed +1.15% (6,121), FTSE +0.84% (10,685)"
+      },
       {
         "when": "15:00",
         "cat": "ECO",
@@ -23,7 +31,7 @@
         "imp": "H",
         "event": "UK Nov retail sales beat +0.3%",
         "result": "+0.3% m/m vs -0.2% est (Oct rev +0.6%); +2.7% y/y; non-food +1.1%",
-        "impact": "FTSE +0.66% (10,667 at 15:20), 10Y gilt 5.06%; GBP eased to 1.2777 (-0.1%) on USD bid"
+        "impact": "FTSE closed +0.84% (10,685), 10Y gilt 5.06%; GBP steady at 1.2778 (-0.1% at 17:30)"
       },
       {
         "when": "Fri AM",
@@ -47,15 +55,7 @@
         "imp": "H",
         "event": "MU -5.4% & NKE -3.0% pre-mkt",
         "result": "MU beat ($63.6B/$39.93, Q2 $68B); NKE missed ($11.0B/-11%, $0.37)",
-        "impact": "Dragged early tech, but NDX pared losses to -0.07% (27,387) & SPX +0.38% after UMich beat"
-      },
-      {
-        "when": "Thu 21:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US close: NDX +4.4%, SPX +3.2%",
-        "result": "NDX +4.39% (27,406), SPX +3.19% (7,197), VIX -14.3% (20.38)",
-        "impact": "UST 2Y 4.81%, 10Y 4.98%; Brent >$89 (+3.7% Thu) on 5 Persian Gulf tanker strikes"
+        "impact": "Early tech drag fully reversed: NDX surged +1.38% (27,784) & SPX +1.59% by midday"
       }
     ]
   },
@@ -157,11 +157,11 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0682 (-0.4%) · GBP 1.2777 (-0.1%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (15:20)"
+      "v": "EUR 1.0683 (-0.4%) · GBP 1.2778 (-0.1%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (17:30)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,224 (+0.4%) · NDX 27,387 (-0.1%) · VIX 19.53 (-4.2%) · FTSE +0.7% · SX5E +0.8%"
+      "v": "SPX 7,311 (+1.6%) · NDX 27,784 (+1.4%) · VIX 17.91 (-12%) · SX5E +1.1% · Brent 89.97"
     }
   ],
   "levels_data": [
@@ -215,15 +215,15 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0682,
+      "v": 1.0683,
       "u": null,
-      "as_of": "15:20"
+      "as_of": "17:30"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2777,
+      "v": 1.2778,
       "u": null,
-      "as_of": "15:20"
+      "as_of": "17:30"
     },
     {
       "k": "USDJPY",
@@ -245,33 +245,33 @@
     },
     {
       "k": "SPX",
-      "v": 7223.98,
+      "v": 7310.99,
       "u": null,
-      "as_of": "15:15"
+      "as_of": "17:31"
     },
     {
       "k": "NDX",
-      "v": 27386.83,
+      "v": 27783.88,
       "u": null,
-      "as_of": "15:20"
+      "as_of": "17:28"
     },
     {
       "k": "VIX",
-      "v": 19.53,
+      "v": 17.91,
       "u": null,
-      "as_of": "15:20"
+      "as_of": "17:16"
     },
     {
       "k": "FTSE100",
-      "v": 10666.71,
+      "v": 10684.84,
       "u": null,
-      "as_of": "15:20"
+      "as_of": "Fri close"
     },
     {
       "k": "SX5E",
-      "v": 6098.62,
+      "v": 6120.59,
       "u": null,
-      "as_of": "15:05"
+      "as_of": "Fri close"
     },
     {
       "k": "NI225",
@@ -281,9 +281,9 @@
     },
     {
       "k": "BRENT",
-      "v": 89.31,
+      "v": 89.97,
       "u": null,
-      "as_of": "13:25"
+      "as_of": "17:30"
     },
     {
       "k": "WTI",
@@ -300,6 +300,14 @@
   ],
   "sources": "UMich, ONS, BoJ, Cboe, Saxo, Trading Economics, Google Finance",
   "source_log": [
+    {
+      "item": "US midday Dec 18 (17:31 GMT): SPX 7,310.99 (+1.59%), NDX 27,783.88 (+1.38%), VIX 17.91 (-12.12%); EU close SX5E 6,120.59 (+1.15%), FTSE 10,684.84 (+0.84%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
+    },
+    {
+      "item": "TheStreet Dec 18: S&P 500 extends two-day rally after initial Micron/Nike drag",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
     {
       "item": "US UMich Consumer Sentiment Dec 2026 final 56.4 (10-mo high, +9.5% m/m), Current 52.9, Exp 58.7, 1Y 3.5%, 5Y 3.2%",
       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report"
