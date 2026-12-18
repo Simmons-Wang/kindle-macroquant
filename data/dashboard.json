@@ -1,21 +1,21 @@
 {
   "session": "FRI 18 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-18T17:32:00Z",
+  "generated_utc": "2026-12-18T19:00:00Z",
   "summary": {
-    "regime": "Broad risk-on: SPX +1.6% (7,311), NDX +1.4% (27,784) & VIX -12.1% (17.91) on post-UMich & Quad Witching surge; EU closed strong (SX5E +1.15%, FTSE +0.84%); USD firm (EUR 1.0683); Brent $89.97",
-    "alert": "NEXT: US Quad Witching Close 21:00/16:00 · Mon 01:00 PBoC LPR"
+    "regime": "US stocks hold broad gains into $7.6T Quad Witching (SPX +1.4% 7,298, NDX +1.3% 27,770, VIX -11.5% 18.04) despite MU -7.7%; EU closed strong (SX5E +1.15%, FTSE +0.84%); UST 10Y 4.98%, EUR 1.0684",
+    "alert": "NEXT: US $7.6T Quad Witching Close 21:00/16:00 · Mon 01:00 PBoC LPR"
   },
   "review": {
-    "date": "Fri 18 Dec · as of 17:32 GMT",
+    "date": "Fri 18 Dec · as of 19:00 GMT",
     "rows": [
       {
-        "when": "17:31",
+        "when": "18:59",
         "cat": "RISK",
         "imp": "H",
-        "event": "US/EU rally: SPX +1.6% midday",
-        "result": "SPX +1.59% (7,311), NDX +1.38% (27,784), VIX -12.1% (17.91) at 17:31",
-        "impact": "2-day surge post-UMich beat & Quad Witching; SX5E closed +1.15% (6,121), FTSE +0.84% (10,685)"
+        "event": "US/EU rally: SPX +1.4% Fri PM",
+        "result": "SPX +1.41% (7,298), NDX +1.33% (27,770), VIX -11.5% (18.04) at 18:59",
+        "impact": "All sectors up in $7.6T expiry despite MU -7.7%; SX5E closed +1.15% (6,121), FTSE +0.84% (10,685)"
       },
       {
         "when": "15:00",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "MU -5.4% & NKE -3.0% pre-mkt",
         "result": "MU beat ($63.6B/$39.93, Q2 $68B); NKE missed ($11.0B/-11%, $0.37)",
-        "impact": "Early tech drag fully reversed: NDX surged +1.38% (27,784) & SPX +1.59% by midday"
+        "impact": "MU fell -7.7% (SOXX -0.8% at 18:01), but broad rally lifted NDX +1.33% & SPX +1.41%"
       }
     ]
   },
@@ -70,7 +70,7 @@
           "cat": "RISK",
           "imp": "H",
           "event": "Quad witching",
-          "notes": "Quarterly options/futures expiry; MOC flows; ~0.97% implied move (Saxo)"
+          "notes": "Record $7.6T options/futures expiry; MOC flows; ~0.97% implied move (Saxo)"
         }
       ]
     },
@@ -153,15 +153,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.81 · 10Y 4.98 · 30Y 5.37 · 2s10s +17bp · Gilt 5.06 · Bund 3.19 · JGB 2.70"
+      "v": "UST 2Y 4.81 · 10Y 4.98 (-2bp) · 30Y 5.37 · 2s10s +17bp · Gilt 5.06 · Bund 3.19 · JGB 2.70"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0683 (-0.4%) · GBP 1.2778 (-0.1%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (17:30)"
+      "v": "EUR 1.0684 (-0.4%) · GBP 1.2780 (-0.1%) · JPY 161.69 (+0.1%) · AUD 0.6467 (+0.3%) (18:57)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,311 (+1.6%) · NDX 27,784 (+1.4%) · VIX 17.91 (-12%) · SX5E +1.1% · Brent 89.97"
+      "v": "SPX 7,298 (+1.4%) · NDX 27,770 (+1.3%) · VIX 18.04 (-11%) · Gold 3,657 · Brent 89.97"
     }
   ],
   "levels_data": [
@@ -175,7 +175,7 @@
       "k": "UST10Y",
       "v": 4.98,
       "u": "%",
-      "as_of": "15:20"
+      "as_of": "16:31"
     },
     {
       "k": "UST30Y",
@@ -215,15 +215,15 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0683,
+      "v": 1.0684,
       "u": null,
-      "as_of": "17:30"
+      "as_of": "18:57"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2778,
+      "v": 1.278,
       "u": null,
-      "as_of": "17:30"
+      "as_of": "18:57"
     },
     {
       "k": "USDJPY",
@@ -245,21 +245,21 @@
     },
     {
       "k": "SPX",
-      "v": 7310.99,
+      "v": 7297.73,
       "u": null,
-      "as_of": "17:31"
+      "as_of": "18:59"
     },
     {
       "k": "NDX",
-      "v": 27783.88,
+      "v": 27770.24,
       "u": null,
-      "as_of": "17:28"
+      "as_of": "18:59"
     },
     {
       "k": "VIX",
-      "v": 17.91,
+      "v": 18.04,
       "u": null,
-      "as_of": "17:16"
+      "as_of": "18:43"
     },
     {
       "k": "FTSE100",
@@ -293,13 +293,21 @@
     },
     {
       "k": "GOLD",
-      "v": 3670.35,
+      "v": 3657.2,
       "u": null,
-      "as_of": "13:25"
+      "as_of": "16:31"
     }
   ],
   "sources": "UMich, ONS, BoJ, Cboe, Saxo, Trading Economics, Google Finance",
   "source_log": [
+    {
+      "item": "Nasdaq Dec 18 midday: $7.6T options expiry, all sectors up, UST 10Y 4.98% (-2bp), Gold $3,657.20 (-0.70%)",
+      "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14"
+    },
+    {
+      "item": "StockTitan Dec 18 (13:01 ET): MU -7.66%, SOXX -0.78%, CCL +7.0%, DRI +6.8%; broad US equities rally",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+    },
     {
       "item": "US midday Dec 18 (17:31 GMT): SPX 7,310.99 (+1.59%), NDX 27,783.88 (+1.38%), VIX 17.91 (-12.12%); EU close SX5E 6,120.59 (+1.15%), FTSE 10,684.84 (+0.84%) (Google Finance)",
       "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
