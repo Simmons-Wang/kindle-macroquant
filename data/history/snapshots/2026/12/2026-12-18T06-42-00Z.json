@@ -1,0 +1,379 @@
+{
+ "session": "FRI 18 DEC 2026",
+ "edition": "AM",
+ "generated_utc": "2026-12-18T06:42:00Z",
+ "summary": {
+  "regime": "BoJ hiked +25bp to 1.50% (7-2, 31-yr high) after Nov core CPI 2.6%; USD/JPY -0.4% to 160.84, JGB 10Y 2.70%, Nikkei +1.0% (>60k); US futs dip (ES -0.6%, NQ -1.1%) on MU -6.2% AH; Brent $89.2",
+  "alert": "NEXT: UK Retail Sales 07:00/02:00 · Ueda presser · UMich 15:00/10:00 · Quad Witching"
+ },
+ "review": {
+  "date": "Thu 17 Dec + Asia · 06:42 GMT",
+  "rows": [
+   {
+    "when": "Fri AM",
+    "cat": "CB",
+    "imp": "H",
+    "event": "BoJ hikes +25bp to 1.50% (7-2)",
+    "result": "1.25%->1.50% (31-yr high, 3rd '26 hike); Asada & Sato dissented",
+    "impact": "USD/JPY -0.4% to 160.84; JGB 10Y +4bp to 2.70%; Nikkei +1.0% (60,344) as of 06:40"
+   },
+   {
+    "when": "23:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "Japan Nov Core CPI 2.6% y/y",
+    "result": "Core 2.6% vs 2.6% est (2.2% prior); headline 2.5%, ex-F&E 2.2%",
+    "impact": "3rd straight month >2% BoJ target on energy; reinforced 2027 hike pricing"
+   },
+   {
+    "when": "Thu AMC",
+    "cat": "EARN",
+    "imp": "H",
+    "event": "MU -6.2% & NKE -3.4% AH",
+    "result": "MU beat ($63.6B/$39.93, Q2 $68B); NKE missed ($11.0B/-11%, $0.37)",
+    "impact": "Weighed on US futures overnight: ES -0.6% (7,156), NQ -1.1% (27,098) after Thu rally"
+   },
+   {
+    "when": "Thu 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: NDX +4.4%, SPX +3.2%",
+    "result": "NDX +4.39% (27,406), SPX +3.19% (7,197), VIX -14.3% (20.38)",
+    "impact": "UST 2Y 4.81%, 10Y 4.98%; Brent >$89 (+3.7% Thu) on 5 Persian Gulf tanker strikes"
+   },
+   {
+    "when": "Thu 13:15",
+    "cat": "CB",
+    "imp": "H",
+    "event": "ECB hikes +25bp to 2.75%",
+    "result": "Depo 2.50%->2.75% as exp; core CPI f/c raised (2.8/2.4/2.3% '27-'29)",
+    "impact": "Lagarde hawkish; SX5E +1.71% (6,051); Bund 10Y 3.18%; EUR 1.0742 (+0.1% Fri)"
+   },
+   {
+    "when": "Thu 12:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "BoE surprises: 5-4 hold at 4%",
+    "result": "Held 4.00% vs 4.25% exp; Bailey led 5 hold vs 4 hike (Pill/Mann)",
+    "impact": "FTSE +0.95% (10,596); 10Y gilt 5.04%; GBP 1.2816 (+0.2% Fri) ahead of retail sales"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Fri, Dec 18",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "UK Retail Sales (Nov)",
+     "notes": "ONS Nov print post-BoE 5-4 hold; cons n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US UMich Sentiment (Dec F)",
+     "notes": "Cons 55.7 vs 55.7 prelim; 1Y infl exp 3.5%, 5Y 3.2%"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Quad witching",
+     "notes": "Quarterly options/futures expiry; MOC flows; implied move n/v"
+    }
+   ]
+  },
+  {
+   "date": "Mon, Dec 21",
+   "rows": [
+    {
+     "ldn": "01:00",
+     "ny": "*20:00",
+     "cat": "CB",
+     "event": "PBoC LPR (1Y/5Y)",
+     "notes": "09:00 CST Mon (*Sun NY); cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Dec 22",
+   "rows": [
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK Q3 GDP (Final)",
+     "notes": "ONS final revision; cons n/v"
+    },
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "event": "Paychex (PAYX) Q2",
+     "notes": "EPS est $1.27, rev $1.62B (TheStreet); implied move n/v"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US Consumer Confidence (Dec)",
+     "notes": "Conf Board Dec + Richmond Fed mfg; cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 23",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Nov) + Q3 GDP 3rd",
+     "notes": "Prior PCE 3.8% y/y, core 3.3% (cons n/v); Durable Goods same min"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 24",
+   "rows": [
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "Christmas Eve early closes",
+     "notes": "US equities 13:00 ET (18:00 LDN); US bonds 14:00 ET (19:00 LDN, SIFMA)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 25",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Christmas: US/UK/JP shut",
+     "notes": "US/UK/JP markets closed (SIFMA); UK also shut Mon Dec 28 (Boxing Day sub)"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.81 (-2bp) · 10Y 4.98 · 30Y 5.37 · 2s10s +17bp · Gilt 5.04 · JGB 2.70 (+4bp) (06:40)"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0742 (+0.1%) · GBP 1.2816 (+0.2%) · JPY 160.84 (-0.4%) · AUD 0.6477 (+0.5%) (06:40)"
+  },
+  {
+   "k": "VOL",
+   "v": "ES 7,156 (-0.6%) · NQ 27,098 (-1.1%) · VIX 20.38 (Thu) · Brent 89.18 · Gold 3,677 (06:40)"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.81,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "UST10Y",
+   "v": 4.98,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.37,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 17,
+   "u": "bp",
+   "as_of": "06:40"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.84,
+   "u": "%",
+   "as_of": "Thu close"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.04,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.18,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.7,
+   "u": "%",
+   "as_of": "06:40"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0742,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2816,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "USDJPY",
+   "v": 160.84,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6477,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "DXY",
+   "v": 105.93,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "SPX",
+   "v": 7196.6,
+   "u": null,
+   "as_of": "Thu close"
+  },
+  {
+   "k": "NDX",
+   "v": 27406.3,
+   "u": null,
+   "as_of": "Thu close"
+  },
+  {
+   "k": "VIX",
+   "v": 20.38,
+   "u": null,
+   "as_of": "Thu close"
+  },
+  {
+   "k": "NI225",
+   "v": 60343.76,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "BRENT",
+   "v": 89.18,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "WTI",
+   "v": 81.13,
+   "u": null,
+   "as_of": "06:40"
+  },
+  {
+   "k": "GOLD",
+   "v": 3677.23,
+   "u": null,
+   "as_of": "06:40"
+  }
+ ],
+ "sources": "BoJ, MIC Japan, ONS, BoE, ECB, Barchart, Trading Economics, Google Finance",
+ "source_log": [
+  {
+   "item": "BoJ Dec 18 +25bp hike to 1.50% (7-2 majority vote, effective Dec 21)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+  },
+  {
+   "item": "BoJ 7-2 dissenters (Asada, Sato) and market reaction",
+   "url": "https://au.investing.com/news/economy-news/investors-react-to-bojs-decision-to-raise-rates-4842680"
+  },
+  {
+   "item": "Japan Nov 2026 CPI: headline 2.5% y/y, core 2.6% y/y (vs 2.6% est, 2.2% prior), ex-food/energy 2.2%",
+   "url": "https://tradingeconomics.com/japan/inflation-cpi"
+  },
+  {
+   "item": "JGB 10Y yield 2.70% (+4.1bp) after BoJ hike",
+   "url": "https://tradingeconomics.com/japan/government-bond-yield"
+  },
+  {
+   "item": "US futures Dec 18: ESZ26 7,156.00 (-0.56%), NQZ26 27,097.75 (-1.05%), Thu SPX 7,196.60, NDX 27,406.30",
+   "url": "https://www.barchart.com/futures/quotes/ESZ26"
+  },
+  {
+   "item": "UST curve Dec 18 (2Y 4.81%, 10Y 4.98%, 30Y 5.37%, 10Y TIPS 2.84%), Gilt 10Y 5.04%, Bund 10Y 3.18%, DXY 105.93",
+   "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+  },
+  {
+   "item": "Commodities Dec 18: Brent $89.18 (-0.54%), WTI $81.13 (-0.47%), Gold $3,677.23 (-0.45%); 5 Gulf tanker strikes",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "item": "Micron Q1 FY27 beat ($63.61B rev, $39.93 EPS, Q2 $68B guide) & AH -6.2%",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+  },
+  {
+   "item": "Nike Q2 FY27 miss ($11.023B rev -11% y/y, $0.37 EPS) & AH -3.4%",
+   "url": "https://www.tradingview.com/news/tradingview:9f33a4f67d9ec:0-nike-q2-revenue-falls-11-to-11-0-billion-diluted-eps-0-37/"
+  },
+  {
+   "item": "ECB Dec 17 +25bp hike to 2.75% & raised core CPI forecasts (2.8%/2.4%/2.3% '27-'29)",
+   "url": "https://think.ing.com/articles/ecb-press-conference-sends-hawkish-signals/"
+  },
+  {
+   "item": "BoE Dec 17 surprise 5-4 hold at 4.00%",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  },
+  {
+   "item": "ONS UK Retail Sales Nov 2026 release Dec 18 07:00 GMT",
+   "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026"
+  },
+  {
+   "item": "US Michigan Consumer Sentiment Dec Final (Dec 18 10:00 ET / 15:00 LDN, cons 55.7, 1Y 3.5%, 5Y 3.2%)",
+   "url": "https://tradingeconomics.com/united-states/consumer-confidence"
+  },
+  {
+   "item": "Paychex (PAYX) Q2 earnings Tue Dec 22 BMO (EPS est $1.27, rev $1.62B)",
+   "url": "https://pro.thestreet.com/earnings/week/2026-12-21"
+  },
+  {
+   "item": "Mon Dec 21 PBoC LPR 09:00 CST",
+   "url": "https://www.bizstats-dashboard.com/en/calendar/"
+  },
+  {
+   "item": "Tue Dec 22 UK Q3 GDP final & US Consumer Confidence",
+   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  },
+  {
+   "item": "Wed Dec 23 US Nov PCE (prior 3.8% y/y, core 3.3%) & Q3 GDP 3rd 08:30 ET / 13:30 LDN",
+   "url": "https://www.financecalendar.com/us-pce-report/"
+  },
+  {
+   "item": "SIFMA Christmas holiday schedule: Dec 24 early closes, Dec 25 US/UK/JP shut, Dec 28 UK shut",
+   "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+  }
+ ]
+}
