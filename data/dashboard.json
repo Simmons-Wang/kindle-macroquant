@@ -1,13 +1,13 @@
 {
   "session": "FRI 18 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-18T11:13:00Z",
+  "generated_utc": "2026-12-18T13:27:00Z",
   "summary": {
-    "regime": "EU equities firmed midday (FTSE +0.4%, SX5E +0.4%) after UK Nov retail sales beat +0.3%; USD/JPY erased post-BoJ drop back to 161.49; US futs pared losses (ES -0.4%) ahead of UMich & Quad Witching",
-    "alert": "NEXT: US UMich Sentiment (15:00/10:00) · Quad Witching (All day)"
+    "regime": "US premarket softer (ES -0.2%, NQ -0.5%; MU -5.4%, NKE -3.0%) 1h before open & Quad Witching; EU firmer (SX5E +0.5%, FTSE +0.3%); GBP back >1.2804 post-retail beat; USD/JPY flat 161.51",
+    "alert": "NEXT: US Open 14:30/09:30 · UMich 15:00/10:00 · Quad Witching (All day)"
   },
   "review": {
-    "date": "Fri 18 Dec · as of 11:13 GMT",
+    "date": "Fri 18 Dec · as of 13:27 GMT",
     "rows": [
       {
         "when": "07:00",
@@ -15,7 +15,7 @@
         "imp": "H",
         "event": "UK Nov retail sales beat +0.3%",
         "result": "+0.3% m/m vs -0.2% est (Oct rev +0.6%); +2.7% y/y; non-food +1.1%",
-        "impact": "FTSE +0.36% (10,634), 10Y gilt 5.06% (+2bp); GBP steady at 1.2792 (0.0%) as of 11:12"
+        "impact": "FTSE +0.30% (10,628), 10Y gilt 5.06% (+2bp); GBP rebounded to 1.2804 (+0.1%) as of 13:25"
       },
       {
         "when": "Fri AM",
@@ -23,7 +23,7 @@
         "imp": "H",
         "event": "BoJ hikes +25bp to 1.50% (7-2)",
         "result": "1.25%->1.50% (31-yr high); Ueda flagged overshoot risk & neutral pace",
-        "impact": "USD/JPY erased post-hike drop back to 161.49 (0.0% as of 11:11); JGB 10Y 2.70%; Nikkei +1.0%"
+        "impact": "USD/JPY flat at 161.51 (+0.0% as of 13:25), erasing post-hike drop; JGB 10Y 2.70%; Nikkei +1.0%"
       },
       {
         "when": "Thu 23:30",
@@ -37,9 +37,9 @@
         "when": "Thu AMC",
         "cat": "EARN",
         "imp": "H",
-        "event": "MU -6.2% & NKE -3.4% AH",
+        "event": "MU -5.4% & NKE -3.0% pre-mkt",
         "result": "MU beat ($63.6B/$39.93, Q2 $68B); NKE missed ($11.0B/-11%, $0.37)",
-        "impact": "Weighed on US futures: ES -0.6% (7,157), NQ -1.1% (27,098) after Thu cash surge"
+        "impact": "Weighed on US futures (ES -0.2%, NQ -0.5% as of 12:35) & chip peers (AMD -2.1%, INTC -2.8%)"
       },
       {
         "when": "Thu 21:00",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "ECB hikes +25bp to 2.75%",
         "result": "Depo 2.50%->2.75% as exp; core CPI f/c raised (2.8/2.4/2.3% '27-'29)",
-        "impact": "Lagarde hawkish; SX5E +0.39% (6,075 Fri); Bund 10Y 3.19%; EUR 1.0716 (-0.1% Fri)"
+        "impact": "Lagarde hawkish; SX5E +0.47% (6,080 at 13:15); Bund 10Y 3.19%; EUR 1.0710 (-0.2% at 13:25)"
       }
     ]
   },
@@ -160,15 +160,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.81 (-2bp) · 10Y 4.98 · 30Y 5.37 · 2s10s +17bp · Gilt 5.06 · JGB 2.70 (11:12)"
+      "v": "UST 2Y 4.81 (-2bp) · 10Y 4.98 · 30Y 5.37 · 2s10s +17bp · Gilt 5.06 · JGB 2.70 (13:25)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0716 (-0.1%) · GBP 1.2792 (+0.0%) · JPY 161.49 (-0.0%) · AUD 0.6463 (+0.3%) (11:11)"
+      "v": "EUR 1.0710 (-0.2%) · GBP 1.2804 (+0.1%) · JPY 161.51 (+0.0%) · AUD 0.6467 (+0.3%) (13:25)"
     },
     {
       "k": "VOL",
-      "v": "FTSE 10,634 (+0.4%) · SX5E 6,075 (+0.4%) · ES 7,167 (-0.4%) · VIX 20.38 · Brent 89.31"
+      "v": "FTSE 10,628 (+0.3%) · SX5E 6,080 (+0.5%) · ES -0.2% · NQ -0.5% · VIX 20.38 · Brent 89.31"
     }
   ],
   "levels_data": [
@@ -176,79 +176,79 @@
       "k": "UST2Y",
       "v": 4.81,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "UST10Y",
       "v": 4.98,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "UST30Y",
       "v": 5.37,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "GILT10Y",
       "v": 5.06,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "BUND10Y",
       "v": 3.19,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "JGB10Y",
       "v": 2.7,
       "u": "%",
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "EURUSD",
-      "v": 1.0716,
+      "v": 1.071,
       "u": null,
-      "as_of": "11:11"
+      "as_of": "13:25"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2792,
+      "v": 1.2804,
       "u": null,
-      "as_of": "11:11"
+      "as_of": "13:25"
     },
     {
       "k": "USDJPY",
-      "v": 161.49,
+      "v": 161.51,
       "u": null,
-      "as_of": "11:11"
+      "as_of": "13:25"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6463,
+      "v": 0.6467,
       "u": null,
-      "as_of": "11:11"
+      "as_of": "13:00"
     },
     {
       "k": "DXY",
       "v": 106.09,
       "u": null,
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "SPX",
@@ -270,15 +270,15 @@
     },
     {
       "k": "FTSE100",
-      "v": 10634.06,
+      "v": 10627.77,
       "u": null,
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "SX5E",
-      "v": 6074.83,
+      "v": 6079.76,
       "u": null,
-      "as_of": "10:56"
+      "as_of": "13:15"
     },
     {
       "k": "NI225",
@@ -290,23 +290,31 @@
       "k": "BRENT",
       "v": 89.31,
       "u": null,
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "WTI",
       "v": 81.19,
       "u": null,
-      "as_of": "11:12"
+      "as_of": "13:25"
     },
     {
       "k": "GOLD",
       "v": 3670.35,
       "u": null,
-      "as_of": "11:12"
+      "as_of": "13:25"
     }
   ],
-  "sources": "ONS, Reuters, BoJ, MIC Japan, ECB, Trading Economics, Google Finance",
+  "sources": "ONS, Reuters, BoJ, ECB, AP, Trading Economics, Google Finance",
   "source_log": [
+    {
+      "item": "US premarket Dec 18 (12:35 GMT): S&P 500 futures -0.2%, Nasdaq futures -0.5% on Micron outlook (AP)",
+      "url": "https://www.newsday.com/business/stocks-markets-rates-oil-nvidia-r63109"
+    },
+    {
+      "item": "US premarket Dec 18 (12:55 GMT): MU -5.4%, NKE -3.0%, AMD -2.1%, INTC -2.8% (Financial Express)",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-nasdaq-dow-us-markets-crude-oil-rupee-stock-market-updates-4413588/"
+    },
     {
       "item": "UK Nov 2026 Retail Sales +0.3% m/m, +2.7% y/y, Oct rev +0.6% (from +0.7%), non-food +1.1% (ONS)",
       "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
