@@ -40,13 +40,13 @@ NY = ZoneInfo("America/New_York")
 
 # Publishing schedule (London time) — keep in sync with the Gemini scheduled tasks.
 #   Daily (Mon–Sun): full AM 06:06, full PM 21:36 (incl. weekend geopolitical/macro wrap).
-#   Mon–Fri: LIVE every 2h 08:36–22:36.
+#   Mon–Fri: LIVE hourly 08:36–20:36 + 22:36 (21:36 is PM).
 def runs_for(day):
     """List of (hh, mm) run start times (London) on a given date."""
     wd = day.weekday()
     runs = [(6, 6), (21, 36)]
     if wd <= 4:
-        runs += [(h, 36) for h in range(8, 23, 2)]
+        runs += [(h, 36) for h in range(8, 21)] + [(22, 36)]
     return sorted(runs)
 
 

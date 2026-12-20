@@ -58,8 +58,8 @@ a scheduled run; take the most reasonable reading and carry on.
   - `session` = the NEXT trading session (on Fri, Sat, Sun: Monday).
   - `review` = today's completed session (on Sat/Sun: Friday close) **plus** breaking off-calendar geopolitical,
     macro, and policy developments from the day/weekend.
-- **LIVE** (Mon–Fri every 2 hours, ~08:36–22:36 London): a cheap **incremental update** of the existing board — rules
-  below. Not a rebuild. Budget about 6 searches/fetches.
+- **LIVE** (Mon–Fri every hour, ~08:36–20:36 and ~22:36 London; 21:36 is PM): a cheap **incremental update** of the
+  existing board — rules below. Not a rebuild. Budget about 6 searches/fetches.
 - If the next session is a US equity holiday, say so in `summary.alert` and use the following session.
 
 ### LIVE incremental update
