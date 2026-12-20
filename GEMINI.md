@@ -11,16 +11,17 @@ Everything must fit on ONE non-scrolling, high-contrast black-and-white screen. 
 a scheduled run; take the most reasonable reading and carry on.
 
 ## Runtime & Tools (Gemini Scheduled Task + GitHub MCP)
-- **Read current repo state**: shallow-clone the target branch in the sandbox
-  (`git clone --depth 1 -b <branch> https://github.com/Simmons-Wang/kindle-macroquant.git /tmp/mq`) to read the current
-  `data/dashboard.json` and run `render/render.py`.
+- **Read current repo state**: download `GEMINI.md`, `data/dashboard.json`, and `render/render.py` directly from
+  `https://raw.githubusercontent.com/Simmons-Wang/kindle-macroquant/<branch>/` into `/tmp/mq/` using `curl` (with the
+  standard Google-Agent User-Agent; avoid `git clone`).
 - **Research**: use web search and page browsing to verify every figure from primary or reputable market sources.
 - **Time-zone maths**: never trust your own sense of today's date or DST offset. Compute with Python `zoneinfo`
   (`Europe/London`, `America/New_York`).
-- **Local layout pre-check**: after writing the updated `data/dashboard.json` in `/tmp/mq`, run
-  `python3 render/render.py --no-history`. It uses headless Chromium (CDP) in the sandbox with zero extra installs.
-  Confirm exit code `0` and `scale >= 0.90`, and visually inspect `/tmp/mq/out/dashboard.png` (nothing clipped, no
-  overlapping labels, footer readable). If `scale < 0.90` or exit code is `2`, shorten the longest strings and re-run.
+- **Local layout pre-check**: after writing the updated `data/dashboard.json` in `/tmp/mq/data/dashboard.json`, run
+  `python3 render/render.py --no-history` from `/tmp/mq`. It uses headless Chromium (CDP) in the sandbox with zero
+  extra installs. Confirm exit code `0` and `scale >= 0.90`, and visually inspect `/tmp/mq/out/dashboard.png` (nothing
+  clipped, no overlapping labels, footer readable). If `scale < 0.90` or exit code is `2`, shorten the longest strings
+  and re-run.
 - **Publish (JSON only)**: retrieve the latest blob `sha` of `data/dashboard.json` on the target branch via GitHub MCP
   `get_file_contents`, then push the validated `data/dashboard.json` via GitHub MCP `create_or_update_file` with commit
   message `dashboard: <session> <edition>` (or `dashboard: <session> LIVE HH:MM`).
@@ -46,11 +47,17 @@ a scheduled run; take the most reasonable reading and carry on.
    `n/v` on the board.
 
 ## Editions & Schedule (London time)
-- **AM** (Mon–Fri ~06:06 London): `session` = TODAY's session. Full rebuild. `review` = the previous trading day.
-  Fold overnight news (Asia data, BoJ / RBA / PBoC, overnight earnings, US futures, oil) into `summary`; refresh all
-  levels; drop calendar rows that have already happened.
-- **PM** (Sun–Thu ~21:36 London, after the 21:00 London US cash close): `session` = the NEXT trading session. Full
-  rebuild. `review` = today's completed session (on Sunday: the prior Friday), from closing data.
+- **AM** (Daily Mon–Sun ~06:06 London): Full rebuild.
+  - Mon–Fri: `session` = TODAY's session; `review` = previous trading day + overnight news & off-calendar hotspots.
+  - Sat–Sun: `session` = NEXT trading session (Monday); `review` = Friday close + breaking weekend geopolitical,
+    macro, energy, and policy developments (e.g., Iran / Middle East war, tariffs, OPEC, sovereign/credit shocks).
+  - Fold overnight/weekend news (Asia data, BoJ / RBA / PBoC, overnight earnings, US futures, oil, geopolitics) into
+    `summary`; refresh all levels (on weekends, note Friday close / weekend crypto or futures open as available); drop
+    calendar rows that have already happened.
+- **PM** (Daily Mon–Sun ~21:36 London, after the 21:00 London US cash close on weekdays): Full rebuild.
+  - `session` = the NEXT trading session (on Fri, Sat, Sun: Monday).
+  - `review` = today's completed session (on Sat/Sun: Friday close) **plus** breaking off-calendar geopolitical,
+    macro, and policy developments from the day/weekend.
 - **LIVE** (Mon–Fri every 2 hours, ~08:36–22:36 London): a cheap **incremental update** of the existing board — rules
   below. Not a rebuild. Budget about 6 searches/fetches.
 - If the next session is a US equity holiday, say so in `summary.alert` and use the following session.
@@ -61,9 +68,11 @@ a scheduled run; take the most reasonable reading and carry on.
    time is ≤ now (BMO rows: after 14:30 London on that date; AMC rows: after 21:15 London; `All day`: after 21:00
    London). For each, fetch the actual result and the market reaction and add a review row at the TOP, then delete the
    row from `board` (drop empty date groups). If the result is not out yet (delayed release), leave it on the board.
-3. **Add unscheduled market-moving news since the last update** as review rows (cat RISK or CB), only if material:
-   a surprise central-bank action or comment that moves pricing, a geopolitical or policy shock, an index move > 1%,
-   a 2Y/10Y move > 8bp, a G10 FX move > 0.8%, oil > 3%, VIX > +15%. One scan of a live markets blog is enough.
+3. **Proactively add unscheduled breaking news & geopolitical/macro hotspots since the last update** as review rows
+   (`cat: "RISK"` or `"CB"`, `imp: "H"` when material), including wars / military escalations (e.g., Iran / Middle
+   East conflict), sanctions, tariff/trade shocks, OPEC or energy/shipping disruptions, surprise central-bank actions
+   or comments, systemic banking/credit stress, or sharp cross-asset moves (index > 1%, 2Y/10Y > 8bp, G10 FX > 0.8%,
+   oil > 3%, VIX > +15%).
 4. **`review` is a rolling log, newest first, max 6 rows.** When full, drop the oldest rows (older days first).
    Set `review.date` to e.g. `Fri 13 Nov · as of 10:36 GMT`.
 5. Refresh `levels`, `levels_data` and `summary.alert` (the next volatility window). Rewrite `summary.regime` only if
@@ -77,16 +86,21 @@ a scheduled run; take the most reasonable reading and carry on.
   `2026-12-15T10:36:00Z`), `sources` (≤ 70 chars, the main source names), `source_log` (see hard rule 5).
 - `summary.regime` (≤ 200 chars) — the immediate market-regime driver. `summary.alert` (≤ 85 chars) — the active
   volatility window with London / New York times.
-- `review` — post-mortem of events that already happened (see the edition for which day). `review.date` and
-  `review.rows` (3–6 rows, most market-moving first). Row: `when` (London time, `BMO` / `AMC`, or `Thu 13:30` when not
-  the review day), `cat`, optional `imp: "H"`, `event` (≤ 30 chars), `result` (≤ 70 chars: actual vs consensus |
-  prior, revisions; for earnings the price move and the reason), `impact` (≤ 120 chars: the observed cross-asset
+- `review` — post-mortem of events that already happened **plus major off-calendar breaking hotspots** (required across
+  AM, PM, and LIVE). `review.date` and `review.rows` (3–6 rows, most market-moving / newest first). Always proactively
+  scan global macro & geopolitical headlines (wars/military escalations such as Iran/Middle East conflict, sanctions,
+  tariffs/trade policy, OPEC/energy supply shocks, sovereign/political crises, surprise central-bank or credit news)
+  and supplement `review` with `cat: "RISK"` (or `"CB"`) and `imp: "H"` when material — never limit `review` strictly
+  to calendar items, especially on weekends. Row: `when` (London time, `BMO` / `AMC`, or `Sat` / `Sun` / `Thu 13:30`
+  when not the review day), `cat`, optional `imp: "H"`, `event` (≤ 30 chars), `result` (≤ 70 chars: actual vs
+  consensus | prior, revisions, or concise verified headline summary), `impact` (≤ 120 chars: the observed cross-asset
   reaction with sourced numbers — 2Y/10Y bp moves and curve shape, DXY / EUR/USD / GBP/USD / USD/JPY / AUD/USD %,
-  SPX / NDX / sector %, VIX, Fed / BoE pricing change; label fresh reactions `as of HH:MM`). Report what the market
-  did; do not speculate on causality beyond what sources state.
+  SPX / NDX / sector %, VIX, oil/gold, Fed / BoE pricing change; label fresh reactions `as of HH:MM`; on weekends note
+  expected open/transmission channels or `markets shut` without inventing prices). Report what sources state; do not
+  speculate on causality beyond what sources state.
 - `board` — the calendar, chronological date groups covering **only the current trading week and the following
   week**: tonight's AMC (if any) and the next session, the rest of the session's week, then the whole next week
-  (Mon–Fri). Nothing beyond. (On a Sunday PM run the "current week" starts tomorrow.) Group: `date` (e.g.
+  (Mon–Fri). Nothing beyond. (On Fri PM / Sat / Sun runs, the "current week" starts Monday.) Group: `date` (e.g.
   `Fri, Nov 6`), optional `tag` (`Tonight`, `Next Session`), `rows`. Same-day events are separate rows in time order.
   Row: `ldn`, `ny` (HH:MM, or `BMO` / `AMC` / `All day` with `ny` empty; mark a different calendar day with `*` and
   explain in notes, e.g. `*Sun`), `cat`, optional `imp: "H"`, `event` (≤ 36 chars), `notes` (≤ 95 chars: consensus |
@@ -99,10 +113,10 @@ a scheduled run; take the most reasonable reading and carry on.
   carry forward still-upcoming high-impact rows after re-checking their date/time in this run (a row whose only gap
   is the consensus may stay with `cons n/v`).
 - Categories (`cat`): **CB** central-bank policy (FOMC, BoE, ECB, BoJ, PBoC, SNB, RBA, incl. minutes and key
-  speakers); **ECO** economic indicators; **EARN** corporate earnings; **RISK** systemic / market-structure events.
+  speakers); **ECO** economic indicators; **EARN** corporate earnings; **RISK** systemic / geopolitical / market-structure events.
 - `levels` — exactly three rows: `RATES` (UST and gilt 2Y/10Y, 2s10s, 10Y real yield), `FX` (EUR/USD, GBP/USD,
   USD/JPY, AUD/USD; JPY crosses if notable), `VOL` (VIX, term structure, skew, dealer gamma) — each ≤ 95 chars,
-  numbers sourced or `n/v`, with the time they refer to, e.g. `(10:30)` or `(Mon close)`.
+  numbers sourced or `n/v`, with the time they refer to, e.g. `(10:30)` or `(Fri close)`.
 - `levels_data` — the same numbers in machine-readable form for the history database: a list of
   `{"k": <code>, "v": <number>, "u": "%" | "bp" | null, "as_of": "<label>"}`. Codes: UST2Y UST10Y UST30Y UST2S10S
   UST10Y_REAL GILT2Y GILT10Y BUND10Y JGB10Y EURUSD GBPUSD USDJPY AUDUSD USDCNH DXY VIX VIX3M SKEW MOVE WTI BRENT GOLD
@@ -111,5 +125,5 @@ a scheduled run; take the most reasonable reading and carry on.
 ## Output Summary
 End every run with a concise 3-line summary:
 1. Session, edition, and local pre-check `scale`.
-2. Top catalyst (LIVE: what moved into `review`).
+2. Top catalyst (LIVE/weekend: key events or breaking hotspots added to `review`).
 3. Any items left `n/v`.
