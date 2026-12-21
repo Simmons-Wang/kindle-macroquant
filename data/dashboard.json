@@ -1,37 +1,45 @@
 {
   "session": "MON 21 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-21T06:20:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-21T08:48:00Z",
   "summary": {
-    "regime": "Asia rallied (Nikkei +1.45%, KOSPI +1.0%) as PBoC held LPR (3.0%/3.5%) & signaled 2027 fiscal push; US Senate passed China chip curbs (House Mon); Brent $90.13 on Iraqi tanker drone strike",
+    "regime": "EU opened firmer (SX5E +0.5%, DAX +0.8%, FTSE flat) despite Germany's record 2027 debt plan testing AAA; Nikkei >61k (+1.5%) post-PBoC hold; Brent $90.57 (+0.6%) on fresh Hormuz ship hits",
     "alert": "TODAY: US House China chip vote & Anthropic NDX entry · Tue 00:30 RBA Min"
   },
   "review": {
-    "date": "Fri 18 – Mon 21 Dec · Overnight & Fri close",
+    "date": "Mon 21 Dec · as of 08:48 GMT",
     "rows": [
+      {
+        "when": "08:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Germany record 2027 debt plan",
+        "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
+        "impact": "EU opened firm (SX5E +0.5% 6,153, DAX +0.8%, FTSE flat); EUR 1.0677, GBP 1.2760 (-0.2% as of 08:46)"
+      },
+      {
+        "when": "04:30",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Hormuz hits lift Brent $90.57",
+        "result": "2 ships struck in Hormuz Sun night; Iran hit STS transfers; Jazan pier",
+        "impact": "Brent +0.6% to $90.57 (WTI Jan $81.74, +0.6%) extending +6.2% wk surge; Hormuz traffic -80% vs pre-war"
+      },
       {
         "when": "01:00",
         "cat": "CB",
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
         "result": "1Y 3.00%, 5Y 3.50% unch (19th mo), in line; 2027 fiscal push signaled",
-        "impact": "Asia rallied: Nikkei +1.45%, KOSPI +1.0%, ASX +0.62%; Beijing nodded to firmer yuan; UST 10Y 4.99% (+1bp)"
+        "impact": "Nikkei >61,000 (+1.45% on SoftBank AI), KOSPI +1.0%, ASX +0.62%; UST 10Y 4.99% (+1bp)"
       },
       {
         "when": "Sun-Mon",
         "cat": "RISK",
         "imp": "H",
         "event": "US Senate passes CN chip curbs",
-        "result": "Senate cleared China chip export curbs; House faces 2/3 vote Mon",
-        "impact": "Chip curb overhang on HK/SGX; OpenAI lender terms tighten on $45B burn; Anthropic +13% into NDX entry"
-      },
-      {
-        "when": "Sun-Mon",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Iraq tanker hit; Hormuz -80%",
-        "result": "Drone struck tanker in Iraqi waters Sun; US hit Iran oil; Saudi Jazan",
-        "impact": "Hormuz traffic -80%; Brent $90.13 (+0.5%), WTI $81.60 (+0.4%) Mon AM after ~6% wk surge; Gold $3,675"
+        "result": "Senate unanimously cleared China chip curbs; House faces 2/3 vote Mon",
+        "impact": "Mainland China gains capped; OpenAI lender terms tighten ($45B burn); Anthropic +13% into NDX entry"
       },
       {
         "when": "Fri 21:00",
@@ -47,15 +55,7 @@
         "imp": "H",
         "event": "BoJ +25bp to 1.50% effective",
         "result": "1.25%->1.50% (7-2, 31-yr high) takes effect Mon; Ueda: no set pace",
-        "impact": "USD/JPY stayed weak at 161.87 (+0.1% Mon 06:15) as funds add shorts; JGB 10Y ~2.70%, 2Y 1.86%"
-      },
-      {
-        "when": "Fri 15:00",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "US UMich 56.4 & hawkish Fed",
-        "result": "Dec F 56.4 vs 55.7 est (51.5 Nov); NY Fed Williams: rates likely rise",
-        "impact": "UST 2Y 4.81%, 10Y 4.99%, 30Y 5.38% (+1bp Mon); mkts price ~80% Jan +25bp hike ahead of Wed US PCE"
+        "impact": "USD/JPY eased from 161.92 to 161.55 (-0.1% as of 08:45); JGB 10Y ~2.70%, 2Y 1.86%"
       }
     ]
   },
@@ -190,11 +190,11 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0685 (+0.0%) · GBP 1.2779 (-0.0%) · JPY 161.87 (+0.1%) · AUD 0.6473 (+0.1%) (06:15)"
+      "v": "EUR 1.0677 (-0.0%) · GBP 1.2760 (-0.2%) · JPY 161.55 (-0.1%) · AUD 0.6473 (+0.1%) (08:45)"
     },
     {
       "k": "VOL",
-      "v": "Nikkei +1.5% · SPX 7,301 (Fri) · VIX 17.39 · Brent 90.13 (+0.5%) · Gold 3,675 (06:15)"
+      "v": "SX5E 6,153 (+0.5%) · DAX +0.8% · VIX 17.39 (Fri) · Brent 90.57 (+0.6%) · WTI 81.74 (08:45)"
     }
   ],
   "levels_data": [
@@ -254,21 +254,21 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0685,
+      "v": 1.0677,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "08:45"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2779,
+      "v": 1.276,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "08:46"
     },
     {
       "k": "USDJPY",
-      "v": 161.87,
+      "v": 161.55,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "08:45"
     },
     {
       "k": "AUDUSD",
@@ -296,15 +296,15 @@
     },
     {
       "k": "BRENT",
-      "v": 90.13,
+      "v": 90.57,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "08:45"
     },
     {
       "k": "WTI",
-      "v": 81.6,
+      "v": 81.74,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "08:45"
     },
     {
       "k": "GOLD",
@@ -315,6 +315,22 @@
   ],
   "sources": "PBoC, Fed, BoJ, SIFMA, Saxo, Newsquawk, Trading Economics, CNN",
   "source_log": [
+    {
+      "item": "Newsquawk EU Open Dec 21: Germany record 2027 debt testing sole G7 AAA, Nikkei >61k, US Senate unanimous China chip curbs",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---21st-december-2026"
+    },
+    {
+      "item": "EU open Dec 21: SX5E +0.54% (6,153.35), DAX +0.82%, STOXX 600 +0.19%, FTSE 100 flat (Futu / MLQ.ai)",
+      "url": "https://mlq.ai/news/logista-drops-66-on-altria-stake-plan-as-europe-opens-slightly-higher/"
+    },
+    {
+      "item": "Brent +0.6% to $90.57, WTI Jan $81.74 (+0.6%) on Iran STS tanker attacks, 2 Hormuz ship hits, Houthi Jazan pier (Nation Thailand / SANA-Reuters / Iran Intl)",
+      "url": "https://www.nationthailand.com/news/world/40074861"
+    },
+    {
+      "item": "G10 FX Mon Dec 21 08:45 GMT: EUR/USD 1.0677 (-0.03%), GBP/USD 1.2760 (-0.18%), USD/JPY 161.55 (-0.09%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/GBP-USD"
+    },
     {
       "item": "China Dec 21 PBoC LPR unchanged for 19th month: 1Y 3.00%, 5Y 3.50% (BigGo Finance / Finance Calendar)",
       "url": "https://finance.biggo.com/news/bb0db899-70cd-4668-9158-66662e0128ca"
