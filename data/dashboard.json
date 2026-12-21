@@ -1,37 +1,37 @@
 {
   "session": "MON 21 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-21T08:48:00Z",
+  "generated_utc": "2026-12-21T11:25:00Z",
   "summary": {
-    "regime": "EU opened firmer (SX5E +0.5%, DAX +0.8%, FTSE flat) despite Germany's record 2027 debt plan testing AAA; Nikkei >61k (+1.5%) post-PBoC hold; Brent $90.57 (+0.6%) on fresh Hormuz ship hits",
-    "alert": "TODAY: US House China chip vote & Anthropic NDX entry · Tue 00:30 RBA Min"
+    "regime": "US futures firmer (ES +0.4%, NQ +0.7%) & DAX +1.0% on AI bid; IRGC claims 2 Hormuz tankers hit mines & threatens blockade; Brent eases to $89.73; USD softens (EUR 1.0708, AUD 0.6486)",
+    "alert": "NEXT: 14:30/09:30 US open (Anthropic NDX) · 15:00 EZ Conf · House CN chip vote"
   },
   "review": {
-    "date": "Mon 21 Dec · as of 08:48 GMT",
+    "date": "Mon 21 Dec · as of 11:25 GMT",
     "rows": [
+      {
+        "when": "11:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "IRGC: Hormuz mines hit 2 ships",
+        "result": "IRGC says 2 tankers hit mines & warns it can break US naval blockade",
+        "impact": "Brent eased to $89.73 (-0.3%, WTI $81.06); US ES +0.4%, NQ +0.7%; DAX +1.0%; EUR 1.0708 (+0.3% as of 11:22)"
+      },
       {
         "when": "08:00",
         "cat": "RISK",
         "imp": "H",
         "event": "Germany record 2027 debt plan",
         "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
-        "impact": "EU opened firm (SX5E +0.5% 6,153, DAX +0.8%, FTSE flat); EUR 1.0677, GBP 1.2760 (-0.2% as of 08:46)"
-      },
-      {
-        "when": "04:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Hormuz hits lift Brent $90.57",
-        "result": "2 ships struck in Hormuz Sun night; Iran hit STS transfers; Jazan pier",
-        "impact": "Brent +0.6% to $90.57 (WTI Jan $81.74, +0.6%) extending +6.2% wk surge; Hormuz traffic -80% vs pre-war"
+        "impact": "DAX extended to +1.0% on AI/tech; SX5E +0.5% open; EUR climbed to 1.0708 (+0.3%), GBP 1.2786 (as of 11:22)"
       },
       {
         "when": "01:00",
         "cat": "CB",
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
-        "result": "1Y 3.00%, 5Y 3.50% unch (19th mo), in line; 2027 fiscal push signaled",
-        "impact": "Nikkei >61,000 (+1.45% on SoftBank AI), KOSPI +1.0%, ASX +0.62%; UST 10Y 4.99% (+1bp)"
+        "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
+        "impact": "Nikkei >61,000 (+1.45% on SoftBank AI), KOSPI +1.0%, ASX +0.62%; AUD 0.6486 (+0.3% as of 11:22)"
       },
       {
         "when": "Sun-Mon",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "BoJ +25bp to 1.50% effective",
         "result": "1.25%->1.50% (7-2, 31-yr high) takes effect Mon; Ueda: no set pace",
-        "impact": "USD/JPY eased from 161.92 to 161.55 (-0.1% as of 08:45); JGB 10Y ~2.70%, 2Y 1.86%"
+        "impact": "USD/JPY eased to 161.50 (-0.1% as of 11:22); JGB 10Y ~2.70%, 2Y 1.86%"
       }
     ]
   },
@@ -190,11 +190,11 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0677 (-0.0%) · GBP 1.2760 (-0.2%) · JPY 161.55 (-0.1%) · AUD 0.6473 (+0.1%) (08:45)"
+      "v": "EUR 1.0708 (+0.3%) · GBP 1.2786 (+0.0%) · JPY 161.50 (-0.1%) · AUD 0.6486 (+0.3%) (11:22)"
     },
     {
       "k": "VOL",
-      "v": "SX5E 6,153 (+0.5%) · DAX +0.8% · VIX 17.39 (Fri) · Brent 90.57 (+0.6%) · WTI 81.74 (08:45)"
+      "v": "ES +0.4% · NQ +0.7% (09:35) · DAX +1.0% · VIX 17.39 (Fri) · Brent 89.73 · WTI 81.06 (11:22)"
     }
   ],
   "levels_data": [
@@ -254,27 +254,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0677,
+      "v": 1.0708,
       "u": null,
-      "as_of": "08:45"
+      "as_of": "11:22"
     },
     {
       "k": "GBPUSD",
-      "v": 1.276,
+      "v": 1.2786,
       "u": null,
-      "as_of": "08:46"
+      "as_of": "11:22"
     },
     {
       "k": "USDJPY",
-      "v": 161.55,
+      "v": 161.5,
       "u": null,
-      "as_of": "08:45"
+      "as_of": "11:22"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6473,
+      "v": 0.6486,
       "u": null,
-      "as_of": "06:15"
+      "as_of": "11:22"
     },
     {
       "k": "SPX",
@@ -296,15 +296,15 @@
     },
     {
       "k": "BRENT",
-      "v": 90.57,
+      "v": 89.73,
       "u": null,
-      "as_of": "08:45"
+      "as_of": "11:22"
     },
     {
       "k": "WTI",
-      "v": 81.74,
+      "v": 81.06,
       "u": null,
-      "as_of": "08:45"
+      "as_of": "11:22"
     },
     {
       "k": "GOLD",
@@ -313,8 +313,28 @@
       "as_of": "06:15"
     }
   ],
-  "sources": "PBoC, Fed, BoJ, SIFMA, Saxo, Newsquawk, Trading Economics, CNN",
+  "sources": "PBoC, Fed, BoJ, SIFMA, Newsquawk, Trading Economics, CNN, RTTNews",
   "source_log": [
+    {
+      "item": "IRGC Navy: 2 tankers hit mines in Strait of Hormuz & threatens to break US blockade; SGX iron ore 4-yr low $85.25 (Indian Express)",
+      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/"
+    },
+    {
+      "item": "US premarket Dec 21 04:35 ET / 09:35 GMT: S&P 500 futures 7,399.25 (+0.37%), Nasdaq 28,312.50 (+0.69%), Dow 50,016 (+0.03%) (CNN Premarkets)",
+      "url": "https://www.cnn.com/markets/premarkets"
+    },
+    {
+      "item": "DAX +0.96% midday Dec 21 on tech/AI optimism (Nasdaq / RTTNews 05:41 ET / 10:41 GMT)",
+      "url": "https://www.nasdaq.com/articles/tech-surge-powers-dax-096-gain-amid-ai-optimism"
+    },
+    {
+      "item": "Brent crude $89.73 (-0.33%) Dec 21 (Trading Economics) & WTI $81.06 (+0.46%) (CNN Markets)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "item": "G10 FX Mon Dec 21 11:22 GMT: EUR/USD 1.0708 (+0.26%), GBP/USD 1.2786 (+0.02%), USD/JPY 161.50 (-0.12%), AUD/USD 0.6486 (+0.34%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
     {
       "item": "Newsquawk EU Open Dec 21: Germany record 2027 debt testing sole G7 AAA, Nikkei >61k, US Senate unanimous China chip curbs",
       "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---21st-december-2026"
@@ -374,18 +394,6 @@
     {
       "item": "US Nov PCE preview (core est 0.2% m/m, 3.3% y/y; prior 3.3%) & Q3 GDP 3rd est 4.3% on Wed Dec 23 08:30 ET",
       "url": "https://blog.kcex.com/markets/november-2026-pce-inflation-preview-week-ahead-q3-gdp-holiday-liquidity/"
-    },
-    {
-      "item": "FOMC Minutes (Dec 8-9 meeting, 4.00-4.25% 12-0 hike) scheduled Wed Dec 30 2:00 PM ET / 19:00 GMT (Federal Reserve)",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
-    {
-      "item": "SIFMA 2026-2027 holiday schedule: Dec 24 early close, Dec 25 shut, Dec 28 UK Boxing Day sub, Dec 31 early close/JP shut, Jan 1 shut",
-      "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
-    },
-    {
-      "item": "China NBS 2026 press release calendar (Dec PMI Thu Dec 31 09:30 CST)",
-      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
     }
   ]
 }
