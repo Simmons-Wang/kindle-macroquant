@@ -1,21 +1,29 @@
 {
   "session": "MON 21 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-21T17:25:00Z",
+  "generated_utc": "2026-12-21T19:15:00Z",
   "summary": {
-    "regime": "US midday firmer (SPX 7,334 +0.5%, Dow +0.4%, IXIC +0.2%) led by GOOGL on Gemini Helium & Anthropic NDX debut; WTI +$0.74 ($81.43), Gold -$32 ($3,646); USD off lows (EUR 1.0694, GBP 1.2772)",
+    "regime": "China vows 'resolute measures' over US AI chip bills ahead of House vote; US faded off highs (SPX 7,324 +0.3%, NDX -0.3%); EU closed firm (DAX +1.3%, EZ conf -16.1); EUR 1.0702, AUD 0.6490",
     "alert": "NEXT: 21:00/16:00 US close · House CN chip vote · Tue 00:30/*19:30 RBA Min"
   },
   "review": {
-    "date": "Mon 21 Dec · as of 17:25 GMT",
+    "date": "Mon 21 Dec · as of 19:15 GMT",
     "rows": [
       {
-        "when": "16:40",
+        "when": "18:55",
         "cat": "RISK",
         "imp": "H",
-        "event": "US midday: SPX +0.5%, AI leads",
-        "result": "SPX 7,334 (+0.5%), Dow +0.4%, IXIC +0.2%; Gemini Helium lifts GOOGL",
-        "impact": "WTI +$0.74 ($81.43), Gold -$32 ($3,646); EUR faded to 1.0694 (+0.1%), GBP 1.2772 (-0.1%), JPY 161.67 (17:22)"
+        "event": "China vows chip-bill response",
+        "result": "Beijing vows 'resolute measures' on US chip bills; House vote looms",
+        "impact": "US faded off highs: SPX 7,324 (+0.3% vs +0.9% high), NDX -0.3%; EUR 1.0702 (+0.2%), AUD 0.6490 (+0.4% at 19:12)"
+      },
+      {
+        "when": "16:30",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "EU close: DAX +1.3%, EZ conf",
+        "result": "DAX +1.26% (25,787), FTSE +0.64%, CAC +0.82%; EZ conf -16.1 vs -16.6e",
+        "impact": "STOXX 600 +0.52% (3rd gain) led by cyclicals/defense; EUR firmed to 1.0702 (+0.2%), GBP 1.2777 (-0.0% at 19:12)"
       },
       {
         "when": "12:10",
@@ -23,7 +31,7 @@
         "imp": "H",
         "event": "Hormuz: 3rd mine hit, oil min",
         "result": "3rd tanker mine fire + UKMTO bow hit; Majlis confirms oil min Bovard",
-        "impact": "WTI rose to $81.43 (+$0.74), Brent $89.52, EU TTF €70.45 (-1.7%); IRGC threatens US naval blockade"
+        "impact": "WTI rose to $81.43 (+$0.74), Brent $89.52, Gold -$32 ($3,646), EU TTF €70.45 (-1.7%); IRGC warns on blockade"
       },
       {
         "when": "08:00",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "Germany record 2027 debt plan",
         "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
-        "impact": "DAX +0.9% (25,696), SX5E +0.7%, FTSE +0.1% intraday; EUR 1.0694 (+0.1%), GBP 1.2772 (-0.1% as of 17:22)"
+        "impact": "DAX shrugged off debt news to close +1.26% (25,787) on cyclicals; EUR 1.0702 (+0.2% as of 19:12)"
       },
       {
         "when": "01:00",
@@ -39,15 +47,7 @@
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
         "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
-        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6484 (+0.3%), USD/JPY 161.67 (as of 17:22)"
-      },
-      {
-        "when": "Sun-Mon",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US Senate passes CN chip curbs",
-        "result": "House votes AI Overwatch/MATCH/Chip Security acts in likely final day",
-        "impact": "NVDA +3.2% pre-mkt despite bill; Anthropic joins NDX; OpenAI lender terms tighten ($45B burn)"
+        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6490 (+0.4%), USD/JPY 161.62 (as of 19:12)"
       },
       {
         "when": "Fri 21:00",
@@ -190,11 +190,11 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0694 (+0.1%) · GBP 1.2772 (-0.1%) · JPY 161.67 (-0.0%) · AUD 0.6484 (+0.3%) (17:22)"
+      "v": "EUR 1.0702 (+0.2%) · GBP 1.2777 (-0.0%) · JPY 161.62 (-0.0%) · AUD 0.6490 (+0.4%) (19:12)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,334 (+0.5%) · IXIC +0.2% · VIX 17.73 · WTI 81.43 · Brent 89.52 · Gold 3,646 (16:40)"
+      "v": "SPX 7,324 (+0.3%) · NDX -0.3% (17:10) · VIX 17.73 · WTI 81.43 · Brent 89.52 · Gold 3,646"
     }
   ],
   "levels_data": [
@@ -254,33 +254,33 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0694,
+      "v": 1.0702,
       "u": null,
-      "as_of": "17:22"
+      "as_of": "19:12"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2772,
+      "v": 1.2777,
       "u": null,
-      "as_of": "17:22"
+      "as_of": "19:12"
     },
     {
       "k": "USDJPY",
-      "v": 161.67,
+      "v": 161.62,
       "u": null,
-      "as_of": "17:22"
+      "as_of": "19:12"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6484,
+      "v": 0.649,
       "u": null,
-      "as_of": "17:22"
+      "as_of": "19:12"
     },
     {
       "k": "SPX",
-      "v": 7334,
+      "v": 7323.83,
       "u": null,
-      "as_of": "16:36"
+      "as_of": "17:10"
     },
     {
       "k": "NDX",
@@ -313,8 +313,24 @@
       "as_of": "16:45"
     }
   ],
-  "sources": "PBoC, Fed, SIFMA, Motley Fool, BNN Bloomberg, Legis1, Trading Econ",
+  "sources": "PBoC, Fed, SIFMA, TheStreet, Courthouse News, Aktiencheck, Nasdaq",
   "source_log": [
+    {
+      "item": "China vows 'resolute measures' after US Senate passes chip restriction bills ahead of House vote (Courthouse News Dec 21)",
+      "url": "https://www.courthousenews.com/articles/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills"
+    },
+    {
+      "item": "US afternoon Dec 21 12:10 ET / 17:10 GMT: SPX 7,323.83 (+0.3%, off 7,366.67 high), Dow +0.2%, IXIC +0.1%, NDX -0.3% (TheStreet)",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
+    },
+    {
+      "item": "EU close Dec 21: DAX +1.26% (25,786.97), FTSE 100 +0.64% (10,753.45), CAC +0.82%, STOXX 600 +0.52%; EZ Cons Conf -16.1 vs -16.6 est (Aktiencheck / Nasdaq)",
+      "url": "https://aktiencheck.de/en/artikel/dax-konjunktur-zum-jahresende-ifo-steigt-verbraucher-zweifeln-traegt-die"
+    },
+    {
+      "item": "G10 FX Mon Dec 21 19:12 GMT: EUR/USD 1.0702 (+0.20%), GBP/USD 1.2777 (-0.05%), USD/JPY 161.62 (-0.05%), AUD/USD 0.6490 (+0.40%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
     {
       "item": "US midday Dec 21 11:36 ET / 16:36 GMT: SPX 7,334 (+0.45%), Dow 49,768 (+0.39%), Nasdaq Comp 24,928 (+0.16%); Gemini Helium lifts Alphabet (Motley Fool)",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
@@ -378,22 +394,6 @@
     {
       "item": "DAX +0.96% midday Dec 21 on tech/AI optimism (Nasdaq / RTTNews 05:41 ET / 10:41 GMT)",
       "url": "https://www.nasdaq.com/articles/tech-surge-powers-dax-096-gain-amid-ai-optimism"
-    },
-    {
-      "item": "Brent crude $89.73 (-0.33%) Dec 21 (Trading Economics) & WTI $81.06 (+0.46%) (CNN Markets)",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-    },
-    {
-      "item": "G10 FX Mon Dec 21 11:22 GMT: EUR/USD 1.0708 (+0.26%), GBP/USD 1.2786 (+0.02%), USD/JPY 161.50 (-0.12%), AUD/USD 0.6486 (+0.34%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
-    },
-    {
-      "item": "Newsquawk EU Open Dec 21: Germany record 2027 debt testing sole G7 AAA, Nikkei >61k, US Senate unanimous China chip curbs",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---21st-december-2026"
-    },
-    {
-      "item": "EU open Dec 21: SX5E +0.54% (6,153.35), DAX +0.82%, STOXX 600 +0.19%, FTSE 100 flat (Futu / MLQ.ai)",
-      "url": "https://mlq.ai/news/logista-drops-66-on-altria-stake-plan-as-europe-opens-slightly-higher/"
     }
   ]
 }
