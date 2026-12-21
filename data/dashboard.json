@@ -1,13 +1,13 @@
 {
   "session": "TUE 22 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-21T21:47:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-21T22:43:00Z",
   "summary": {
     "regime": "House passes CN AI chip curb (S.6088) 331-0, Beijing vows response; SPY +0.57% (4th gain), QQQ +0.01% as semi gear & Anthropic slid; UST 10Y 5.02%; Hormuz strikes cap crude (Brent $89.87)",
     "alert": "NEXT: 00:30/*19:30 RBA Min · 07:00 UK Q3 GDP · 15:00 US Conf · 23:50 BoJ Min"
   },
   "review": {
-    "date": "Mon 21 Dec · US close",
+    "date": "Mon 21 Dec · as of 22:43 GMT",
     "rows": [
       {
         "when": "21:00",
@@ -23,7 +23,7 @@
         "imp": "H",
         "event": "House passes CN chip bill",
         "result": "331-0 pass of S.6088 AI chip curbs (to Trump); China vows retaliation",
-        "impact": "Semi-gear sank: KLAC -5.7%, AMAT/LRCX -5.0%; EUR 1.0699 (+0.2%), JPY 161.70, AUD 0.6490 (+0.4% at 21:45)"
+        "impact": "Semi-gear sank: KLAC -5.7%, AMAT/LRCX -5.0%; EUR 1.0704 (+0.2%), JPY 161.63, AUD 0.6492 (+0.4% at 22:41)"
       },
       {
         "when": "16:30",
@@ -31,7 +31,7 @@
         "imp": "H",
         "event": "EU close: DAX +1.3%, EZ conf",
         "result": "DAX +1.26% (25,787), FTSE +0.64%, CAC +0.82%; EZ conf -16.1 vs -16.6e",
-        "impact": "STOXX 600 +0.52% (3rd gain) on cyclicals/defense; EUR 1.0699 (+0.2%), GBP 1.2772 (-0.1% as of 21:45)"
+        "impact": "STOXX 600 +0.52% (3rd gain) on cyclicals/defense; EUR 1.0704 (+0.2%), GBP 1.2778 (-0.0% as of 22:41)"
       },
       {
         "when": "12:10",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "Germany record 2027 debt plan",
         "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
-        "impact": "DAX shrugged off debt news to close +1.26% (25,787); EUR held 1.0699 (+0.2% as of 21:45)"
+        "impact": "DAX shrugged off debt news to close +1.26% (25,787); EUR held 1.0704 (+0.2% as of 22:41)"
       },
       {
         "when": "01:00",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
         "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
-        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6490 (+0.4%), USD/JPY 161.70 (as of 21:45)"
+        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6492 (+0.4%), USD/JPY 161.63 (as of 22:41)"
       }
     ]
   },
@@ -192,7 +192,7 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0699 (+0.2%) · GBP 1.2772 (-0.1%) · JPY 161.70 (+0.0%) · AUD 0.6490 (+0.4%) (21:45)"
+      "v": "EUR 1.0704 (+0.2%) · GBP 1.2778 (-0.0%) · JPY 161.63 (-0.0%) · AUD 0.6492 (+0.4%) (22:41)"
     },
     {
       "k": "VOL",
@@ -250,27 +250,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0699,
+      "v": 1.0704,
       "u": null,
-      "as_of": "21:45"
+      "as_of": "22:41"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2772,
+      "v": 1.2778,
       "u": null,
-      "as_of": "21:45"
+      "as_of": "22:41"
     },
     {
       "k": "USDJPY",
-      "v": 161.7,
+      "v": 161.63,
       "u": null,
-      "as_of": "21:45"
+      "as_of": "22:41"
     },
     {
       "k": "AUDUSD",
-      "v": 0.649,
+      "v": 0.6492,
       "u": null,
-      "as_of": "21:45"
+      "as_of": "22:41"
     },
     {
       "k": "SPX",
@@ -306,6 +306,14 @@
   "sources": "Axios, StockTitan, TheStreet, JAFX, SIFMA, PBoC, Energy Edge",
   "source_log": [
     {
+      "item": "G10 FX Mon Dec 21 22:41 GMT: EUR/USD 1.0704 (+0.22%), GBP/USD 1.2778 (-0.04%), USD/JPY 161.63 (-0.04%), AUD/USD 0.6492 (+0.43%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
+    {
+      "item": "Official release: US House passes S. 6088 Export Controls Modernization Act on China AI chips (House Select Committee Dec 21)",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+    },
+    {
       "item": "US House passes China AI chip export crackdown (S.6088) 331-0, sending to Trump (Axios Dec 21)",
       "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
     },
@@ -316,10 +324,6 @@
     {
       "item": "US intraday Mon Dec 21 (12:10 ET / 17:10 GMT): UST 10Y 5.02% (+3bp), VIX 17.74, DXY 106.24, WTI $81.26, Gold $3,645; KLAC -5.7%, AMAT/LRCX -5.0%, SOX -2.1%, ANT -8.2%; Chicago Fed NAI -0.15 (TheStreet Pro)",
       "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
-    },
-    {
-      "item": "G10 FX Mon Dec 21 21:45 GMT: EUR/USD 1.0699 (+0.18%), GBP/USD 1.2772 (-0.08%), USD/JPY 161.70 (+0.00%), AUD/USD 0.6490 (+0.40%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
     },
     {
       "item": "Week-ahead consensus: UK Q3 GDP final est 0.7% q/q & 1.9% y/y (Tue 07:00), BoJ Minutes (Tue 23:50), US Core PCE 3.3% y/y & GDP 4.3% (Wed 13:30), BoJ Gov Ueda speech (Thu 06:00), Tokyo CPI ex-fresh food est 3.2% y/y & unemp 2.4% (Thu 23:30) (JAFX)",
