@@ -1,29 +1,29 @@
 {
   "session": "MON 21 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-21T13:10:00Z",
+  "generated_utc": "2026-12-21T14:51:00Z",
   "summary": {
-    "regime": "Risk-on into US open (ES +0.4%, NQ +0.7%, NVDA +3.2%, GOOGL +3.6%); Anthropic enters NDX pre-open; 3rd Hormuz tanker mine fire + UKMTO bow strike yet Brent dips to $89.52; DXY 106.18 (-0.3%)",
-    "alert": "NEXT: 14:30/09:30 US open (Anthropic NDX) · 15:00 EZ Conf · House CN chip vote"
+    "regime": "US open risk-on (ES 7,402 +0.4%, NQ +0.5%) as Anthropic enters NDX; House votes on 3-bill CN AI chip curb package; UST 10Y 4.98% (84% Jan hike); EUR 1.0712 (+0.3%), WTI $81.02, TTF €70.45 (-1.7%)",
+    "alert": "NEXT: 15:00/10:00 EZ Cons Conf · US House CN chip vote · Tue 00:30 RBA Min"
   },
   "review": {
-    "date": "Mon 21 Dec · as of 13:10 GMT",
+    "date": "Mon 21 Dec · as of 14:51 GMT",
     "rows": [
       {
-        "when": "12:30",
+        "when": "14:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "US pre-mkt: NDX entry & AI bid",
-        "result": "Anthropic/GM/HLT join NDX pre-open; NVDA +3.2%, GOOGL +3.6% pre-mkt",
-        "impact": "ES 7,400 (+0.4%), NQ 28,313 (+0.7%), VIX 17.73; UST 2Y 4.82/10Y 4.99; DXY 106.18 (-0.3%); EUR 1.0709 (13:07)"
+        "event": "US open: NDX entry & chip vote",
+        "result": "Anthropic joins NDX; House votes AI Overwatch/MATCH/Chip Security acts",
+        "impact": "ES 7,402 (+0.4%), NQ +0.5% into bell; UST 10Y 4.98% (84% Jan hike); EUR 1.0712 (+0.3%), GBP 1.2792 (14:50)"
       },
       {
         "when": "12:10",
         "cat": "RISK",
         "imp": "H",
-        "event": "Hormuz: 3rd mine hit, bow fire",
-        "result": "Iran Navy confirms 3rd tanker mine fire; UKMTO logs bow projectile hit",
-        "impact": "Brent dipped to $89.52 (-0.6%, WTI $80.45 -0.3%); IRGC threatens to break US blockade; DAX +0.9%, SX5E +0.7%"
+        "event": "Hormuz: 3rd mine hit, oil min",
+        "result": "3rd tanker mine fire + UKMTO bow hit; Majlis confirms oil min Bovard",
+        "impact": "WTI $81.02 (+0.4%), Brent $89.52, EU TTF €70.45 (-1.7%); IRGC threatens US blockade; DAX +0.9%, SX5E +0.7%"
       },
       {
         "when": "08:00",
@@ -31,7 +31,7 @@
         "imp": "H",
         "event": "Germany record 2027 debt plan",
         "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
-        "impact": "DAX +0.9% (25,696), SX5E +0.7%, FTSE +0.1%; EUR 1.0709 (+0.3%), GBP 1.2790 (+0.1% as of 13:07)"
+        "impact": "DAX +0.9% (25,696), SX5E +0.7%, FTSE +0.1%; EUR 1.0712 (+0.3%), GBP 1.2792 (+0.1% as of 14:50)"
       },
       {
         "when": "01:00",
@@ -39,7 +39,7 @@
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
         "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
-        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6484 (+0.3%), USD/JPY 161.62 (as of 13:07)"
+        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6486 (+0.3%), USD/JPY 161.69 (as of 14:50)"
       },
       {
         "when": "Sun-Mon",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "US Senate passes CN chip curbs",
         "result": "Senate unanimously cleared China chip curbs; House faces 2/3 vote Mon",
-        "impact": "NVDA +3.2% pre-mkt despite bill; OpenAI lender terms tighten ($45B burn); Anthropic +13% into NDX"
+        "impact": "NVDA +3.2%, GOOGL +3.6% pre-mkt despite bill; OpenAI lender terms tighten ($45B burn)"
       },
       {
         "when": "Fri 21:00",
@@ -186,15 +186,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.82 · 10Y 4.99 · 30Y 5.39 · 2s10s +17bp · Gilt 5.02 · Bund 3.18 · JGB 2.70 (12:30)"
+      "v": "UST 2Y 4.82 · 10Y 4.98 · 30Y 5.39 · 2s10s +16bp · Gilt 5.02 · Bund 3.18 · JGB 2.70 (14:45)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0709 (+0.3%) · GBP 1.2790 (+0.1%) · JPY 161.62 (-0.0%) · AUD 0.6484 (+0.3%) (13:07)"
+      "v": "EUR 1.0712 (+0.3%) · GBP 1.2792 (+0.1%) · JPY 161.69 (0.0%) · AUD 0.6486 (+0.3%) (14:50)"
     },
     {
       "k": "VOL",
-      "v": "ES +0.4% · NQ +0.7% · VIX 17.73 · DXY 106.18 (-0.3%) · Brent 89.52 · WTI 80.45 (12:30)"
+      "v": "ES +0.4% · NQ +0.5% · VIX 17.73 · DXY 106.18 (-0.3%) · Brent 89.52 · WTI 81.02 (14:45)"
     }
   ],
   "levels_data": [
@@ -206,9 +206,9 @@
     },
     {
       "k": "UST10Y",
-      "v": 4.99,
+      "v": 4.98,
       "u": "%",
-      "as_of": "12:30"
+      "as_of": "14:45"
     },
     {
       "k": "UST30Y",
@@ -218,9 +218,9 @@
     },
     {
       "k": "UST2S10S",
-      "v": 17,
+      "v": 16,
       "u": "bp",
-      "as_of": "12:30"
+      "as_of": "14:45"
     },
     {
       "k": "UST10Y_REAL",
@@ -254,27 +254,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0709,
+      "v": 1.0712,
       "u": null,
-      "as_of": "13:07"
+      "as_of": "14:47"
     },
     {
       "k": "GBPUSD",
-      "v": 1.279,
+      "v": 1.2792,
       "u": null,
-      "as_of": "13:07"
+      "as_of": "14:50"
     },
     {
       "k": "USDJPY",
-      "v": 161.62,
+      "v": 161.69,
       "u": null,
-      "as_of": "13:07"
+      "as_of": "14:47"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6484,
+      "v": 0.6486,
       "u": null,
-      "as_of": "13:07"
+      "as_of": "14:50"
     },
     {
       "k": "SPX",
@@ -302,9 +302,9 @@
     },
     {
       "k": "WTI",
-      "v": 80.45,
+      "v": 81.02,
       "u": null,
-      "as_of": "12:30"
+      "as_of": "14:45"
     },
     {
       "k": "GOLD",
@@ -313,8 +313,28 @@
       "as_of": "06:15"
     }
   ],
-  "sources": "PBoC, Fed, SIFMA, Newsquawk, Moomoo, Admiral, Indian Express",
+  "sources": "PBoC, Fed, SIFMA, Trading Economics, Upstox, Briefs.co, EnergyNews",
   "source_log": [
+    {
+      "item": "US futures ahead of Mon Dec 21 open: ES 7,402 (+0.41%), NQ 28,269 (+0.52%) (Upstox)",
+      "url": "https://upstox.com/news/market-news/us-stocks/can-wall-street-sustain-its-buying-momentum-dow-s-and-p-500-nasdaq-futures-hint-at-a-gap-up-open-on-dec-21-here-s-why/article-205396/"
+    },
+    {
+      "item": "US Senate 3-bill China AI chip curb package (AI Overwatch, MATCH, Chip Security Acts) sent to House (Briefs.co Dec 21)",
+      "url": "https://www.briefs.co/news/senate-sends-tough-ai-chip-export-bills-to-house-as-nvidia-s/"
+    },
+    {
+      "item": "UST 10Y steady at 4.98% (4.976-5.004% range) on Mon Dec 21; 83.8% Jan Fed hike odds (Trading Economics / Investing.com)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Iran Majlis confirms US-sanctioned Hamid Bovard as Oil Minister; WTI $81.02 (+0.41%), EU TTF €70.45 (-1.73%) (EnergyNews.pro Dec 21)",
+      "url": "https://energynews.pro/en/irans-parliament-confirms-hamid-bovard-as-oil-minister-under-us-blockade"
+    },
+    {
+      "item": "G10 FX Mon Dec 21 14:47-14:50 GMT: EUR/USD 1.0712 (+0.30%), GBP/USD 1.2792 (+0.07%), USD/JPY 161.69 (0.00%), AUD/USD 0.6486 (+0.33%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
     {
       "item": "US premarket Dec 21: ES 7,399.5 (+0.37%), NQ 28,312.5 (+0.69%), NVDA +3.16%, GOOGL +3.61%, UST 2Y 4.82/10Y 4.99/30Y 5.39, VIX 17.73, DXY 106.18, Brent $89.52, WTI $80.45; US Conf Board est 101.9 (prior 103.3) (Moomoo)",
       "url": "https://www.moomoo.com/community/feed/117823895437317"
@@ -374,26 +394,6 @@
     {
       "item": "Saxo Asia Market Quick Take Dec 21: US Senate passes China chip export curbs, Anthropic +13% into NDX entry, USD 8th wk gain, Brent +6.2% wk",
       "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
-    },
-    {
-      "item": "investingLive Dec 21: China 2027 fiscal push & yuan nod, House 2/3 vote Mon on China chip curbs, OpenAI $45B burn lender terms",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
-    },
-    {
-      "item": "Asia equities Dec 21: Nikkei +1.45%, Topix +1.36%, KOSPI +1.0%, ASX 200 +0.62% (Mettis Global)",
-      "url": "https://www.investify.pk/news/100000166009/asian-markets-advance-japan-s-nikkei-leads-the-rally"
-    },
-    {
-      "item": "Iraq tanker drone strike Dec 20 (AP/Kalshi); Hormuz traffic -80%, US Iran oil sanctions, Saudi Jazan attack (Gulf News)",
-      "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
-    },
-    {
-      "item": "CNN Premarkets Dec 21: Brent $90.13 (+0.52%), WTI $81.60 (+0.43%), Gold $3,675.10 (-0.08%)",
-      "url": "https://www.cnn.com/markets/premarkets"
-    },
-    {
-      "item": "Trading Economics Dec 21: UST 10Y 4.99% (+1bp), UST 30Y 5.38% (+1bp), JGB 2Y 1.86%, JGB 10Y ~2.70%",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     }
   ]
 }
