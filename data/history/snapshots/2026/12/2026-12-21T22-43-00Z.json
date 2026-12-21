@@ -1,0 +1,361 @@
+{
+ "session": "TUE 22 DEC 2026",
+ "edition": "LIVE",
+ "generated_utc": "2026-12-21T22:43:00Z",
+ "summary": {
+  "regime": "House passes CN AI chip curb (S.6088) 331-0, Beijing vows response; SPY +0.57% (4th gain), QQQ +0.01% as semi gear & Anthropic slid; UST 10Y 5.02%; Hormuz strikes cap crude (Brent $89.87)",
+  "alert": "NEXT: 00:30/*19:30 RBA Min · 07:00 UK Q3 GDP · 15:00 US Conf · 23:50 BoJ Min"
+ },
+ "review": {
+  "date": "Mon 21 Dec · as of 22:43 GMT",
+  "rows": [
+   {
+    "when": "21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US close: SPY +0.6%, 10Y 5.02%",
+    "result": "SPY +0.57% (4th gain), DIA +0.40%, IWM +0.30%, QQQ +0.01% (+0.2% xdiv)",
+    "impact": "UST 10Y rose to 5.02%, VIX 17.74, DXY 106.24 (17:10); VST +6.5% on AMZN nuclear deal; ANT -8.2%, SOX -2.1%"
+   },
+   {
+    "when": "20:40",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "House passes CN chip bill",
+    "result": "331-0 pass of S.6088 AI chip curbs (to Trump); China vows retaliation",
+    "impact": "Semi-gear sank: KLAC -5.7%, AMAT/LRCX -5.0%; EUR 1.0704 (+0.2%), JPY 161.63, AUD 0.6492 (+0.4% at 22:41)"
+   },
+   {
+    "when": "16:30",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "EU close: DAX +1.3%, EZ conf",
+    "result": "DAX +1.26% (25,787), FTSE +0.64%, CAC +0.82%; EZ conf -16.1 vs -16.6e",
+    "impact": "STOXX 600 +0.52% (3rd gain) on cyclicals/defense; EUR 1.0704 (+0.2%), GBP 1.2778 (-0.0% as of 22:41)"
+   },
+   {
+    "when": "12:10",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz: 3rd mine hit, oil min",
+    "result": "3rd tanker hit; Majlis confirms oil min Bovard; IRGC vows blockade op",
+    "impact": "Brent $89.87 (17:20, capped by USD), WTI $81.26 (+0.7%), Gold $3,645 (-0.9%), EU TTF €70.45 (-1.7%)"
+   },
+   {
+    "when": "08:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Germany record 2027 debt plan",
+    "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
+    "impact": "DAX shrugged off debt news to close +1.26% (25,787); EUR held 1.0704 (+0.2% as of 22:41)"
+   },
+   {
+    "when": "01:00",
+    "cat": "CB",
+    "imp": "H",
+    "event": "PBoC holds LPR (3.0%/3.5%)",
+    "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
+    "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6492 (+0.4%), USD/JPY 161.63 (as of 22:41)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Dec 22",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "00:30",
+     "ny": "*19:30",
+     "cat": "CB",
+     "event": "RBA Policy Minutes (Dec)",
+     "notes": "11:30 AEDT (*Mon NY); held 4.85% unanimously; inflation & rate-cut tone"
+    },
+    {
+     "ldn": "07:00",
+     "ny": "02:00",
+     "cat": "ECO",
+     "event": "UK Q3 GDP (Final)",
+     "notes": "ONS final revision: est 0.7% q/q, 1.9% y/y (after BoE 5-4 hold at 4.00%)"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US Consumer Confidence (Dec)",
+     "notes": "Conf Board est 101.9 (prior 103.3) + Richmond Fed; PAYX earnings BMO"
+    },
+    {
+     "ldn": "23:50",
+     "ny": "18:50",
+     "cat": "CB",
+     "event": "BoJ Policy Minutes",
+     "notes": "Wed 08:50 JST; tone on hike pace after BoJ +25bp hike to 1.50%"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 23",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PCE (Nov) + Q3 GDP 3rd",
+     "notes": "Core PCE est 3.3% y/y (prior 3.3%), headline 0% m/m; GDP 4.3%; ~80% Jan hike"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 24",
+   "rows": [
+    {
+     "ldn": "06:00",
+     "ny": "01:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "BoJ Gov Ueda Speech",
+     "notes": "15:00 JST; JPY intervention risk above 162-165 if dovish"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "Christmas Eve early closes",
+     "notes": "US eq 13:00 ET/18:00 LDN, bonds 14:00 ET (SIFMA); UK 12:30; DE/CH/IT shut"
+    },
+    {
+     "ldn": "23:30",
+     "ny": "18:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Tokyo CPI (Dec)",
+     "notes": "Fri 08:30 JST; core ex-fresh food est 3.2% y/y; unemployment est 2.4%"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Dec 25",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "Christmas: US/UK/EU/JP shut",
+     "notes": "Global markets closed (SIFMA); UK also shut Mon Dec 28 (Boxing Day sub)"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 30",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC Minutes (Dec 8-9)",
+     "notes": "Fed raised to 4.00-4.25% (12-0); scrutiny on 2027 tightening pace"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 31",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China NBS PMI (Dec)",
+     "notes": "09:30 CST (*Wed NY); cons n/v; US bonds early close 19:00 LDN, JP shut"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 1",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "event": "New Year's Day: Global shut",
+     "notes": "US/UK/EU/JP/CN markets closed (SIFMA); thin year-end liquidity"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.82 · 10Y 5.02 (17:10) · 30Y 5.39 · 2s10s +20bp · Gilt 5.02 · Bund 3.18 · JGB 2.70"
+  },
+  {
+   "k": "FX",
+   "v": "EUR 1.0704 (+0.2%) · GBP 1.2778 (-0.0%) · JPY 161.63 (-0.0%) · AUD 0.6492 (+0.4%) (22:41)"
+  },
+  {
+   "k": "VOL",
+   "v": "SPY +0.57% · QQQ +0.01% (close) · VIX 17.74 · DXY 106.24 · WTI 81.26 · Brent 89.87 · Gold 3,645"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.82,
+   "u": "%",
+   "as_of": "12:30"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.02,
+   "u": "%",
+   "as_of": "17:10"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.39,
+   "u": "%",
+   "as_of": "12:30"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 20,
+   "u": "bp",
+   "as_of": "17:10"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.02,
+   "u": "%",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.18,
+   "u": "%",
+   "as_of": "Fri close"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.7,
+   "u": "%",
+   "as_of": "06:15"
+  },
+  {
+   "k": "DXY",
+   "v": 106.24,
+   "u": null,
+   "as_of": "17:10"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0704,
+   "u": null,
+   "as_of": "22:41"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2778,
+   "u": null,
+   "as_of": "22:41"
+  },
+  {
+   "k": "USDJPY",
+   "v": 161.63,
+   "u": null,
+   "as_of": "22:41"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6492,
+   "u": null,
+   "as_of": "22:41"
+  },
+  {
+   "k": "SPX",
+   "v": 7323.83,
+   "u": null,
+   "as_of": "17:10"
+  },
+  {
+   "k": "VIX",
+   "v": 17.74,
+   "u": null,
+   "as_of": "17:10"
+  },
+  {
+   "k": "BRENT",
+   "v": 89.87,
+   "u": null,
+   "as_of": "17:20"
+  },
+  {
+   "k": "WTI",
+   "v": 81.26,
+   "u": null,
+   "as_of": "17:10"
+  },
+  {
+   "k": "GOLD",
+   "v": 3645.0,
+   "u": null,
+   "as_of": "17:10"
+  }
+ ],
+ "sources": "Axios, StockTitan, TheStreet, JAFX, SIFMA, PBoC, Energy Edge",
+ "source_log": [
+  {
+   "item": "G10 FX Mon Dec 21 22:41 GMT: EUR/USD 1.0704 (+0.22%), GBP/USD 1.2778 (-0.04%), USD/JPY 161.63 (-0.04%), AUD/USD 0.6492 (+0.43%) (Google Finance)",
+   "url": "https://www.google.com/finance/quote/EUR-USD"
+  },
+  {
+   "item": "Official release: US House passes S. 6088 Export Controls Modernization Act on China AI chips (House Select Committee Dec 21)",
+   "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+  },
+  {
+   "item": "US House passes China AI chip export crackdown (S.6088) 331-0, sending to Trump (Axios Dec 21)",
+   "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+  },
+  {
+   "item": "US close Mon Dec 21 (4:00 PM ET): SPY +0.57%, DIA +0.40%, IWM +0.30%, QQQ +0.01% (+0.2% ex-div); VST +6.45%, XE +9.25% on AMZN nuclear PPA (StockTitan)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026"
+  },
+  {
+   "item": "US intraday Mon Dec 21 (12:10 ET / 17:10 GMT): UST 10Y 5.02% (+3bp), VIX 17.74, DXY 106.24, WTI $81.26, Gold $3,645; KLAC -5.7%, AMAT/LRCX -5.0%, SOX -2.1%, ANT -8.2%; Chicago Fed NAI -0.15 (TheStreet Pro)",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
+  },
+  {
+   "item": "Week-ahead consensus: UK Q3 GDP final est 0.7% q/q & 1.9% y/y (Tue 07:00), BoJ Minutes (Tue 23:50), US Core PCE 3.3% y/y & GDP 4.3% (Wed 13:30), BoJ Gov Ueda speech (Thu 06:00), Tokyo CPI ex-fresh food est 3.2% y/y & unemp 2.4% (Thu 23:30) (JAFX)",
+   "url": "https://jafx.com/market-pulse/20-12-2026/"
+  },
+  {
+   "item": "China vows 'resolute measures' after US Senate passes chip restriction bills (Courthouse News Dec 21)",
+   "url": "https://www.courthousenews.com/articles/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills"
+  },
+  {
+   "item": "Brent crude afternoon Dec 21 (~17:20 GMT): $89.87, capped below Friday settle by strong USD despite Hormuz strikes (Energy Edge)",
+   "url": "https://buttondown.com/bertbeck/archive/energy-edge-afternoon-update-monday-december-21/"
+  },
+  {
+   "item": "IRGC spokesman Hossein Mohebi vows 'complex operation' to break US blockade after 3rd tanker strike off Oman/Hormuz (Palestine Chronicle Dec 21)",
+   "url": "https://www.palestinechronicle.com/good-news-soon-iran-vows-complex-operation-to-break-us-blockade/"
+  },
+  {
+   "item": "EU close Dec 21: DAX +1.26% (25,786.97), FTSE 100 +0.64% (10,753.45), CAC +0.82%, STOXX 600 +0.52%; EZ Cons Conf -16.1 vs -16.6 est (Aktiencheck / Nasdaq)",
+   "url": "https://aktiencheck.de/en/artikel/dax-konjunktur-zum-jahresende-ifo-steigt-verbraucher-zweifeln-traegt-die"
+  },
+  {
+   "item": "UST 2Y 4.82%, 30Y 5.39%, Asia closes (Nikkei 61,439 +1.6%, KOSPI +2.7%, HSI +1.0%) & US Conf Board est 101.9 (prior 103.3) (Moomoo Dec 21)",
+   "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-monday-december-21-2026-117823895437317"
+  },
+  {
+   "item": "Iran Majlis confirms US-sanctioned Hamid Bovard as Oil Minister; EU TTF €70.45 (-1.73%) (EnergyNews.pro Dec 21)",
+   "url": "https://energynews.pro/en/irans-parliament-confirms-hamid-bovard-as-oil-minister-under-us-blockade"
+  },
+  {
+   "item": "PBoC holds 1Y LPR 3.00% & 5Y LPR 3.50% (19th mo); SGX iron ore 4-yr low $85.25; Germany Merz record 2027 debt plan (prior Dec 21 AM verified sources)",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-today-21-december-2026"
+  }
+ ]
+}
