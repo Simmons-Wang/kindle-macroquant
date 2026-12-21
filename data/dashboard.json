@@ -1,21 +1,21 @@
 {
   "session": "MON 21 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-21T19:15:00Z",
+  "generated_utc": "2026-12-21T20:48:00Z",
   "summary": {
-    "regime": "China vows 'resolute measures' over US AI chip bills ahead of House vote; US faded off highs (SPX 7,324 +0.3%, NDX -0.3%); EU closed firm (DAX +1.3%, EZ conf -16.1); EUR 1.0702, AUD 0.6490",
+    "regime": "China vows 'resolute measures' over US AI chip bill (S.6088) ahead of House vote; US faded off highs (SPX 7,324 +0.3%, NDX -0.3%); EU closed firm (DAX +1.3%); EUR 1.0698, AUD 0.6490",
     "alert": "NEXT: 21:00/16:00 US close · House CN chip vote · Tue 00:30/*19:30 RBA Min"
   },
   "review": {
-    "date": "Mon 21 Dec · as of 19:15 GMT",
+    "date": "Mon 21 Dec · as of 20:48 GMT",
     "rows": [
       {
         "when": "18:55",
         "cat": "RISK",
         "imp": "H",
         "event": "China vows chip-bill response",
-        "result": "Beijing vows 'resolute measures' on US chip bills; House vote looms",
-        "impact": "US faded off highs: SPX 7,324 (+0.3% vs +0.9% high), NDX -0.3%; EUR 1.0702 (+0.2%), AUD 0.6490 (+0.4% at 19:12)"
+        "result": "Beijing vows 'resolute measures' on S.6088 chip bill; House vote looms",
+        "impact": "US faded off highs: SPX 7,324 (+0.3% vs +0.9% high), NDX -0.3%; EUR 1.0698 (+0.2%), AUD 0.6490 (+0.4% at 20:46)"
       },
       {
         "when": "16:30",
@@ -23,15 +23,15 @@
         "imp": "H",
         "event": "EU close: DAX +1.3%, EZ conf",
         "result": "DAX +1.26% (25,787), FTSE +0.64%, CAC +0.82%; EZ conf -16.1 vs -16.6e",
-        "impact": "STOXX 600 +0.52% (3rd gain) led by cyclicals/defense; EUR firmed to 1.0702 (+0.2%), GBP 1.2777 (-0.0% at 19:12)"
+        "impact": "STOXX 600 +0.52% (3rd gain) led by cyclicals/defense; EUR firmed to 1.0698 (+0.2%), GBP 1.2774 (-0.1% at 20:46)"
       },
       {
         "when": "12:10",
         "cat": "RISK",
         "imp": "H",
         "event": "Hormuz: 3rd mine hit, oil min",
-        "result": "3rd tanker mine fire + UKMTO bow hit; Majlis confirms oil min Bovard",
-        "impact": "WTI rose to $81.43 (+$0.74), Brent $89.52, Gold -$32 ($3,646), EU TTF €70.45 (-1.7%); IRGC warns on blockade"
+        "result": "3rd tanker hit; Majlis confirms oil min Bovard; IRGC vows blockade op",
+        "impact": "Brent $89.87 (17:20, capped by strong USD), WTI $81.43 (+$0.74), Gold -$32 ($3,646), EU TTF €70.45 (-1.7%)"
       },
       {
         "when": "08:00",
@@ -39,7 +39,7 @@
         "imp": "H",
         "event": "Germany record 2027 debt plan",
         "result": "Merz plans record 2027 debt & wider deficit, testing sole G7 AAA",
-        "impact": "DAX shrugged off debt news to close +1.26% (25,787) on cyclicals; EUR 1.0702 (+0.2% as of 19:12)"
+        "impact": "DAX shrugged off debt news to close +1.26% (25,787) on cyclicals; EUR 1.0698 (+0.2% as of 20:46)"
       },
       {
         "when": "01:00",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "PBoC holds LPR (3.0%/3.5%)",
         "result": "1Y 3.00%, 5Y 3.50% unch (19th mo); SGX iron ore hit 4-yr low ($85.25)",
-        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6490 (+0.4%), USD/JPY 161.62 (as of 19:12)"
+        "impact": "Nikkei 61,439 (+1.6%), KOSPI +2.7%, HSI +1.0%; AUD 0.6490 (+0.4%), USD/JPY 161.67 (as of 20:46)"
       },
       {
         "when": "Fri 21:00",
@@ -190,11 +190,11 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0702 (+0.2%) · GBP 1.2777 (-0.0%) · JPY 161.62 (-0.0%) · AUD 0.6490 (+0.4%) (19:12)"
+      "v": "EUR 1.0698 (+0.2%) · GBP 1.2774 (-0.1%) · JPY 161.67 (-0.0%) · AUD 0.6490 (+0.4%) (20:46)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,324 (+0.3%) · NDX -0.3% (17:10) · VIX 17.73 · WTI 81.43 · Brent 89.52 · Gold 3,646"
+      "v": "SPX 7,324 (+0.3%) · NDX -0.3% (17:10) · VIX 17.73 · WTI 81.43 · Brent 89.87 · Gold 3,646"
     }
   ],
   "levels_data": [
@@ -254,27 +254,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0702,
+      "v": 1.0698,
       "u": null,
-      "as_of": "19:12"
+      "as_of": "20:46"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2777,
+      "v": 1.2774,
       "u": null,
-      "as_of": "19:12"
+      "as_of": "20:46"
     },
     {
       "k": "USDJPY",
-      "v": 161.62,
+      "v": 161.67,
       "u": null,
-      "as_of": "19:12"
+      "as_of": "20:46"
     },
     {
       "k": "AUDUSD",
       "v": 0.649,
       "u": null,
-      "as_of": "19:12"
+      "as_of": "20:46"
     },
     {
       "k": "SPX",
@@ -296,9 +296,9 @@
     },
     {
       "k": "BRENT",
-      "v": 89.52,
+      "v": 89.87,
       "u": null,
-      "as_of": "12:30"
+      "as_of": "17:20"
     },
     {
       "k": "WTI",
@@ -316,6 +316,22 @@
   "sources": "PBoC, Fed, SIFMA, TheStreet, Courthouse News, Aktiencheck, Nasdaq",
   "source_log": [
     {
+      "item": "G10 FX Mon Dec 21 20:46 GMT: EUR/USD 1.0698 (+0.17%), GBP/USD 1.2774 (-0.07%), USD/JPY 161.67 (-0.02%), AUD/USD 0.6490 (+0.40%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
+    {
+      "item": "Brent crude afternoon Dec 21 (~17:20 GMT): $89.87, capped below Friday settle by strong USD/rate-hike backdrop despite Hormuz strikes (Energy Edge)",
+      "url": "https://buttondown.com/bertbeck/archive/energy-edge-afternoon-update-monday-december-21/"
+    },
+    {
+      "item": "S. 6088 Export Controls Modernization Act of 2026 passed Senate (AI Overwatch, MATCH, Chip Security Acts); House vote expected Dec 21 (Export Practitioner)",
+      "url": "https://exportprac.com/stories/senate-passes-sweeping-export-control-bill-amid-nvidia-scrutiny,16077"
+    },
+    {
+      "item": "IRGC spokesman Hossein Mohebi vows 'complex operation' to break US blockade after 3rd tanker strike off Oman/Hormuz (Palestine Chronicle Dec 21)",
+      "url": "https://www.palestinechronicle.com/good-news-soon-iran-vows-complex-operation-to-break-us-blockade/"
+    },
+    {
       "item": "China vows 'resolute measures' after US Senate passes chip restriction bills ahead of House vote (Courthouse News Dec 21)",
       "url": "https://www.courthousenews.com/articles/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills"
     },
@@ -328,10 +344,6 @@
       "url": "https://aktiencheck.de/en/artikel/dax-konjunktur-zum-jahresende-ifo-steigt-verbraucher-zweifeln-traegt-die"
     },
     {
-      "item": "G10 FX Mon Dec 21 19:12 GMT: EUR/USD 1.0702 (+0.20%), GBP/USD 1.2777 (-0.05%), USD/JPY 161.62 (-0.05%), AUD/USD 0.6490 (+0.40%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
-    },
-    {
       "item": "US midday Dec 21 11:36 ET / 16:36 GMT: SPX 7,334 (+0.45%), Dow 49,768 (+0.39%), Nasdaq Comp 24,928 (+0.16%); Gemini Helium lifts Alphabet (Motley Fool)",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
     },
@@ -342,10 +354,6 @@
     {
       "item": "US House to vote on China chip export curbs in likely final session of 119th Congress (Legis1 Dec 21)",
       "url": "https://legis1.com/news/119th-congress-house-holds-likely-last-session-of"
-    },
-    {
-      "item": "G10 FX Mon Dec 21 17:22 GMT: EUR/USD 1.0694 (+0.13%), GBP/USD 1.2772 (-0.08%), USD/JPY 161.67 (-0.02%), AUD/USD 0.6484 (+0.31%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
     },
     {
       "item": "US futures ahead of Mon Dec 21 open: ES 7,402 (+0.41%), NQ 28,269 (+0.52%) (Upstox)",
@@ -364,10 +372,6 @@
       "url": "https://energynews.pro/en/irans-parliament-confirms-hamid-bovard-as-oil-minister-under-us-blockade"
     },
     {
-      "item": "G10 FX Mon Dec 21 14:47-14:50 GMT: EUR/USD 1.0712 (+0.30%), GBP/USD 1.2792 (+0.07%), USD/JPY 161.69 (0.00%), AUD/USD 0.6486 (+0.33%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
-    },
-    {
       "item": "US premarket Dec 21: ES 7,399.5 (+0.37%), NQ 28,312.5 (+0.69%), NVDA +3.16%, GOOGL +3.61%, UST 2Y 4.82/10Y 4.99/30Y 5.39, VIX 17.73, DXY 106.18, Brent $89.52, WTI $80.45; US Conf Board est 101.9 (prior 103.3) (Moomoo)",
       "url": "https://www.moomoo.com/community/feed/117823895437317"
     },
@@ -378,10 +382,6 @@
     {
       "item": "Iran Navy 3rd tanker mine fire east of Hormuz + UKMTO Warning 257-26 bow projectile strike (Indian Express 17:38 IST / MNTV)",
       "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/"
-    },
-    {
-      "item": "G10 FX Mon Dec 21 13:07 GMT: EUR/USD 1.0709 (+0.27%), GBP/USD 1.2790 (+0.05%), USD/JPY 161.62 (-0.05%), AUD/USD 0.6484 (+0.31%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
     },
     {
       "item": "IRGC Navy: 2 tankers hit mines in Strait of Hormuz & threatens to break US blockade; SGX iron ore 4-yr low $85.25 (Indian Express)",
