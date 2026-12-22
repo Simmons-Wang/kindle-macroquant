@@ -1,14 +1,22 @@
 {
   "session": "WED 23 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-22T22:10:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-22T22:46:00Z",
   "summary": {
-    "regime": "US chip curbs & S&P NVDA cut to AA- (Neg) snap SPX 4-day rally (-0.45%, IXIC -1.08%); Mideast tanker strikes lift Brent +3.6% to $93.90; KBH -4% AH on miss; UST 10Y 5.02% into Wed PCE",
+    "regime": "US chip curbs & S&P NVDA cut to AA- (Neg) snap SPX 4-day rally (-0.45%, IXIC -1.08%); Mideast tanker strikes lift Brent +3.6% to $93.90 (API +2.48M); Trump-Eisenkot talks underway; KBH -4% AH",
     "alert": "NEXT: 23:50/18:50 BoJ Min · Wed 13:30/08:30 US Nov PCE, Q3 GDP & Claims"
   },
   "review": {
-    "date": "Tue 22 Dec · Close + AMC",
+    "date": "Tue 22 Dec · as of 22:44 GMT",
     "rows": [
+      {
+        "when": "22:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Trump-Eisenkot; API +2.48M",
+        "result": "Trump questions Iran regime change at talks; API crude +2.48M, gas +4.06M",
+        "impact": "Unexpected API build tempers Mideast oil rally (Brent $93.90, WTI $84.55); EUR 1.0700, JPY 161.64 (22:42)"
+      },
       {
         "when": "AMC",
         "cat": "EARN",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "Mideast: Tankers hit, Oil +3.6%",
         "result": "4 ships hit off Iraq/UAE; Houthis claim Saudi gas strike; Hormuz fires",
-        "impact": "Brent settled $93.90 (+3.6%), WTI $84.55 (+3.5%) ahead of Trump-Eisenkot Iran talks; EQT +4.4%, OXY +2.7%"
+        "impact": "Brent settled $93.90 (+3.6%), WTI $84.55 (+3.5%); Iran SNSC warns retaliation; EQT +4.4%, OXY +2.7%"
       },
       {
         "when": "18:00",
@@ -47,15 +55,7 @@
         "imp": "H",
         "event": "US Cons Conf (Dec): plunge",
         "result": "92.2 (-10.2pt) vs 101.5e (prev 102.4), below all ests; Rich Fed 4",
-        "impact": "Jobs plentiful 30.1%->26.3%, hard-to-get 17.9%->20.4%; STOXX 600 +0.6% (650.63, 2wk hi); EUR 1.0704"
-      },
-      {
-        "when": "13:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US: 100% Sec 232 coal tariff",
-        "result": "Trump sets 100% tariff on anthracite coal (eff Jan 11); UK 10%, EU 15%",
-        "impact": "PAYX Q2 rev/EPS slight miss (raised FY27 EPS guide); JPY 161.66, GBP 1.2794 (+0.13%), AUD 0.6502 (22:05)"
+        "impact": "Jobs plentiful 30.1%->26.3%, hard-to-get 17.9%->20.4%; STOXX 600 +0.6% (650.63); GBP 1.2789 (+0.09%) (22:42)"
       }
     ]
   },
@@ -179,7 +179,7 @@
     },
     {
       "k": "FX",
-      "v": "EUR 1.0704 (-0.0%) · GBP 1.2794 (+0.1%) · JPY 161.66 (-0.0%) · AUD 0.6502 (+0.1%) (22:05)"
+      "v": "EUR 1.0700 (-0.0%) · GBP 1.2789 (+0.1%) · JPY 161.64 (-0.0%) · AUD 0.6501 (+0.1%) (22:42)"
     },
     {
       "k": "VOL",
@@ -237,27 +237,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0704,
+      "v": 1.07,
       "u": null,
-      "as_of": "22:05"
+      "as_of": "22:42"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2794,
+      "v": 1.2789,
       "u": null,
-      "as_of": "22:05"
+      "as_of": "22:42"
     },
     {
       "k": "USDJPY",
-      "v": 161.66,
+      "v": 161.64,
       "u": null,
-      "as_of": "22:05"
+      "as_of": "22:42"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6502,
+      "v": 0.6501,
       "u": null,
-      "as_of": "22:05"
+      "as_of": "22:42"
     },
     {
       "k": "SPX",
@@ -296,50 +296,46 @@
       "as_of": "Tue close"
     }
   ],
-  "sources": "Reuters, Investing.com, S&P Global, Newsquawk, Conf Board, Gotrade",
+  "sources": "Reuters, Investing.com, IranIntl, S&P Global, Newsquawk, Conf Board",
   "source_log": [
+    {
+      "item": "Trump welcomes Israeli PM Eisenkot at Mar-a-Lago (22:00 GMT / 17:00 EST) and questions whether toppling Iran's regime would yield a more moderate leader; Iran SNSC Sec Rezaei warns retaliation (Iran International)",
+      "url": "https://www.iranintl.com/en/liveblog/202612223424"
+    },
+    {
+      "item": "API Weekly Crude Oil Inventories (week to Dec 18, released 21:30 GMT): unexpected build of +2.484M bbl (prior -1.432M), gasoline +4.056M bbl (Investing.com / Forex Factory)",
+      "url": "https://www.investing.com/news/economic-indicators/api-reports-unexpected-rise-in-weekly-crude-stock-93CH-5101375"
+    },
+    {
+      "item": "G10 FX Tue Dec 22 22:42 GMT: EUR/USD 1.0700 (-0.04%), GBP/USD 1.2789 (+0.09%), USD/JPY 161.64 (-0.04%), AUD/USD 0.6501 (+0.12%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
     {
       "item": "US Cash Close Tue Dec 22 (Reuters preliminary): S&P 500 7,318.12 (-0.45%), Nasdaq Composite 24,737.66 (-1.08%), Dow 49,783.13 (-0.03%) on House chip export-control bill and S&P NVDA cut",
       "url": "https://www.fidelity.com/news/article/us-markets/202612221600RTRSNEWSCOMBINED_L1N47X0N1_1"
     },
     {
-      "item": "KB Home (KBH) Q4 FY26 AMC results & Investing.com Tue close snapshot: Adj EPS $1.07 vs $1.22e, rev $1.54B (-9% y/y) vs $1.56Be, net orders -24%, cancellations 25%, stock -4% AH; VIX 17.36 (+2.12%), DXY 106.13, WTI $84.55 (+3.53%), XAU/USD $3,599.60, UST 2Y 4.852%, 10Y 5.019%, 30Y 5.417%, NDX 27,587.40, NVDA -4.60%, AMD -5.80%, MRVL -7.64%, CDNS -13.86%, SNPS -10.68%",
+      "item": "KB Home (KBH) Q4 FY26 AMC results & Investing.com Tue close snapshot: Adj EPS $1.07 vs $1.22e, rev $1.54B (-9% y/y) vs $1.56Be, net orders -24%, cancellations 25%, stock -4% AH; VIX 17.36 (+2.12%), DXY 106.13, WTI $84.55 (+3.53%), XAU/USD $3,599.60, UST 2Y 4.852%, 10Y 5.019%, 30Y 5.417%, NDX 27,587.40",
       "url": "https://www.investing.com/news/earnings/kb-home-stock-drops-4-as-q4-earnings-and-revenue-miss-estimates-5101236"
     },
     {
-      "item": "Brent crude settled $93.90 (+3.6%) on Tue Dec 22 as 4 ships hit off Iraq & UAE (incl. LNG carrier Gaslog Greece), Houthis claimed strikes on Saudi Uthmaniyah gas plant/Riyadh/Jazan, and IRGC reported 4 tankers burning in Strait of Hormuz (Reuters / GlobalOilShock)",
+      "item": "Brent crude settled $93.90 (+3.6%) on Tue Dec 22 as 4 ships hit off Iraq & UAE, Houthis claimed strikes on Saudi gas/oil sites, and IRGC reported 4 tankers burning in Strait of Hormuz (Reuters / GlobalOilShock)",
       "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
     },
     {
-      "item": "S&P Global Ratings lowered NVIDIA Corp. long-term issuer credit rating to AA- from AA (Outlook Negative) citing material weaknesses in internal controls, executive oversight, and ongoing export-control investigations",
+      "item": "S&P Global Ratings lowered NVIDIA Corp. long-term issuer credit rating to AA- from AA (Outlook Negative)",
       "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
     },
     {
-      "item": "US $13B 20Y Treasury bond auction (Tue 18:00 GMT): high yield 5.440% (+0.1bp tail vs 5.439% WI), bid/cover 2.80x, dealers 6.3% (Newsquawk)",
+      "item": "US $13B 20Y Treasury bond auction (Tue 18:00 GMT): high yield 5.440% (+0.1bp tail), bid/cover 2.80x, dealers 6.3% (Newsquawk)",
       "url": "https://www.newsquawk.com/headlines/us-sells-usd-13bln-of-20-year-bonds-tails-01bps"
     },
     {
-      "item": "UST 10Y real yield 2.87% as of Mon Dec 21 close (US Treasury / Admirals)",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/10-year-treasury-yield-5-percent-december-2026"
-    },
-    {
-      "item": "G10 FX Tue Dec 22 22:05 GMT: EUR/USD 1.0704 (-0.01%), GBP/USD 1.2794 (+0.13%), USD/JPY 161.66 (-0.03%), AUD/USD 0.6502 (+0.13%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
-    },
-    {
-      "item": "US Consumer Confidence Dec 2026 (Tue 15:00 GMT): 92.2 (-10.2pt) vs 101.5e (prior 102.4); jobs plentiful 30.1%->26.3%, hard-to-get 17.9%->20.4% (Conference Board / PRNewswire)",
+      "item": "US Consumer Confidence Dec 2026 (Tue 15:00 GMT): 92.2 (-10.2pt) vs 101.5e (prior 102.4) (Conference Board / PRNewswire)",
       "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
     },
     {
-      "item": "Europe close Tue Dec 22: STOXX 600 +0.6% at 650.63 (2-week high) (LSE)",
-      "url": "https://www.lse.co.uk/news/europe-close-auto-energy-stocks-pushed-stoxx-600-to-two-week-high-f59tfyz7ggb8mc7.html"
-    },
-    {
-      "item": "Trump 100% Section 232 tariff on US anthracite coal imports effective Jan 11, 2027 (Straits Times)",
-      "url": "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds"
-    },
-    {
-      "item": "Wed Dec 23 US economic calendar consensus: Nov Core PCE 0.2% m/m & 3.2% y/y (CNBC/TE), headline 0.0% m/m, Q3 GDP Final 4.3%, Durable Goods -0.5%, Jobless Claims, New Home Sales ~-6% (Gotrade)",
+      "item": "Wed Dec 23 US economic calendar consensus: Nov Core PCE 0.2% m/m & 3.2% y/y, Q3 GDP Final 4.3%, Durable Goods -0.5%, New Home Sales ~-6% (Gotrade)",
       "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
     },
     {
