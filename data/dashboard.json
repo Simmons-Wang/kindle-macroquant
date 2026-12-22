@@ -1,21 +1,29 @@
 {
   "session": "TUE 22 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-22T19:12:00Z",
+  "generated_utc": "2026-12-22T20:49:00Z",
   "summary": {
-    "regime": "US chip rout sinks IXIC -1.54% & SPX -0.76% (MRVL -9%, AMD -7.3%, NVDA -4.5%); Brent +2.8% to $93.12 ahead of Trump-Eisenkot talks; $13B US 20Y auction strong (B/C 2.80x); US Conf plunged to 92.2",
-    "alert": "NEXT: 21:00/16:00 US Cash Close · 23:50/18:50 BoJ Min · Wed 13:30 US PCE"
+    "regime": "S&P cuts NVDA to AA- (Neg) on control/export probes as Congress China chip bill hammers semis (CDNS -12.8%, MRVL -8.4%, AMD -6.8%, NVDA -4.5%); UST 10Y 5.02%, Brent $93.12 ahead of 21:00 Trump-Eisenkot Iran talks",
+    "alert": "NEXT: 21:00/16:00 US Close & Trump-Eisenkot · 23:50/18:50 BoJ Min · Wed 13:30 PCE"
   },
   "review": {
-    "date": "Tue 22 Dec · as of 19:10 GMT",
+    "date": "Tue 22 Dec · as of 20:46 GMT",
     "rows": [
+      {
+        "when": "20:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "S&P cuts NVDA AA-; chip rout",
+        "result": "S&P cuts NVDA to AA- (Neg) on controls/probe; Congress passes China chip bill",
+        "impact": "15:01 ET: CDNS -12.8%, MRVL -8.4%, AMD -6.8%, LRCX -6.1%, NVDA -4.5%; MP +15.9%; Brent $93.12"
+      },
       {
         "when": "18:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US 20Y auc strong; IXIC -1.5%",
+        "event": "US 20Y auc strong; 10Y 5.02%",
         "result": "$13B 20Y at 5.440% (+0.1bp tail), B/C 2.80x (hi), dealers 6.3%",
-        "impact": "IXIC -1.54% (24,633), SPX -0.76% (7,294), Dow -0.24% on chips (MRVL -9%, AMD -7.3%, NVDA -4.5%); Brent $93.12"
+        "impact": "UST 10Y 5.02% (+1bp), 30Y 5.42% (+2bp); SPX -0.8% (7,294), IXIC -1.5% ahead of 21:00 Trump-Eisenkot"
       },
       {
         "when": "16:30",
@@ -23,7 +31,7 @@
         "imp": "H",
         "event": "EU close: STOXX +0.6% (2wk hi)",
         "result": "STOXX 600 +0.6% (650.63, highest since Dec 9) on auto & energy gains",
-        "impact": "UST 10Y steadied at 5.01% after 20Y auction; EUR 1.0703 (-0.01%), AUD +0.16% to 0.6504 (19:10)"
+        "impact": "EUR 1.0701 (-0.03%), AUD +0.12% to 0.6501 (20:46); ECB Kazaks flags further hikes possible"
       },
       {
         "when": "15:00",
@@ -31,14 +39,14 @@
         "imp": "H",
         "event": "US Cons Conf (Dec): plunge",
         "result": "92.2 (-10.2pt) vs 101.5e (prev 102.4), below all ests; Rich Fed 4",
-        "impact": "Jobs plentiful fell 30.1%->26.3%, hard-to-get 17.9%->20.4%; 2Y -2bp to 4.83%, DXY 106.05, Gold $3,609"
+        "impact": "Jobs plentiful 30.1%->26.3%, hard-to-get 17.9%->20.4%; 2Y 4.83%, DXY 106.05, Gold $3,610"
       },
       {
         "when": "13:30",
         "cat": "EARN",
         "event": "PAYX Q2: rev/EPS slight miss",
         "result": "Rev $1.626B (+4% y/y) vs $1.627Be; GAAP EPS $1.13 vs $1.16e",
-        "impact": "Raised FY27 adj EPS growth guide to 8-9% (from 7-9%); cut Mgmt Solutions rev growth to 4-4.5% (from 5-6%)"
+        "impact": "Raised FY27 adj EPS growth guide to 8-9% (from 7-9%); cut Mgmt Solutions rev to 4-4.5%"
       },
       {
         "when": "13:00",
@@ -46,15 +54,7 @@
         "imp": "H",
         "event": "US: 100% Sec 232 coal tariff",
         "result": "Trump sets 100% tariff on anthracite coal (eff Jan 11); UK 10%, EU 15%",
-        "impact": "EU bond yields edged up (Bund 3.20%, Gilt 5.03%); JPY 161.67 (-0.02% as of 19:10)"
-      },
-      {
-        "when": "07:00",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "UK Q3 GDP (Final): rev down",
-        "result": "0.6% q/q vs 0.7%e/prev; 1.8% y/y vs 1.9%e; exports -0.4%, goods -4.2%",
-        "impact": "GBP/USD dipped to 1.2744 then held firmer at 1.2793 (+0.12% as of 19:10); Jan +25% energy tariff clouds Q1"
+        "impact": "Bund 3.20%, Gilt 5.03%; JPY 161.69 (-0.01%), GBP 1.2792 (+0.11%) as of 20:46"
       }
     ]
   },
@@ -166,15 +166,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.83 · 10Y 5.01 · 20Y 5.44 (auc) · 30Y 5.40 · 2s10s +18bp · Gilt 5.03 · Bund 3.20"
+      "v": "UST 2Y 4.83 · 10Y 5.02 · 20Y 5.44 (auc) · 30Y 5.42 · 2s10s +19bp · Gilt 5.03 · Bund 3.20"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0703 (-0.0%) · GBP 1.2793 (+0.1%) · JPY 161.67 (-0.0%) · AUD 0.6504 (+0.2%) (19:10)"
+      "v": "EUR 1.0701 (-0.0%) · GBP 1.2792 (+0.1%) · JPY 161.69 (-0.0%) · AUD 0.6501 (+0.1%) (20:46)"
     },
     {
       "k": "VOL",
-      "v": "SPX 7,294 (-0.8%) · IXIC -1.5% · VIX 17.70 · DXY 106.05 · Brent 93.12 (+2.8%) · Gold 3,609"
+      "v": "SPX 7,294 (-0.8%) · IXIC -1.5% · VIX 17.70 · DXY 106.05 · Brent 93.12 (+2.8%) · Gold 3,610"
     }
   ],
   "levels_data": [
@@ -186,21 +186,21 @@
     },
     {
       "k": "UST10Y",
-      "v": 5.01,
+      "v": 5.023,
       "u": "%",
-      "as_of": "18:30"
+      "as_of": "20:30"
     },
     {
       "k": "UST30Y",
-      "v": 5.4,
+      "v": 5.42,
       "u": "%",
-      "as_of": "15:15"
+      "as_of": "20:30"
     },
     {
       "k": "UST2S10S",
-      "v": 18,
+      "v": 19,
       "u": "bp",
-      "as_of": "18:30"
+      "as_of": "20:30"
     },
     {
       "k": "UST10Y_REAL",
@@ -234,27 +234,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0703,
+      "v": 1.0701,
       "u": null,
-      "as_of": "19:10"
+      "as_of": "20:46"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2793,
+      "v": 1.2792,
       "u": null,
-      "as_of": "19:10"
+      "as_of": "20:46"
     },
     {
       "k": "USDJPY",
-      "v": 161.67,
+      "v": 161.69,
       "u": null,
-      "as_of": "19:10"
+      "as_of": "20:45"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6504,
+      "v": 0.6501,
       "u": null,
-      "as_of": "19:10"
+      "as_of": "20:46"
     },
     {
       "k": "SPX",
@@ -282,40 +282,48 @@
     },
     {
       "k": "GOLD",
-      "v": 3609.05,
+      "v": 3610.0,
       "u": null,
-      "as_of": "15:04"
+      "as_of": "18:04"
     }
   ],
-  "sources": "Newsquawk, Fool, AP, Conf Board, LSE, FXEmpire, ONS, JAFX",
+  "sources": "S&P Global, StockTitan, Newsquawk, Investing, TE, Conf Board, LSE, JAFX",
   "source_log": [
     {
-      "item": "US $13B 20Y Treasury bond auction (Tue 18:00 GMT): high yield 5.440% (+0.1bp tail vs 5.439% WI), bid/cover 2.80x (prev 2.63x), dealers 6.3%, directs 32.2%, indirects 61.6% (Newsquawk / Mace News)",
+      "item": "S&P Global Ratings lowered NVIDIA Corp. long-term issuer credit rating to AA- from AA (Outlook Negative) on Dec 22, 2026 (12:02 EST / 17:02 GMT) citing material weaknesses in internal controls, executive oversight deficiencies, and ongoing export-control investigations",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+    },
+    {
+      "item": "US late-afternoon chip & optical selloff Tue Dec 22 (15:01 ET / 20:01 GMT): COHR -13.64%, CDNS -12.80%, LITE -8.80%, MRVL -8.43%, AMD -6.80%, LRCX -6.10%, AMAT -6.03%, NVDA -4.45%, ASML -4.45%, MU -4.00%, AVGO -3.01%; MP +15.85% (StockTitan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+      "item": "Trump-Eisenkot Mar-a-Lago meeting scheduled for Tue Dec 22 at 21:00 GMT (23:00 Israel time) with Iran nuclear/sanctions and Strait of Hormuz tensions top of agenda (Newsquawk)",
+      "url": "https://www.newsquawk.com/headlines/iran-will-be-the-most-immediate-issue-when-us-president-trump-meets-new-israeli-pm-eisenkot-at-mar-a-lago-on-tuesday-according-to-a-trump-national-security-official-semafor-reports"
+    },
+    {
+      "item": "US $13B 20Y Treasury bond auction (Tue 18:00 GMT): high yield 5.440% (+0.1bp tail vs 5.439% WI), bid/cover 2.80x (prev 2.63x), dealers 6.3%, directs 32.2%, indirects 61.6% (Newsquawk)",
       "url": "https://www.newsquawk.com/headlines/us-sells-usd-13bln-of-20-year-bonds-tails-01bps"
     },
     {
-      "item": "US midday equities Tue Dec 22 (11:31 ET / 16:31 GMT): Nasdaq Composite -1.54% (24,633), S&P 500 -0.76% (7,294), Dow -0.24% (49,680); MRVL -9%, NVDA -4% (Motley Fool)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+      "item": "UST 10Y yield 5.023% (+0.28% on Dec 22, Investing.com) & UST 30Y yield 5.42% (+2bp on Dec 22, Trading Economics)",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
     },
     {
-      "item": "Brent crude +2.8% to $93.12, UST 10Y 5.01%, NVDA -4.5%, AMD -7.3%, AVGO -3.8% (AP / KSAT)",
-      "url": "https://www.ksat.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
-    },
-    {
-      "item": "G10 FX Tue Dec 22 19:10 GMT: EUR/USD 1.0703 (-0.01%), GBP/USD 1.2793 (+0.12%), USD/JPY 161.67 (-0.02%), AUD/USD 0.6504 (+0.16%) (Google Finance)",
+      "item": "G10 FX Tue Dec 22 20:45-20:46 GMT: EUR/USD 1.0701 (-0.03%), GBP/USD 1.2792 (+0.11%), USD/JPY 161.69 (-0.01%), AUD/USD 0.6501 (+0.12%) (Google Finance)",
       "url": "https://www.google.com/finance/quote/EUR-USD"
     },
     {
-      "item": "US Consumer Confidence Dec 2026 (Tue 15:00 GMT): fell -10.2pt to 92.2 vs 101.5e (prior 102.4), below all Bloomberg estimates; jobs plentiful 30.1%->26.3%, hard to get 17.9%->20.4% (Conference Board / PRNewswire)",
+      "item": "US midday equities & Gold Tue Dec 22: Nasdaq -1.54% (24,633), S&P 500 -0.76% (7,294), Dow -0.24% (49,680), Gold $3,610 (-0.71%) (Motley Fool); Brent +2.8% to $93.12 (AP)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+    },
+    {
+      "item": "US Consumer Confidence Dec 2026 (Tue 15:00 GMT): fell -10.2pt to 92.2 vs 101.5e (prior 102.4); jobs plentiful 30.1%->26.3%, hard to get 17.9%->20.4% (Conference Board / PRNewswire)",
       "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
     },
     {
       "item": "Europe close Tue Dec 22 (16:30 GMT): STOXX 600 +0.6% at 650.63 (2-week high since Dec 9) led by auto & energy (LSE)",
       "url": "https://www.lse.co.uk/news/europe-close-auto-energy-stocks-pushed-stoxx-600-to-two-week-high-f59tfyz7ggb8mc7.html"
-    },
-    {
-      "item": "Post-data rates & DXY/Gold: UST 2Y 4.83%, 30Y 5.40%, Gold $3,609.05, DXY 106.05 (FXEmpire / Seeking Alpha)",
-      "url": "https://www.fxempire.com/forecasts/article/us-consumer-confidence-falls-to-92-2-as-job-market-concerns-grow-1654424"
     },
     {
       "item": "Paychex (PAYX) Q2 FY27 BMO results: rev $1,626.0M (+4% y/y) vs $1,626.59M est, GAAP EPS $1.13 vs $1.16 est; raised FY27 adj EPS growth guide to 8-9% (GuruFocus)",
@@ -324,10 +332,6 @@
     {
       "item": "Trump 100% Section 232 tariff on US anthracite coal imports effective Jan 11, 2027 (Straits Times)",
       "url": "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds"
-    },
-    {
-      "item": "UK Q3 2026 GDP Final (Tue 07:00 GMT): revised down to 0.6% q/q and 1.8% y/y (ONS)",
-      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
     },
     {
       "item": "Week-ahead consensus & schedule: BoJ Minutes (Tue 23:50), US Core PCE & GDP (Wed 13:30), Ueda speech (Thu 06:00), Tokyo CPI (Thu 23:30) (JAFX)",
