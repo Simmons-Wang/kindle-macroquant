@@ -1,21 +1,37 @@
 {
   "session": "TUE 22 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-22T06:33:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-22T08:48:00Z",
   "summary": {
-    "regime": "US 10Y holds 5.02% (3-wk high) after SPX +0.66% (4th gain); KOSPI -1.85% on US House 331-0 CN chip curb; Iran claims Kuwait/Patriot strikes (Brent $88.96); RBA minutes 2-sided; UK Q3 GDP due 07:00",
-    "alert": "NEXT: 07:00/02:00 UK Q3 GDP · 15:00/10:00 US Conf · 23:50/18:50 BoJ Min"
+    "regime": "UK Q3 GDP rev down to 0.6% q/q (1.8% y/y); EU opens +0.6% (banks/def up, ASML -3% on US S.6088); US 10Y 5.01% (83% Jan hike); Brent $90.20 on Hormuz mines ahead of Trump-Eisenkot Iran talks",
+    "alert": "NEXT: 15:00/10:00 US Conf (101.9e) · 23:50/18:50 BoJ Min · Wed 13:30 US PCE"
   },
   "review": {
-    "date": "Tue 22 Dec · overnight + Mon close",
+    "date": "Tue 22 Dec · as of 08:45 GMT",
     "rows": [
+      {
+        "when": "08:15",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "EU open: STOXX +0.6%, tech -3%",
+        "result": "STOXX 600 +0.62% (651) on banks +1.3%/def +1%; ASML/BESI/Aixtron ~-3%",
+        "impact": "US S.6088 chip curbs hit EU semi-gear; markets eye Trump-Eisenkot Iran talks; Brent $90.20 (-0.5%) as of 08:45"
+      },
+      {
+        "when": "07:00",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "UK Q3 GDP (Final): rev down",
+        "result": "0.6% q/q vs 0.7%e/prev; 1.8% y/y vs 1.9%e; exports -0.4%, goods -4.2%",
+        "impact": "GBP/USD dipped to 1.2744 then recovered to 1.2769 (-0.07% as of 08:45); Jan +25% energy tariff jump clouds Q1"
+      },
       {
         "when": "05:30",
         "cat": "RISK",
         "imp": "H",
         "event": "Asia: KOSPI -1.9% on CN chips",
         "result": "KOSPI -1.85% (5,192) on S.6088 chip bill; Nikkei +0.1%, HSI +0.5%",
-        "impact": "ES futures +0.07% (7,420); EUR 1.0683 (-0.2%), GBP 1.2758 (-0.2%), JPY 161.66 (-0.0% at 06:30)"
+        "impact": "ES futures +0.07% (7,420); USD softened in EU open: EUR 1.0704, JPY 161.47 (-0.14% as of 08:45)"
       },
       {
         "when": "03:00",
@@ -23,7 +39,7 @@
         "imp": "H",
         "event": "Iran: Kuwait base & Gulf hits",
         "result": "IRGC claims Kuwait base & Patriot strikes; 2 tankers hit Hormuz mines",
-        "impact": "Brent settled $90.61 (+0.7%) Mon, eased to $88.96 (03:00); WTI ~$81.5; Gold slid -1.1% to $3,617 on 5% yields"
+        "impact": "Brent held near $90.20 (-0.5% Tue after $90.61 Mon settle); Gold drifted lower to $3,609 on 5% UST yields"
       },
       {
         "when": "00:30",
@@ -31,7 +47,7 @@
         "imp": "H",
         "event": "RBA Minutes: 2-sided 2027 path",
         "result": "Plausible 2027 hike or cut paths; policy stays restrictive vs CPI risk",
-        "impact": "AUD/USD slipped -0.13% to 0.6485 (06:30); faster house-price drop flagged as modest extra risk"
+        "impact": "AUD/USD recovered to 0.6492 (-0.03% as of 08:45); faster house-price drop flagged as modest extra risk"
       },
       {
         "when": "Mon 21:00",
@@ -39,23 +55,7 @@
         "imp": "H",
         "event": "US close: SPX +0.7%, 10Y 5.01%",
         "result": "SPX +0.66% (7,349, 4th gain), Dow +0.45%, IXIC +0.52% (25,017)",
-        "impact": "UST 10Y closed 5.008% (5.02% Tue), 2Y 4.85%, 30Y 5.40%; DXY 106.30; VST +6.5% on AMZN nuclear PPA"
-      },
-      {
-        "when": "Mon 20:40",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "House passes CN chip bill",
-        "result": "331-0 pass of S.6088 AI chip curbs (to Trump); China vows retaliation",
-        "impact": "Semi-gear sank Mon (KLAC -5.7%, AMAT/LRCX -5.0%) & hit Asian semis Tue; 150-day ally alignment rule"
-      },
-      {
-        "when": "Mon 16:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "EU close: DAX +1.3%, EZ conf",
-        "result": "DAX +1.26% (25,787), FTSE +0.64%, CAC +0.82%; EZ conf -16.1 vs -16.6e",
-        "impact": "STOXX 600 +0.52% (3rd gain) on cyclicals/defense; EUR pulled back to 1.0683 (-0.2% Tue 06:30)"
+        "impact": "UST 10Y 5.01%, 2Y 4.86%, 30Y 5.40% (08:45); DXY 106.30; VST +6.5% on AMZN nuclear PPA; KLAC -5.7%"
       }
     ]
   },
@@ -64,13 +64,6 @@
       "date": "Tue, Dec 22",
       "tag": "Today",
       "rows": [
-        {
-          "ldn": "07:00",
-          "ny": "02:00",
-          "cat": "ECO",
-          "event": "UK Q3 GDP (Final)",
-          "notes": "ONS final revision: est 0.7% q/q, 1.9% y/y (after BoE 5-4 hold at 4.00%)"
-        },
         {
           "ldn": "15:00",
           "ny": "10:00",
@@ -96,7 +89,7 @@
           "cat": "ECO",
           "imp": "H",
           "event": "US PCE (Nov) + Q3 GDP 3rd",
-          "notes": "Core PCE est 3.3% y/y (prior 3.3%), headline 0% m/m; GDP 4.3%; ~80% Jan hike"
+          "notes": "Core PCE est 3.3% y/y (prior 3.3%), headline 0% m/m; GDP 4.3%; ~83% Jan hike"
         }
       ]
     },
@@ -181,41 +174,47 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.85 · 10Y 5.02 (06:30) · 30Y 5.40 · 2s10s +17bp · Gilt 5.02 · Bund 3.18 · JGB 2.70"
+      "v": "UST 2Y 4.86 · 10Y 5.01 · 30Y 5.40 · 2s10s +15bp · TIPS 2.86 (08:45) · Gilt 5.02 · Bund 3.18"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0683 (-0.2%) · GBP 1.2758 (-0.2%) · JPY 161.66 (-0.0%) · AUD 0.6485 (-0.1%) (06:30)"
+      "v": "EUR 1.0704 (-0.0%) · GBP 1.2769 (-0.1%) · JPY 161.47 (-0.1%) · AUD 0.6492 (-0.0%) (08:45)"
     },
     {
       "k": "VOL",
-      "v": "ES 7,420 (+0.1%) · SPX 7,349 (Mon) · VIX 17.74 · DXY 106.30 · Brent 88.96 (03:00) · Gold 3,617"
+      "v": "ES 7,420 (+0.1%) · SPX 7,349 · VIX 17.74 · DXY 106.30 · Brent 90.20 (-0.5%) · Gold 3,609"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.85,
+      "v": 4.86,
       "u": "%",
-      "as_of": "Mon close"
+      "as_of": "08:45"
     },
     {
       "k": "UST10Y",
-      "v": 5.02,
+      "v": 5.01,
       "u": "%",
-      "as_of": "06:30"
+      "as_of": "08:45"
     },
     {
       "k": "UST30Y",
       "v": 5.4,
       "u": "%",
-      "as_of": "Mon close"
+      "as_of": "08:45"
     },
     {
       "k": "UST2S10S",
-      "v": 17,
+      "v": 15,
       "u": "bp",
-      "as_of": "06:30"
+      "as_of": "08:45"
+    },
+    {
+      "k": "UST10Y_REAL",
+      "v": 2.86,
+      "u": "%",
+      "as_of": "Mon close"
     },
     {
       "k": "GILT10Y",
@@ -243,27 +242,27 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0683,
+      "v": 1.0704,
       "u": null,
-      "as_of": "06:30"
+      "as_of": "08:45"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2758,
+      "v": 1.2769,
       "u": null,
-      "as_of": "06:30"
+      "as_of": "08:45"
     },
     {
       "k": "USDJPY",
-      "v": 161.66,
+      "v": 161.47,
       "u": null,
-      "as_of": "06:30"
+      "as_of": "08:45"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6485,
+      "v": 0.6492,
       "u": null,
-      "as_of": "06:30"
+      "as_of": "08:45"
     },
     {
       "k": "SPX",
@@ -279,62 +278,66 @@
     },
     {
       "k": "BRENT",
-      "v": 88.96,
+      "v": 90.2,
       "u": null,
-      "as_of": "03:00"
+      "as_of": "08:45"
     },
     {
       "k": "GOLD",
-      "v": 3617.1,
+      "v": 3609.08,
       "u": null,
-      "as_of": "Mon close"
+      "as_of": "08:45"
     }
   ],
-  "sources": "RBA, FXStreet, Marketcalls, Mitrade, ScanX, Axios, JAFX, SIFMA",
+  "sources": "ONS, Reuters, Trading Economics, Vantage, FXStreet, Marketcalls, JAFX",
   "source_log": [
     {
-      "item": "RBA Dec 2026 Policy Minutes (Tue 00:30 GMT): 2-sided 2027 guidance (tighter or looser), policy stays restrictive, house prices dropping faster (FXStreet)",
-      "url": "https://www.fxstreet.com/news/rba-minutes-members-to-adopt-forward-looking-stance-prepared-to-modify-policy-if-required-202612220038"
+      "item": "UK Q3 2026 GDP Final (Tue 07:00 GMT): revised down to 0.6% q/q (vs 0.7% est/prev) and 1.8% y/y (vs 1.9% est); exports -0.4%, goods exports -4.2% (ONS / TradingView-SeekingAlpha)",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
     },
     {
-      "item": "Mon Dec 21 US close & Tue Dec 22 Asia/geopolitics: SPX 7,349.16 (+0.66%), Dow 49,799.83 (+0.45%), IXIC 25,017.28 (+0.52%); KOSPI 5,192 (-1.85%), Nikkei 61,487 (+0.08%), HSI 22,326 (+0.50%); Brent $90.61 Mon settle; IRGC Kuwait base & Patriot strikes (Marketcalls)",
-      "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-22-december-2026.html"
+      "item": "UK Q3 2026 GDP annual revision to 1.8% y/y and trade/consumption breakdown (TradingView / Seeking Alpha)",
+      "url": "https://www.tradingview.com/news/seekingalpha:c703ff9d3094b:0-uk-gdp-growth-revised-lower-to-0-6-in-q3/"
     },
     {
-      "item": "Mon Dec 21 bond/gold close: UST 10Y 5.008%, 2Y 4.852%, 30Y 5.399%, DXY 106.30, Gold $3,617.10 (-1.09%), Silver $41.98 (-1.86%) (Mitrade Dec 22)",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3600-yields-breach"
+      "item": "European open Tue Dec 22 08:15 GMT: STOXX 600 +0.62% (651.14), banks +1.3%, defence +1%, ASML/Aixtron/BESI ~-3% on US House chip bill (Reuters / Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-as-banks-defence-stocks-gain-tech-lags-5099675"
     },
     {
-      "item": "UST 10Y held at 5.02% on Tue Dec 22, 2026 (Trading Economics)",
+      "item": "US Treasury yields Tue Dec 22: 2Y 4.86%, 10Y 5.01%, 30Y 5.40%, 10Y TIPS 2.86% (Dec 21), ~83% Jan Fed hike pricing (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Brent crude $88.96 at 03:00 UTC Tue Dec 22 (Kalshi / Pyth)",
-      "url": "https://kalshi.com/markets/kxbrentd/brent-oil-daily/kxbrentd-26dec2217"
+      "item": "Brent crude $90.20 (-0.46%) on Tue Dec 22 (Trading Economics)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "item": "Gold XAUUSD $3,609.08 on Tue Dec 22 (Vantage Markets)",
+      "url": "https://www.vantagemarkets.com/market-news/gold-price-drifts-lower-crude-oil-rebound-december-22-2026/"
+    },
+    {
+      "item": "G10 FX Tue Dec 22 08:45 GMT: EUR/USD 1.0704 (-0.00%), GBP/USD 1.2769 (-0.07%), USD/JPY 161.47 (-0.14%), AUD/USD 0.6492 (-0.03%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/EUR-USD"
+    },
+    {
+      "item": "Hormuz tanker mines & Trump-Eisenkot Iran talks scheduled Dec 22 in Florida (UNN / Bloomberg)",
+      "url": "https://unn.ua/en/news/oil-prices-have-risen-by-nearly-50percent-in-a-year-markets-await-the-results-of-trumps-talks-with-the-israeli-prime-minister"
+    },
+    {
+      "item": "RBA Dec 2026 Policy Minutes (Tue 00:30 GMT): 2-sided 2027 guidance, policy stays restrictive (FXStreet)",
+      "url": "https://www.fxstreet.com/news/rba-minutes-members-to-adopt-forward-looking-stance-prepared-to-modify-policy-if-required-202612220038"
+    },
+    {
+      "item": "Mon Dec 21 US close & Tue Dec 22 Asia/geopolitics: SPX 7,349.16 (+0.66%), Dow +0.45%, IXIC +0.52%; KOSPI -1.85%, Nikkei +0.08%, HSI +0.50%; IRGC Kuwait base & Patriot strikes (Marketcalls)",
+      "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-22-december-2026.html"
     },
     {
       "item": "E-Mini S&P 500 futures 7,420.25 (+0.07%) Tue Dec 22 morning (ScanX)",
       "url": "https://scanx.trade/stock-market-news/markets/market-today-morning-bell-update-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-22-12-2026/59452307"
     },
     {
-      "item": "G10 FX Tue Dec 22 06:30 GMT: EUR/USD 1.0683 (-0.20%), GBP/USD 1.2758 (-0.15%), USD/JPY 161.66 (-0.03%), AUD/USD 0.6485 (-0.13%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/EUR-USD"
-    },
-    {
-      "item": "US House passes S.6088 China AI chip curb 331-0 (to Trump); 150-day ally equipment alignment rule (Axios / TechTarget)",
-      "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
-    },
-    {
-      "item": "Week-ahead consensus: UK Q3 GDP final 0.7% q/q & 1.9% y/y (Tue 07:00), BoJ Minutes (Tue 23:50), US Core PCE 3.3% y/y & GDP 4.3% (Wed 13:30), Ueda speech (Thu 06:00), Tokyo CPI ex-fresh food 3.2% y/y (Thu 23:30) (JAFX)",
+      "item": "Week-ahead consensus & schedule: BoJ Minutes (Tue 23:50), US Core PCE & GDP (Wed 13:30), Ueda speech (Thu 06:00), Tokyo CPI (Thu 23:30) (JAFX)",
       "url": "https://jafx.com/market-pulse/20-12-2026/"
-    },
-    {
-      "item": "EU close Mon Dec 21: DAX +1.26% (25,786.97), FTSE +0.64%, CAC +0.82%, STOXX 600 +0.52%; EZ Cons Conf -16.1 vs -16.6 est (Aktiencheck)",
-      "url": "https://aktiencheck.de/en/artikel/dax-konjunktur-zum-jahresende-ifo-steigt-verbraucher-zweifeln-traegt-die"
-    },
-    {
-      "item": "Mon Dec 21 movers & VIX 17.74: KLAC -5.7%, AMAT/LRCX -5.0%, VST +6.45% on AMZN nuclear PPA (TheStreet Pro / StockTitan)",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
     }
   ]
 }
