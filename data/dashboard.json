@@ -1,14 +1,22 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T17:12:00Z",
+  "generated_utc": "2026-12-23T18:52:00Z",
   "summary": {
-    "regime": "Hot US PCE (Core 3.4%) & 181k claims push UST 2Y 4.88% (+2bp), 10Y 5.04% & DXY 106.37 despite 4y-low New Home Sales (562k); EIA +0.8M keeps WTI -3.5% ($81.4); US500 +0.2%, DAX +1.7%",
-    "alert": "NEXT: 18:00/13:00 US $24B 5Y TIPS · Thu 06:00/01:00 BoJ Gov Ueda Speech"
+    "regime": "US stocks hit session highs (QQQ +0.7%, SPY +0.4%, NVDA +2.6%) on Trump chip-veto watch & rare-earth surge (MP +10%); hot PCE keeps UST 2Y 4.88%, 10Y 5.04% & DXY 106.37; Brent $90.8 (-3.3%)",
+    "alert": "NEXT: 21:00/16:00 US Cash Close · Thu 06:00/01:00 BoJ Gov Ueda Speech"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 17:10 GMT",
+    "date": "Wed 23 Dec · as of 18:50 GMT",
     "rows": [
+      {
+        "when": "18:01",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US tech/rare-earths surge PM",
+        "result": "QQQ +0.7%, NVDA +2.6%, ANT +10.3% on chip-veto watch; rare earths soar",
+        "impact": "SPY +0.4%, CRML +39%, USAR +23%, MP +10%; Brent $90.8 (-3.3%), UST 10Y 5.04%, DXY 106.37 at 18:50"
+      },
       {
         "when": "15:30",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "Trump eases Iran & chip fears",
         "result": "No immediate Iran plan post-Eisenkot; non-committal on China chip bill",
         "impact": "Brent -0.9% ($93.09), WTI -0.6% ($83.86); HSI +2%, ASX +1.2%, Taiwan -3%, NQ fut -0.6%; DXY 106.28"
-      },
-      {
-        "when": "23:50",
-        "cat": "CB",
-        "imp": "H",
-        "event": "BoJ Oct Minutes: hawkish bias",
-        "result": "Board agreed 2% inflation hit & more hikes; split on pace to neutral",
-        "impact": "JGB 10Y +2bp to 2.72%; Nikkei -1.0% (60,395); USD/JPY 161.72 (+0.07% at 06:06); Daiwa sees Mar 1.75%"
       }
     ]
   },
@@ -142,15 +142,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.88 · 10Y 5.04 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.05 · Bund 3.26 (17:10)"
+      "v": "UST 2Y 4.88 · 10Y 5.04 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.05 · Bund 3.26 (18:50)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0675 (-0.2%) · GBP 1.2748 (-0.3%) · JPY 161.89 (+0.1%) · AUD 0.6495 (-0.1%) (17:10)"
+      "v": "EUR 1.0675 (-0.2%) · GBP 1.2748 (-0.3%) · JPY 161.89 (+0.1%) · AUD 0.6495 (-0.1%) (18:50)"
     },
     {
       "k": "VOL",
-      "v": "VIX 16.71 (-3.7%) · US500 7,332 (+0.2%) · DXY 106.37 · Brent 90.83 (-3.3%) · Gold 3,588"
+      "v": "SPY +0.4% · QQQ +0.7% · DXY 106.37 (+0.3%) · Brent 90.80 (-3.3%) · Gold 3,588 · VIX n/v"
     }
   ],
   "levels_data": [
@@ -158,113 +158,115 @@
       "k": "UST2Y",
       "v": 4.88,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "UST10Y",
       "v": 5.04,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.86,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "GILT10Y",
       "v": 5.05,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "DXY",
       "v": 106.37,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "EURUSD",
       "v": 1.0675,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "GBPUSD",
       "v": 1.2748,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "USDJPY",
       "v": 161.89,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "AUDUSD",
       "v": 0.6495,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "SPX",
       "v": 7332.44,
       "u": null,
-      "as_of": "17:10"
-    },
-    {
-      "k": "VIX",
-      "v": 16.71,
-      "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "BRENT",
-      "v": 90.83,
+      "v": 90.8,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "WTI",
       "v": 81.41,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     },
     {
       "k": "GOLD",
       "v": 3588.12,
       "u": null,
-      "as_of": "17:10"
+      "as_of": "18:50"
     }
   ],
-  "sources": "Census/HUD, EIA/RTT, TradingEconomics, BEA, 24/7WallSt, Reuters",
+  "sources": "StockTitan, TradingEconomics, Census/HUD, EIA/RTT, BEA, Reuters",
   "source_log": [
+    {
+      "item": "US afternoon Wed Dec 23 18:01 GMT (1:01 PM ET): SPY +0.38%, QQQ +0.72%, IWM +0.02%, NVDA +2.63%, SMH +0.34%, ANT +10.30%, CRML +39.18%, USAR +22.85%, MP +10.24%; ICE Brent $90.80 (-3.30%) (StockTitan / CNBC)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+      "item": "Live Wed Dec 23 ~18:50 GMT yields, FX & commodities: UST 2Y 4.88%, 10Y 5.04%, 30Y 5.43%, 10Y TIPS 2.86%, Gilt 10Y 5.05%, Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.37, EUR 1.0675, GBP 1.2748, JPY 161.89, AUD 0.6495, US500 7,332.44, Brent $90.83, WTI $81.41, Gold $3,588.12 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "US New Home Sales Nov 2026 (15:00 GMT, CB26-205): 562k SAAR (-11.1% m/m, -25.8% y/y, lowest since Sep 2022) vs 650k est; Oct revised 701k->632k; 10.1 months supply; median price $411.8k (US Census Bureau / HUD)",
       "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf"
