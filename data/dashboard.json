@@ -1,14 +1,30 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T15:10:00Z",
+  "generated_utc": "2026-12-23T17:12:00Z",
   "summary": {
-    "regime": "Hot US Nov PCE (Core 3.4% y/y, 3y high; Headline 3.8%) & 181k claims reinforce Jan Fed hike bets: UST 10Y 5.03%, Real 2.87%, DXY 106.34 (+0.2%); US500 +0.15% while chips lag (SMH -1.2%)",
-    "alert": "NEXT: 15:00/10:00 New Home Sales (pending) · 15:30 EIA oil · 18:00 5Y TIPS"
+    "regime": "Hot US PCE (Core 3.4%) & 181k claims push UST 2Y 4.88% (+2bp), 10Y 5.04% & DXY 106.37 despite 4y-low New Home Sales (562k); EIA +0.8M keeps WTI -3.5% ($81.4); US500 +0.2%, DAX +1.7%",
+    "alert": "NEXT: 18:00/13:00 US $24B 5Y TIPS · Thu 06:00/01:00 BoJ Gov Ueda Speech"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 15:09 GMT",
+    "date": "Wed 23 Dec · as of 17:10 GMT",
     "rows": [
+      {
+        "when": "15:30",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "EIA crude +0.8M; EU closes up",
+        "result": "EIA crude +0.8M vs -0.8Me; gas +0.9M, dist +1.7M; EU stocks rally",
+        "impact": "WTI $81.4 (-3.5%), Brent $90.8 (-3.3%), EU Gas -5.3%; DAX +1.7%, FTSE +1.0%, CAC +1.1%; Bund 3.26% (+3bp) at 17:10"
+      },
+      {
+        "when": "15:00",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "US New Home Sales plunge 562k",
+        "result": "-11.1% m/m to 562k (4y low) vs 650ke; Oct rev 701k->632k; 10.1m sup",
+        "impact": "UST 2Y 4.88% (+2bp), 10Y 5.04% (+1bp), DXY 106.37 (+0.3%); US500 +0.2% (7,332), VIX 16.71 (-3.7%), Gold $3,588 (-0.3%)"
+      },
       {
         "when": "13:30",
         "cat": "ECO",
@@ -26,14 +42,6 @@
         "impact": "MP +5.3% pre-mkt, NVDA +0.4%; Brent $88.9 (-5.5%), WTI $81.5 (-3.5%); US500 +0.1%, VIX 17.23 into 13:30 PCE"
       },
       {
-        "when": "10:50",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Oil plunges >3.5%; DAX +1.6%",
-        "result": "Brent -3.6% ($90.5), WTI -3.5% ($81.4) on Trump/API; EU stocks rally",
-        "impact": "DAX +1.6%, MIB +1.2%, CAC +0.9%, FTSE +0.6%; Bund 10Y +2bp 3.25% (60% Mar ECB hike); UST 10Y 5.02% at 10:50"
-      },
-      {
         "when": "O/N",
         "cat": "RISK",
         "imp": "H",
@@ -48,33 +56,13 @@
         "event": "BoJ Oct Minutes: hawkish bias",
         "result": "Board agreed 2% inflation hit & more hikes; split on pace to neutral",
         "impact": "JGB 10Y +2bp to 2.72%; Nikkei -1.0% (60,395); USD/JPY 161.72 (+0.07% at 06:06); Daiwa sees Mar 1.75%"
-      },
-      {
-        "when": "AMC",
-        "cat": "EARN",
-        "imp": "H",
-        "event": "KBH Q4: EPS/rev miss, -4% AH",
-        "result": "Adj EPS $1.07 vs $1.22e; rev $1.54B (-9% y/y) vs $1.56Be; orders -24%",
-        "impact": "KBH -4% AH; cancellations 18%->25%; cites high mortgage rates; Q1 rev guide $900-950M (FY27 trough)"
       }
     ]
   },
   "board": [
     {
-      "date": "Wed, Dec 23",
-      "tag": "Today",
-      "rows": [
-        {
-          "ldn": "15:00",
-          "ny": "10:00",
-          "cat": "ECO",
-          "event": "US New Home Sales (Nov)",
-          "notes": "Est ~-6% m/m after Oct +14.2% jump; housing read after KBH & LEN misses"
-        }
-      ]
-    },
-    {
       "date": "Thu, Dec 24",
+      "tag": "Next Session",
       "rows": [
         {
           "ldn": "06:00",
@@ -154,123 +142,145 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.42 · 2s10s +17bp · Real 2.87 · Gilt 5.05 · Bund 3.25 (15:09)"
+      "v": "UST 2Y 4.88 · 10Y 5.04 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.05 · Bund 3.26 (17:10)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0677 (-0.2%) · GBP 1.2756 (-0.3%) · JPY 161.80 (+0.1%) · AUD 0.6495 (-0.1%) (15:09)"
+      "v": "EUR 1.0675 (-0.2%) · GBP 1.2748 (-0.3%) · JPY 161.89 (+0.1%) · AUD 0.6495 (-0.1%) (17:10)"
     },
     {
       "k": "VOL",
-      "v": "US500 7,329 (+0.2%) · DXY 106.34 (+0.2%) · Brent 91.24 (-2.8%) · Gold 3,598 · VIX n/v (15:09)"
+      "v": "VIX 16.71 (-3.7%) · US500 7,332 (+0.2%) · DXY 106.37 · Brent 90.83 (-3.3%) · Gold 3,588"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.86,
+      "v": 4.88,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "UST10Y",
-      "v": 5.03,
+      "v": 5.04,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "UST30Y",
-      "v": 5.42,
+      "v": 5.43,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "UST2S10S",
-      "v": 17,
+      "v": 16,
       "u": "bp",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.87,
+      "v": 2.86,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "GILT10Y",
       "v": 5.05,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "BUND10Y",
-      "v": 3.25,
+      "v": 3.26,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "DXY",
-      "v": 106.34,
+      "v": 106.37,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "EURUSD",
-      "v": 1.0677,
+      "v": 1.0675,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2756,
+      "v": 1.2748,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "USDJPY",
-      "v": 161.8,
+      "v": 161.89,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "AUDUSD",
       "v": 0.6495,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "SPX",
-      "v": 7329.32,
+      "v": 7332.44,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
+    },
+    {
+      "k": "VIX",
+      "v": 16.71,
+      "u": null,
+      "as_of": "17:10"
     },
     {
       "k": "BRENT",
-      "v": 91.24,
+      "v": 90.83,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "WTI",
-      "v": 81.92,
+      "v": 81.41,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     },
     {
       "k": "GOLD",
-      "v": 3598.0,
+      "v": 3588.12,
       "u": null,
-      "as_of": "15:09"
+      "as_of": "17:10"
     }
   ],
-  "sources": "BEA, TradingEconomics, StockTitan, Zacks, TheStreet, Reuters",
+  "sources": "Census/HUD, EIA/RTT, TradingEconomics, BEA, 24/7WallSt, Reuters",
   "source_log": [
+    {
+      "item": "US New Home Sales Nov 2026 (15:00 GMT, CB26-205): 562k SAAR (-11.1% m/m, -25.8% y/y, lowest since Sep 2022) vs 650k est; Oct revised 701k->632k; 10.1 months supply; median price $411.8k (US Census Bureau / HUD)",
+      "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf"
+    },
+    {
+      "item": "EIA Weekly Petroleum Status Report (15:30 GMT): crude oil +0.8M bbl (vs -0.8M est, prior -2.1M), gasoline +0.9M bbl, distillates +1.7M bbl (RTTNews / Nasdaq)",
+      "url": "https://www.nasdaq.com/articles/us-crude-oil-inventories-unexpectedly-edge-modestly-higher-0"
+    },
+    {
+      "item": "VIX post-PCE intraday Dec 23, 2026: 16.71 (-3.7% vs 17.36 prior close) (24/7 Wall St)",
+      "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/"
+    },
+    {
+      "item": "Live Wed Dec 23 ~17:10 GMT yields, commodities, indices & FX: UST 2Y 4.88% (+2bp), 10Y 5.04% (+1bp), 30Y 5.43% (+1bp), 10Y TIPS 2.86%, Gilt 10Y 5.05% (+2bp), Bund 10Y 3.26% (+3bp), OAT 4.70% (+5bp), JGB 2.73%; DAX +1.66%, FTSE +0.95%, CAC +1.07%, MIB +1.10%, US500 7,332.44 (+0.20%); DXY 106.37 (+0.25%), EUR 1.0675, GBP 1.2748, JPY 161.89, AUD 0.6495; Brent $90.83 (-3.28%), WTI $81.41 (-3.47%), EU Gas 66.38 (-5.30%), Gold $3,588.12 (-0.29%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "US Nov 2026 PCE (13:30 GMT): Core +0.2% m/m, +3.4% y/y (vs 3.3%e, 3y high); Headline +0.1% m/m (vs 0.0%e), +3.8% y/y (vs 3.7%e, Oct rev 3.9%); Nov Durable Goods -1.6% m/m; post-PCE QQQ -0.19%, SMH -1.21%, NVDA -0.51% (BEA / StockTitan)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
