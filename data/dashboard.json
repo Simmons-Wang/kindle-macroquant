@@ -1,14 +1,22 @@
 {
   "session": "WED 23 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-23T06:10:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-23T08:56:00Z",
   "summary": {
-    "regime": "Trump eases Iran ('no immediate plan') & chip-bill fears overnight (Brent -0.9% to $93.09, HSI +2%), but NQ fut -0.6% & DXY 106.28 (+0.1%) with UST 10Y 5.03% into 13:30 US Nov PCE",
+    "regime": "EU opens higher (STOXX +0.57%) as Brent extends drop (-1.8% to $92.18) on Trump no-Iran-plan; DXY 106.28 (+0.2%), UST 10Y 5.02% & Gold $3,602 steady into 13:30 US Nov PCE",
     "alert": "NEXT: 13:30/08:30 US Nov PCE, Q3 GDP & Claims · 15:00 New Home Sales"
   },
   "review": {
-    "date": "Tue 22 Dec Close + O/N",
+    "date": "Wed 23 Dec · as of 08:55 GMT",
     "rows": [
+      {
+        "when": "08:12",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "EU open up; Oil extends drop",
+        "result": "STOXX 600 +0.57% (654.2) banks/defence; ECB +25bp hike live (2.75%)",
+        "impact": "Brent -1.8% ($92.18), WTI -1.5% ($83.10) on Trump no-Iran-plan; UST 10Y 5.02%, Gold $3,602 (+0.1%) at 08:55"
+      },
       {
         "when": "O/N",
         "cat": "RISK",
@@ -38,7 +46,7 @@
         "cat": "RISK",
         "imp": "H",
         "event": "API crude +2.48M; Basra hit",
-        "result": "API crude +2.48M bbl (vs draw est), gas +4.06M; UKMTO: tanker hit Basra",
+        "result": "API crude +2.48M (vs draw est), gas +4.06M; UKMTO: tanker hit Basra",
         "impact": "Tempers Tue Mideast oil rally (Brent settled $93.90 +3.6%); EUR 1.0675 (-0.26%), GBP 1.2759 (-0.30%)"
       },
       {
@@ -48,14 +56,6 @@
         "event": "US Close: Chip/S&P NVDA hit",
         "result": "House passes China chip bill; S&P cuts NVDA to AA- (Neg); SPX -0.45%",
         "impact": "SPX 7,318 (-0.45%), IXIC 24,738 (-1.08%), DJI -0.03%; CDNS -13.9%, MRVL -7.6%, NVDA -4.6%; VIX 17.36"
-      },
-      {
-        "when": "18:00",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "US Cons Conf 92.2; 20Y strong",
-        "result": "Dec Conf plunged -10.2pt to 92.2 vs 101.5e; $13B 20Y 5.440%, B/C 2.80x",
-        "impact": "UST 2Y 4.86%, 10Y 5.03%, 30Y 5.42% (2s10s +17bp); Gold $3,591 (-0.2%), AUD 0.6490 (-0.23% at 06:06)"
       }
     ]
   },
@@ -162,15 +162,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.42 · 2s10s +17bp · 10Y Real 2.86 · JGB 2.72 · Gilt 5.03"
+      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.42 · 2s10s +16bp · Real 2.85 (08:55) · Gilt 5.03 · Bund 3.24"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0675 (-0.3%) · GBP 1.2759 (-0.3%) · JPY 161.72 (+0.1%) · AUD 0.6490 (-0.2%) (06:06)"
+      "v": "EUR 1.0683 (-0.2%) · GBP 1.2769 (-0.2%) · JPY 161.69 (0.0%) · AUD 0.6492 (-0.2%) (08:55)"
     },
     {
       "k": "VOL",
-      "v": "US500 7,299 (-0.3%) · VIX 17.36 (Tue) · DXY 106.28 (+0.1%) · Brent 93.09 (-0.9%) · Gold 3,591"
+      "v": "DXY 106.28 (+0.2%) · Brent 92.18 (-1.8%) · WTI 83.10 (-1.5%) · Gold 3,602 · VIX n/v (08:55)"
     }
   ],
   "levels_data": [
@@ -178,31 +178,31 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "UST10Y",
-      "v": 5.03,
+      "v": 5.02,
       "u": "%",
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "UST30Y",
       "v": 5.42,
       "u": "%",
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "UST2S10S",
-      "v": 17,
+      "v": 16,
       "u": "bp",
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.86,
+      "v": 2.85,
       "u": "%",
-      "as_of": "Tue close"
+      "as_of": "08:55"
     },
     {
       "k": "GILT10Y",
@@ -212,79 +212,81 @@
     },
     {
       "k": "BUND10Y",
-      "v": 3.2,
+      "v": 3.24,
       "u": "%",
       "as_of": "Tue"
-    },
-    {
-      "k": "JGB10Y",
-      "v": 2.72,
-      "u": "%",
-      "as_of": "06:00"
     },
     {
       "k": "DXY",
       "v": 106.28,
       "u": null,
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "EURUSD",
-      "v": 1.0675,
+      "v": 1.0683,
       "u": null,
-      "as_of": "06:06"
+      "as_of": "08:55"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2759,
+      "v": 1.2769,
       "u": null,
-      "as_of": "06:06"
+      "as_of": "08:55"
     },
     {
       "k": "USDJPY",
-      "v": 161.72,
+      "v": 161.69,
       "u": null,
-      "as_of": "06:06"
+      "as_of": "08:55"
     },
     {
       "k": "AUDUSD",
-      "v": 0.649,
+      "v": 0.6492,
       "u": null,
-      "as_of": "06:06"
-    },
-    {
-      "k": "SPX",
-      "v": 7298.86,
-      "u": null,
-      "as_of": "06:05"
-    },
-    {
-      "k": "VIX",
-      "v": 17.36,
-      "u": null,
-      "as_of": "Tue close"
+      "as_of": "08:55"
     },
     {
       "k": "BRENT",
-      "v": 93.09,
+      "v": 92.18,
       "u": null,
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "WTI",
-      "v": 83.86,
+      "v": 83.1,
       "u": null,
-      "as_of": "06:05"
+      "as_of": "08:55"
     },
     {
       "k": "GOLD",
-      "v": 3591.31,
+      "v": 3601.86,
       "u": null,
-      "as_of": "06:05"
+      "as_of": "08:55"
     }
   ],
-  "sources": "investingLive, TradingEconomics, Reuters, StraitsTimes, ToI, Investing",
+  "sources": "TradingEconomics, Reuters, GlobalBanking, FFNews, investingLive, ToI",
   "source_log": [
+    {
+      "item": "European open Wed Dec 23 08:12 GMT: STOXX 600 +0.57% to 654.22 led by banks & defence stocks; oil lower on Trump 'no immediate plan' on Iran (Reuters / Global Banking & Finance)",
+      "url": "https://www.globalbankingandfinance.com/european-shares-rise-strength-banks-defence-stocks/"
+    },
+    {
+      "item": "ECB 25bp rate hike takes effect Dec 23, 2026: deposit facility rate 2.75%, MRO 2.90%, MLF 3.15% (FFNews)",
+      "url": "https://ffnews.com/news/monetary-policy-decisions-5072c57d"
+    },
+    {
+      "item": "Live Wed Dec 23 ~08:55 GMT US yields, commodities & G10 FX: UST 2Y 4.86%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.85%, DXY 106.28 (+0.16%), EUR/USD 1.0683 (-0.16%), GBP/USD 1.2769 (-0.18%), USD/JPY 161.69 (0.00%), AUD/USD 0.6492 (-0.17%), Brent $92.18 (-1.83%), WTI $83.10 (-1.47%), Gold $3,601.86 (+0.09%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "UK 10Y Gilt yield 5.03% on Dec 22, 2026 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+    },
+    {
+      "item": "Germany 10Y Bund yield 3.24% on Dec 22, 2026 (Trading Economics)",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
     {
       "item": "Asia-Pacific wrap Wed Dec 23: Trump says 'no immediate plan' on Iran & non-committal on China chip bill; HSI +2%, ASX +1.2%, Taiwan -3%, Nikkei -1.1%, NQ fut -0.6%; JGB 10Y 2.72%; UKMTO tanker hit near Basra; PBoC CNY fix 6.7081; US Core PCE 0.2% m/m / 3.3% y/y preview (investingLive)",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/"
