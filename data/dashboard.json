@@ -1,14 +1,22 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T10:51:00Z",
+  "generated_utc": "2026-12-23T13:23:00Z",
   "summary": {
-    "regime": "Oil plunges >3.5% (Brent $90.51, WTI $81.40) on Trump no-Iran-plan & API build, lifting EU stocks (DAX +1.6%, MIB +1.2%); Bund 10Y 3.25% (+2bp), UST 10Y 5.02% into 13:30 US PCE",
-    "alert": "NEXT: 13:30/08:30 US Nov PCE, Q3 GDP & Claims · 15:00 New Home Sales"
+    "regime": "Brent plunges -5.5% ($88.86) on Trump no-Iran-plan; China weighs rare-earth ban in chip retaliation (MP +5.3% pre-mkt); US500 +0.1%, VIX 17.23 & UST 10Y 5.02% into 13:30 US PCE",
+    "alert": "NEXT: 13:30/08:30 US Nov PCE, Q3 GDP & Claims · 15:00 New Home · 15:30 EIA oil"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 10:50 GMT",
+    "date": "Wed 23 Dec · as of 13:22 GMT",
     "rows": [
+      {
+        "when": "13:20",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "China mulls rare-earth ban",
+        "result": "Reuters: Beijing weighs rare-earth ban on chip bill; Brent dives -5.5%",
+        "impact": "MP +5.3% pre-mkt, NVDA +0.4%; Brent $88.9 (-5.5%), WTI $81.5 (-3.5%); US500 +0.1%, VIX 17.23 into 13:30 PCE"
+      },
       {
         "when": "10:50",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "API crude +2.48M; Basra hit",
         "result": "API crude +2.48M (vs draw est), gas +4.06M; UKMTO: tanker hit Basra",
         "impact": "Tempers Tue Mideast oil rally (Brent settled $93.90 +3.6%); EUR 1.0675 (-0.26%), GBP 1.2759 (-0.30%)"
-      },
-      {
-        "when": "21:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US Close: Chip/S&P NVDA hit",
-        "result": "House passes China chip bill; S&P cuts NVDA to AA- (Neg); SPX -0.45%",
-        "impact": "SPX 7,318 (-0.45%), IXIC 24,738 (-1.08%), DJI -0.03%; CDNS -13.9%, MRVL -7.6%, NVDA -4.6%; VIX 17.36"
       }
     ]
   },
@@ -162,15 +162,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.85 · 10Y 5.02 · 30Y 5.42 · 2s10s +17bp · Real 2.85 · Gilt 5.04 · Bund 3.25 (10:50)"
+      "v": "UST 2Y 4.85 · 10Y 5.02 · 30Y 5.42 · 2s10s +17bp · Real 2.85 · Gilt 5.04 · Bund 3.25 (13:20)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0688 (-0.1%) · GBP 1.2769 (-0.2%) · JPY 161.77 (+0.1%) · AUD 0.6495 (-0.1%) (10:50)"
+      "v": "EUR 1.0688 (-0.1%) · GBP 1.2769 (-0.2%) · JPY 161.77 (+0.1%) · AUD 0.6495 (-0.1%) (13:20)"
     },
     {
       "k": "VOL",
-      "v": "US500 7,324 (+0.1%) · DXY 106.24 (+0.1%) · Brent 90.51 (-3.6%) · Gold 3,606 · VIX n/v (10:50)"
+      "v": "VIX 17.23 · US500 7,328 (+0.1%) · DXY 106.24 · Brent 88.86 (-5.5%) · Gold 3,606 (13:20)"
     }
   ],
   "levels_data": [
@@ -178,107 +178,131 @@
       "k": "UST2Y",
       "v": 4.85,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "UST30Y",
       "v": 5.42,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "GILT10Y",
       "v": 5.04,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "BUND10Y",
       "v": 3.25,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "DXY",
       "v": 106.24,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "EURUSD",
       "v": 1.0688,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "GBPUSD",
       "v": 1.2769,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "USDJPY",
       "v": 161.77,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "AUDUSD",
       "v": 0.6495,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "SPX",
-      "v": 7323.63,
+      "v": 7328.0,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
+    },
+    {
+      "k": "NDX",
+      "v": 27568.5,
+      "u": null,
+      "as_of": "13:20"
+    },
+    {
+      "k": "VIX",
+      "v": 17.23,
+      "u": null,
+      "as_of": "13:20"
     },
     {
       "k": "BRENT",
-      "v": 90.51,
+      "v": 88.86,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "WTI",
-      "v": 81.4,
+      "v": 81.53,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     },
     {
       "k": "GOLD",
       "v": 3605.58,
       "u": null,
-      "as_of": "10:50"
+      "as_of": "13:20"
     }
   ],
-  "sources": "TradingEconomics, BNNBloomberg/Reuters, investingLive, StraitsTimes",
+  "sources": "Reuters, TradingEconomics, Moomoo, Investify, BNNBloomberg",
   "source_log": [
+    {
+      "item": "US pre-market Wed Dec 23 (~13:20 GMT): China weighing rare earth export ban (Reuters); MP +5.27% pre-mkt, NVDA +0.39%, US500 7,328 (+0.07%), NDX 27,568.5 (-0.19%), VIX 17.23, WTI $81.53 (-3.48%), Brent $88.38 (-5.77%) (Moomoo / WSJ / Reuters)",
+      "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-wednesday-december-23-2026-117835397136389"
+    },
+    {
+      "item": "Live Brent $88.86 (-5.46%), WTI $82.16 (-2.79%) & EIA weekly crude inventory release 15:30 GMT (est -0.8M bbl) (Reuters / Investify)",
+      "url": "https://www.investify.pk/news/100000166296/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan"
+    },
+    {
+      "item": "Live Wed Dec 23 ~13:20 GMT yields, FX & Gold: UST 2Y 4.85%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.85%, Gilt 10Y 5.04%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.24, EUR/USD 1.0688, GBP/USD 1.2769, USD/JPY 161.77, AUD/USD 0.6495, Gold $3,605.58 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "Live Wed Dec 23 ~10:50 GMT yields, commodities, indices & FX: UST 2Y 4.85%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.85%, Gilt 10Y 5.04%, Bund 10Y 3.25%, JGB 10Y 2.73%, Brent $90.51 (-3.61%), WTI $81.40 (-3.49%), Gold $3,605.58 (+0.19%), EU Gas 68.63 (-2.10%), DAX 26,345 (+1.56%), MIB 51,234 (+1.18%), CAC 8,344 (+0.92%), FTSE 10,871 (+0.64%), US500 7,323.63 (+0.08%), DXY 106.24 (+0.13%), EUR/USD 1.0688, GBP/USD 1.2769, USD/JPY 161.77, AUD/USD 0.6495 (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
