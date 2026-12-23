@@ -1,14 +1,22 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T13:23:00Z",
+  "generated_utc": "2026-12-23T15:10:00Z",
   "summary": {
-    "regime": "Brent plunges -5.5% ($88.86) on Trump no-Iran-plan; China weighs rare-earth ban in chip retaliation (MP +5.3% pre-mkt); US500 +0.1%, VIX 17.23 & UST 10Y 5.02% into 13:30 US PCE",
-    "alert": "NEXT: 13:30/08:30 US Nov PCE, Q3 GDP & Claims · 15:00 New Home · 15:30 EIA oil"
+    "regime": "Hot US Nov PCE (Core 3.4% y/y, 3y high; Headline 3.8%) & 181k claims reinforce Jan Fed hike bets: UST 10Y 5.03%, Real 2.87%, DXY 106.34 (+0.2%); US500 +0.15% while chips lag (SMH -1.2%)",
+    "alert": "NEXT: 15:00/10:00 New Home Sales (pending) · 15:30 EIA oil · 18:00 5Y TIPS"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 13:22 GMT",
+    "date": "Wed 23 Dec · as of 15:09 GMT",
     "rows": [
+      {
+        "when": "13:30",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "US PCE hot (3.4%); Claims 181k",
+        "result": "Core PCE 3.4% y/y (3.3%e), Hdl 3.8%; GDP 4.3%; Claims 181k; Dur -1.6%",
+        "impact": "UST 10Y 5.03%, Real 2.87% (+2bp), DXY 106.34 (+0.2%); US500 +0.15%, QQQ -0.2%, SMH -1.2%, Brent $91.2 (-2.8%) at 15:09"
+      },
       {
         "when": "13:20",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "KBH Q4: EPS/rev miss, -4% AH",
         "result": "Adj EPS $1.07 vs $1.22e; rev $1.54B (-9% y/y) vs $1.56Be; orders -24%",
         "impact": "KBH -4% AH; cancellations 18%->25%; cites high mortgage rates; Q1 rev guide $900-950M (FY27 trough)"
-      },
-      {
-        "when": "21:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "API crude +2.48M; Basra hit",
-        "result": "API crude +2.48M (vs draw est), gas +4.06M; UKMTO: tanker hit Basra",
-        "impact": "Tempers Tue Mideast oil rally (Brent settled $93.90 +3.6%); EUR 1.0675 (-0.26%), GBP 1.2759 (-0.30%)"
       }
     ]
   },
@@ -64,14 +64,6 @@
       "date": "Wed, Dec 23",
       "tag": "Today",
       "rows": [
-        {
-          "ldn": "13:30",
-          "ny": "08:30",
-          "cat": "ECO",
-          "imp": "H",
-          "event": "US PCE (Nov) + Q3 GDP Final",
-          "notes": "Core PCE est 0.2% m/m, 3.3% y/y (knife-edge 0.3%); headline 0%; GDP 4.3%; claims"
-        },
         {
           "ldn": "15:00",
           "ny": "10:00",
@@ -162,135 +154,143 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.85 · 10Y 5.02 · 30Y 5.42 · 2s10s +17bp · Real 2.85 · Gilt 5.04 · Bund 3.25 (13:20)"
+      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.42 · 2s10s +17bp · Real 2.87 · Gilt 5.05 · Bund 3.25 (15:09)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0688 (-0.1%) · GBP 1.2769 (-0.2%) · JPY 161.77 (+0.1%) · AUD 0.6495 (-0.1%) (13:20)"
+      "v": "EUR 1.0677 (-0.2%) · GBP 1.2756 (-0.3%) · JPY 161.80 (+0.1%) · AUD 0.6495 (-0.1%) (15:09)"
     },
     {
       "k": "VOL",
-      "v": "VIX 17.23 · US500 7,328 (+0.1%) · DXY 106.24 · Brent 88.86 (-5.5%) · Gold 3,606 (13:20)"
+      "v": "US500 7,329 (+0.2%) · DXY 106.34 (+0.2%) · Brent 91.24 (-2.8%) · Gold 3,598 · VIX n/v (15:09)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.85,
+      "v": 4.86,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "UST10Y",
-      "v": 5.02,
+      "v": 5.03,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "UST30Y",
       "v": 5.42,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.85,
+      "v": 2.87,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "GILT10Y",
-      "v": 5.04,
+      "v": 5.05,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "BUND10Y",
       "v": 3.25,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "DXY",
-      "v": 106.24,
+      "v": 106.34,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "EURUSD",
-      "v": 1.0688,
+      "v": 1.0677,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2769,
+      "v": 1.2756,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "USDJPY",
-      "v": 161.77,
+      "v": 161.8,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "AUDUSD",
       "v": 0.6495,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "SPX",
-      "v": 7328.0,
+      "v": 7329.32,
       "u": null,
-      "as_of": "13:20"
-    },
-    {
-      "k": "NDX",
-      "v": 27568.5,
-      "u": null,
-      "as_of": "13:20"
-    },
-    {
-      "k": "VIX",
-      "v": 17.23,
-      "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "BRENT",
-      "v": 88.86,
+      "v": 91.24,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "WTI",
-      "v": 81.53,
+      "v": 81.92,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     },
     {
       "k": "GOLD",
-      "v": 3605.58,
+      "v": 3598.0,
       "u": null,
-      "as_of": "13:20"
+      "as_of": "15:09"
     }
   ],
-  "sources": "Reuters, TradingEconomics, Moomoo, Investify, BNNBloomberg",
+  "sources": "BEA, TradingEconomics, StockTitan, Zacks, TheStreet, Reuters",
   "source_log": [
+    {
+      "item": "US Nov 2026 PCE (13:30 GMT): Core +0.2% m/m, +3.4% y/y (vs 3.3%e, 3y high); Headline +0.1% m/m (vs 0.0%e), +3.8% y/y (vs 3.7%e, Oct rev 3.9%); Nov Durable Goods -1.6% m/m; post-PCE QQQ -0.19%, SMH -1.21%, NVDA -0.51% (BEA / StockTitan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+      "item": "US Q3 2026 GDP Third Estimate (13:30 GMT): +4.3% annual rate unchanged; Q3 PCE price index 2.2% (+0.1pp), Core PCE 2.6% (+0.1pp) (BEA)",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "item": "US Weekly Jobless Claims (13:30 GMT): Initial 181k (57.5y low vs 188k est), Continuing 1.652M (lowest since Feb 2023); Nov PCE/GDP summary (Zacks)",
+      "url": "https://www.zacks.com/stock/news/3049849/big-morning-for-economic-data-pre-markets-mixed"
+    },
+    {
+      "item": "Wed Dec 23 US schedule: 15:30 GMT EIA crude, 18:00 GMT $24B 5Y TIPS auction (TheStreet)",
+      "url": "https://pro.thestreet.com/stock-market-today/initial-unemployment-claims-hold-at-57-year-lows-but-state-data-problems-persist"
+    },
+    {
+      "item": "Live Wed Dec 23 ~15:09 GMT yields, commodities, indices & FX: UST 2Y 4.86%, 10Y 5.03%, 30Y 5.42%, 10Y TIPS 2.87% (+2.4bp), Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.34 (+0.21%), EUR/USD 1.0677, GBP/USD 1.2756, USD/JPY 161.80, AUD/USD 0.6495, US500 7,329.32 (+0.15%), Brent $91.24 (-2.83%), WTI $81.92 (-2.87%), Gold $3,598.00 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "US pre-market Wed Dec 23 (~13:20 GMT): China weighing rare earth export ban (Reuters); MP +5.27% pre-mkt, NVDA +0.39%, US500 7,328 (+0.07%), NDX 27,568.5 (-0.19%), VIX 17.23, WTI $81.53 (-3.48%), Brent $88.38 (-5.77%) (Moomoo / WSJ / Reuters)",
       "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-wednesday-december-23-2026-117835397136389"
