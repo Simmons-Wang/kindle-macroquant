@@ -1,21 +1,21 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T08:56:00Z",
+  "generated_utc": "2026-12-23T10:51:00Z",
   "summary": {
-    "regime": "EU opens higher (STOXX +0.57%) as Brent extends drop (-1.8% to $92.18) on Trump no-Iran-plan; DXY 106.28 (+0.2%), UST 10Y 5.02% & Gold $3,602 steady into 13:30 US Nov PCE",
+    "regime": "Oil plunges >3.5% (Brent $90.51, WTI $81.40) on Trump no-Iran-plan & API build, lifting EU stocks (DAX +1.6%, MIB +1.2%); Bund 10Y 3.25% (+2bp), UST 10Y 5.02% into 13:30 US PCE",
     "alert": "NEXT: 13:30/08:30 US Nov PCE, Q3 GDP & Claims · 15:00 New Home Sales"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 08:55 GMT",
+    "date": "Wed 23 Dec · as of 10:50 GMT",
     "rows": [
       {
-        "when": "08:12",
+        "when": "10:50",
         "cat": "RISK",
         "imp": "H",
-        "event": "EU open up; Oil extends drop",
-        "result": "STOXX 600 +0.57% (654.2) banks/defence; ECB +25bp hike live (2.75%)",
-        "impact": "Brent -1.8% ($92.18), WTI -1.5% ($83.10) on Trump no-Iran-plan; UST 10Y 5.02%, Gold $3,602 (+0.1%) at 08:55"
+        "event": "Oil plunges >3.5%; DAX +1.6%",
+        "result": "Brent -3.6% ($90.5), WTI -3.5% ($81.4) on Trump/API; EU stocks rally",
+        "impact": "DAX +1.6%, MIB +1.2%, CAC +0.9%, FTSE +0.6%; Bund 10Y +2bp 3.25% (60% Mar ECB hike); UST 10Y 5.02% at 10:50"
       },
       {
         "when": "O/N",
@@ -162,122 +162,134 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.42 · 2s10s +16bp · Real 2.85 (08:55) · Gilt 5.03 · Bund 3.24"
+      "v": "UST 2Y 4.85 · 10Y 5.02 · 30Y 5.42 · 2s10s +17bp · Real 2.85 · Gilt 5.04 · Bund 3.25 (10:50)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0683 (-0.2%) · GBP 1.2769 (-0.2%) · JPY 161.69 (0.0%) · AUD 0.6492 (-0.2%) (08:55)"
+      "v": "EUR 1.0688 (-0.1%) · GBP 1.2769 (-0.2%) · JPY 161.77 (+0.1%) · AUD 0.6495 (-0.1%) (10:50)"
     },
     {
       "k": "VOL",
-      "v": "DXY 106.28 (+0.2%) · Brent 92.18 (-1.8%) · WTI 83.10 (-1.5%) · Gold 3,602 · VIX n/v (08:55)"
+      "v": "US500 7,324 (+0.1%) · DXY 106.24 (+0.1%) · Brent 90.51 (-3.6%) · Gold 3,606 · VIX n/v (10:50)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.86,
+      "v": 4.85,
       "u": "%",
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "UST30Y",
       "v": 5.42,
       "u": "%",
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "UST2S10S",
-      "v": 16,
+      "v": 17,
       "u": "bp",
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "GILT10Y",
-      "v": 5.03,
+      "v": 5.04,
       "u": "%",
-      "as_of": "Tue"
+      "as_of": "10:50"
     },
     {
       "k": "BUND10Y",
-      "v": 3.24,
+      "v": 3.25,
       "u": "%",
-      "as_of": "Tue"
+      "as_of": "10:50"
+    },
+    {
+      "k": "JGB10Y",
+      "v": 2.73,
+      "u": "%",
+      "as_of": "10:50"
     },
     {
       "k": "DXY",
-      "v": 106.28,
+      "v": 106.24,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "EURUSD",
-      "v": 1.0683,
+      "v": 1.0688,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "GBPUSD",
       "v": 1.2769,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "USDJPY",
-      "v": 161.69,
+      "v": 161.77,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6492,
+      "v": 0.6495,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
+    },
+    {
+      "k": "SPX",
+      "v": 7323.63,
+      "u": null,
+      "as_of": "10:50"
     },
     {
       "k": "BRENT",
-      "v": 92.18,
+      "v": 90.51,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "WTI",
-      "v": 83.1,
+      "v": 81.4,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     },
     {
       "k": "GOLD",
-      "v": 3601.86,
+      "v": 3605.58,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "10:50"
     }
   ],
-  "sources": "TradingEconomics, Reuters, GlobalBanking, FFNews, investingLive, ToI",
+  "sources": "TradingEconomics, BNNBloomberg/Reuters, investingLive, StraitsTimes",
   "source_log": [
     {
-      "item": "European open Wed Dec 23 08:12 GMT: STOXX 600 +0.57% to 654.22 led by banks & defence stocks; oil lower on Trump 'no immediate plan' on Iran (Reuters / Global Banking & Finance)",
-      "url": "https://www.globalbankingandfinance.com/european-shares-rise-strength-banks-defence-stocks/"
+      "item": "Live Wed Dec 23 ~10:50 GMT yields, commodities, indices & FX: UST 2Y 4.85%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.85%, Gilt 10Y 5.04%, Bund 10Y 3.25%, JGB 10Y 2.73%, Brent $90.51 (-3.61%), WTI $81.40 (-3.49%), Gold $3,605.58 (+0.19%), EU Gas 68.63 (-2.10%), DAX 26,345 (+1.56%), MIB 51,234 (+1.18%), CAC 8,344 (+0.92%), FTSE 10,871 (+0.64%), US500 7,323.63 (+0.08%), DXY 106.24 (+0.13%), EUR/USD 1.0688, GBP/USD 1.2769, USD/JPY 161.77, AUD/USD 0.6495 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Eurozone yields diverge Wed Dec 23 10:36 GMT (Reuters / BNN Bloomberg): Bund 10Y +2bp to 3.243%, Bund 2Y +2bp to 3.091% (2-wk high, ~60% Mar ECB hike priced), BTP 10Y +1bp to 4.293%, OAT 10Y 4.651%; Brent fell ~3% on Trump no-Iran-plan & US crude build",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/euro-zone-yields-diverge-as-european-equities-weather-ai-doubts-oil-price-falls/"
     },
     {
       "item": "ECB 25bp rate hike takes effect Dec 23, 2026: deposit facility rate 2.75%, MRO 2.90%, MLF 3.15% (FFNews)",
       "url": "https://ffnews.com/news/monetary-policy-decisions-5072c57d"
-    },
-    {
-      "item": "Live Wed Dec 23 ~08:55 GMT US yields, commodities & G10 FX: UST 2Y 4.86%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.85%, DXY 106.28 (+0.16%), EUR/USD 1.0683 (-0.16%), GBP/USD 1.2769 (-0.18%), USD/JPY 161.69 (0.00%), AUD/USD 0.6492 (-0.17%), Brent $92.18 (-1.83%), WTI $83.10 (-1.47%), Gold $3,601.86 (+0.09%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "UK 10Y Gilt yield 5.03% on Dec 22, 2026 (Trading Economics)",
