@@ -1,21 +1,21 @@
 {
   "session": "WED 23 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-23T20:35:00Z",
+  "generated_utc": "2026-12-23T21:19:00Z",
   "summary": {
-    "regime": "US equities erase Tue loss (all 11 sectors up) as Brent -3.5% ($90.6) & WTI -3.5% ($81.4) ease oil shock; NVDA +3.6%, ANT +10.5%; UST 10Y 5.03%, 2Y 4.87% (Jan hike 85%), DXY 106.36.",
-    "alert": "NEXT: 21:00/16:00 US Cash Close · Thu 06:00/01:00 BoJ Gov Ueda Speech"
+    "regime": "US stocks surge into close (SPX +0.82% 7,378, IXIC +1.14% >25k, VIX -9.3% to 15.73) erasing Tue loss as Brent -3.5% ($90.6) eases oil shock; UST 10Y 5.03%, 2Y 4.87% (Jan hike 85%), DXY 106.36.",
+    "alert": "NEXT: Thu 06:00/01:00 BoJ Gov Ueda Speech · 18:00/13:00 US Xmas Eve Early Close"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 20:34 GMT",
+    "date": "Wed 23 Dec · as of 21:18 GMT",
     "rows": [
       {
-        "when": "20:03",
+        "when": "21:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US stocks erase Tue loss",
-        "result": "US500 +0.55% (all 11 sectors up), QQQ +0.9%, NVDA +3.6%, ANT +10.5%",
-        "impact": "CRML +37%, USAR +21%; Brent -3.5% ($90.6), Gold $3,607 (+0.2%); UST 2Y 4.87%, 10Y 5.03%, DXY 106.36 at 20:34"
+        "event": "US close: SPX +0.8%, IXIC >25k",
+        "result": "SPX 7,378 (+0.8%), IXIC 25,029 (+1.1%) erase Tue loss; VIX 15.73 (-9%)",
+        "impact": "NVDA +2.9%, ANT +10.6%, rare earths surge; Brent -3.5% ($90.6), Gold $3,607; UST 10Y 5.03%, DXY 106.36"
       },
       {
         "when": "15:30",
@@ -142,15 +142,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · Gilt 5.05 · Bund 3.25 (20:34)"
+      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · Gilt 5.05 · Bund 3.25 (21:18)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0673 (-0.3%) · GBP 1.2749 (-0.3%) · JPY 161.83 (+0.1%) · AUD 0.6501 (-0.0%) (20:34)"
+      "v": "EUR 1.0673 (-0.3%) · GBP 1.2749 (-0.3%) · JPY 161.83 (+0.1%) · AUD 0.6501 (-0.0%) (21:18)"
     },
     {
       "k": "VOL",
-      "v": "SPY +0.6% · QQQ +0.9% · DXY 106.36 (+0.2%) · Brent 90.59 (-3.5%) · Gold 3,607 · VIX n/v"
+      "v": "VIX 15.73 (-9.3%) · SPX 7,378 (+0.8%) · IXIC 25,029 (+1.1%) · DXY 106.36 · Brent 90.59"
     }
   ],
   "levels_data": [
@@ -158,120 +158,140 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "UST10Y",
       "v": 5.03,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "GILT10Y",
       "v": 5.05,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "BUND10Y",
       "v": 3.25,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "DXY",
       "v": 106.36,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "EURUSD",
       "v": 1.0673,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "GBPUSD",
       "v": 1.2749,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "USDJPY",
       "v": 161.83,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "AUDUSD",
       "v": 0.6501,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
+    },
+    {
+      "k": "VIX",
+      "v": 15.73,
+      "u": null,
+      "as_of": "21:02"
     },
     {
       "k": "SPX",
-      "v": 7358.32,
+      "v": 7378.44,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:10"
+    },
+    {
+      "k": "IXIC",
+      "v": 25028.96,
+      "u": null,
+      "as_of": "21:18"
     },
     {
       "k": "BRENT",
       "v": 90.59,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "WTI",
       "v": 81.36,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "GOLD",
       "v": 3607.42,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     },
     {
       "k": "BTC",
       "v": 47097,
       "u": null,
-      "as_of": "20:34"
+      "as_of": "21:18"
     }
   ],
   "sources": "StockTitan, TradingEconomics, Census/HUD, EIA/RTT, BEA, Reuters",
   "source_log": [
     {
-      "item": "US late afternoon Wed Dec 23 20:03-20:10 GMT (3:03-3:10 PM ET): SPY +0.56% (all 11 sectors up, XLI +0.97%), DIA +0.44%, QQQ +0.89%, IWM +0.26%, NVDA +3.57%, SMH +0.94%, AVGO +2.21%, ANT +10.54%, CRML +36.90%, USAR +21.18% (StockTitan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+      "item": "US Cash Close Wed Dec 23 21:00-21:18 GMT (4:00-4:18 PM ET): S&P 500 (.INX) 7,378.44 (+0.82% vs 7,318.07), Nasdaq Composite (.IXIC) 25,028.96 (+1.14% vs 24,745.98), CBOE VIX 15.73 (-9.34% vs 17.35) (Google Finance / INDEXSP / INDEXNASDAQ / INDEXCBOE)",
+      "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
     },
     {
-      "item": "Live Wed Dec 23 ~20:34 GMT yields, FX & commodities: UST 2Y 4.87% (+1.4bp), 10Y 5.03% (+0.6bp), 30Y 5.43% (+0.9bp), 10Y TIPS 2.85%, Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.36 (+0.24%), EUR 1.0673, GBP 1.2749, JPY 161.83, AUD 0.6501, US500 7,358.32 (+0.55%), Brent $90.59 (-3.52%), WTI $81.36 (-3.53%), Gold $3,607.42 (+0.24%), BTC $47,097 (-1.87%); Jan +25bp 85%, Mar 61% (Trading Economics)",
+      "item": "Live Wed Dec 23 ~21:18 GMT yields, FX, equities & commodities: UST 2Y 4.87% (+1.4bp), 10Y 5.03% (+0.6bp), 30Y 5.43% (+0.9bp), 10Y TIPS 2.85%, Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.36 (+0.24%), EUR 1.0673, GBP 1.2749, JPY 161.83, AUD 0.6501, NVDA $138.80 (+2.86%), ANT $152.43 (+10.57%), Brent $90.59 (-3.52%), WTI $81.36 (-3.53%), Gold $3,607.42 (+0.24%), BTC $47,097 (-1.87%); Jan +25bp 85%, Mar 61% (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Trump signals veto on chip export controls, warns of trade war: 'We should only be shielding the Blackwell, and future elite chips. Sell them everything else.' (Denver Gazette)",
+      "url": "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
+    },
+    {
+      "item": "US late afternoon Wed Dec 23 20:03-20:10 GMT (3:03-3:10 PM ET): SPY +0.56% (all 11 sectors up, XLI +0.97%), DIA +0.44%, QQQ +0.89%, IWM +0.26%, NVDA +3.57%, SMH +0.94%, AVGO +2.21%, ANT +10.54%, CRML +36.90%, USAR +21.18% (StockTitan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
     },
     {
       "item": "Trump has 10-day window until Jan 2 to sign or veto Export Controls Modernization Act; Rep. Meeks warns veto-proof re-pass (Washington Sun)",
@@ -304,14 +324,6 @@
     {
       "item": "US pre-market Wed Dec 23 (~13:20 GMT): China weighing rare earth export ban (Reuters); MP +5.27% pre-mkt, NVDA +0.39%, US500 7,328 (+0.07%), NDX 27,568.5 (-0.19%), VIX 17.23, WTI $81.53 (-3.48%), Brent $88.38 (-5.77%) (Moomoo / WSJ / Reuters)",
       "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-wednesday-december-23-2026-117835397136389"
-    },
-    {
-      "item": "Live Brent $88.86 (-5.46%), WTI $82.16 (-2.79%) & EIA weekly crude inventory release 15:30 GMT (est -0.8M bbl) (Reuters / Investify)",
-      "url": "https://www.investify.pk/news/100000166296/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan"
-    },
-    {
-      "item": "Eurozone yields diverge Wed Dec 23 10:36 GMT (Reuters / BNN Bloomberg): Bund 10Y +2bp to 3.243%, Bund 2Y +2bp to 3.091% (2-wk high, ~60% Mar ECB hike priced), BTP 10Y +1bp to 4.293%, OAT 10Y 4.651%; Brent fell ~3% on Trump no-Iran-plan & US crude build",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/euro-zone-yields-diverge-as-european-equities-weather-ai-doubts-oil-price-falls/"
     }
   ]
 }
