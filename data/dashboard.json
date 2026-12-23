@@ -1,14 +1,22 @@
 {
   "session": "THU 24 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-23T21:48:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-23T22:45:00Z",
   "summary": {
-    "regime": "US stocks surge into close (SPX +0.8% 7,378, Dow +0.7% >50k, IXIC +1.1% >25k, VIX 15.73 -9.3%) as Brent -3.5% ($90.6) eases oil shock; UST 10Y 5.03%, 2Y 4.87% (Jan hike 85%), DXY 106.36.",
+    "regime": "US-China extend trade truce 6m to Jul 10, 2027 (Bessent/Greer), boosting risk-on after SPX +0.8%, Dow >50k, IXIC >25k & VIX 15.73; Brent -3.9% ($90.3), Gold $3,624, UST 10Y 5.02%, DXY 106.34.",
     "alert": "NEXT: 23:50/18:50 JP SPPI · Thu 06:00/01:00 BoJ Ueda · 18:00/13:00 US Early Close"
   },
   "review": {
-    "date": "Wed 23 Dec · Close Recap",
+    "date": "Wed 23 Dec · as of 22:44 GMT",
     "rows": [
+      {
+        "when": "21:39",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US-China truce ext to Jul '27",
+        "result": "Bessent/Greer: 6m truce ext to Jul 10; tariffs low, rare-earth eased",
+        "impact": "US500 7,386 (+0.9%), NVDA +4.4%, Gold $3,624 (+0.7%), Soy +1.3%, Brent $90.3 (-3.9%); UST 10Y 5.02% at 22:44"
+      },
       {
         "when": "21:00",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "China mulls rare-earth ban",
         "result": "Reuters: Beijing weighs rare-earth ban on chip bill; Trump warns veto",
         "impact": "Rare-earth miners soar (CRML +37%, USAR +21%, MP +10% intraday); Trump: only shield Blackwell/elite chips"
-      },
-      {
-        "when": "O/N",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Trump eases Iran & chip fears",
-        "result": "No immediate Iran attack plan post-Eisenkot; casts doubt on chip bill",
-        "impact": "Brent/WTI drop -3.5% unwinding 4-day oil streak; HSI +1.3%, ASX +1.5%, Nikkei -1.3%; EU stocks 5-wk high"
       }
     ]
   },
@@ -162,15 +162,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · Gilt 5.05 · Bund 3.25 (21:46)"
+      "v": "UST 2Y 4.87 · 10Y 5.02 · 30Y 5.41 · 2s10s +15bp · Real 2.85 · Gilt 5.05 · Bund 3.25 (22:44)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0673 (-0.3%) · GBP 1.2749 (-0.3%) · JPY 161.83 (+0.1%) · AUD 0.6501 (-0.0%) (21:46)"
+      "v": "EUR 1.0673 (-0.3%) · GBP 1.2754 (-0.3%) · JPY 161.77 (+0.1%) · AUD 0.6501 (-0.0%) (22:44)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.73 (-9.3%) · SPX 7,378 (+0.8%) · Dow 50,106 (+0.7%) · IXIC 25,029 · Brent 90.59"
+      "v": "VIX 15.73 (-9.3%) · SPX 7,378 (+0.8%) · Dow 50,106 · Brent 90.28 (-3.9%) · Gold 3,624"
     }
   ],
   "levels_data": [
@@ -178,79 +178,79 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "UST10Y",
-      "v": 5.03,
+      "v": 5.02,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "UST30Y",
-      "v": 5.43,
+      "v": 5.41,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "UST2S10S",
-      "v": 16,
+      "v": 15,
       "u": "bp",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "GILT10Y",
       "v": 5.05,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "BUND10Y",
       "v": 3.25,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "DXY",
-      "v": 106.36,
+      "v": 106.34,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "EURUSD",
       "v": 1.0673,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2749,
+      "v": 1.2754,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "USDJPY",
-      "v": 161.83,
+      "v": 161.77,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "AUDUSD",
       "v": 0.6501,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "VIX",
@@ -266,25 +266,37 @@
     },
     {
       "k": "BRENT",
-      "v": 90.59,
+      "v": 90.28,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "WTI",
-      "v": 81.36,
+      "v": 81.15,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     },
     {
       "k": "GOLD",
-      "v": 3607.42,
+      "v": 3624.47,
       "u": null,
-      "as_of": "21:46"
+      "as_of": "22:44"
     }
   ],
   "sources": "AP, TradingEconomics, InvestingLive, StockTitan, BEA, Census, SIFMA",
   "source_log": [
+    {
+      "item": "Breaking Wed Dec 23 21:39 GMT (3:39 PM CST): US and China agree to extend trade truce 6 months until July 10, 2027 (Bessent & Greer statement); keeps tariffs low, eases export curbs incl. rare earths (Associated Press / KVUE)",
+      "url": "https://www.kvue.com/article/news/nation-world/us-china-trade-truce-extended-six-months/507-9a7f4f9d-d8de-4dc4-9777-94732ae997df"
+    },
+    {
+      "item": "China keeps pledge to boost US farm purchases while tariffs stay paused under 6-month truce extension (Bloomberg / Farm Progress)",
+      "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
+    },
+    {
+      "item": "Live Wed Dec 23 ~22:44 GMT yields, FX, equities & commodities: UST 2Y 4.87% (+0.9bp), 10Y 5.02% (-0.7bp), 30Y 5.41% (-0.7bp), 10Y TIPS 2.85%, Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.34 (+0.22%), EUR 1.0673, GBP 1.2754, JPY 161.77, AUD 0.6501, US500 7,386.07 (+0.93%), NVDA $140.81 (+4.36%), ANT $152.91 (+10.92%), Brent $90.28 (-3.85%), WTI $81.15 (-3.79%), Gold $3,624.47 (+0.72%), Copper +1.02%, Soybeans +1.34% (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "Wed Dec 23 US Cash Close: S&P 500 7,378.44 (+60.37, +0.8%), Dow 50,106.46 (+325.23, +0.7%), Nasdaq Composite 25,028.96 (+282.98, +1.1%), Russell 2000 2,688.78 (+11.91, +0.5%) (AP / News Channel Nebraska)",
       "url": "https://rivercountry.newschannelnebraska.com/story/370538838/how-major-us-stock-indexes-fared-wednesday-12232026"
@@ -292,10 +304,6 @@
     {
       "item": "Wed Dec 23 CBOE VIX close: 15.73 (-9.34% vs 17.35 prior close) (Google Finance / INDEXCBOE)",
       "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
-    },
-    {
-      "item": "Wed Dec 23 ~21:46 GMT yields, FX, equities & commodities: UST 2Y 4.87% (+1.4bp), 10Y 5.03% (+0.6bp), 30Y 5.43% (+0.9bp), 10Y TIPS 2.85%, Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.36 (+0.24%), EUR 1.0673, GBP 1.2749, JPY 161.83, AUD 0.6501, NVDA $138.80 (+2.86%), ANT $152.43 (+10.57%), Brent $90.59 (-3.52%), WTI $81.36 (-3.53%), EU Gas 66.63 (-4.94%), Gold $3,607.42 (+0.24%), DAX +1.79%, FTSE +0.95%, CAC +1.30%; Jan +25bp 85%, Mar 61% (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "Calendar Dec 23-24: JP Services PPI Nov (cons 4.0% vs 4.2% prior), BoJ Gov Ueda speech Thu 15:00 JST (post-1.50% 7-2 hike), Fed Gov Cook speech Thu 14:30 GMT / 09:30 EST, Tokyo Dec Core CPI 3.2%e (2.9%p), ex-food&energy 2.5%e, JP Unemp 2.4%e; US MBA 30Y Mortgage 7.3% (Trading Economics Calendar & InvestingLive)",
@@ -324,10 +332,6 @@
     {
       "item": "EIA Weekly Petroleum Status Report: crude oil +0.8M bbl (vs -0.8M est), gasoline +0.9M, distillates +1.7M (RTTNews / Nasdaq)",
       "url": "https://www.nasdaq.com/articles/us-crude-oil-inventories-unexpectedly-edge-modestly-higher-0"
-    },
-    {
-      "item": "FOMC Minutes Dec 8-9 scheduled Wed Dec 30 19:00 GMT / 14:00 EST (Heron Atlas)",
-      "url": "https://heronatlas.com/en/calendar/"
     }
   ]
 }
