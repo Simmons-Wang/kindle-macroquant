@@ -1,28 +1,29 @@
 {
   "session": "THU 24 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-24T18:08:00Z",
+  "generated_utc": "2026-12-24T19:11:00Z",
   "summary": {
-    "regime": "US equities close higher on Christmas Eve: Dow 50,539 (+0.9%), SPX 7,431 (+0.7%), NDX 25,155 (+0.5%), VIX 15.06 (-4.0%); BTC $49.8k (+6.0%); UST 10Y 5.03%, DXY 106.11, Brent $90.5.",
-    "alert": "NEXT: 19:00/14:00 SIFMA US Bonds Early Close · 23:30/18:30 Tokyo CPI (Dec) & JP Jobs"
+    "regime": "US bonds & equities shut for Christmas: Dow 50,539 (+0.9%, +1.9% wk), SPX 7,431 (+0.7%), NDX 25,187 (+0.6%), VIX 15.06; UST 10Y closes 5.03%, 2s10s +16bp; BTC fades $49.8k to $48.4k (+2.9%).",
+    "alert": "NEXT: 23:30/18:30 Tokyo CPI (Dec) & JP Jobs · Fri Dec 25 Global Xmas Shut"
   },
   "review": {
-    "date": "Thu 24 Dec · as of 18:08 GMT",
+    "date": "Thu 24 Dec · as of 19:11 GMT",
     "rows": [
+      {
+        "when": "19:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US bonds shut; BTC fades $49.8k",
+        "result": "SIFMA close: UST 2Y 4.87%, 10Y 5.03% (+1bp), 30Y 5.43%, Real 2.86%",
+        "impact": "BTC pulls back from $49.8k peak to $48.4k (+2.9%) pre-Fri ~$10b Deribit expiry ($300m liq); DXY 106.11, Brent $90.5"
+      },
       {
         "when": "18:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US early close: Dow >50.5k",
-        "result": "Dow 50,539 (+0.9%), SPX 7,431 (+0.7%), NDX 25,155 (+0.5%); VIX 15.06 (-4.0%)",
-        "impact": "NYSE/Nasdaq shut for Xmas; BTC $49.8k (+6.0%) pre-$10.5b Fri expiry; ANT +4.7%, NVDA +1.5%, XIFR +97%"
-      },
-      {
-        "when": "14:05",
-        "cat": "RISK",
-        "event": "EU shut at highs; NatGas -3.8%",
-        "result": "CAC +0.5% (4m hi), FTSE +0.3% (2w hi), IBEX +0.4%; EU/UK closed",
-        "impact": "Brent pares to $90.5 (-0.2%), EU Gas €65.3 (-1.9%), US NatGas -3.8% (Dec low); UST 10Y 5.03%, Real 2.86%, DXY 106.11"
+        "event": "US Xmas close: Dow +1.9% wk",
+        "result": "Dow 50,539 (+0.9%), SPX 7,431 (+0.7%, +1.8% wk), NDX 25,187 (+0.6%)",
+        "impact": "VIX drops to 15.06 (-4.0%); EU/UK closed at highs (CAC +0.5%, FTSE +0.3%); US NatGas -3.8% (Dec low), Gold $3,632"
       },
       {
         "when": "12:50",
@@ -30,7 +31,7 @@
         "imp": "H",
         "event": "Trump hits Fed; MATCH veto 66%",
         "result": "Trump calls Fed hikes \"biggest problem\"; MATCH Act veto odds jump 66%",
-        "impact": "Fed offices shut today (no Cook speech); Jan +25bp hike 85% priced; Gold $3,632 (+0.2%), USD/JPY 161.98"
+        "impact": "Fed offices shut today (no Cook speech); Jan +25bp hike 85% priced; 30Y US mortgage climbs to 7.21%; USD/JPY 161.98"
       },
       {
         "when": "12:30",
@@ -64,13 +65,6 @@
       "tag": "Today",
       "rows": [
         {
-          "ldn": "19:00",
-          "ny": "14:00",
-          "cat": "RISK",
-          "event": "SIFMA US Bonds early close",
-          "notes": "US Treasuries & fixed income close 14:00 ET; US/EU/UK eq closed"
-        },
-        {
           "ldn": "23:30",
           "ny": "18:30",
           "cat": "ECO",
@@ -88,7 +82,7 @@
           "ny": "",
           "cat": "RISK",
           "event": "Christmas: US/UK/EU/JP shut",
-          "notes": "Global markets closed (NYSE/SIFMA); no US overnight equity session"
+          "notes": "Global markets closed (NYSE/SIFMA); ~$10b BTC/ETH options expiry 08:00 LDN"
         }
       ]
     },
@@ -145,15 +139,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.04 · Bund 3.26 (18:08)"
+      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.04 · Bund 3.26 (close)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0704 (+0.3%) · GBP 1.2796 (+0.3%) · JPY 161.98 (+0.1%) · CNY 6.681 (-0.4%) (18:08)"
+      "v": "EUR 1.0704 (+0.3%) · GBP 1.2796 (+0.3%) · JPY 161.98 (+0.1%) · CNY 6.681 (-0.4%) (19:11)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (+0.7%) · DXY 106.11 · Brent 90.51 · Gold 3,632 (18:08)"
+      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (+0.7%) · BTC 48.4k (+2.9%) · Brent 90.51 · Gold 3,632"
     }
   ],
   "levels_data": [
@@ -161,79 +155,79 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "19:00 close"
     },
     {
       "k": "UST10Y",
       "v": 5.03,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "19:00 close"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "19:00 close"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "18:08"
+      "as_of": "19:00 close"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.86,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "19:00 close"
     },
     {
       "k": "GILT10Y",
       "v": 5.04,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "close"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "close"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "18:08"
+      "as_of": "close"
     },
     {
       "k": "DXY",
       "v": 106.11,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "EURUSD",
       "v": 1.0704,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "GBPUSD",
       "v": 1.2796,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "USDJPY",
       "v": 161.98,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "AUDUSD",
       "v": 0.6519,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "VIX",
@@ -243,7 +237,7 @@
     },
     {
       "k": "SPX",
-      "v": 7430.81,
+      "v": 7430.93,
       "u": null,
       "as_of": "18:00 close"
     },
@@ -251,46 +245,46 @@
       "k": "BRENT",
       "v": 90.51,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "WTI",
       "v": 80.9,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     },
     {
       "k": "GOLD",
       "v": 3632.23,
       "u": null,
-      "as_of": "18:08"
+      "as_of": "19:11"
     }
   ],
-  "sources": "Google Finance, TradingEconomics, StockTitan, Newsquawk, BoJ",
+  "sources": "AP, Kiplinger, TradingEconomics, Economic Times, Google Finance, BoJ",
   "source_log": [
     {
-      "item": "US Thu Dec 24 13:00 ET / 18:00 GMT Christmas Eve early close: Dow 50,539.15 (+0.86%), S&P 500 7,430.81 (+0.71%), Nasdaq Composite 25,155.22 (+0.50%), CBOE VIX 15.06 (-3.95%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
+      "item": "Official US Thu Dec 24 Christmas Eve close: S&P 500 7,430.93 (+52.49, +0.71%, +1.8% wk), Dow 50,539.15 (+432.69, +0.86%, +1.9% wk), Nasdaq Composite 25,187.15 (+158.19, +0.63%, +1.2% wk) (AP / Kiplinger)",
+      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
     },
     {
-      "item": "Dow Jones Industrial Average Dec 24 close 50,539.15 (+0.86%, high 50,554.51) & CBOE VIX 15.06 (-3.95%, low 14.88) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/.DJI:INDEXDJX"
+      "item": "AP Dec 24 exact index points: S&P 500 7,430.93 (+52.49), Dow 50,539.15 (+432.69), Nasdaq +158.19 (AP / KVUE)",
+      "url": "https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-thursday-12242026/616-739dbb9f-38ff-456a-ba37-4b0e4d2be40c"
     },
     {
-      "item": "Live Thu Dec 24 18:08 GMT yields, FX, equities, crypto & commodities: BTC $49,755 (+5.96%), ETH $1,581 (+3.74%), ANT +4.69%, NVDA +1.45%; UST 2Y 4.87%, 10Y 5.03%, 30Y 5.43%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.11 (-0.24%), EUR 1.0704, GBP 1.2796, JPY 161.98, AUD 0.6519, CNY 6.6807; Brent $90.51 (-0.15%), WTI $80.90 (-0.48%), US NatGas $3.41 (-3.79%), EU Gas €65.27 (-1.86%), Gold $3,632.23 (+0.21%) (Trading Economics)",
+      "item": "SIFMA Dec 24 14:00 ET / 19:00 GMT US bond close & FX/commodities: UST 2Y 4.87%, 10Y 5.03% (+1bp), 30Y 5.43%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.11, EUR 1.0704, GBP 1.2796, JPY 161.98, CNY 6.6807; Brent $90.51, WTI $80.90, US NatGas $3.41 (-3.79%), Gold $3,632.23 (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "US Thu Dec 24 session movers: XIFR +96.73% (Ares $11 buyout), CMRC +26.77%, LIS +17.20%, WYFI -9.38%, rare earths rebound (StockTitan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      "item": "Bitcoin Dec 24 live tape: peaked $49,804 (17:40 GMT) before pulling back to $48,398 (+2.93%) at 19:10 GMT ahead of Fri ~$10b Deribit options expiry & ~$300m 24h liquidations (Economic Times / CurrencyResult)",
+      "url": "https://m.economictimes.com/world/business/why-are-crypto-prices-rising-today-bitcoin-btc-usd-nears-50000-xrp-ethereum-eth-usd-and-zcash-surges-amid-300-million-in-crypto-liquidations-ahead-of-christmas-10-billion-options-expiry/articleshow/137023320.cms"
     },
     {
-      "item": "Crypto options expiry ~$10.5bn scheduled Fri Dec 25 08:00 GMT (BTC/ETH) (Capital Street FX)",
-      "url": "https://www.capitalstreetfx.com/market-analysis/daily-markets-report-24-dec-2026/"
+      "item": "CBOE VIX Dec 24 close 15.06 (-3.95%) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/VIX:INDEXCBOE"
     },
     {
-      "item": "Federal Reserve Board December 2026 calendar: Federal government offices closed Thu Dec 24; no Cook speech Dec 24 (Federal Reserve)",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "item": "US 30-year mortgage rate climbs to 7.21% as 10Y stays above 5% (InvestingLive / AP)",
+      "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/"
     },
     {
       "item": "US Stock Preview Dec 24: Trump may veto MATCH Act (Jan 1 deadline), market-implied veto probability rises to 66% (Futunn / Reuters)",
@@ -309,7 +303,7 @@
       "url": "https://eualive.net/u-s-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/"
     },
     {
-      "item": "Calendar Thu Dec 24 - Fri Jan 1: SIFMA US bonds 14:00 ET early close, Tokyo Dec CPI (core ex-fresh 3.2%e, ex-f&e 2.5%e, JP unemp 2.4%e), Christmas & New Year's holiday schedules (Trading Economics & SIFMA)",
+      "item": "Calendar Thu Dec 24 - Fri Jan 1: Tokyo Dec CPI (core ex-fresh 3.2%e, ex-f&e 2.5%e, JP unemp 2.4%e), Christmas & New Year's holiday schedules (Trading Economics & SIFMA)",
       "url": "https://tradingeconomics.com/calendar"
     },
     {
