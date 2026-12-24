@@ -1,28 +1,28 @@
 {
   "session": "THU 24 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-24T16:22:00Z",
+  "generated_utc": "2026-12-24T17:26:00Z",
   "summary": {
-    "regime": "US Santa rally accelerates pre-18:00 close: SPY +0.6%, QQQ +0.7%, IWM +0.5% (ANT +3.7%, NVDA +1.4%); BTC jumps +4.1% ($49.1k), VIX 15.23 (-2.9%); Brent $90.0, EU Gas -3.9%, UST 10Y 5.03%.",
+    "regime": "US rally broadens into 18:00 early close: SPX 7,430 (+0.7%), NDX +0.8%, Dow +0.9%; BTC nears $50k ($49.8k, +6.0%), VIX 15.23 (-2.9%); UST 10Y 5.03%, DXY 106.11 (-0.2%), Brent $90.5.",
     "alert": "NEXT: 18:00/13:00 US Eq Early Close · 19:00/14:00 SIFMA Bonds · 23:30 Tokyo CPI"
   },
   "review": {
-    "date": "Thu 24 Dec · as of 16:22 GMT",
+    "date": "Thu 24 Dec · as of 17:26 GMT",
     "rows": [
       {
-        "when": "16:20",
+        "when": "17:25",
         "cat": "RISK",
         "imp": "H",
-        "event": "US extends gains; BTC $49.1k",
-        "result": "SPY +0.6%, QQQ +0.7%, IWM +0.5% (RSP +0.5%); BTC +4.1% ($49.1k)",
-        "impact": "ANT +3.7%, ORCL +2.0%, NVDA +1.4%, MSTR +5.1%, XIFR +96% (Ares $11); rare earths slide (USAR -4.2%, MP -3.4%); VIX 15.23"
+        "event": "US pre-close rally; BTC $49.8k",
+        "result": "SPX 7,430 (+0.7%), SPY +0.8%, QQQ +0.8%, RSP +0.9%; BTC +6.0% ($49.8k)",
+        "impact": "ANT +4.7%, ORCL +1.8%, NVDA +1.5%; rare earths rebound (MP -0.1%, USAR -0.3%); XIFR +97%, CMRC +27%; VIX 15.23"
       },
       {
         "when": "14:05",
         "cat": "RISK",
-        "event": "EU shut at highs; EU Gas -3.9%",
+        "event": "EU shut at highs; NatGas -3.8%",
         "result": "CAC +0.5% (4m hi), FTSE +0.3% (2w hi), IBEX +0.4%; EU/UK closed",
-        "impact": "Brent $90.0 (-0.7%), EU Gas €63.9 (-3.9%, 6w slide); UST 10Y 5.03%, 30Y 5.43%, Real 2.85%, DXY 106.18 (-0.2%)"
+        "impact": "Brent pares to $90.5 (-0.2%), EU Gas €65.3 (-1.9%), US NatGas -3.8% (Dec low); UST 10Y 5.03%, Real 2.86%, DXY 106.11"
       },
       {
         "when": "12:50",
@@ -30,7 +30,7 @@
         "imp": "H",
         "event": "Trump hits Fed; MATCH veto 66%",
         "result": "Trump calls Fed hikes \"biggest problem\"; MATCH Act veto odds jump 66%",
-        "impact": "Fed offices shut today (no Cook speech); Jan +25bp hike 85% priced; Gold $3,643 (+0.5%), USD/JPY 161.97"
+        "impact": "Fed offices shut today (no Cook speech); Jan +25bp hike 85% priced; Gold $3,632 (+0.2%), USD/JPY 161.98"
       },
       {
         "when": "12:30",
@@ -38,7 +38,7 @@
         "imp": "H",
         "event": "Houthi Aramco claims; Hormuz",
         "result": "Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9/USV (11 mined/2d)",
-        "impact": "Oil stays soft (Brent $90.0, WTI $80.6) as Trump rules out immediate Iran strike; LME Cu >$12k (Los Bronces)"
+        "impact": "Oil stays soft (Brent $90.5, WTI $80.9) as Trump rules out immediate Iran strike; LME Cu >$12k (Los Bronces)"
       },
       {
         "when": "06:00",
@@ -54,7 +54,7 @@
         "imp": "H",
         "event": "US-China truce ext to Jul '27",
         "result": "6m truce to Jul 10 (Bessent/Greer); Busan deal excludes chip bill",
-        "impact": "USD/CNY 6.686 (-0.3%, 1w high), Asia up (ASX +0.7%, HSI +0.3%), US500 7,387 (+0.1%), Gold $3,639"
+        "impact": "USD/CNY 6.681 (-0.4%, 1w high), Asia up (ASX +0.7%, HSI +0.3%), US500 7,387 (+0.1%), Gold $3,639"
       }
     ]
   },
@@ -146,15 +146,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · Gilt 5.04 · Bund 3.26 (16:21)"
+      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.86 · Gilt 5.04 · Bund 3.26 (17:26)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0697 (+0.2%) · GBP 1.2783 (+0.2%) · JPY 161.97 (+0.1%) · CNY 6.683 (-0.4%) (16:21)"
+      "v": "EUR 1.0704 (+0.3%) · GBP 1.2796 (+0.3%) · JPY 161.98 (+0.1%) · CNY 6.681 (-0.4%) (17:26)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.23 (-2.9%) · SPY +0.6% · QQQ +0.7% · DXY 106.18 · Brent 90.01 · Gold 3,643"
+      "v": "VIX 15.23 (-2.9%) · SPX 7,430 (+0.7%) · DXY 106.11 · Brent 90.51 · Gold 3,632 (17:26)"
     }
   ],
   "levels_data": [
@@ -162,124 +162,128 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "UST10Y",
       "v": 5.03,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.85,
+      "v": 2.86,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "GILT10Y",
       "v": 5.04,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "DXY",
-      "v": 106.18,
+      "v": 106.11,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "EURUSD",
-      "v": 1.0697,
+      "v": 1.0704,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2783,
+      "v": 1.2796,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "USDJPY",
-      "v": 161.97,
+      "v": 161.98,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6518,
+      "v": 0.6519,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "VIX",
       "v": 15.23,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "SPX",
-      "v": 7404.29,
+      "v": 7429.87,
       "u": null,
-      "as_of": "early trade"
+      "as_of": "17:26"
     },
     {
       "k": "BRENT",
-      "v": 90.01,
+      "v": 90.51,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "WTI",
-      "v": 80.61,
+      "v": 80.9,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     },
     {
       "k": "GOLD",
-      "v": 3643.42,
+      "v": 3632.23,
       "u": null,
-      "as_of": "16:21"
+      "as_of": "17:26"
     }
   ],
-  "sources": "StockTitan, Reuters, Google Finance, TradingEconomics, Newsquawk, BoJ",
+  "sources": "TradingEconomics, StockTitan, Motley Fool, Google Finance, Newsquawk, BoJ",
   "source_log": [
     {
-      "item": "US Thu Dec 24 live session: SPY +0.59%, QQQ +0.73%, IWM +0.46%, RSP +0.49%; ANT +3.71%, ORCL +2.03%, NVDA +1.40%; BTC ~$49,090 (+4.1%), MSTR +5.13%; XIFR +95.92% on Ares $11/unit cash buyout; rare earths USAR -4.21%, MP -3.41% (StockTitan / CNBC)",
+      "item": "Live Thu Dec 24 17:26 GMT yields, FX, equities, crypto & commodities: US500 7,429.87 (+0.70%), ANT +4.69%, ORCL +1.77%, NVDA +1.45%, BTC $49,755 (+5.96%), ETH $1,581 (+3.74%); UST 2Y 4.87%, 10Y 5.03% (5.033%), 30Y 5.43%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.11 (-0.24%), EUR 1.0704, GBP 1.2796, JPY 161.98, AUD 0.6519, CNY 6.6807; Brent $90.51 (-0.15%), WTI $80.90 (-0.48%), US NatGas $3.41 (-3.79%), EU Gas €65.27 (-1.86%), Gold $3,632.23 (+0.21%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "US Thu Dec 24 live session (11:33 ET): SPY +0.80%, QQQ +0.84%, RSP +0.87%, IWM +0.76%; rare earths recover (MP -0.12%, USAR -0.34%, CRML -6.60%); XIFR +96.73% (Ares $11 buyout), CMRC +26.77% (Haveli $4.15 buyout), LIS +17.20%, WYFI -9.38% (StockTitan)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
     },
     {
-      "item": "Live Thu Dec 24 CBOE VIX 15.23 (-2.87%) & early S&P 500 7,404.29 (+0.35%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/VIX:INDEXCBOE"
+      "item": "US midday Dec 24 (11:31 ET): S&P 500 7,436 (+0.78%), Nasdaq 25,251 (+0.89%), Dow 50,544 (+0.87%) (Motley Fool)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
     },
     {
-      "item": "Live Thu Dec 24 16:21 GMT yields, FX, EU closes & commodities: CAC 40 8,394 (+0.46% 4m hi), FTSE 100 10,944 (+0.33% 2w hi), IBEX 19,544 (+0.41%); UST 2Y 4.87%, 10Y 5.03% (5.029%), 30Y 5.43%, 10Y TIPS 2.85%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.18 (-0.17%), EUR 1.0697, GBP 1.2783, JPY 161.97, AUD 0.6518, CNY 6.6825; Brent $90.01 (-0.71%), WTI $80.61 (-0.83%), EU Gas €63.93/MWh (-3.87%), Gold $3,643.42 (+0.52%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+      "item": "Live Thu Dec 24 CBOE VIX 15.23 (-2.87%) & S&P 500 7,426.62 (high 7,436.59) (Google Finance)",
+      "url": "https://www.google.com/finance/quote/VIX:INDEXCBOE"
     },
     {
       "item": "Federal Reserve Board December 2026 calendar: Federal government offices closed Thu Dec 24; no Cook speech Dec 24 (Federal Reserve)",
