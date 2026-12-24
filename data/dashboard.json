@@ -1,14 +1,21 @@
 {
   "session": "THU 24 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-24T06:54:00Z",
+  "edition": "LIVE",
+  "generated_utc": "2026-12-24T08:49:00Z",
   "summary": {
-    "regime": "US-China 6m truce to Jul 10 lifts Asia (Nikkei +0.7%, CNY 6.69) & US fut (+0.1%); Ueda gives no hike timing; Brent slips <$90 ($89.9), Gold $3,639, UST 10Y 5.02%, DXY 106.21.",
-    "alert": "NEXT: 14:30/09:30 Fed Cook · 18:00/13:00 US Early Close · 23:30/18:30 Tokyo CPI"
+    "regime": "Thin Christmas Eve risk-on after US-China 6m truce: Nikkei +0.9%, CAC +0.5%, Gold +0.8% ($3,653), BTC +1.6% ($47.7k); Brent <$90 ($89.8), USD/JPY nears 162 (161.90) post-Ueda, UST 10Y 5.02%.",
+    "alert": "NEXT: 12:30 UK Close · 14:30/09:30 Fed Cook · 18:00/13:00 US Early Close"
   },
   "review": {
-    "date": "Thu 24 Dec · Overnight & Wed Close",
+    "date": "Thu 24 Dec · as of 08:48 GMT",
     "rows": [
+      {
+        "when": "08:45",
+        "cat": "RISK",
+        "event": "EU Xmas Eve up; Gold $3,653",
+        "result": "Thin EU open higher (CAC +0.5%, IBEX +0.6%; DE/CH/IT shut); Asia up",
+        "impact": "Nikkei +0.9%, ASX +0.7%; Gold $3,653 (+0.8%), Copper +1.0%, BTC $47.7k (+1.6%); USD/JPY 161.90, Brent $89.8"
+      },
       {
         "when": "06:00",
         "cat": "CB",
@@ -47,14 +54,6 @@
         "event": "US New Home Sales plunge 562k",
         "result": "-11.1% m/m to 562k (4y low) vs 650ke; Oct rev 701k->632k; 10.1m sup",
         "impact": "UST 2Y 4.86%, 10Y 5.02%, 2s10s +16bp; EIA crude +0.8M bbl (vs -0.8Me) adds to oil slide"
-      },
-      {
-        "when": "Wed 13:30",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "US PCE hot (3.4%); Claims 181k",
-        "result": "Core PCE 3.4% y/y (3.3%e), Hdl 3.8%; GDP 4.3%; Claims 181k; Dur -1.6%",
-        "impact": "Jan +25bp Fed hike 85% (up from 83%), Mar 61%; UST 10Y Real 2.84%, DXY 106.21 (-0.1%)"
       }
     ]
   },
@@ -153,15 +152,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.42 · 2s10s +16bp · Real 2.84 · Gilt 5.06 · Bund 3.26 (06:53)"
+      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.41 · 2s10s +16bp · Real 2.84 · Gilt 5.06 · Bund 3.26 (08:48)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0688 (+0.1%) · GBP 1.2774 (+0.2%) · JPY 161.77 (-0.0%) · CNY 6.686 (-0.3%) (06:53)"
+      "v": "EUR 1.0687 (+0.1%) · GBP 1.2770 (+0.1%) · JPY 161.90 (+0.1%) · CNY 6.685 (-0.4%) (08:48)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.73 (Wed) · US500 7,387 (+0.1%) · DXY 106.21 · Brent 89.87 (-0.9%) · Gold 3,639"
+      "v": "VIX 15.73 (Wed) · US500 7,386 (+0.1%) · DXY 106.24 · Brent 89.84 (-0.9%) · Gold 3,653"
     }
   ],
   "levels_data": [
@@ -169,79 +168,79 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "UST30Y",
-      "v": 5.42,
+      "v": 5.41,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.84,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "GILT10Y",
       "v": 5.06,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "DXY",
-      "v": 106.21,
+      "v": 106.24,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "EURUSD",
-      "v": 1.0688,
+      "v": 1.0687,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2774,
+      "v": 1.277,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "USDJPY",
-      "v": 161.77,
+      "v": 161.9,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6523,
+      "v": 0.6515,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "VIX",
@@ -251,31 +250,35 @@
     },
     {
       "k": "SPX",
-      "v": 7387.31,
+      "v": 7385.58,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "BRENT",
-      "v": 89.87,
+      "v": 89.84,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "WTI",
-      "v": 80.86,
+      "v": 80.8,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     },
     {
       "k": "GOLD",
-      "v": 3638.66,
+      "v": 3652.7,
       "u": null,
-      "as_of": "06:53"
+      "as_of": "08:48"
     }
   ],
   "sources": "BoJ, TradingEconomics, InvestingLive, AP, Bloomberg, BEA, SIFMA",
   "source_log": [
+    {
+      "item": "Live Thu Dec 24 08:48 GMT yields, FX, EU/Asia indices & commodities: UST 2Y 4.86%, 10Y 5.02%, 30Y 5.41%, 10Y TIPS 2.84%, Gilt 10Y 5.06%, Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.24 (-0.11%), EUR 1.0687, GBP 1.2770, JPY 161.90 (+0.05%), AUD 0.6515, CNY 6.6848 (-0.36%), US500 7,386 (+0.10%), CAC +0.47%, IBEX +0.57%, Nikkei 60,720 (+0.87%), ASX +0.65%, Gold $3,652.70 (+0.78%), Copper +0.95%, Brent $89.84 (-0.90%), WTI $80.80 (-0.60%), BTC $47,716 (+1.62%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "BoJ Gov Ueda speech at Keidanren in Tokyo (Thu Dec 24 06:00 GMT / 15:00 JST): stopped short of signaling next hike timing; named global AI boom key factor for neutral rate, inflation & hike pace (BoJ / Bloomberg / Emergent)",
       "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
@@ -287,10 +290,6 @@
     {
       "item": "Japan Nov Services PPI (Wed Dec 23 23:50 GMT): 3.7% y/y (3m low) vs 4.0% est, 4.2% prior; ocean freight drove >50% of slowdown, labour-intensive services rose to 2.8% from 2.7%; Asia FX/oil wrap (InvestingLive)",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
-    },
-    {
-      "item": "Live Thu Dec 24 06:53 GMT yields, FX, indices & commodities: UST 2Y 4.86%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.84%, Gilt 10Y 5.06%, Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.21 (-0.13%), EUR 1.0688, GBP 1.2774, JPY 161.77, AUD 0.6523, CNY 6.6865 (-0.34%), US500 7,387 (+0.12%), Nikkei 60,613 (+0.69%), ASX +0.65%, HSI +0.28%, Brent $89.87 (-0.86%), WTI $80.86 (-0.53%), Gold $3,638.66 (+0.39%); Jan +25bp 85% (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "US-China 6m trade truce extension to Jul 10, 2027 (Bessent/Greer); senior US official clarifies Busan truce does not cover chip export controls (EUalive / Reuters / AP)",
