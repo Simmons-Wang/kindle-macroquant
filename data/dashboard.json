@@ -1,29 +1,36 @@
 {
   "session": "THU 24 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-24T12:54:00Z",
+  "generated_utc": "2026-12-24T14:10:00Z",
   "summary": {
-    "regime": "UK shut (+0.3%, 6d gain); US futs up (ES +0.2%, NQ +0.3%) pre-14:30 Fed Cook after Trump criticizes Fed hikes. Brent $90.7 on Houthi Aramco claims & Hormuz mines; Gold $3,655, UST 10Y 5.03%.",
+    "regime": "EU closes at highs (CAC +0.5% 4m hi, FTSE +0.3% 2w hi) into 14:30 US open & Fed Cook: US500 +0.2%, BTC +3.5% ($48.6k); Brent $90.0 (-0.7%), EU Gas -3.9% (€63.9), UST 10Y 5.03%, 30Y 5.43%.",
     "alert": "NEXT: 14:30/09:30 US Open & Fed Cook · 18:00/13:00 US Eq Close · 19:00 Bonds"
   },
   "review": {
-    "date": "Thu 24 Dec · as of 12:54 GMT",
+    "date": "Thu 24 Dec · as of 14:10 GMT",
     "rows": [
+      {
+        "when": "14:05",
+        "cat": "RISK",
+        "event": "EU shut at highs; BTC $48.6k",
+        "result": "CAC +0.5% (4m hi), FTSE +0.3% (2w hi); US500 7,394 (+0.2%) pre-open",
+        "impact": "BTC +3.5% ($48.6k), EU Gas -3.9% (€63.9), Brent $90.0 (-0.7%); UST 30Y 5.43%, Real 2.85%, DXY 106.18 (-0.2%)"
+      },
       {
         "when": "12:50",
         "cat": "CB",
         "imp": "H",
-        "event": "Trump hits Fed hikes; Cuba",
-        "result": "Trump: Fed hikes \"biggest problem\", not China; WSJ: Cuba policy review",
-        "impact": "Pre-14:30 Fed Cook & US open (ES +0.2%, NQ +0.3%); UST 10Y 5.03%, DXY 106.27, Gold $3,655, BTC $48.3k"
+        "event": "Trump hits Fed; MATCH veto 66%",
+        "result": "Trump calls Fed hikes \"biggest problem\"; MATCH Act veto odds jump 66%",
+        "impact": "Pre-14:30 Fed Cook & US open (13:00 ET close); Jan +25bp hike 85% priced; Gold $3,643 (+0.5%), USD/JPY 161.97"
       },
       {
         "when": "12:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "Houthi Aramco claims; UK shut",
-        "result": "Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9/USV; UK closed",
-        "impact": "Brent $90.66 (+0.0%), EU Gas €64.6 (-2.9%); FTSE shut +0.3% (10,941, 6d gain), LME Cu >$12k (Los Bronces halt)"
+        "event": "Houthi Aramco claims; Hormuz",
+        "result": "Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9/USV (11 mined/2d)",
+        "impact": "Oil stays soft (Brent $90.0, WTI $80.6) as Trump rules out immediate Iran strike; LME Cu >$12k (Los Bronces)"
       },
       {
         "when": "06:00",
@@ -47,14 +54,6 @@
         "event": "US-China truce ext to Jul '27",
         "result": "6m truce to Jul 10 (Bessent/Greer); Busan deal excludes chip bill",
         "impact": "USD/CNY 6.686 (-0.3%, 1w high), Asia up (ASX +0.7%, HSI +0.3%), US500 7,387 (+0.1%), Gold $3,639"
-      },
-      {
-        "when": "Wed 21:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US close: Dow >50k, IXIC >25k",
-        "result": "SPX 7,378 (+0.8%), Dow 50,106 (+0.7%), IXIC 25,029 (+1.1%), R2K +0.5%",
-        "impact": "VIX 15.73 (-9.3%), NVDA +4.4% ($140.8), ANT +10.9%; Brent breaks <$90 ($89.9, -0.9% O/N)"
       }
     ]
   },
@@ -76,7 +75,7 @@
           "cat": "RISK",
           "imp": "H",
           "event": "Christmas Eve early closes",
-          "notes": "US eq 13:00 ET/18:00 LDN, bonds 14:00 ET (SIFMA); UK closed 12:30; DE/CH/IT shut"
+          "notes": "US eq 13:00 ET/18:00 LDN, bonds 14:00 ET (SIFMA); EU/UK closed"
         },
         {
           "ldn": "23:30",
@@ -153,15 +152,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.42 · 2s10s +16bp · Real 2.84 · Gilt 5.03 · Bund 3.26 (12:53)"
+      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · Gilt 5.04 · Bund 3.26 (14:09)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0687 (+0.1%) · GBP 1.2770 (+0.1%) · JPY 161.98 (+0.1%) · CNY 6.683 (-0.4%) (12:53)"
+      "v": "EUR 1.0697 (+0.2%) · GBP 1.2783 (+0.2%) · JPY 161.97 (+0.1%) · CNY 6.683 (-0.4%) (14:09)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.73 (Wed) · US500 7,390 (+0.2%) · DXY 106.27 · Brent 90.66 (+0.0%) · Gold 3,655"
+      "v": "VIX 15.73 (Wed) · US500 7,394 (+0.2%) · DXY 106.18 · Brent 90.01 (-0.7%) · Gold 3,643"
     }
   ],
   "levels_data": [
@@ -169,79 +168,79 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "UST10Y",
       "v": 5.03,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "UST30Y",
-      "v": 5.42,
+      "v": 5.43,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.84,
+      "v": 2.85,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "GILT10Y",
-      "v": 5.03,
+      "v": 5.04,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "DXY",
-      "v": 106.27,
+      "v": 106.18,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "EURUSD",
-      "v": 1.0687,
+      "v": 1.0697,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "GBPUSD",
-      "v": 1.277,
+      "v": 1.2783,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "USDJPY",
-      "v": 161.98,
+      "v": 161.97,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6516,
+      "v": 0.6518,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "VIX",
@@ -251,42 +250,46 @@
     },
     {
       "k": "SPX",
-      "v": 7389.54,
+      "v": 7393.5,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "BRENT",
-      "v": 90.66,
+      "v": 90.01,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "WTI",
-      "v": 81.09,
+      "v": 80.61,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     },
     {
       "k": "GOLD",
-      "v": 3655.43,
+      "v": 3643.42,
       "u": null,
-      "as_of": "12:53"
+      "as_of": "14:09"
     }
   ],
-  "sources": "Newsquawk, TradingEconomics, BoJ, WSJ, AP, InvestingLive, SIFMA",
+  "sources": "TradingEconomics, Newsquawk, Reuters, BoJ, InvestingLive, SIFMA",
   "source_log": [
     {
-      "item": "US Market Open Dec 24 brief: Trump criticizes Fed rate hikes as biggest problem (not China); WSJ reports Cuba policy options under review; Houthis claim incidents at Saudi Aramco Shaybah gas facility, Yanbu refinery & Riyadh power station; IRGC downs US MQ-9 drone & USV; UK early close 12:30 GMT; US futures ES +0.2%, NQ +0.3%, RTY +0.2%; LME Copper >$12,000/t after Anglo American suspends Los Bronces mine 15 days (Newsquawk / WSJ)",
-      "url": "https://www.newsquawk.com/daily/5922-us-market-open-us-futures-a-touch-firmer-after-us-china-truce-extension-crude-pares-losses-early-closes-for-christmas-eve"
-    },
-    {
-      "item": "Live Thu Dec 24 12:53 GMT yields, FX, indices & energy: UST 2Y 4.87%, 10Y 5.03% (5.025%), 30Y 5.42%, 10Y TIPS 2.84%, Gilt 10Y 5.03% (5.033%), Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.27 (-0.09%), EUR 1.0687, GBP 1.2770, JPY 161.98 (+0.10%), AUD 0.6516, CNY 6.6835 (-0.38%), US500 7,389.54 (+0.15%), FTSE 10,941 (+0.31%), CAC 8,386 (+0.36%), Brent $90.66 (+0.01%), WTI $81.09 (-0.25%), EU Gas €64.55/MWh (-2.94%), BTC $48,317 (+2.90%) (Trading Economics)",
+      "item": "Live Thu Dec 24 14:09 GMT yields, FX, EU closes & commodities: CAC 40 closes at 4m high 8,394 (+0.46%), FTSE 100 closes at 2w high 10,944 (+0.33%), IBEX 19,544 (+0.41%); US500 7,393.50 (+0.20%); UST 2Y 4.87%, 10Y 5.03% (5.029%), 30Y 5.43%, 10Y TIPS 2.85%, Gilt 10Y 5.04% (5.036%), Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.18 (-0.17%), EUR 1.0697 (+0.19%), GBP 1.2783 (+0.22%), JPY 161.97 (+0.10%), AUD 0.6518, CNY 6.6825 (-0.39%); Brent $90.01 (-0.71%), WTI $80.61 (-0.83%), EU Gas €63.93/MWh (-3.87%), Gold $3,643.42 (+0.52%), Silver $42.67 (+1.35%), Copper $5.47 (+1.04%), BTC $48,611 (+3.52%) (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Live Thu Dec 24 precious metals: Gold $3,655.43 (+0.85%), Silver $42.62 (+1.24%), Platinum $1,383.40 (+2.98%), Copper $5.45 (+0.75%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/commodity/gold"
+      "item": "US Stock Preview Dec 24: Trump may veto MATCH Act / Export Control Modernization Act of 2026 (Jan 1 deadline), market-implied veto probability rises to 66%; crypto stocks rally premarket (Futunn / Reuters)",
+      "url": "https://news.futunn.com/en/post/1008243172/us-stock-preview-midday-trading-on-christmas-eve-sees-slight"
+    },
+    {
+      "item": "Oil steadies lower as Trump eases Iran strike fears despite Middle East tanker/energy incidents (Reuters / Investing.com)",
+      "url": "https://au.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-4853116"
+    },
+    {
+      "item": "US Market Open Dec 24 brief: Trump criticizes Fed rate hikes as biggest problem; Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9 & USV; LME Copper >$12k (Newsquawk)",
+      "url": "https://www.newsquawk.com/daily/5922-us-market-open-us-futures-a-touch-firmer-after-us-china-truce-extension-crude-pares-losses-early-closes-for-christmas-eve"
     },
     {
       "item": "BoJ Gov Ueda speech at Keidanren in Tokyo (Thu Dec 24 06:00 GMT / 15:00 JST): stopped short of signaling next hike timing; named global AI boom key factor for neutral rate, inflation & hike pace (BoJ / Bloomberg)",
@@ -301,20 +304,12 @@
       "url": "https://eualive.net/u-s-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/"
     },
     {
-      "item": "Wed Dec 23 US Cash Close: S&P 500 7,378.44 (+0.8%), Dow 50,106.46 (+0.7%), Nasdaq Composite 25,028.96 (+1.1%), Russell 2000 2,688.78 (+0.5%) (AP / News Channel Nebraska)",
-      "url": "https://rivercountry.newschannelnebraska.com/story/370538838/how-major-us-stock-indexes-fared-wednesday-12232026"
-    },
-    {
       "item": "Wed Dec 23 CBOE VIX close: 15.73 (-9.34% vs 17.35) (Google Finance / INDEXCBOE)",
       "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
     },
     {
       "item": "Calendar Thu Dec 24 - Fri Jan 1: Fed Cook speech 14:30 GMT / 09:30 EST, Tokyo Dec CPI (core ex-fresh 3.2%e, ex-f&e 2.5%e, JP unemp 2.4%e), Christmas & New Year's holiday schedules (Trading Economics & SIFMA)",
       "url": "https://tradingeconomics.com/calendar"
-    },
-    {
-      "item": "Christmas Eve & New Year's holiday hours: US stocks close 13:00 ET Thu Dec 24, bonds 14:00 ET (SIFMA); UK closes 12:30 GMT; closed Fri Dec 25 & Fri Jan 1 (Admiral Markets / SIFMA)",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
     },
     {
       "item": "FOMC Minutes Dec 8-9 scheduled Wed Dec 30 19:00 GMT / 14:00 EST (Heron Atlas)",
