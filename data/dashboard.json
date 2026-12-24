@@ -1,90 +1,68 @@
 {
   "session": "THU 24 DEC 2026",
-  "edition": "LIVE",
-  "generated_utc": "2026-12-23T22:45:00Z",
+  "edition": "AM",
+  "generated_utc": "2026-12-24T06:54:00Z",
   "summary": {
-    "regime": "US-China extend trade truce 6m to Jul 10, 2027 (Bessent/Greer), boosting risk-on after SPX +0.8%, Dow >50k, IXIC >25k & VIX 15.73; Brent -3.9% ($90.3), Gold $3,624, UST 10Y 5.02%, DXY 106.34.",
-    "alert": "NEXT: 23:50/18:50 JP SPPI · Thu 06:00/01:00 BoJ Ueda · 18:00/13:00 US Early Close"
+    "regime": "US-China 6m truce to Jul 10 lifts Asia (Nikkei +0.7%, CNY 6.69) & US fut (+0.1%); Ueda gives no hike timing; Brent slips <$90 ($89.9), Gold $3,639, UST 10Y 5.02%, DXY 106.21.",
+    "alert": "NEXT: 14:30/09:30 Fed Cook · 18:00/13:00 US Early Close · 23:30/18:30 Tokyo CPI"
   },
   "review": {
-    "date": "Wed 23 Dec · as of 22:44 GMT",
+    "date": "Thu 24 Dec · Overnight & Wed Close",
     "rows": [
       {
-        "when": "21:39",
+        "when": "06:00",
+        "cat": "CB",
+        "imp": "H",
+        "event": "BoJ Ueda: no hike signal; AI",
+        "result": "Keidanren: no next-hike timing; AI boom key for neutral rate & pace",
+        "impact": "USD/JPY steady 161.77 (-0.0%), JGB 10Y 2.73%, Nikkei 60,613 (+0.7%) at 06:53"
+      },
+      {
+        "when": "23:50",
+        "cat": "ECO",
+        "event": "JP Services PPI misses 3.7%",
+        "result": "Nov SPPI 3.7% y/y (3m low) vs 4.0%e, 4.2%p; labour-heavy up 2.8%",
+        "impact": "Ocean freight drove >50% of miss; core labour services firming keeps BoJ bias alive"
+      },
+      {
+        "when": "Wed 21:39",
         "cat": "RISK",
         "imp": "H",
         "event": "US-China truce ext to Jul '27",
-        "result": "Bessent/Greer: 6m truce ext to Jul 10; tariffs low, rare-earth eased",
-        "impact": "US500 7,386 (+0.9%), NVDA +4.4%, Gold $3,624 (+0.7%), Soy +1.3%, Brent $90.3 (-3.9%); UST 10Y 5.02% at 22:44"
+        "result": "6m truce to Jul 10 (Bessent/Greer); Busan deal excludes chip bill",
+        "impact": "USD/CNY 6.686 (-0.3%, 1w high), Asia up (ASX +0.7%, HSI +0.3%), US500 7,387 (+0.1%), Gold $3,639"
       },
       {
-        "when": "21:00",
+        "when": "Wed 21:00",
         "cat": "RISK",
         "imp": "H",
         "event": "US close: Dow >50k, IXIC >25k",
         "result": "SPX 7,378 (+0.8%), Dow 50,106 (+0.7%), IXIC 25,029 (+1.1%), R2K +0.5%",
-        "impact": "VIX 15.73 (-9.3%), NVDA +2.9%, ANT +10.6%; Brent -3.5% ($90.6), Gold $3,607 (+0.2%); UST 10Y 5.03%, DXY 106.36"
+        "impact": "VIX 15.73 (-9.3%), NVDA +4.4% ($140.8), ANT +10.9%; Brent breaks <$90 ($89.9, -0.9% O/N)"
       },
       {
-        "when": "15:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "EIA crude +0.8M; EU closes up",
-        "result": "EIA crude +0.8M vs -0.8Me; gas +0.9M, dist +1.7M; EU stocks rally",
-        "impact": "WTI $81.4 (-3.5%), Brent $90.6 (-3.5%), EU Gas -4.9%; DAX +1.8%, FTSE +1.0%, CAC +1.3%; Bund 3.25% (+2.5bp)"
-      },
-      {
-        "when": "15:00",
+        "when": "Wed 15:00",
         "cat": "ECO",
         "imp": "H",
         "event": "US New Home Sales plunge 562k",
         "result": "-11.1% m/m to 562k (4y low) vs 650ke; Oct rev 701k->632k; 10.1m sup",
-        "impact": "UST 2Y 4.87% (+1.4bp), 10Y 5.03% (+0.6bp), 2s10s +16bp; housing hit by 7.3% MBA 30Y mortgage rate"
+        "impact": "UST 2Y 4.86%, 10Y 5.02%, 2s10s +16bp; EIA crude +0.8M bbl (vs -0.8Me) adds to oil slide"
       },
       {
-        "when": "13:30",
+        "when": "Wed 13:30",
         "cat": "ECO",
         "imp": "H",
         "event": "US PCE hot (3.4%); Claims 181k",
         "result": "Core PCE 3.4% y/y (3.3%e), Hdl 3.8%; GDP 4.3%; Claims 181k; Dur -1.6%",
-        "impact": "Jan +25bp Fed hike 85%, Mar 61%; UST 10Y TIPS Real 2.85% (+1bp), DXY 106.36 (+0.24%); real spending rebounds"
-      },
-      {
-        "when": "13:20",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "China mulls rare-earth ban",
-        "result": "Reuters: Beijing weighs rare-earth ban on chip bill; Trump warns veto",
-        "impact": "Rare-earth miners soar (CRML +37%, USAR +21%, MP +10% intraday); Trump: only shield Blackwell/elite chips"
+        "impact": "Jan +25bp Fed hike 85% (up from 83%), Mar 61%; UST 10Y Real 2.84%, DXY 106.21 (-0.1%)"
       }
     ]
   },
   "board": [
     {
-      "date": "Wed, Dec 23",
-      "tag": "Tonight",
-      "rows": [
-        {
-          "ldn": "23:50",
-          "ny": "18:50",
-          "cat": "ECO",
-          "event": "Japan Services PPI (Nov)",
-          "notes": "Thu 08:50 JST; cons 4.0% y/y vs 4.2% prior; BoJ wage-inflation gauge"
-        }
-      ]
-    },
-    {
       "date": "Thu, Dec 24",
-      "tag": "Next Session",
+      "tag": "Today",
       "rows": [
-        {
-          "ldn": "06:00",
-          "ny": "01:00",
-          "cat": "CB",
-          "imp": "H",
-          "event": "BoJ Gov Ueda Speech",
-          "notes": "15:00 JST; post-1.50% hike (7-2); JPY intervention risk >162 if dovish"
-        },
         {
           "ldn": "14:30",
           "ny": "09:30",
@@ -96,6 +74,7 @@
           "ldn": "18:00",
           "ny": "13:00",
           "cat": "RISK",
+          "imp": "H",
           "event": "Christmas Eve early closes",
           "notes": "US eq 13:00 ET/18:00 LDN, bonds 14:00 ET (SIFMA); UK 12:30; DE/CH/IT shut"
         },
@@ -117,7 +96,19 @@
           "ny": "",
           "cat": "RISK",
           "event": "Christmas: US/UK/EU/JP shut",
-          "notes": "Global markets closed (NYSE/SIFMA); UK also shut Mon Dec 28 (Boxing Day)"
+          "notes": "Global markets closed (NYSE/SIFMA); no US overnight equity session"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Dec 28",
+      "rows": [
+        {
+          "ldn": "All day",
+          "ny": "",
+          "cat": "RISK",
+          "event": "UK Boxing Day (sub): LSE shut",
+          "notes": "UK markets closed; US equities & bonds reopen on regular hours"
         }
       ]
     },
@@ -162,176 +153,168 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.02 · 30Y 5.41 · 2s10s +15bp · Real 2.85 · Gilt 5.05 · Bund 3.25 (22:44)"
+      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.42 · 2s10s +16bp · Real 2.84 · Gilt 5.06 · Bund 3.26 (06:53)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0673 (-0.3%) · GBP 1.2754 (-0.3%) · JPY 161.77 (+0.1%) · AUD 0.6501 (-0.0%) (22:44)"
+      "v": "EUR 1.0688 (+0.1%) · GBP 1.2774 (+0.2%) · JPY 161.77 (-0.0%) · CNY 6.686 (-0.3%) (06:53)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.73 (-9.3%) · SPX 7,378 (+0.8%) · Dow 50,106 · Brent 90.28 (-3.9%) · Gold 3,624"
+      "v": "VIX 15.73 (Wed) · US500 7,387 (+0.1%) · DXY 106.21 · Brent 89.87 (-0.9%) · Gold 3,639"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.87,
+      "v": 4.86,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "UST30Y",
-      "v": 5.41,
+      "v": 5.42,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "UST2S10S",
-      "v": 15,
+      "v": 16,
       "u": "bp",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.85,
+      "v": 2.84,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "GILT10Y",
-      "v": 5.05,
+      "v": 5.06,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "BUND10Y",
-      "v": 3.25,
+      "v": 3.26,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "DXY",
-      "v": 106.34,
+      "v": 106.21,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "EURUSD",
-      "v": 1.0673,
+      "v": 1.0688,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2754,
+      "v": 1.2774,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "USDJPY",
       "v": 161.77,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6501,
+      "v": 0.6523,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "VIX",
       "v": 15.73,
       "u": null,
-      "as_of": "Close"
+      "as_of": "Wed close"
     },
     {
       "k": "SPX",
-      "v": 7378.44,
+      "v": 7387.31,
       "u": null,
-      "as_of": "Close"
+      "as_of": "06:53"
     },
     {
       "k": "BRENT",
-      "v": 90.28,
+      "v": 89.87,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "WTI",
-      "v": 81.15,
+      "v": 80.86,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     },
     {
       "k": "GOLD",
-      "v": 3624.47,
+      "v": 3638.66,
       "u": null,
-      "as_of": "22:44"
+      "as_of": "06:53"
     }
   ],
-  "sources": "AP, TradingEconomics, InvestingLive, StockTitan, BEA, Census, SIFMA",
+  "sources": "BoJ, TradingEconomics, InvestingLive, AP, Bloomberg, BEA, SIFMA",
   "source_log": [
     {
-      "item": "Breaking Wed Dec 23 21:39 GMT (3:39 PM CST): US and China agree to extend trade truce 6 months until July 10, 2027 (Bessent & Greer statement); keeps tariffs low, eases export curbs incl. rare earths (Associated Press / KVUE)",
-      "url": "https://www.kvue.com/article/news/nation-world/us-china-trade-truce-extended-six-months/507-9a7f4f9d-d8de-4dc4-9777-94732ae997df"
+      "item": "BoJ Gov Ueda speech at Keidanren in Tokyo (Thu Dec 24 06:00 GMT / 15:00 JST): stopped short of signaling next hike timing; named global AI boom key factor for neutral rate, inflation & hike pace (BoJ / Bloomberg / Emergent)",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
     },
     {
-      "item": "China keeps pledge to boost US farm purchases while tariffs stay paused under 6-month truce extension (Bloomberg / Farm Progress)",
-      "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
+      "item": "BoJ Ueda AI & rate-hike timing coverage (Emergent / Bloomberg)",
+      "url": "https://emergent.sh/news/boj-ueda-ai-key-factor-rate-hike-timing"
     },
     {
-      "item": "Live Wed Dec 23 ~22:44 GMT yields, FX, equities & commodities: UST 2Y 4.87% (+0.9bp), 10Y 5.02% (-0.7bp), 30Y 5.41% (-0.7bp), 10Y TIPS 2.85%, Gilt 10Y 5.05%, Bund 10Y 3.25%, JGB 10Y 2.73%, DXY 106.34 (+0.22%), EUR 1.0673, GBP 1.2754, JPY 161.77, AUD 0.6501, US500 7,386.07 (+0.93%), NVDA $140.81 (+4.36%), ANT $152.91 (+10.92%), Brent $90.28 (-3.85%), WTI $81.15 (-3.79%), Gold $3,624.47 (+0.72%), Copper +1.02%, Soybeans +1.34% (Trading Economics)",
+      "item": "Japan Nov Services PPI (Wed Dec 23 23:50 GMT): 3.7% y/y (3m low) vs 4.0% est, 4.2% prior; ocean freight drove >50% of slowdown, labour-intensive services rose to 2.8% from 2.7%; Asia FX/oil wrap (InvestingLive)",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
+    },
+    {
+      "item": "Live Thu Dec 24 06:53 GMT yields, FX, indices & commodities: UST 2Y 4.86%, 10Y 5.02%, 30Y 5.42%, 10Y TIPS 2.84%, Gilt 10Y 5.06%, Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.21 (-0.13%), EUR 1.0688, GBP 1.2774, JPY 161.77, AUD 0.6523, CNY 6.6865 (-0.34%), US500 7,387 (+0.12%), Nikkei 60,613 (+0.69%), ASX +0.65%, HSI +0.28%, Brent $89.87 (-0.86%), WTI $80.86 (-0.53%), Gold $3,638.66 (+0.39%); Jan +25bp 85% (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Wed Dec 23 US Cash Close: S&P 500 7,378.44 (+60.37, +0.8%), Dow 50,106.46 (+325.23, +0.7%), Nasdaq Composite 25,028.96 (+282.98, +1.1%), Russell 2000 2,688.78 (+11.91, +0.5%) (AP / News Channel Nebraska)",
+      "item": "US-China 6m trade truce extension to Jul 10, 2027 (Bessent/Greer); senior US official clarifies Busan truce does not cover chip export controls (EUalive / Reuters / AP)",
+      "url": "https://eualive.net/u-s-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/"
+    },
+    {
+      "item": "Wed Dec 23 US Cash Close: S&P 500 7,378.44 (+0.8%), Dow 50,106.46 (+0.7%), Nasdaq Composite 25,028.96 (+1.1%), Russell 2000 2,688.78 (+0.5%) (AP / News Channel Nebraska)",
       "url": "https://rivercountry.newschannelnebraska.com/story/370538838/how-major-us-stock-indexes-fared-wednesday-12232026"
     },
     {
-      "item": "Wed Dec 23 CBOE VIX close: 15.73 (-9.34% vs 17.35 prior close) (Google Finance / INDEXCBOE)",
+      "item": "Wed Dec 23 CBOE VIX close: 15.73 (-9.34% vs 17.35) (Google Finance / INDEXCBOE)",
       "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
     },
     {
-      "item": "Calendar Dec 23-24: JP Services PPI Nov (cons 4.0% vs 4.2% prior), BoJ Gov Ueda speech Thu 15:00 JST (post-1.50% 7-2 hike), Fed Gov Cook speech Thu 14:30 GMT / 09:30 EST, Tokyo Dec Core CPI 3.2%e (2.9%p), ex-food&energy 2.5%e, JP Unemp 2.4%e; US MBA 30Y Mortgage 7.3% (Trading Economics Calendar & InvestingLive)",
-      "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
-    },
-    {
-      "item": "Trading Economics Economic Calendar: Fed Cook speech Thu Dec 24, Tokyo CPI ex-food&energy 2.5%e, Japan Unemployment 2.4%e, MBA 30Y mortgage rate 7.3%",
+      "item": "Calendar Thu Dec 24 - Fri Jan 1: Fed Cook speech 14:30 GMT / 09:30 EST, Tokyo Dec CPI (core ex-fresh 3.2%e, ex-f&e 2.5%e, JP unemp 2.4%e), Christmas & New Year's holiday schedules (Trading Economics & Settlement Insight / SIFMA)",
       "url": "https://tradingeconomics.com/calendar"
     },
     {
-      "item": "Christmas Eve & New Year's holiday hours: NYSE/Nasdaq close 13:00 ET Thu Dec 24, SIFMA bonds 14:00 ET; closed Fri Dec 25 & Fri Jan 1; Thu Dec 31 regular stocks, bonds 14:00 ET (Settlement Insight / SIFMA)",
+      "item": "Christmas Eve & New Year's holiday hours: US stocks close 13:00 ET Thu Dec 24, bonds 14:00 ET (SIFMA); closed Fri Dec 25 & Fri Jan 1 (Settlement Insight)",
       "url": "https://settlementinsight.com/is-the-stock-market-open-on-christmas-eve"
     },
     {
-      "item": "Trump signals veto on chip export controls, warns of trade war: 'We should only be shielding the Blackwell, and future elite chips. Sell them everything else.' (Denver Gazette)",
-      "url": "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
-    },
-    {
-      "item": "Wed Dec 23 intraday rare earth & tech rally (CRML +36.9%, USAR +21.2%, MP +10.2%), Nov Core PCE 3.4% y/y (3.3%e), Hdl 3.8%, Q3 GDP 4.3%, Durable Goods -1.6%, New Home Sales 562k (-11.1% m/m) (StockTitan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
-    },
-    {
-      "item": "US New Home Sales Nov 2026 (CB26-205): 562k SAAR (-11.1% m/m, -25.8% y/y) vs 650k est; Oct rev 701k->632k; 10.1 months supply (US Census Bureau / HUD)",
-      "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf"
-    },
-    {
-      "item": "EIA Weekly Petroleum Status Report: crude oil +0.8M bbl (vs -0.8M est), gasoline +0.9M, distillates +1.7M (RTTNews / Nasdaq)",
-      "url": "https://www.nasdaq.com/articles/us-crude-oil-inventories-unexpectedly-edge-modestly-higher-0"
+      "item": "FOMC Minutes Dec 8-9 scheduled Wed Dec 30 19:00 GMT / 14:00 EST (Heron Atlas)",
+      "url": "https://heronatlas.com/en/calendar/"
     }
   ]
 }
