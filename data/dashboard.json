@@ -1,28 +1,28 @@
 {
   "session": "THU 24 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-24T10:26:00Z",
+  "generated_utc": "2026-12-24T11:33:00Z",
   "summary": {
-    "regime": "Thin Xmas Eve risk-on: STOXX +1.3%, FTSE +0.4%, US futs +0.2% on US-China 6m truce & RU-UA ceasefire; Brent <$90 ($89.8) despite Hormuz mines; Gold $3,653, USD/JPY 161.90, UST 10Y 5.02%.",
+    "regime": "Thin Xmas Eve risk-on pre-12:30 UK close: FTSE +0.3%, US500 +0.2%, BTC +2.9% ($48.3k); Brent >$90 ($90.7) on IRGC USV strike, EU Gas -2.9% (€64.6), USD/JPY 161.98, UST 10Y 5.03%.",
     "alert": "NEXT: 12:30 UK Close · 14:30/09:30 Fed Cook · 18:00/13:00 US Early Close"
   },
   "review": {
-    "date": "Thu 24 Dec · as of 10:26 GMT",
+    "date": "Thu 24 Dec · as of 11:33 GMT",
     "rows": [
       {
-        "when": "10:25",
-        "cat": "RISK",
-        "event": "EU Xmas Eve: STOXX +1.3%",
-        "result": "STOXX +1.3% (658.7, 1m high); FTSE +0.4%, CAC +0.2%; DE/CH/IT shut",
-        "impact": "US futs up (SPX +0.2%, Dow +0.3%); Gold $3,653 (+0.8%), BTC $47.7k (+1.6%), USD/JPY 161.90, UST 10Y 5.02%"
-      },
-      {
-        "when": "09:30",
+        "when": "11:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "Hormuz mines & RU-UA truce",
-        "result": "RU-UA Xmas truce live; Saudi downs missile; 4 tankers hit in Hormuz",
-        "impact": "Brent <$90 ($89.8, -0.9%), EU Gas €66.4/MWh as Trump rules out immediate Iran strike; chip-bill veto odds rise"
+        "event": "Brent >$90; Hormuz & EU Gas",
+        "result": "IRGC downs US USV (11 ships mined/2d); Kremlin confirms 3 UA truces",
+        "impact": "Brent rebounds to $90.66 (WTI $81.1); EU Gas -2.9% (€64.6, 6w slide) on US $45bn LNG push; USD/JPY 161.98"
+      },
+      {
+        "when": "11:25",
+        "cat": "RISK",
+        "event": "Pre-close EU up; BTC $48.3k",
+        "result": "FTSE +0.3% (6d streak) pre-12:30 close, CAC +0.4%; US500 7,390 (+0.2%)",
+        "impact": "UST 10Y 5.03% (2Y 4.87%, Gilt 5.03%); BTC +2.9% ($48.3k), Gold $3,646 (+0.6%), USD/JPY tests 162 (161.98)"
       },
       {
         "when": "06:00",
@@ -152,95 +152,95 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.02 · 30Y 5.41 · 2s10s +16bp · Real 2.84 · Gilt 5.06 · Bund 3.26 (10:26)"
+      "v": "UST 2Y 4.87 · 10Y 5.03 · 30Y 5.42 · 2s10s +16bp · Real 2.84 · Gilt 5.03 · Bund 3.26 (11:33)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0687 (+0.1%) · GBP 1.2770 (+0.1%) · JPY 161.90 (+0.1%) · CNY 6.685 (-0.4%) (10:26)"
+      "v": "EUR 1.0687 (+0.1%) · GBP 1.2770 (+0.1%) · JPY 161.98 (+0.1%) · CNY 6.683 (-0.4%) (11:33)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.73 (Wed) · US500 7,386 (+0.1%) · DXY 106.24 · Brent 89.84 (-0.9%) · Gold 3,653"
+      "v": "VIX 15.73 (Wed) · US500 7,390 (+0.2%) · DXY 106.27 · Brent 90.66 (+0.0%) · Gold 3,646"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.86,
+      "v": 4.87,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "UST10Y",
-      "v": 5.02,
+      "v": 5.03,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "UST30Y",
-      "v": 5.41,
+      "v": 5.42,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.84,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "GILT10Y",
-      "v": 5.06,
+      "v": 5.03,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "BUND10Y",
       "v": 3.26,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "DXY",
-      "v": 106.24,
+      "v": 106.27,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "EURUSD",
       "v": 1.0687,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "GBPUSD",
       "v": 1.277,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "USDJPY",
-      "v": 161.9,
+      "v": 161.98,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6515,
+      "v": 0.6516,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "VIX",
@@ -250,50 +250,46 @@
     },
     {
       "k": "SPX",
-      "v": 7385.58,
+      "v": 7389.54,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "BRENT",
-      "v": 89.84,
+      "v": 90.66,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "WTI",
-      "v": 80.8,
+      "v": 81.09,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     },
     {
       "k": "GOLD",
-      "v": 3652.7,
+      "v": 3646.4,
       "u": null,
-      "as_of": "10:26"
+      "as_of": "11:33"
     }
   ],
-  "sources": "BoJ, TradingEconomics, AP, Nasdaq, Anadolu, InvestingLive, SIFMA",
+  "sources": "BoJ, TradingEconomics, Newsquawk, Euronext, AP, InvestingLive, SIFMA",
   "source_log": [
     {
-      "item": "Live Thu Dec 24 10:26 GMT yields, FX & commodities: UST 2Y 4.86%, 10Y 5.02% (5.016%), 30Y 5.41%, 10Y TIPS 2.84%, Gilt 10Y 5.06%, Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.24 (-0.11%), EUR 1.0687, GBP 1.2770, JPY 161.90 (+0.05%), AUD 0.6515, CNY 6.6848 (-0.36%), US500 7,385.58 (+0.10%), Gold $3,652.70 (+0.78%), Brent $89.84 (-0.90%), WTI $80.80 (-0.60%), EU Gas €66.43/MWh (-0.11%), BTC $47,716 (+1.62%) (Trading Economics)",
+      "item": "Live Thu Dec 24 11:33 GMT yields, FX, indices & commodities: UST 2Y 4.87%, 10Y 5.03% (5.025%), 30Y 5.42%, 10Y TIPS 2.84%, Gilt 10Y 5.03% (5.033%), Bund 10Y 3.26%, JGB 10Y 2.73%, DXY 106.27 (-0.09%), EUR 1.0687, GBP 1.2770, JPY 161.98 (+0.10%), AUD 0.6516, CNY 6.6835 (-0.38%), US500 7,389.54 (+0.15%), FTSE 10,941 (+0.31%), CAC 8,386 (+0.36%), Gold $3,646.40 (+0.61%), Brent $90.66 (+0.01%), WTI $81.09 (-0.25%), EU Gas €64.55/MWh (-2.94%, 6w losing streak), BTC $48,317 (+2.90%) (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Europe Christmas Eve rally: pan-European STOXX 600 +1.3% to 658.69 (near 1m high); CAC 40 +0.2% (Nasdaq)",
-      "url": "https://www.nasdaq.com/articles/european-shares-climb-thin-trading-christmas-eve"
+      "item": "Dec 24 breaking geopolitical & energy headlines: IRGC reports destroying US unmanned marine vessel in Strait of Hormuz; Iran army says 11 ships hit mines in past 2 days; Kremlin confirms 3 ceasefires agreed with Ukraine; US targets $45bn LNG sales to Europe over 13y ahead of EU Russian LNG ban (Newsquawk / FT)",
+      "url": "https://www.newsquawk.com/headlines"
     },
     {
-      "item": "Thu Dec 24 global markets: FTSE 100 +0.4% to 10,945.13, CAC 40 +0.2% to 8,373.40, Nikkei +0.7% to 60,615.39, S&P 500 futures +0.2%, Dow futures +0.3% (AP News)",
-      "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
+      "item": "FTSE 100 on track for 6th consecutive daily gain and set to end 2-week losing streak ahead of 12:30 GMT Christmas Eve early close (Euronext / Reuters)",
+      "url": "https://live.euronext.com/en/financial-news/ftse-100-set-end-two-week-losing-streak-miners-banks-gain"
     },
     {
-      "item": "Dec 24 geopolitical roundup: Russia-Ukraine Christmas ceasefire enters effect (two more for New Year & Orthodox Christmas); Saudi-led coalition intercepts Houthi ballistic missile in Eastern Province; Iran reports 4 tankers caught fire after hitting sea mines near Strait of Hormuz; Trump warns Iran (Anadolu Agency)",
-      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
-    },
-    {
-      "item": "Dec 24 oil pullback & Trump ruling out immediate Iran strike; chip export bill veto signal lifts semis (CaixaBank Research / Business Standard / Reuters)",
-      "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/24-december-2026"
+      "item": "Santa Rally on track: S&P 500 futures +0.21%, STOXX 600 +1.25%, FTSE +0.34% before lunch, BTC $48,247 (Fortune)",
+      "url": "https://fortune.com/2026/12/24/santa-rally-remains-on-track-as-china-trade-truce-boosts-stocks-globally/"
     },
     {
       "item": "BoJ Gov Ueda speech at Keidanren in Tokyo (Thu Dec 24 06:00 GMT / 15:00 JST): stopped short of signaling next hike timing; named global AI boom key factor for neutral rate, inflation & hike pace (BoJ / Bloomberg)",
