@@ -1,29 +1,29 @@
 {
   "session": "MON 28 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-25T08:55:00Z",
+  "generated_utc": "2026-12-25T09:52:00Z",
   "summary": {
-    "regime": "US/UK/EU shut for Xmas; Hormuz mine incident & Iran FM ties reopening to war end; Nikkei -1.0% (<60k) on record ¥151.7T FY27 budget & 3.1% Tokyo CPI; BTC steady $49.6k post-$9.5b expiry.",
-    "alert": "FRI DEC 25 XMAS SHUT · Hormuz Oil Risk for Mon Open · Mon LSE Shut, US Reopens"
+    "regime": "US/UK/EU shut for Xmas; BTC breaks >$50k ($50.3k, +2.3%) post-$9.5b Deribit expiry; Hormuz crossings -41% w/w as US/Iran clash on mine claims; Nikkei -1.0% (<60k) on record ¥151.7T budget.",
+    "alert": "FRI DEC 25 XMAS SHUT · BTC >$50k Post-Exp · Hormuz Oil Risk · Mon US Reopens"
   },
   "review": {
-    "date": "Fri 25 Dec · as of 08:55 GMT",
+    "date": "Fri 25 Dec · as of 09:52 GMT",
     "rows": [
       {
-        "when": "08:00",
+        "when": "09:50",
         "cat": "RISK",
         "imp": "H",
-        "event": "Deribit $9.5b BTC exp clears",
-        "result": "195k BTC (~$9.5b) expired; >95% calls OTM ($60k max pain); no cascade",
-        "impact": "Post-expiry tape calm: BTC $49.6k (+0.7%), ETH $1,570 (+0.5%), SOL $61.5 (+0.4%) at 08:55; cash markets shut"
+        "event": "BTC >$50k post-$9.5b expiry",
+        "result": "BTC rallies to $50,289 (+2.3%) after 08:00 $9.5b Deribit exp clears",
+        "impact": "195k BTC options (>95% calls OTM) settled cleanly; ETH $1,570 (+0.5%), SOL $61.5 (+0.4%); cash markets shut"
       },
       {
         "when": "07:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "Hormuz tanker mine; Iran warns",
-        "result": "UKMTO flags tanker incident 19nm NE Khasab; Iran ties Hormuz to war end",
-        "impact": "Iran claims 2 tankers hit mines; Yemen says 325+ Houthis killed; oil shut (Brent $90.8, WTI $80.9)—Mon open risk"
+        "event": "Hormuz crossings -41%; US/Iran",
+        "result": "Bessent calls Iran mine claims lies (Iran claims 14 hit); UKMTO 3 alerts",
+        "impact": "Hormuz weekly transits drop -41% to 126 (Kpler); Iran ties reopening to war end; oil shut (Brent $90.8)—Mon gap risk"
       },
       {
         "when": "06:30",
@@ -166,15 +166,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.72 (08:55)"
+      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.72 (09:51)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0688 (-0.2%) · GBP 1.2771 (-0.2%) · JPY 161.94 (+0.1%) · CNY 6.683 (+0.0%) (08:55)"
+      "v": "EUR 1.0688 (-0.2%) · GBP 1.2771 (-0.2%) · JPY 161.94 (+0.1%) · CNY 6.683 (+0.0%) (09:51)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.6k (+0.7%) · Brent 90.80 · Gold 3,639"
+      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 50.3k (+2.3%) · Brent 90.80 · Gold 3,639"
     }
   ],
   "levels_data": [
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "DXY",
       "v": 106.17,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "EURUSD",
       "v": 1.0688,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "GBPUSD",
       "v": 1.2771,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "USDJPY",
       "v": 161.94,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "AUDUSD",
       "v": 0.652,
       "u": null,
-      "as_of": "08:55"
+      "as_of": "09:51"
     },
     {
       "k": "VIX",
@@ -287,23 +287,23 @@
       "as_of": "Thu close"
     }
   ],
-  "sources": "TradingEconomics, IndianExpress, CryptoNews, InvestingLive, XM, AP",
+  "sources": "TradingEconomics, SudanTimes, GulfNews, CryptoNews, XM, AP",
   "source_log": [
     {
-      "item": "Dec 25 08:55 GMT live rates, FX, Asia closes & post-expiry crypto: UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.719%; DXY 106.17, EUR 1.0688, GBP 1.2771, JPY 161.94, AUD 0.6520, CNY 6.6829; Nikkei 59,991 (-1.03%, 4th drop), Shanghai 3,558 (-0.72%, 4w low); BTC $49,609 (+0.74%), ETH $1,569.95 (+0.54%), SOL $61.48 (+0.42%) (Trading Economics / BigGo)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "item": "Deribit 08:00 GMT Dec 25 BTC options expiry: 194,871 BTC (~$9.48b, 39% of Deribit OI, $60k max pain, >95% calls OTM) cleared with BTC steady ~$49.6k (CryptoNews / TradingView)",
+      "item": "Dec 25 09:50 GMT live Bitcoin breakout >$50k: $50,289.18 (+2.25% on day) post-08:00 GMT $9.5b Deribit expiry (CurrencyResult / CryptoNews); ETH $1,569.95 (+0.54%), SOL $61.48 (+0.42%) (Trading Economics)",
       "url": "https://cryptonews.net/news/bitcoin/33946366/"
     },
     {
-      "item": "Strait of Hormuz Dec 25 escalation: UKMTO reports tanker security incident 19nm NE of Oman's Khasab; Iran army claims 2 tankers hit mines; Iran FM Araghchi ties Hormuz reopening to halt of US attacks & war end; Yemen army reports 325+ Houthis killed in Taiz (Indian Express)",
-      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-cost-of-tehran-strikes-crisis-strait-of-hormuz-shipping-indian-oil-prices-11020303/"
+      "item": "Dec 25 09:51 GMT live rates, FX & Asia closes: UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.719%; DXY 106.17, EUR 1.0688, GBP 1.2771, JPY 161.94, AUD 0.6520, CNY 6.6829; Nikkei 59,991 (-1.03%), Shanghai 3,558 (-0.72%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "China Shanghai Composite closed down 0.72% at 3,557.74 on Dec 25 (4-week low, 2nd weekly loss) (BigGo / Trading Economics)",
-      "url": "https://finance.biggo.com/news/b676dc61-d760-4c58-b41f-85039094de38"
+      "item": "Strait of Hormuz Dec 25 escalation: US Treasury Sec Bessent calls IRGC mine claims lies as Iran army raises unverified count to 14; Kpler/MarineTraffic show weekly Hormuz crossings plunged -41% to 126 (from 215); UKMTO logged 3 alerts off Oman (Sudan Times / Gulf News / DNE Africa)",
+      "url": "https://thesudantimes.com/international/us-accuses-iran-lying-hormuz-mine-strikes/"
+    },
+    {
+      "item": "Iran FM Araghchi ties reopening Strait of Hormuz to halt of US attacks & war end; Yemen army reports 325+ Houthis killed in Taiz (Indian Express)",
+      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-cost-of-tehran-strikes-crisis-strait-of-hormuz-shipping-indian-oil-prices-11020303/"
     },
     {
       "item": "Tokyo Dec CPI actuals (Thu 23:30 GMT / Fri 08:30 JST): core ex-fresh 3.1% y/y (3.2%e, 2.9%p, 18m high), headline 3.1%, core-core 2.6% (InvestingLive); Japan Nov unemployment 2.5% (2.4%e, 3m high), jobs-to-applicants 1.20 (Trading Economics)",
