@@ -1,88 +1,76 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE",
-  "generated_utc": "2026-12-24T23:20:00Z",
+  "edition": "AM",
+  "generated_utc": "2026-12-25T06:45:00Z",
   "summary": {
-    "regime": "US & EU shut for Christmas after Santa rally: Dow 50,539 (+0.9%, +1.9% wk), SPX 7,431 (+0.7%), VIX 15.06; UST 10Y 5.03% (2s10s +17bp); BTC rebounds to $49.1k (+4.5%), Gold $3,639.",
-    "alert": "23:30/18:30 TOKYO CPI (10m) · Fri Xmas US/UK/EU Shut · 08:00 ~$10b BTC Exp · Mon Reopen"
+    "regime": "US/UK/EU shut for Xmas; Tokyo core CPI hits 3.1% (18m high) & Japan passes record ¥151.7T FY27 budget (Nikkei -0.5%, JPY 161.9); Trump to sign AI chip bill; BTC $49.7k pre-$9.5b expiry.",
+    "alert": "FRI DEC 25 XMAS SHUT · 08:00/03:00 ~$9.5b BTC Exp · Mon Reopen (LSE Shut)"
   },
   "review": {
-    "date": "Thu 24 Dec · as of 23:20 GMT",
+    "date": "Fri 25 Dec · Overnight & Thu Review",
     "rows": [
       {
-        "when": "23:17",
+        "when": "06:40",
         "cat": "RISK",
         "imp": "H",
-        "event": "BTC back >$49k; US bonds shut",
-        "result": "BTC $49.1k (+4.5%), ETH $1,559 (+2.3%); SIFMA close UST 10Y 5.03% (+1bp)",
-        "impact": "Crypto rallies pre-Fri 08:00 ~$10b Deribit expiry (~$300m liq); DXY 106.20, Brent $90.5, Gold $3,639"
+        "event": "BTC nears $50k pre-$9.5b exp",
+        "result": "BTC $49,723 (+1.1%), ETH $1,564; $9.48b Deribit options expire 08:00",
+        "impact": "Max pain $60k (>95% calls OTM); thin Xmas tape raises pin/whipsaw risk while US/UK/EU cash markets shut"
       },
       {
-        "when": "18:00",
+        "when": "05:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US Xmas close: Dow +1.9% wk",
-        "result": "Dow 50,539 (+0.9%), SPX 7,431 (+0.7%, +1.8% wk), NDX 25,187 (+0.6%)",
-        "impact": "VIX drops to 15.06 (-4.0%); EU/UK closed at highs (CAC +0.5%, FTSE +0.3%); US NatGas -3.0% (Dec low), EU Gas -2.6%"
+        "event": "Japan record ¥151.7T FY27 bgt",
+        "result": "Cabinet approves ¥151.7T FY27 budget + ¥14.1T FY26 extra; Asia slips",
+        "impact": "Nikkei -0.5% (60,297), Shanghai -0.4% (3,569), JGB 10Y 2.73%; JPY 161.94 (+0.1%) eyes 5th weekly drop on fiscal worry"
       },
       {
-        "when": "12:50",
-        "cat": "CB",
+        "when": "Thu 23:30",
+        "cat": "ECO",
         "imp": "H",
-        "event": "Trump hits Fed; MATCH veto 66%",
-        "result": "Trump calls Fed hikes \"biggest problem\"; MATCH Act veto odds jump 66%",
-        "impact": "Jan +25bp Fed hike 85% priced; Freddie Mac 30Y US mortgage climbs to 7.21% (+6bp w/w); USD/JPY 161.92"
+        "event": "Tokyo core CPI 3.1%; Jobs 2.5%",
+        "result": "Core ex-fresh 3.1% (3.2%e, 2.9%p, 18m high); core-core 2.6%; unemp 2.5%",
+        "impact": "All 3 CPI gauges >2% BoJ goal keep Mar hike (~50%) live; jobs-to-applicants 1.20 (from 1.19); USD/JPY steady ~161.9"
       },
       {
-        "when": "12:30",
+        "when": "Thu 19:40",
         "cat": "RISK",
         "imp": "H",
-        "event": "Houthi Aramco claims; Hormuz",
-        "result": "Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9/USV (11 mined/2d)",
-        "impact": "Oil stays soft (Brent $90.5, WTI $80.6) as Trump rules out immediate Iran strike; LME Cu >$12k (Los Bronces)"
+        "event": "Trump to sign AI chip bill",
+        "result": "Tells NBC he'll sign bipartisan China AI chip bill despite war warning",
+        "impact": "Reverses 66% veto odds; clouds 6m US-China truce (to Jul 10) & raises China rare-earth retaliation risk; SPX cls 7,431"
       },
       {
-        "when": "06:00",
-        "cat": "CB",
-        "imp": "H",
-        "event": "BoJ Ueda: no hike signal; AI",
-        "result": "Keidanren: no next-hike timing; AI boom key for neutral rate & pace",
-        "impact": "USD/JPY steady 161.77 (-0.0%), JGB 10Y 2.73%, Nikkei 60,613 (+0.7%) at 06:53"
-      },
-      {
-        "when": "Wed 21:39",
+        "when": "Thu 18:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US-China truce ext to Jul '27",
-        "result": "6m truce to Jul 10 (Bessent/Greer); Busan deal excludes chip bill",
-        "impact": "USD/CNY 6.680 (-0.4%, 1w high), Asia up (ASX +0.7%, HSI +0.3%), US500 7,387 (+0.1%), Gold $3,639"
+        "event": "US Xmas close; 100% coal duty",
+        "result": "Dow 50,539 (+0.9%, +1.9% wk), SPX +0.7%, VIX 15.06; UST 10Y 5.03%",
+        "impact": "SIFMA close 2s10s +17bp (Jan Fed +25bp 85%); Trump sets 100% anthracite coal tariff eff. Jan 11 (15% EU/JP, 10% UK)"
+      },
+      {
+        "when": "Thu",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Ukraine Xmas truce strained",
+        "result": "48h truce (Dec 24-26) hit by violations; Kyiv/EU urge 2-wk extension",
+        "impact": "US EUCOM launches monitoring; Brent $90.80 (+0.2%), WTI $80.93 (-0.4%), EU Gas €64.75 (+1.4%), Gold $3,639 (+0.4%)"
       }
     ]
   },
   "board": [
     {
-      "date": "Thu, Dec 24",
-      "tag": "Tonight",
-      "rows": [
-        {
-          "ldn": "23:30",
-          "ny": "18:30",
-          "cat": "ECO",
-          "imp": "H",
-          "event": "Tokyo CPI (Dec) & JP Jobs",
-          "notes": "Fri 08:30 JST; core ex-fresh 3.1%e (2.9%p), core-core 2.6%e; unemp 2.4%e"
-        }
-      ]
-    },
-    {
       "date": "Fri, Dec 25",
+      "tag": "Today",
       "rows": [
         {
-          "ldn": "All day",
-          "ny": "",
+          "ldn": "08:00",
+          "ny": "03:00",
           "cat": "RISK",
-          "event": "Christmas: US/UK/EU shut",
-          "notes": "US/UK/EU markets closed (Tokyo open); ~$10b BTC/ETH options expiry 08:00 LDN"
+          "imp": "H",
+          "event": "Deribit ~$9.5b BTC options exp",
+          "notes": "US/UK/EU markets shut (Xmas); max pain $60k (>95% calls OTM); thin crypto tape"
         }
       ]
     },
@@ -95,7 +83,7 @@
           "ny": "",
           "cat": "RISK",
           "event": "UK Boxing Day (sub): LSE shut",
-          "notes": "UK markets closed; US equities & bonds reopen on regular hours (09:30 ET)"
+          "notes": "UK markets shut; US equities/bonds reopen 09:30 ET; BoJ Dec Opinions (08:50 JST)"
         }
       ]
     },
@@ -108,7 +96,7 @@
           "cat": "CB",
           "imp": "H",
           "event": "FOMC Minutes (Dec 8-9)",
-          "notes": "Fed hiked to 4.00-4.25% (12-0); scrutiny on Jan (+25bp 85%) & 2027 pace"
+          "notes": "Hiked to 4.00-4.25% (12-0); 8 members eyed 3rd 2027 hike; Jan +25bp 85% priced"
         }
       ]
     },
@@ -133,7 +121,7 @@
           "cat": "RISK",
           "imp": "H",
           "event": "New Year's Day; MATCH deadline",
-          "notes": "Global markets shut; Trump Jan 1 veto/sign deadline on US chip export bill"
+          "notes": "Global markets shut; Trump 10-day window on AI chip bill runs to Jan 3 Congress end"
         }
       ]
     },
@@ -146,7 +134,32 @@
           "cat": "ECO",
           "imp": "H",
           "event": "US ISM Manufacturing PMI (Dec)",
-          "notes": "Shifted to Tue after New Year holiday; cons n/v; check on US factory slump"
+          "notes": "Shifted to Tue post-New Year; expected moderation >50 (cons n/v); factory check"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
+      "rows": [
+        {
+          "ldn": "10:00",
+          "ny": "05:00",
+          "cat": "ECO",
+          "imp": "H",
+          "event": "Eurozone Flash CPI (Dec)",
+          "notes": "Headline 3.6%e (3.7%p), core 2.4%e (2.4%p); soft print tests last +25bp ECB hike"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 7",
+      "rows": [
+        {
+          "ldn": "15:00",
+          "ny": "10:00",
+          "cat": "ECO",
+          "event": "US ISM Services PMI (Dec)",
+          "notes": "Expected moderation >50 (cons n/v); US factory orders & JP cash earnings also due"
         }
       ]
     },
@@ -159,7 +172,7 @@
           "cat": "ECO",
           "imp": "H",
           "event": "US Nonfarm Payrolls (Dec)",
-          "notes": "BLS Dec jobs report; cons n/v (Nov unemp 4.0%); decisive for Jan Fed hike"
+          "notes": "+70k e (-6k p), unemp 4.1%e (4.0%p); decisive for Jan Fed hike; UMich prel due"
         }
       ]
     }
@@ -167,15 +180,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · Bund 3.26 (Thu cls)"
+      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.73 (06:43)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0693 (+0.2%) · GBP 1.2761 (+0.1%) · JPY 161.92 (+0.1%) · CNY 6.680 (-0.4%) (23:19)"
+      "v": "EUR 1.0701 (-0.1%) · GBP 1.2777 (-0.1%) · JPY 161.94 (+0.1%) · CNY 6.684 (+0.0%) (06:43)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (+0.7%) · BTC 49.1k (+4.5%) · Brent 90.52 · Gold 3,639"
+      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.7k (+1.1%) · Brent 90.80 · Gold 3,639"
     }
   ],
   "levels_data": [
@@ -225,37 +238,37 @@
       "k": "JGB10Y",
       "v": 2.73,
       "u": "%",
-      "as_of": "Thu close"
+      "as_of": "06:43"
     },
     {
       "k": "DXY",
-      "v": 106.2,
+      "v": 106.15,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "EURUSD",
-      "v": 1.0693,
+      "v": 1.0701,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2761,
+      "v": 1.2777,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "USDJPY",
-      "v": 161.92,
+      "v": 161.94,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6514,
+      "v": 0.6512,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "VIX",
@@ -271,80 +284,72 @@
     },
     {
       "k": "BRENT",
-      "v": 90.52,
+      "v": 90.8,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "WTI",
-      "v": 80.63,
+      "v": 80.93,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     },
     {
       "k": "GOLD",
       "v": 3638.64,
       "u": null,
-      "as_of": "23:19"
+      "as_of": "06:43"
     }
   ],
-  "sources": "AP, Kiplinger, TradingEconomics, MaceNews, Admirals, TradeSider, Scotiabank, BoJ",
+  "sources": "TradingEconomics, InvestingLive, XM, Guardian, WashingtonSun, AP",
   "source_log": [
     {
-      "item": "Live 23:19 GMT FX, rates & commodities: UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.73%; DXY 106.20, EUR 1.0693, GBP 1.2761, JPY 161.92, AUD 0.6514, CNY 6.6798; Brent $90.52, WTI $80.63, US NatGas $3.44 (-3.0%), EU Gas €64.75 (-2.6%), Gold $3,638.64 (Trading Economics)",
+      "item": "Dec 25 06:43 GMT live rates, FX, commodities, equities & crypto: UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Bund 10Y 3.26%, JGB 10Y 2.726%; DXY 106.15, EUR 1.0701, GBP 1.2777, JPY 161.94, AUD 0.6512, CNY 6.6837; Brent $90.80, WTI $80.93, EU Gas €64.75, Gold $3,638.64; Nikkei 60,297 (-0.53%), Shanghai 3,569 (-0.42%), ETH $1,564.47 (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Bitcoin Dec 24 live tape: $49,134 (+4.50%) at 23:17 GMT (ETH $1,558.77 +2.28%) ahead of Fri 08:00 GMT ~$10b Deribit options expiry & ~$300m 24h liquidations (Economic Times / Trading Economics)",
-      "url": "https://m.economictimes.com/world/business/why-are-crypto-prices-rising-today-bitcoin-btc-usd-nears-50000-xrp-ethereum-eth-usd-and-zcash-surges-amid-300-million-in-crypto-liquidations-ahead-of-christmas-10-billion-options-expiry/articleshow/137023320.cms"
+      "item": "Tokyo Dec CPI actuals (Thu 23:30 GMT / Fri 08:30 JST): core ex-fresh 3.1% y/y (3.2%e, 2.9%p, first >3% since Jun 2025), headline 3.1% (3.1%e, 2.8%p), core-core 2.6% (2.6%e, 2.5%p) (InvestingLive)",
+      "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
     },
     {
-      "item": "Tokyo Dec CPI preview (Fri 08:30 JST / Thu 23:30 GMT): headline 3.1%e (2.8%p), core ex-fresh 3.1%e (range 3.0-3.2%, 2.9%p), core-core 2.6%e (2.5%p) (Mace News)",
-      "url": "https://macenews.com/"
+      "item": "Japan Nov unemployment rate actual: 2.5% (2.4%e, 2.4%p, 3m high), jobs-to-applicants ratio 1.20 (from 1.19) (Trading Economics)",
+      "url": "https://tradingeconomics.com/japan/unemployment-rate/news/612505"
     },
     {
-      "item": "Japan Nov unemployment rate preview (Fri 08:30 JST / Thu 23:30 GMT): 2.4%e (LynxTrades)",
-      "url": "https://www.lynxtrades.com/economic-calendar/japan-unemployment"
+      "item": "Japan Cabinet approves record ¥151.7T FY2027 budget + ¥14.1T FY2026 supplementary budget; yen heads for 5th weekly decline (Trading Economics)",
+      "url": "https://tradingeconomics.com/japan/currency"
     },
     {
-      "item": "Official US Thu Dec 24 Christmas Eve close: S&P 500 7,430.93 (+52.49, +0.71%, +1.8% wk), Dow 50,539.15 (+432.69, +0.86%, +1.9% wk), Nasdaq Composite 25,187.15 (+158.19, +0.63%, +1.2% wk) (AP / Kiplinger)",
+      "item": "Bitcoin Dec 25 06:40 GMT live $49,723 (+1.1%) ahead of 08:00 GMT $9.48b Deribit BTC options expiry ($60k max pain, >95% calls OTM) (InvestingLive / TradingView)",
+      "url": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/"
+    },
+    {
+      "item": "Trump tells NBC News he will sign bipartisan AI chip export bill (MATCH Act) despite warning it could cause problems; 10-day window runs to Jan 3 (Washington Sun)",
+      "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law"
+    },
+    {
+      "item": "Trump signs proclamation imposing 100% tariff on anthracite coal imports effective Jan 11, 2027 (capped at 15% EU/JP/KR/TW, 10% UK) (Anadolu Agency / Republic World)",
+      "url": "https://www.aa.com.tr/en/americas/trump-imposes-100-tariff-on-anthracite-coal-imports-citing-national-security/4166678"
+    },
+    {
+      "item": "Russia-Ukraine 48h Christmas ceasefire (Dec 24-26) strained by frontline violation claims; Zelenskyy & EU urge 2-week extension; US EUCOM monitoring active (The Guardian)",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+    },
+    {
+      "item": "Official US Thu Dec 24 Christmas Eve close: Dow 50,539.15 (+0.86%, +1.9% wk), S&P 500 7,430.93 (+0.71%, +1.8% wk), Nasdaq 25,187.15 (+0.63%) (Kiplinger / AP); VIX 15.06 (-3.95%) (Google Finance)",
       "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
     },
     {
-      "item": "Week Ahead Dec 28th: FOMC Minutes Wed Dec 30, US mortgage rate 7.21% (+6bp w/w), China NBS PMI, Middle East & chip export policy (Trading Economics)",
-      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): BoJ Dec Summary of Opinions (Mon Dec 28), FOMC Minutes (Wed Dec 30, 8 members eyed 3rd 2027 hike), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM)",
+      "url": "https://www.xm.com/blog/analysis/fed-minutes-to-see-out-2026-nfp-to-welcome-in-2027-week-ahead"
     },
     {
-      "item": "CBOE VIX Dec 24 close 15.06 (-3.95%) (Google Finance)",
-      "url": "https://www.google.com/finance/quote/VIX:INDEXCBOE"
-    },
-    {
-      "item": "China NBS Dec PMI scheduled Thu Dec 31 09:30 CST (01:30 GMT / *20:30 Wed NY); prior 49.4, no consensus poll published as of Dec 24 (Admirals)",
+      "item": "China NBS Dec PMI scheduled Thu Dec 31 09:30 CST (01:30 GMT / *20:30 Wed NY); prior 49.4, cons n/v (Admirals)",
       "url": "https://admiralmarkets.com/analytics/traders-blog/china-pmi-preview-31-december-2026"
     },
     {
-      "item": "US ISM Manufacturing PMI (Dec 2026) scheduled Tue Jan 5, 2027 10:00 ET / 15:00 GMT (Scotiabank / JorgAI)",
-      "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html"
-    },
-    {
-      "item": "US Nonfarm Payrolls (Dec 2026) scheduled Fri Jan 8, 2027 08:30 ET / 13:30 GMT (Trade Sider / BLS)",
-      "url": "https://www.tradesiderterminal.com/en/economic-calendar/nfp/"
-    },
-    {
-      "item": "US Stock Preview Dec 24: Trump Jan 1 deadline on MATCH Act chip export bill, market-implied veto odds 66% (Futunn / Reuters)",
-      "url": "https://news.futunn.com/en/post/1008243172/us-stock-preview-midday-trading-on-christmas-eve-sees-slight"
-    },
-    {
-      "item": "US Market Open Dec 24 brief: Trump criticizes Fed rate hikes; Houthis claim Shaybah/Yanbu hits; IRGC downs US MQ-9 & USV; LME Copper >$12k (Newsquawk)",
-      "url": "https://www.newsquawk.com/daily/5922-us-market-open-us-futures-a-touch-firmer-after-us-china-truce-extension-crude-pares-losses-early-closes-for-christmas-eve"
-    },
-    {
-      "item": "BoJ Gov Ueda speech at Keidanren in Tokyo (Thu Dec 24 06:00 GMT / 15:00 JST): no next-hike timing; AI boom key for neutral rate & hike pace (BoJ / Bloomberg)",
-      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
-    },
-    {
-      "item": "US-China 6m trade truce extension to Jul 10, 2027 (Bessent/Greer); Busan deal excludes chip export bill (EUalive / Reuters / AP)",
-      "url": "https://eualive.net/u-s-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/"
+      "item": "Asia Dec 25 Christmas session: Nikkei 225 -0.6% (60,247), Shanghai Composite -0.4% (3,568.51) in thin holiday trade (AP / WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
     }
   ]
 }
