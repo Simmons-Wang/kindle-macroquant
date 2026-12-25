@@ -1,37 +1,37 @@
 {
   "session": "MON 28 DEC 2026",
   "edition": "LIVE",
-  "generated_utc": "2026-12-25T19:35:00Z",
+  "generated_utc": "2026-12-25T19:46:00Z",
   "summary": {
-    "regime": "US/UK/EU shut for Xmas; BTC edges to $49.4k (+0.5%), ETH bounces to $1,576 (+1.1%), SOL -0.5%; Iran cites 12 vessels hit in 2d near Hormuz & warns 25m bpd halt; China warns chip retaliation.",
+    "regime": "US/UK/EU shut for Xmas; BTC holds $49.4k (+0.5%), ETH $1,576 (+1.0%), SOL -0.5%; Iran cites 12 vessels hit in 2d near Hormuz & ties reopening to US halt; China warns chip retaliation.",
     "alert": "FRI DEC 25 XMAS SHUT · Hormuz 12 Vessels Hit · China Chip Risk · BTC $49.4k"
   },
   "review": {
-    "date": "Fri 25 Dec · as of 19:35 GMT",
+    "date": "Fri 25 Dec · as of 19:46 GMT",
     "rows": [
       {
-        "when": "19:35",
+        "when": "19:45",
         "cat": "RISK",
         "imp": "H",
-        "event": "BTC $49.4k; ETH $1,576 bounce",
-        "result": "BTC $49,449 (+0.5%), ETH $1,576 (+1.1%) off $1,622; SOL -0.5%",
-        "impact": "Modest evening bounce in thin Xmas flow after $9.5b Deribit exp; ADA -1.1%, XRP $0.81 (+0.2%); DXY 106.11, cash shut"
+        "event": "BTC $49.4k; ETH $1,576 steady",
+        "result": "BTC $49,425 (+0.5%), ETH $1,576 (+1.0%) off $1,622; SOL -0.5%",
+        "impact": "Holding modest evening bounce in thin Xmas flow post-$9.5b Deribit exp; ADA -1.1%, XRP $0.81 (+0.2%); DXY 106.11, cash shut"
       },
       {
         "when": "15:55",
         "cat": "RISK",
         "imp": "H",
         "event": "Hormuz: 12 vessels hit; Iran",
-        "result": "IRNA cites 12 vessels hit in 2d; IRGC warns 25m bpd halt beyond strait",
-        "impact": "BIMCO cites drone/missile hits (Hormuz transits -41%); Liberman seeks probe on ex-PM Iran strike order; Brent $90.8"
+        "result": "IRNA cites 12 vessels hit in 2d; FM Araghchi ties reopening to US halt",
+        "impact": "IRGC warns 25m bpd halt; BIMCO cites drone/missile hits (-41% transits); Kuwait downs drone; Brent $90.80 shut"
       },
       {
         "when": "12:10",
         "cat": "RISK",
         "imp": "H",
         "event": "Ukraine Xmas truce frays",
-        "result": "Kyiv & Moscow trade truce-breach claims; Finland cites Wed RU missile",
-        "impact": "US-brokered 48h pause ends 23:01 tonight (2 killed); EU Gas €64.75 (+1.4% Thu), Brent $90.80 shut"
+        "result": "Kyiv & Moscow trade breach claims; Putin says truce mostly holding",
+        "impact": "US-brokered 48h pause ends 23:01 tonight (2 killed); Finland cites Wed RU missile; EU Gas €64.75 (+1.4% Thu)"
       },
       {
         "when": "11:50",
@@ -166,11 +166,11 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.72 (19:35)"
+      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.72 (19:46)"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0700 (-0.1%) · GBP 1.2789 (-0.1%) · JPY 161.94 (+0.1%) · CNY 6.681 (-0.0%) (19:35)"
+      "v": "EUR 1.0700 (-0.1%) · GBP 1.2789 (-0.1%) · JPY 161.94 (+0.1%) · CNY 6.681 (-0.0%) (19:46)"
     },
     {
       "k": "VOL",
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "DXY",
       "v": 106.11,
       "u": null,
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "EURUSD",
       "v": 1.07,
       "u": null,
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "GBPUSD",
       "v": 1.2789,
       "u": null,
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "USDJPY",
       "v": 161.94,
       "u": null,
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "AUDUSD",
       "v": 0.651,
       "u": null,
-      "as_of": "19:35"
+      "as_of": "19:46"
     },
     {
       "k": "VIX",
@@ -287,10 +287,10 @@
       "as_of": "Thu close"
     }
   ],
-  "sources": "TradingEconomics, ANI/IRNA, i24News, TheHindu, Rudaw/AFP, XM",
+  "sources": "TradingEconomics, ANI/IRNA, IndianExpress, AP, TheHindu, XM",
   "source_log": [
     {
-      "item": "Dec 25 19:35 GMT live crypto & FX/rates: BTC $49,449.01 (+0.54%), ETH $1,576.49 (+1.05%) (CurrencyResult); SOL $60.91 (-0.50%), ADA -1.14%, XRP $0.813 (+0.17%), DXY 106.11, EUR 1.0700 (-0.06%), GBP 1.2789 (-0.05%), JPY 161.94 (+0.07%), CNY 6.6806, JGB 10Y 2.724%, UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Brent $90.80, EU Gas €64.75, Gold $3,638.64 (Trading Economics)",
+      "item": "Dec 25 19:45 GMT live crypto & FX/rates: BTC $49,424.80 (+0.49%), ETH $1,575.57 (+0.99%) (CurrencyResult); SOL $60.91 (-0.50%), ADA -1.14%, XRP $0.813 (+0.17%), DXY 106.11, EUR 1.0700 (-0.06%), GBP 1.2789 (-0.05%), JPY 161.94 (+0.07%), CNY 6.6806, JGB 10Y 2.724%, UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, 10Y TIPS 2.86%, Gilt 10Y 5.04%, Brent $90.80, EU Gas €64.75, Gold $3,638.64 (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
@@ -298,8 +298,8 @@
       "url": "https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439"
     },
     {
-      "item": "Israel Dec 25: Liberman asks Attorney General to weigh criminal probe into ex-PM Netanyahu over written order for unilateral strike on Iran (i24News)",
-      "url": "https://www.i24news.tv/en/news/israel/politics/artc-report-liberman-asks-ag-to-weigh-criminal-probe-into-netanyahu-over-iran-strike-order"
+      "item": "US-Iran War Dec 25 updates: Iran FM Araghchi ties Hormuz reopening to halt in US attacks; Kuwait air defences respond to hostile drone; Iraq Kataib Hezbollah convoy blast kills 5 (Indian Express)",
+      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-cost-of-tehran-strikes-crisis-strait-of-hormuz-shipping-indian-oil-prices-11020303/"
     },
     {
       "item": "AFP/BIMCO maritime security review (Dec 25): no recorded mine strikes among ~200 attacks—ships hit by drones & anti-ship missiles; 8+ vessels targeted in Iraqi waters since Dec 15 (Rudaw / AFP)",
@@ -310,12 +310,12 @@
       "url": "https://africa.dailynewsegypt.com/irans-guards-oil-warning/"
     },
     {
-      "item": "China Foreign Ministry (Guo Jiakun) urges Trump on Dec 25 to block Export Controls Modernisation Act chip bill and warns of 'resolute' countermeasures; Trump warns bill risks trade war & rare-earth curbs despite Thu 6m trade truce extension to Jul 10 (The Hindu / PTI)",
-      "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece"
+      "item": "Russia & Ukraine swap accusations of violating US-brokered 48-hour Christmas ceasefire ending 23:01 Dec 25 (2 killed); Putin says truce being upheld with minor breaches (AP News & The Hindu)",
+      "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
     },
     {
-      "item": "Russia & Ukraine swap accusations of violating US-brokered 48-hour Christmas ceasefire ending 23:01 Dec 25 (2 killed); Finland confirms Wed downed object was Russian cruise missile (The Hindu / AP & CBC / Reuters)",
-      "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece"
+      "item": "China Foreign Ministry (Guo Jiakun) urges Trump on Dec 25 to block Export Controls Modernisation Act chip bill and warns of 'resolute' countermeasures; Trump warns bill risks trade war & rare-earth curbs despite Thu 6m trade truce extension to Jul 10 (The Hindu / PTI)",
+      "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece"
     },
     {
       "item": "Tokyo Dec CPI actuals (Thu 23:30 GMT): core ex-fresh 3.1% y/y (3.2%e, 2.9%p), core-core 2.6% (InvestingLive); Japan Nov unemployment 2.5% (2.4%e), jobs-to-applicants 1.20",
