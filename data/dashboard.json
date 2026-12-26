@@ -1,45 +1,45 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-26T06:57:00Z",
+  "edition": "PM",
+  "generated_utc": "2026-12-26T22:10:00Z",
   "summary": {
-    "regime": "Weekend risk-off: BTC drops -1.9% to $48.9k (ETH -2.0%, SOL -2.6%) as Russia hits Kyiv post-truce (11 hurt); Iran FM says no serious US ceasefire talks; China vows chip retaliation.",
-    "alert": "MON DEC 28 LSE SHUT (UK HOL) · US Opens 14:30 LDN / 09:30 NY · Kyiv Strikes & Iran"
+    "regime": "Weekend geo escalation: Houthi missile debris kills 2 in Riyadh, Qatar turns to US LNG; Zelenskyy warns of mass Russian year-end strikes; BTC pares drop to $49.3k (-1.1%), ETH -0.6%.",
+    "alert": "MON DEC 28 LSE SHUT (UK HOL) · US Opens 14:30 LDN / 09:30 NY · Riyadh, LNG & Kyiv"
   },
   "review": {
-    "date": "Sat 26 Dec · Weekend AM (06:57 GMT)",
+    "date": "Sat 26 Dec · Weekend PM (22:10 GMT)",
     "rows": [
       {
-        "when": "06:55",
+        "when": "22:10",
         "cat": "RISK",
         "imp": "H",
-        "event": "BTC -1.9% ($48.9k); ETH -2.0%",
-        "result": "BTC $48,894 (-1.9% from $50k), ETH $1,557 (-2.0%), SOL $59.8 (-2.6%)",
-        "impact": "Sharp Sat Asia-hours unwind in thin weekend flow as geopolitical risk jumps; tradfi shut (DXY 106.11, Brent $90.80 Thu)"
+        "event": "BTC $49.3k (-1.1%); ETH -0.6%",
+        "result": "BTC $49,336 (-1.1%, off $48.8k low), ETH $1,578 (-0.6%) pare Sat drop",
+        "impact": "Partial bounce in thin weekend flow amid Middle East & Ukraine shocks; tradfi shut (DXY 106.11, Brent $90.80 Thu)"
       },
       {
-        "when": "06:47",
+        "when": "19:24",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran: no US talks; Kuwait hit",
-        "result": "FM Araghchi tells TASS no serious US talks; Kataib Hezbollah hits base",
-        "impact": "Kuwait confirms Iraq-launched drones; IRNA 2d Hormuz tally 12 ships hit; Brent $90.80 & EU Gas €64.75 face Mon gap risk"
+        "event": "Zelenskyy: mass RU strike risk",
+        "result": "Post-truce Kyiv missiles cut heat/water; Zelenskyy warns year-end wave",
+        "impact": "DTEK restores 265k homes (3k+ bldgs no heat); next 48h truce Dec 31; EU Gas €64.75 (+1.4% Thu) faces Mon gap risk"
       },
       {
-        "when": "00:10",
+        "when": "16:25",
         "cat": "RISK",
         "imp": "H",
-        "event": "Russia hits Kyiv post-truce",
-        "result": "Missiles strike Kyiv power/water/homes right after 48h truce ended",
-        "impact": "At least 11 hurt, power/water cut; FM cites Kyiv hydro dam risk; next 48h pauses Dec 31 & Jan 6; EU Gas €64.75 shut"
+        "event": "Riyadh 2 killed; Qatar US LNG",
+        "result": "Intercepted Houthi missile kills 2 in Riyadh; Qatar turns to US gas",
+        "impact": "Airstrikes hit Yemen Ras Isa port; Kataib Hezbollah warns near US emb; Iran FM: no US talks; Brent $90.80 shut"
       },
       {
-        "when": "Fri 11:50",
+        "when": "15:19",
         "cat": "RISK",
         "imp": "H",
-        "event": "China vows chip retaliation",
-        "result": "Beijing warns 'resolute' counter as Trump plans to sign AI chip bill",
-        "impact": "Reuters cites rare-earth ban risk; US warship spotted off Cuba; clouds 6m trade truce ext (Jul 10); SHCOMP -0.7% Fri"
+        "event": "US warship off Cuba; China chip",
+        "result": "US warship/helis off Cuba as Trump weighs action; China chip warning",
+        "impact": "Beijing warns 'resolute' retaliation (rare-earth ban risk per Reuters) as Trump backs AI chip bill; SHCOMP -0.7% Fri"
       },
       {
         "when": "Fri 06:30",
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 48.9k (-1.9% Sat) · Brent 90.80 · Gold 3,639"
+      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.3k (-1.1% Sat) · Brent 90.80 · Gold 3,639"
     }
   ],
   "levels_data": [
@@ -287,31 +287,27 @@
       "as_of": "Thu close"
     }
   ],
-  "sources": "Guardian, IndianExpress, Reuters/TBS, TradingEconomics, XM",
+  "sources": "IndianExpress/Reuters, ITV, PBS, TradingEconomics, XM",
   "source_log": [
     {
-      "item": "Dec 26 06:55 GMT live weekend crypto sell-off: BTC $48,894.28 (-1.94% from $49,873 00:00 GMT, $50,031 high), ETH $1,556.90 (-1.96%), SOL $59.77 (-2.59%) (CurrencyResult); TradFi shut (Fri close DXY 106.11, EUR 1.0700, GBP 1.2789, JPY 161.94, CNY 6.6806, JGB 10Y 2.724%, UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, Gilt 10Y 5.04%, Brent $90.80, EU Gas €64.75, Gold $3,638.64) (Trading Economics)",
+      "item": "Dec 26 22:10 GMT live weekend crypto: BTC $49,335.70 (-1.08% on Sat, off $48,811 low), ETH $1,577.96 (-0.63%) (CurrencyResult); TradFi shut (Fri close DXY 106.11, EUR 1.0700, GBP 1.2789, JPY 161.94, CNY 6.6806, JGB 10Y 2.724%, UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, Gilt 10Y 5.04%, Brent $90.80, EU Gas €64.75, Gold $3,638.64) (Trading Economics)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Sat Dec 26 US-Iran War update: Iran FM Abbas Araghchi tells TASS no serious ceasefire negotiations underway with US; Kataib Hezbollah claims drone strike on US base in Kuwait (Kuwait confirms Iraq launch) (Indian Express)",
+      "item": "Sat Dec 26 Middle East live updates: debris from intercepted Houthi missile kills 2 women in Riyadh; Qatar turns to US gas supplies as Iran war disrupts LNG exports; airstrikes hit Yemen Ras Isa & As-Salif ports; Kataib Hezbollah warns residents near US Embassy in Baghdad; US warship spotted off Cuba (Indian Express / Reuters)",
       "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/"
     },
     {
-      "item": "Sat Dec 26 Russia launches missile barrage on Kyiv moments after 48h Christmas ceasefire ended: at least 11 injured, power & water cut off, residential & critical energy/heat infrastructure hit (The Guardian / Reuters)",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      "item": "Sat Dec 26 Zelenskyy warns Russia is preparing massive missile attacks in final days of 2026 ahead of next ceasefire; DTEK restores power to 265,000 Kyiv homes, 3 districts without water (ITV News & NV)",
+      "url": "https://www.itv.com/news/2026-12-26/russian-missiles-and-drones-pummel-ukraine-hours-after-christmas-ceasefire-ends"
     },
     {
-      "item": "Ukraine FM Andrii Sybiha accuses Russia of targeting Kyiv hydroelectric power plant dam in post-truce barrage (Jerusalem Post)",
-      "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384"
+      "item": "Sat Dec 26 Russia hits Kyiv with missiles after Christmas truce ends, cutting water & heating across 3,000+ buildings (PBS News & NV)",
+      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
     },
     {
-      "item": "Sat Dec 26 Trump plans to sign bipartisan AI chip export-control bill (Export Controls Modernisation Act); China vows retaliation & Reuters reports rare-earth export curbs weighed; US Navy warship spotted off Cuba (Reuters / TBS & Jakarta Post / AFP)",
+      "item": "Sat Dec 26 Trump plans to sign bipartisan AI chip export-control bill (Export Controls Modernisation Act); China vows retaliation & Reuters reports rare-earth export curbs weighed (Reuters / TBS)",
       "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation"
-    },
-    {
-      "item": "IRGC Navy / IRNA Dec 25 report: 2-day tally of tankers/vessels hit east of Strait of Hormuz & west of Sea of Oman rose to 12 (ANI / IRNA)",
-      "url": "https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439"
     },
     {
       "item": "Tokyo Dec CPI actuals (Thu 23:30 GMT): core ex-fresh 3.1% y/y (3.2%e, 2.9%p), core-core 2.6% (InvestingLive); Japan Nov unemployment 2.5% (2.4%e), jobs-to-applicants 1.20",
