@@ -1,21 +1,45 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-27T06:11:00Z",
+  "edition": "PM",
+  "generated_utc": "2026-12-27T22:17:00Z",
   "summary": {
-    "regime": "China Nov industrial profits slow sharply to +4.9% (3m low) on weak domestic demand; weekend geo shocks (Riyadh deaths, Qatar US LNG, Kyiv strike risk) stay in focus; BTC $49.2k (-0.2%).",
-    "alert": "MON DEC 28 LSE SHUT (UK HOL) · US Opens 14:30 LDN / 09:30 NY · China Profits, LNG & Kyiv"
+    "regime": "US futures reopen 23:00 GMT amid multi-front geo risks: US deploys 22 tankers to FL as Trump eyes Cuba, Iraq goes on highest alert vs Kataib Hezbollah, Ukraine hits Russia with domestic missiles; BTC rebounds +1.0% to $49.8k.",
+    "alert": "MON DEC 28 LSE SHUT (UK HOL) · Futures 23:00 GMT · BoJ Opinions 23:50 GMT · US 14:30 LDN"
   },
   "review": {
-    "date": "Sun 27 Dec · Weekend AM (06:11 GMT)",
+    "date": "Sun 27 Dec · Pre-Open PM (22:17 GMT)",
     "rows": [
       {
-        "when": "06:10",
+        "when": "22:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "BTC $49.2k (-0.2%); ETH flat",
-        "result": "BTC $49,233 (-0.2%), ETH $1,578 (-0.0%) steady in quiet Sun trade",
-        "impact": "Consolidates after Sat -1.1% drop; TradFi shut ahead of Mon US reopen (14:30 GMT) & LSE Boxing Day hol"
+        "event": "BTC $49.8k (+1.0%); ETH +0.8%",
+        "result": "BTC $49,810 (+1.0%, peak $50.3k), ETH $1,591 (+0.8%) bounce pre-open",
+        "impact": "Recovers Sat drop ahead of 23:00 GMT CME futures reopen; TradFi shut (SPX 7,431, Brent $90.80, DXY 106.11)"
+      },
+      {
+        "when": "18:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US 22 tankers to FL; Cuba push",
+        "result": "Trump eyes 'liberating Cuba'; 22 USAF tankers to FL; DR seizes diesel",
+        "impact": "Dominican Rep seizes 70k+ gal Cuba-bound diesel; US lawmakers warn vs strike; China urges US to halt threats"
+      },
+      {
+        "when": "16:30",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Ukraine domestic missile strike",
+        "result": "Kyiv hits Russian missile plant using only domestic ballistic missiles",
+        "impact": "Russian Sun drones hit Kyiv (1 dead, 6 hurt); Zelenskyy warns of mass year-end barrage; EU Gas €64.75 gap risk"
+      },
+      {
+        "when": "12:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Iraq highest alert; Riyadh hits",
+        "result": "Iraq deploys CTS & reshuffles brass vs Kataib Hezbollah; Houthi strikes",
+        "impact": "Baghdad protects US Embassy after Kuwait base drone claim; Houthis claim 2 Riyadh power hits; Qatar US LNG"
       },
       {
         "when": "01:30",
@@ -26,36 +50,12 @@
         "impact": "Weak domestic demand drags autos (-28.5%) & utilities (-17.6%); electronics (+103%) & mining (+38%) lead"
       },
       {
-        "when": "Sat 19:24",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Zelenskyy: mass RU strike risk",
-        "result": "Post-truce Kyiv missiles cut heat/water; Zelenskyy warns year-end wave",
-        "impact": "DTEK restores 265k homes (3k+ bldgs no heat); next 48h truce Dec 31; EU Gas €64.75 (+1.4% Thu) faces Mon gap"
-      },
-      {
-        "when": "Sat 16:25",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Riyadh 2 killed; Qatar US LNG",
-        "result": "Intercepted Houthi missile kills 2 in Riyadh; Qatar buys 7mt/yr US LNG",
-        "impact": "Hormuz war disrupts Qatari gas (~20% global LNG); Yemen army hits Taiz; Iran FM: no US talks; Brent $90.80"
-      },
-      {
-        "when": "Sat 15:19",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US warship off Cuba; China chip",
-        "result": "US warship/helis off Cuba as Trump weighs action; China chip warning",
-        "impact": "Beijing vows 'resolute' retaliation (rare-earth ban risk per Reuters) as Trump backs AI chip bill; SHCOMP -0.7%"
-      },
-      {
         "when": "Fri 06:30",
         "cat": "RISK",
         "imp": "H",
         "event": "Nikkei -0.9% on ¥151.7T budget",
         "result": "Nikkei 60,065 (-0.9%, 4d drop) on record FY27 budget + ¥14.1T extra",
-        "impact": "JGB 10Y 2.72%, JPY 161.94 (5th wk drop); Tokyo core CPI 3.1% keeps Mar BoJ hike (~50%) live; CNY 6.681"
+        "impact": "JGB 10Y 2.72%, JPY 161.94 (5th wk drop); Tokyo core CPI 3.1% & tonight's 23:50 GMT BoJ Opinions in focus"
       }
     ]
   },
@@ -69,7 +69,7 @@
           "ny": "",
           "cat": "RISK",
           "event": "UK Boxing Day (sub): LSE shut",
-          "notes": "UK markets shut; US equities/bonds reopen 09:30 ET; BoJ Dec Opinions (08:50 JST)"
+          "notes": "UK shut; US opens 09:30 ET; BoJ Dec Opinions (23:50 GMT Sun / 08:50 JST, post-1.50% hike)"
         }
       ]
     },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.2k (-0.2% Sun) · Brent 90.80 · Gold 3,639"
+      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.8k (+1.0% Sun) · Brent 90.80 · Gold 3,639"
     }
   ],
   "levels_data": [
@@ -287,47 +287,43 @@
       "as_of": "Thu close"
     }
   ],
-  "sources": "NBS/BT, Reuters/IE, ITV, PBS, TradingEconomics, XM",
+  "sources": "Reuters/ST, CNN, AlJazeera, GulfNews, NBS/BT, TradingEconomics",
   "source_log": [
     {
-      "item": "Sun Dec 27 06:10 GMT live weekend crypto: BTC $49,232.94 (-0.16% on Sun), ETH $1,577.57 (-0.03%) (CurrencyResult); TradFi shut (Fri close DXY 106.11, EUR 1.0700, GBP 1.2789, JPY 161.94, CNY 6.6806, JGB 10Y 2.724%, UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, Gilt 10Y 5.04%, Brent $90.80, EU Gas €64.75, Gold $3,638.64) (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+      "item": "Sun Dec 27 22:15 GMT live weekend crypto: BTC $49,810.08 (+1.01% Sun, intraday high $50,256), ETH $1,591.08 (+0.83%) (CurrencyResult); US futures reopen Sun 23:00 GMT (18:00 ET); TradFi Fri/Thu close reference (Trading Economics / Nacionale)",
+      "url": "https://www.nacionale.com/en/articles/when-do-stock-futures-open-sunday-december-27-2026-overnight-trading-new-years"
     },
     {
-      "item": "Sun Dec 27 01:30 GMT (09:30 CST) China Nov Industrial Profits (NBS): single-month +4.9% y/y (3-month low, down from +20.1% Oct & +14.4% Sep) as domestic demand stays weak (The Business Times)",
+      "item": "Sun Dec 27 Trump says US has a chance to 'liberate Cuba', US deploys 22 refueling aircraft to Florida (UNN); Dominican Republic seizes 70,000+ gal diesel bound for Cuba (CNN); bipartisan US lawmakers warn against attack (Reuters / GV Wire)",
+      "url": "https://www.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl"
+    },
+    {
+      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for the first time, Zelenskyy says (Reuters / Straits Times); Russian drone strikes on Kyiv kill 1, injure 6 (Reuters / WHTC)",
+      "url": "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says?ref=latest"
+    },
+    {
+      "item": "Sun Dec 27 Iraq puts forces on highest alert, deploys CTS nationwide & reshuffles military leadership amid escalating Kataib Hezbollah standoff over US Embassy threats & Kuwait base drone claim (Al Jazeera / Defense Post / JPost)",
+      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
+    },
+    {
+      "item": "Sun Dec 27 Houthis claim attacks on 2 Riyadh power stations after missile debris killed 2 women; Saudi coalition acts against 4 vessels at Yemen Ras Isa port; QatarEnergy buys 7mt/yr US LNG amid Hormuz war (Gulf News / Indian Express)",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
+    },
+    {
+      "item": "Sun Dec 27 01:30 GMT China Nov Industrial Profits (NBS): single-month +4.9% y/y (3m low, down from +20.1% Oct & +14.4% Sep); Jan-Nov YTD +14.8% y/y (electronics +103.1%, autos -28.5%) (The Business Times / CGTN)",
       "url": "https://www.businesstimes.com.sg/international/chinas-industrial-profit-growth-slows-3-month-low-november-demand-stays-weak"
     },
     {
-      "item": "Sun Dec 27 China Jan-Nov YTD Industrial Profits +14.8% y/y to $1.12T (rev +6.6% to ¥131.27T, margin 5.68%); electronics +103.1%, high-tech +51.3%, mining +38.3%; autos -28.5%, utilities -17.6% (CGTN & MLQ)",
-      "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+      "item": "BoJ Dec Summary of Opinions from Dec 17-18 meeting (7-2 hike to 1.50%) due Sun 23:50 GMT / Mon 08:50 JST (1Trader); Japan ¥151.7T FY27 budget, Nikkei 60,065 (-0.91%), JPY 161.94 (Trading Economics)",
+      "url": "https://1trader.com/en/boj-summary-of-opinions-2026-12-28/"
     },
     {
-      "item": "Sat Dec 26 Middle East live updates: intercepted Houthi missile debris kills 2 women in Riyadh; QatarEnergy buying 7mt/yr US LNG as Hormuz war disrupts exports; Yemen army hits Houthis in Taiz; Iran FM says no US talks & backs Cuba; US warship off Cuba (Indian Express / Reuters)",
-      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/"
+      "item": "Official US Thu Dec 24 close: S&P 500 7,430.93 (+0.71%), VIX 15.06 (-3.95%) (Kiplinger); UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, Gilt 10Y 5.04%, JGB 10Y 2.72%, DXY 106.11, Brent $90.80, Gold $3,638.64 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Sat Dec 26 Zelenskyy warns Russia is preparing massive missile attacks in final days of 2026 ahead of Dec 31 ceasefire; DTEK restores power to 265,000 Kyiv homes, 3 districts without water (ITV News & PBS)",
-      "url": "https://www.itv.com/news/2026-12-26/russian-missiles-and-drones-pummel-ukraine-hours-after-christmas-ceasefire-ends"
-    },
-    {
-      "item": "Sat Dec 26 Trump plans to sign bipartisan AI chip export-control bill; China vows resolute retaliation & Reuters reports rare-earth export curbs weighed (Reuters / TBS)",
-      "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation"
-    },
-    {
-      "item": "Japan Cabinet approves record ¥151.7T FY2027 budget + ¥14.1T extra; Nikkei 60,065 (-0.91%), JPY 161.94 (5th weekly drop); Tokyo Dec core CPI 3.1% y/y keeps Mar BoJ hike (~50%) live (Trading Economics & InvestingLive)",
-      "url": "https://tradingeconomics.com/japan/currency"
-    },
-    {
-      "item": "Official US Thu Dec 24 Christmas Eve close: Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), VIX 15.06 (-3.95%) (Kiplinger)",
-      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
-    },
-    {
-      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): BoJ Dec Opinions (Mon Dec 28), FOMC Minutes (Wed Dec 30), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM)",
+      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM / LiteFinance)",
       "url": "https://www.xm.com/blog/analysis/fed-minutes-to-see-out-2026-nfp-to-welcome-in-2027-week-ahead"
-    },
-    {
-      "item": "China NBS Dec PMI scheduled Thu Dec 31 09:30 CST (01:30 GMT / *20:30 Wed NY); prior 49.4, cons n/v; US bonds close 19:00 LDN (LiteFinance)",
-      "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
     }
   ]
 }
