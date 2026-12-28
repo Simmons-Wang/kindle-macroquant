@@ -1,21 +1,29 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 08:37",
-  "generated_utc": "2026-12-28T08:37:00Z",
+  "edition": "LIVE 10:23",
+  "generated_utc": "2026-12-28T10:23:00Z",
   "summary": {
-    "regime": "US F-35s launch precision strike on Havana port/shipyard (Cuba drone program): NQ futs tumble -1.2%, SPX futs -0.6%, BTC -2.7% ($47.9k); Trump also attacks Fed & lets China AI chip bill pass unsigned.",
-    "alert": "BREAKING: US STRIKES CUBA (NQ -1.2%, SPX -0.6%, BTC -2.7%) · LSE SHUT · US Opens 14:30 LDN"
+    "regime": "US F-35s strike Havana port (6 blasts, navy base smoke): Russia condemns 'aggression' & warns citizens to stockpile; Brent firms to $91.02 (+0.3%), Gold breaks <$3,600 ($3,599, -1.1%), BTC pares drop to $48.3k (-2.0%), EU50 +0.3%.",
+    "alert": "US STRIKES CUBA · Russia Warns Citizens · LSE SHUT · US Opens 14:30 LDN / 09:30 NY"
   },
   "review": {
-    "date": "Mon 28 Dec · Live Europe AM (08:37 GMT)",
+    "date": "Mon 28 Dec · Live Europe Mid (10:23 GMT)",
     "rows": [
+      {
+        "when": "09:50",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Havana strike: Russia & EU react",
+        "result": "6 blasts & smoke at Havana navy base; Russia warns citizens to stockpile",
+        "impact": "Brent firms $91.02 (+0.3%), Gold <$3,600 ($3,599, -1.1%), BTC pares to $48.3k (-2.0%), EU50 +0.3% (6,257)"
+      },
       {
         "when": "07:25",
         "cat": "RISK",
         "imp": "H",
         "event": "US F-35s strike Havana port",
         "result": "Trump & Hegseth hit Cuba naval shipyard/drone site; warn vs retaliation",
-        "impact": "NQ futs -1.2%, SPX futs -0.6%, BTC -2.7% ($47.9k, low $47.7k); Iran condemns US 'aggression'; Brent $90.80"
+        "impact": "NQ futs -1.2%, SPX futs -0.6%, BTC hit $47.7k low; Cuba FM cites right to defend; Iran & US lawmakers condemn"
       },
       {
         "when": "07:05",
@@ -23,7 +31,7 @@
         "imp": "H",
         "event": "Trump blasts Fed; China chip bill",
         "result": "Calls Fed 'more dangerous' than China/Russia; chip bill passes unsigned",
-        "impact": "Wheat -1.8% (10m low) on ag deal risk; Gold $3,605 (-0.9%); DXY 106.30 (+0.2%); UST 10Y 5.02% (-1bp)"
+        "impact": "Wheat -1.8% (10m low) on ag deal risk; DXY 106.30 (+0.2%); UST 10Y 5.02% (-1bp)"
       },
       {
         "when": "06:00",
@@ -39,7 +47,7 @@
         "imp": "H",
         "event": "Hormuz strikes; Iran talks stall",
         "result": "UKMTO confirms Dec 25 & 27 vessel strikes; US talks offer unanswered",
-        "impact": "Brent $90.80 flat, WTI $81.11 (+0.2%); US holds Iran port blockade; Iraq on highest alert vs Kataib Hezbollah"
+        "impact": "WTI $81.11 (+0.2%); US holds Iran port blockade; Iraq on highest alert vs Kataib Hezbollah"
       },
       {
         "when": "Sun 23:50",
@@ -48,14 +56,6 @@
         "event": "BoJ Opinions: hike bias, weak yen",
         "result": "Dec 17-18 summary shows broad support for hikes beyond 1.50%",
         "impact": "Board debates weak-yen inflation & neutral rate (1.1-2.5%), stresses flexible pace; JPY softens to 162.28"
-      },
-      {
-        "when": "Sun 16:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Ukraine domestic missile strike",
-        "result": "Kyiv hits Russian missile plant using only domestic ballistic missiles",
-        "impact": "Russian Sun drones hit Kyiv (1 dead, 6 hurt); EU Gas eases -2.0% to €63.45 in thin post-holiday trade"
       }
     ]
   },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (Thu) · SPX futs -0.6% · NQ -1.2% · BTC 47.9k (-2.7%) · Brent 90.80 · Gold 3,605"
+      "v": "VIX 15.06 (Thu) · EU50 +0.3% · BTC 48.3k (-2.0%) · Brent 91.02 (+0.3%) · Gold 3,599 (-1.1%)"
     }
   ],
   "levels_data": [
@@ -182,25 +182,25 @@
       "k": "UST2Y",
       "v": 4.85,
       "u": "%",
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "DXY",
       "v": 106.3,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0685,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2768,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.28,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6496,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "VIX",
@@ -270,52 +270,52 @@
     },
     {
       "k": "BRENT",
-      "v": 90.8,
+      "v": 91.02,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "WTI",
       "v": 81.11,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3605.14,
+      "v": 3599.0,
       "u": null,
-      "as_of": "Mon 08:35 GMT"
+      "as_of": "Mon 10:20 GMT"
     }
   ],
-  "sources": "Guardian/CNN, StockAnalysis, AlJazeera, TradingEconomics, BoJ/FXStreet",
+  "sources": "Guardian/AFP, Reuters, StockAnalysis, TradingEconomics, BoJ/FXStreet",
   "source_log": [
     {
-      "item": "Mon Dec 28 07:25 GMT BREAKING: US F-35 fighter jets launch 'precision strike' against naval shipyard & military facility in Port of Havana targeting Cuba's drone/missile program (Trump / Hegseth); Iran condemns 'military aggression' (The Guardian / CNN / NPR / The Hindu)",
+      "item": "Mon Dec 28 08:50-10:20 GMT Havana strike fallout: AFP reports 6 explosions & smoke at Havana navy base; Russia condemns 'unprovoked act of aggression' & tells citizens in Cuba to avoid govt buildings & stockpile necessities; Cuba FM cites right to defend sovereignty (The Guardian / Wikipedia-Reuters)",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
     },
     {
-      "item": "Mon Dec 28 08:10-08:35 GMT Cuba strike market reaction: Nasdaq futures fall -1.2%, S&P 500 futures down -0.6% (StockAnalysis); BTC tumbles to $47,904.42 (-2.73% Mon, intraday low $47,726 at 07:45 GMT) (CurrencyResult)",
-      "url": "https://stockanalysis.com/news/us-strikes-cuba-havana-military-facility/"
-    },
-    {
-      "item": "Mon Dec 28 Trump calls US Federal Reserve a 'more dangerous' enemy than China or Russia (Al Jazeera); lets China AI chip bill become law unsigned ('hostile'); wheat -1.8% (10m low), Gold $3,605 (-0.9%) (Trading Economics)",
-      "url": "https://www.aljazeera.com/where/united-states/"
-    },
-    {
-      "item": "Mon Dec 28 live rates, FX, commodities & Asia equities: UST 2Y 4.85% (-1bp), 10Y 5.02% (-1bp), 30Y 5.43%, JGB 10Y 2.72%; DXY 106.30 (+0.2%), EUR 1.0685, GBP 1.2768, JPY 162.28, CNY 6.687; Brent $90.80, WTI $81.11 (+0.2%), EU Gas €63.45 (-2.0%); Nikkei 59,850 (-0.7%), HSI 22,481 (-1.0%) (Trading Economics)",
+      "item": "Mon Dec 28 10:20 GMT live markets: Brent $91.02 (+0.25%), Gold $3,599 (-1.09%), EU50 6,257 (+0.25%), UST 10Y 5.02% (-1bp) (Trading Economics); BTC pares drop to $48,269 (-1.99%) at 10:21 GMT (CurrencyResult)",
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
-      "item": "BoJ Dec 17-18 Summary of Opinions (released Sun 23:50 GMT / Mon 08:50 JST): broad support for hikes beyond 1.50%, debate on weak-yen inflation & neutral rate (1.1%-2.5%) (BoJ / FXStreet)",
+      "item": "Mon Dec 28 07:25-08:35 GMT Cuba strike initial reaction: US F-35s hit Havana naval shipyard/drone site; NQ futs -1.2%, SPX futs -0.6% (StockAnalysis); Iran condemns 'military aggression' (The Hindu)",
+      "url": "https://stockanalysis.com/news/us-strikes-cuba-havana-military-facility/"
+    },
+    {
+      "item": "Mon Dec 28 Trump calls US Federal Reserve a 'more dangerous' enemy than China or Russia (Al Jazeera); lets China AI chip bill become law unsigned ('hostile'); wheat -1.8% (10m low) (Trading Economics)",
+      "url": "https://www.aljazeera.com/where/united-states/"
+    },
+    {
+      "item": "Mon Dec 28 Asia & FX: Nikkei 59,850 (-0.7%), HSI 22,481 (-1.0%), SHCOMP 3,553 (-0.1%), JGB 10Y 2.72%; DXY 106.30 (+0.2%), EUR 1.0685, GBP 1.2768, JPY 162.28, CNY 6.687 (Trading Economics)",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    },
+    {
+      "item": "BoJ Dec 17-18 Summary of Opinions (Sun 23:50 GMT / Mon 08:50 JST): broad support for hikes beyond 1.50%, debate on weak-yen inflation & neutral rate 1.1%-2.5% (BoJ / FXStreet)",
       "url": "https://www.fxstreet.com/news/boj-summary-of-opinions-highlighted-the-debate-about-the-inflationary-impact-of-the-weak-yen-202612280211"
     },
     {
-      "item": "Mon Dec 28 Hormuz & Iran updates: UKMTO confirms Dec 25 & 27 vessel strikes in Strait of Hormuz; US talks proposal unanswered; US maintains Iran port blockade (Iran International / Trading Economics)",
+      "item": "Mon Dec 28 Hormuz & Iran updates: UKMTO confirms Dec 25 & 27 vessel strikes in Strait of Hormuz; US talks offer unanswered; US maintains Iran port blockade (Iran International)",
       "url": "https://www.iranintl.com/en/liveblog/202612267802"
-    },
-    {
-      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for first time, Zelenskyy says (Reuters / Straits Times)",
-      "url": "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says?ref=latest"
     },
     {
       "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM / LiteFinance)",
