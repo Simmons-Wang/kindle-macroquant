@@ -1,37 +1,37 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 14:55",
-  "generated_utc": "2026-12-28T14:55:00Z",
+  "edition": "LIVE 15:39",
+  "generated_utc": "2026-12-28T15:39:00Z",
   "summary": {
-    "regime": "US opens lower (SPX 7,395, -0.5%; Dow -0.2%) on Cuba strike & China chip bill: cruise lines drop 3.7-4.3%, FAA halts Cuba flights; COIN -4.1% (hack), MSTR -4.4%; Iran backs Cuba & warehouse fire hits Tehran.",
-    "alert": "US CASH OPEN: SPX -0.5% · Dow -0.2% · Cruises -4% · US 2Y/5Y Auctions 18:00 GMT · LSE SHUT"
+    "regime": "Cuba cuts US diplomatic ties; Trump hails 'complete success' & won't rule out more strikes. SPY -0.6%, QQQ -0.9%, AAL -2.1% (24 Cuba flights cut); US Nov goods deficit hits record high; Iran rejects US talks.",
+    "alert": "US MID-MORNING: SPY -0.6% · QQQ -0.9% · Cuba Cuts US Ties · US 2Y/5Y Auctions 18:00 GMT · LSE SHUT"
   },
   "review": {
-    "date": "Mon 28 Dec · US Cash Open (14:55 GMT)",
+    "date": "Mon 28 Dec · US Mid-Morning (15:39 GMT)",
     "rows": [
       {
+        "when": "14:55",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Cuba cuts US ties; Trump presser",
+        "result": "FM Rodriguez severs US ties; Trump hails 'complete success', won't rule out more strikes",
+        "impact": "SPY -0.6%, QQQ -0.9%, AAL -2.1% (24 Cuba flights cut), NCLH -4.3%, RCL -3.4%; BTC $48.8k (-0.9%)"
+      },
+      {
         "when": "14:30",
-        "cat": "RISK",
+        "cat": "ECO",
         "imp": "H",
-        "event": "Wall St opens lower; cruises hit",
-        "result": "SPX 7,395 (-0.5%), Dow 50,456 (-0.2%); FAA halts Cuba flights to 19:00 GMT",
-        "impact": "CCL -4.3%, RCL -4.3%, NCLH -3.7%; COIN -4.1% (hack), MSTR -4.4%; BTC $48.4k (-1.6%); UST 10Y 5.02%"
+        "event": "US goods deficit hits record high",
+        "result": "Nov goods exports -3%, imports record high; wholesale inventories rise less than expected",
+        "impact": "NVDA trims loss to -1.7% (SMH -0.8%), USO slips -0.2%; UST 10Y steady 5.02% (-1bp)"
       },
       {
-        "when": "14:14",
+        "when": "14:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran backs Cuba; Tehran fire",
-        "result": "Iran pledges firm support for Cuba; fire hits Tehran power-plant warehouse",
-        "impact": "Iran claims 3 tankers hit mines east of Hormuz; Brent $91.02 (+0.3%), WTI $81.11 (+0.2%)"
-      },
-      {
-        "when": "13:15",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Trump: no immediate Cuba follow-up",
-        "result": "Tells WSJ no immediate further strikes; UK says not involved, urges law",
-        "impact": "CBS: 4 Havana warehouses hit; QQQ trims loss to -0.7% pre; Trump briefing set at Mar-a-Lago"
+        "event": "Iran rejects US talks; Tehran fire",
+        "result": "Tehran dismisses direct talks as 'propaganda'; fire hits Tehran power-plant warehouse",
+        "impact": "Iran backs Cuba & claims 3 tankers hit Hormuz mines; Brent $91.02 (+0.3%), WTI $81.11"
       },
       {
         "when": "13:10",
@@ -39,15 +39,15 @@
         "imp": "H",
         "event": "Houthis claim Jeddah power hit",
         "result": "Houthis claim strike on Jeddah power station; Beirut airport halts flights",
-        "impact": "Emirates cancels 4 Dubai-Beirut flights; UKMTO confirms Hormuz tanker hit; Gold $3,601 (-1.0%)"
+        "impact": "Emirates cancels 4 Dubai-Beirut flights; Gold $3,601 (-1.0%), DXY 106.30 (+0.2%)"
       },
       {
         "when": "12:26",
         "cat": "RISK",
         "imp": "H",
-        "event": "Diaz-Canel: strike limited; China slams",
-        "result": "Cuba Pres confirms 1 injured, avoids escalation; China strongly condemns",
-        "impact": "France urges restraint; Russia/Brazil/Mexico/Iran condemn; DXY 106.30 (+0.2%)"
+        "event": "Diaz-Canel: 1 hurt; China slams",
+        "result": "Cuba Pres confirms 1 injured, avoids escalation; China strongly condemns strike",
+        "impact": "France urges restraint; Russia/Brazil/Mexico condemn; UK says not involved"
       },
       {
         "when": "07:05",
@@ -55,7 +55,7 @@
         "imp": "H",
         "event": "Trump blasts Fed; China chip bill",
         "result": "Calls Fed 'more dangerous' than China/Russia; chip bill passes unsigned",
-        "impact": "NVDA -2.2% pre, wheat -1.8% (10m low); UST 2Y 4.85% (-1bp), 10Y TIPS 2.85%"
+        "impact": "COIN -4.1% (hack), MSTR -4.4%, wheat -1.8% (10m low); UST 2Y 4.85%, TIPS 2.85%"
       }
     ]
   },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPX 7,395 (-0.5%) · Dow -0.2% · CCL -4.3% · BTC 48.4k (-1.6%) · Brent 91.02 · Gold 3,601"
+      "v": "SPY -0.6% · QQQ -0.9% · AAL -2.1% · BTC 48.8k (-0.9%) · Brent 91.02 · Gold 3,601"
     }
   ],
   "levels_data": [
@@ -182,31 +182,31 @@
       "k": "UST2Y",
       "v": 4.85,
       "u": "%",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.85,
       "u": "%",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "GILT10Y",
@@ -224,41 +224,41 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "DXY",
       "v": 106.3,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0685,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2768,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.28,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6496,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "VIX",
-      "v": 15.06,
+      "v": 14.82,
       "u": null,
       "as_of": "Thu close"
     },
@@ -272,45 +272,45 @@
       "k": "BRENT",
       "v": 91.02,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "WTI",
       "v": 81.11,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     },
     {
       "k": "GOLD",
       "v": 3601.28,
       "u": null,
-      "as_of": "Mon 14:55 GMT"
+      "as_of": "Mon 15:35 GMT"
     }
   ],
-  "sources": "Investing, StockTitan, IranIntl, CBS, TradingEconomics, Moomoo",
+  "sources": "StockTitan, Guardian, TradingEconomics, IranIntl, Investing, XM",
   "source_log": [
     {
-      "item": "Mon Dec 28 14:30 GMT US cash open: Dow 50,455.94 (-0.16%), S&P 500 7,395 (-0.48%) on China AI chip bill & Cuba strikes (Investing.com); cruise lines CCL -4.26%, RCL -4.31%, NCLH -3.74%; FAA halts US flights to Cuba until 2pm ET; COIN -4.14% (hack), MSTR -4.40% (StockTitan)",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-china-chips-bill-cuba-strikes-weigh-5104739"
+      "item": "Mon Dec 28 14:34-15:03 GMT Cuba cuts US diplomatic ties (FM Bruno Rodriguez); AAL cancels all 24 Cuba flights (-2.07%); SPY -0.61%, QQQ -0.93%, NVDA -1.65%, SMH -0.82%, USO -0.20%, CCL -2.38%, RCL -3.38%, NCLH -4.25% (StockTitan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
     },
     {
-      "item": "Mon Dec 28 14:14-14:32 GMT Iran & Hormuz updates: Iran pledges 'firm support' for Cuba, fire tears through Tehran power-plant warehouse (Iran International); Iran claims 3 more tankers hit mines east of Hormuz (Muslim Network)",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+      "item": "Mon Dec 28 14:54-14:56 GMT Trump Mar-a-Lago presser: calls Cuba strike 'complete success' & 'flawless performance', does not rule out further strikes in NBC interview (The Guardian)",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
     },
     {
-      "item": "Mon Dec 28 14:55 GMT live rates & crypto: UST 2Y 4.85%, 10Y 5.02%, 30Y 5.43%, 10Y TIPS 2.85% (Trading Economics); BTC $48,443.92 (-1.63%) (CurrencyResult)",
-      "url": "https://tradingeconomics.com/united-states/3-month-bill-yield"
+      "item": "Mon Dec 28 15:35 GMT US Nov goods trade deficit hits record high (exports -3%, imports record high), wholesale inventories miss; UST 2Y 4.85%, 10Y 5.02%, 30Y 5.43%, 10Y TIPS 2.85%, JGB 2.72% (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Mon Dec 28 US Treasury & Fed calendar: 2Y & 5Y note auctions at 18:00 GMT (13:00 ET), Fed H.4.1 balance-sheet release at 21:30 GMT (16:30 ET) (Moomoo)",
-      "url": "https://www.moomoo.com/community/feed/options-monk-morning-brief-cuba-strike-raises-geopolitical-stakes-china-117864069464070"
+      "item": "Mon Dec 28 Iran dismisses US proposal for direct talks as propaganda & condemns Cuba strike (The Guardian); Iran backs Cuba & fire hits Tehran power-plant warehouse (Iran International)",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
     },
     {
-      "item": "Mon Dec 28 Cuba strike details: US struck 4 warehouse units in Havana port; Trump briefing set at Mar-a-Lago (CBS News)",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      "item": "Mon Dec 28 15:35 GMT FX & Crypto: DXY 106.30, EUR 1.0685, GBP 1.2768, JPY 162.28, AUD 0.6496, CNY 6.687 (Trading Economics); BTC $48,784.87 (-0.94%) (CurrencyResult)",
+      "url": "https://tradingeconomics.com/euro-area/currency"
     },
     {
-      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM / LiteFinance)",
+      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM)",
       "url": "https://www.xm.com/blog/analysis/fed-minutes-to-see-out-2026-nfp-to-welcome-in-2027-week-ahead"
     }
   ]
