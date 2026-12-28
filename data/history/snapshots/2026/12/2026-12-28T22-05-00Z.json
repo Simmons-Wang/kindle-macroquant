@@ -1,0 +1,324 @@
+{
+ "session": "TUE 29 DEC 2026",
+ "edition": "PM",
+ "generated_utc": "2026-12-28T22:05:00Z",
+ "summary": {
+  "regime": "Mon close: US stocks pare losses (SPX 7,419 -0.2%, Dow 50,482 -0.1%, Nasdaq 25,091 -0.4%, VIX 15.69 +5.9%) as soft $139B 2Y/5Y UST auctions lift yields (2Y 4.88%, 10Y 5.04%) & JPY hits 162.71; NatGas -14.4%, rare earths surge.",
+  "alert": "TUE PM: LSE Reopens · Case-Shiller 14:00 GMT · $44B 7Y UST Auction 18:00 GMT · Wed FOMC Minutes"
+ },
+ "review": {
+  "date": "Mon 28 Dec · US Close Recap",
+  "rows": [
+   {
+    "when": "Mon Cls",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Wall St pares drop; VIX fades to 15.7",
+    "result": "SPX 7,419 (-0.16%), Dow 50,482 (-0.11%), Nasdaq 25,091 (-0.38%), R2K -0.34%",
+    "impact": "VIX 15.69 (+5.9%, off 17.29 high); rare earths surge (CRML +22%, USAR +10%) on China chip bill"
+   },
+   {
+    "when": "18:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US $139B 2Y & 5Y UST auctions soft",
+    "result": "$69B 2Y 4.864%; $70B 5Y 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32)",
+    "impact": "UST 2Y 4.88% (+2bp), 10Y 5.04% (+1bp), 30Y 5.45%; DXY 106.42 (+0.3%), JPY 162.71 (+0.5%)"
+   },
+   {
+    "when": "Mon Cls",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "NatGas plunges -14.4%; oil/gold slip",
+    "result": "US NatGas $2.95 (-14.4%), WTI $79.54 (-1.7%), Brent $89.79 (-1.1%), Gold $3,588 (-1.4%)",
+    "impact": "BTC $48.6k (-1.3%, off $47.7k low); EUR 1.0670 (-0.3%, worst year since 2015)"
+   },
+   {
+    "when": "19:03",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Cuba cuts US ties; FAA extends ban",
+    "result": "Havana expels US diplomats, seeks UNSC/UNGA; FAA extends Cuba flight ban to Tue AM",
+    "impact": "UN chief cites intl law breach; Hegseth: 'finish what we start'; cruises pare drops (CCL -1.3%)"
+   },
+   {
+    "when": "15:30",
+    "cat": "ECO",
+    "imp": "M",
+    "event": "US record trade gap; Dallas Fed -1.9",
+    "result": "Nov goods trade deficit hits record high (exports -3%); Dec Dallas Fed Mfg -1.9 vs 6.8p",
+    "impact": "Dallas production jumps 20.2 (vs 4.4p); wholesale inventories miss; no major earnings this wk"
+   },
+   {
+    "when": "14:15",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Iran rejects US talks; Hormuz jammed",
+    "result": "Tehran calls direct talks 'propaganda'; Saudi confirms Jeddah transformer hit & strikes Houthis",
+    "impact": "Hormuz traffic drops to 35/day (vs 138 pre-war), 310 vessels anchored; Israel hits Beirut"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Dec 29",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "14:00",
+     "ny": "09:00",
+     "cat": "ECO",
+     "event": "US S&P/Case-Shiller HPI (Oct); LSE",
+     "notes": "20-City YoY 2.4%e (2.6%p); LSE reopens post-Boxing Day sub; no major earnings"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US $44B 7Y UST auction",
+     "notes": "Prior 4.708%; follows soft $139B 2Y/5Y sales; API crude stocks due 21:30 GMT"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 30",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC Minutes (Dec 8-9)",
+     "notes": "Hiked to 4.00-4.25% (12-0); 8 members eyed 3rd 2027 hike; Jan +25bp 85% priced"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 31",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China NBS PMI (Dec) & US Claims",
+     "notes": "China 49.4p (cons n/v); US Claims 13:30 GMT (181k p, n/v); US bonds close 19:00 LDN"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 1",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "New Year's Day; AI Chip Bill Law",
+     "notes": "Global markets shut; Trump letting China AI chip bill become law unsigned"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Jan 5",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM Manufacturing PMI (Dec)",
+     "notes": "Shifted to Tue post-New Year; expected moderation >50 (cons n/v); factory check"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 6",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Eurozone Flash CPI (Dec)",
+     "notes": "Headline 3.6%e (3.7%p), core 2.4%e (2.4%p); soft print tests last +25bp ECB hike"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 7",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM Services PMI (Dec)",
+     "notes": "Expected moderation >50 (cons n/v); US factory orders & JP cash earnings also due"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 8",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Nonfarm Payrolls (Dec)",
+     "notes": "+70k e (-6k p), unemp 4.1%e (4.0%p); decisive for Jan Fed hike; UMich prel due"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.88 (+2bp) · 10Y 5.04 (+1bp) · 30Y 5.45 · 2s10s +16bp · Real 2.86 · JGB 2.73"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 106.42 (+0.3%) · EUR 1.0670 (-0.3%) · GBP 1.2774 (-0.1%) · JPY 162.71 (+0.5%) · CNY 6.682"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 15.69 (+5.9%) · SPX 7,419 (-0.2%) · BTC 48.6k (-1.3%) · Brent 89.79 · Gold 3,588"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.88,
+   "u": "%",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.04,
+   "u": "%",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.45,
+   "u": "%",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 16,
+   "u": "bp",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.86,
+   "u": "%",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.04,
+   "u": "%",
+   "as_of": "Thu close"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.26,
+   "u": "%",
+   "as_of": "Thu close"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.73,
+   "u": "%",
+   "as_of": "Mon close"
+  },
+  {
+   "k": "DXY",
+   "v": 106.42,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.067,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2774,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.71,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6511,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "VIX",
+   "v": 15.69,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "SPX",
+   "v": 7418.97,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "BRENT",
+   "v": 89.79,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "WTI",
+   "v": 79.54,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "GOLD",
+   "v": 3587.61,
+   "u": null,
+   "as_of": "Mon close"
+  }
+ ],
+ "sources": "AP, Cboe, TradingEconomics, Investing, RTTNews, CNN",
+ "source_log": [
+  {
+   "item": "Mon Dec 28 Official US Equity Close: S&P 500 7,418.97 (-0.16%), Dow 50,481.92 (-0.11%), Nasdaq 25,090.63 (-0.38%), Russell 2000 2,692.19 (-0.34%) (AP / Motley Fool); VIX 15.69 (+5.87% vs 14.82p) (Cboe)",
+   "url": "https://southeast.newschannelnebraska.com/story/370539480/how-major-us-stock-indexes-fared-monday-12282026"
+  },
+  {
+   "item": "Mon Dec 28 Rates, FX, Commodities & Crypto Close: UST 2Y 4.88%, 10Y 5.04%, 30Y 5.45%, 10Y TIPS 2.86%, DXY 106.42, EUR 1.0670, JPY 162.71, WTI $79.54 (-1.72%), Brent $89.79 (-1.11%), NatGas $2.95 (-14.42%), Gold $3,587.61 (Trading Economics); BTC $48,593.04 (-1.33%) (CurrencyResult)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Mon Dec 28 US Treasury Auctions: $69B 2Y note 4.864% (soft demand), $70B 5Y note 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32) (RTTNews / Finanzen.ch)",
+   "url": "https://www.finanzen.ch/nachrichten/zinsen/two-five-five-year-note-auctions-attract-below-average-demand-1036854710"
+  },
+  {
+   "item": "Tue Dec 29 US Calendar: 14:00 GMT S&P/Case-Shiller 20-City HPI (2.4%e vs 2.6%p), 18:00 GMT $44B 7Y UST auction (4.708%p), 21:30 GMT API Weekly Crude Stock (Investing.com); no major S&P 500/NDX earnings Dec 28-Jan 1 (TheStreet Pro)",
+   "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997"
+  },
+  {
+   "item": "Mon Dec 28 Geopolitics: Cuba cuts US ties, seeks UNSC/UNGA & FAA extends Cuba flight ban to Tue AM (CNN / UN News); Iran rejects US direct talks, Hormuz traffic 35/day vs 138 pre-war (Gulf News)",
+   "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+  },
+  {
+   "item": "Two-Week Calendar (Dec 30 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI & US Jobless Claims (Thu Dec 31), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM / XTB)",
+   "url": "https://www.xm.com/blog/analysis/fed-minutes-to-see-out-2026-nfp-to-welcome-in-2027-week-ahead"
+  }
+ ]
+}
