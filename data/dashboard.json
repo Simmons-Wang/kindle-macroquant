@@ -1,29 +1,37 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 19:28",
-  "generated_utc": "2026-12-28T19:28:00Z",
+  "edition": "LIVE 20:01",
+  "generated_utc": "2026-12-28T20:01:00Z",
   "summary": {
-    "regime": "US $139B 2Y/5Y UST auctions draw soft demand (2Y 4.864%, 5Y 4.888% b/c 2.26 vs 2.37p); SPX -0.4%, Nasdaq -0.7%, BTC $48.5k (-1.5%), NatGas -13.9%, Brent <$90; rare earths surge on China chip-bill retaliation fears.",
-    "alert": "US PM: Soft 2Y/5Y UST Auctions (4.864%/4.888%) · SPX -0.4% · Fed H.4.1 21:30 GMT · Tue 7Y $44B"
+    "regime": "US final hour: Gold extends drop to $3,587 (-1.4%), Silver -1.8%, US NatGas -14.1% ($2.96) vs EU Gas +3.2%; Brent steadies $90.08 (-0.8%); soft $139B 2Y/5Y UST sales (4.864%/4.888%); Cuba seeks UN Security Council.",
+    "alert": "US FINAL HR: SPX -0.4% · Gold $3,587 (-1.4%) · NatGas -14.1% · Soft 2Y/5Y Auc · Fed H.4.1 21:30 GMT"
   },
   "review": {
-    "date": "Mon 28 Dec · US Afternoon (19:28 GMT)",
+    "date": "Mon 28 Dec · US Final Hour (20:01 GMT)",
     "rows": [
+      {
+        "when": "19:30",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Gold/NatGas slide; Cuba seeks UNSC",
+        "result": "Gold $3,587 (-1.4%), Silver -1.8%, NatGas -14.1% ($2.96) vs EU Gas +3.2%; Cuba calls UNSC/UNGA",
+        "impact": "UN chief: Cuba strike breaks intl law; Brent steadies $90.08 (-0.8%), WTI $79.94; BTC $48.5k (-1.5%)"
+      },
       {
         "when": "18:00",
         "cat": "RISK",
         "imp": "H",
         "event": "US $139B 2Y & 5Y UST auctions soft",
         "result": "$69B 2Y 4.864% (soft); $70B 5Y 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32)",
-        "impact": "Below-avg demand keeps UST 2Y 4.86%, 10Y 5.02%; $44B 7Y sale Tue; BTC $48.5k (-1.5%)"
+        "impact": "Below-avg demand keeps UST 2Y 4.86%, 10Y 5.02%; $44B 7Y sale Tue; DXY 106.37 (+0.2%)"
       },
       {
         "when": "16:05",
         "cat": "RISK",
         "imp": "H",
-        "event": "Oil/Gas plunge; rare earths surge",
-        "result": "NatGas -13.9% ($2.97), Brent <$90 (-1.3%), WTI <$80 (-1.5%); CRML +22.4%, USAR +9.6%",
-        "impact": "SPX pares loss to -0.4%, Nasdaq -0.7%, Dow -88; Gold <$3.6k (-1.2%), DXY 106.37 (+0.2%)"
+        "event": "Rare earths surge; stocks pare loss",
+        "result": "CRML +22.4%, USAR +9.6% on China chip-bill retaliation fears; wheat -2.2%",
+        "impact": "SPX pares loss to -0.4%, Nasdaq -0.7%, Dow -88; NVDA -1.6%, MRNA -7.5%, ABX -8.3%"
       },
       {
         "when": "15:30",
@@ -38,7 +46,7 @@
         "cat": "RISK",
         "imp": "H",
         "event": "Cuba expels US diplomats; talks clash",
-        "result": "Cuba cuts ties, ends deportation flights & denies Rubio talks; Trump warns 'may go all the way'",
+        "result": "Cuba cuts ties, ends deportation flights & denies Rubio talks; Hegseth: 'finish what we start'",
         "impact": "Cruises pare drops (CCL -1.3%, RCL -2.4%); AAL -2.1% (24 Cuba flights cut)"
       },
       {
@@ -47,15 +55,7 @@
         "imp": "H",
         "event": "US goods deficit hits record high",
         "result": "Nov goods exports -3%, imports record high; wholesale inventories miss",
-        "impact": "NVDA -1.6%, MRNA -7.5%, ABX -8.3% (restatement); USO -1.2%"
-      },
-      {
-        "when": "14:15",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Iran rejects US talks; Hormuz jammed",
-        "result": "Tehran calls talks 'propaganda'; 4 tankers claimed hit; Saudi confirms Jeddah hit",
-        "impact": "Hormuz traffic drops to 35/day vs 138 pre-war; 310 vessels anchored; Brent $89.66"
+        "impact": "Iran rejects US talks; Hormuz traffic 35/day (vs 138 pre-war), 310 vessels anchored"
       }
     ]
   },
@@ -173,7 +173,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPX -0.4% · Nasdaq -0.7% · BTC 48.5k (-1.5%) · Brent 89.66 · NatGas -13.9% · Gold 3,593"
+      "v": "SPX -0.4% · Nasdaq -0.7% · BTC 48.5k (-1.5%) · Brent 90.08 · NatGas -14.1% · Gold 3,587"
     }
   ],
   "levels_data": [
@@ -181,25 +181,25 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "Mon 19:27 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 19:27 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 19:27 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "Mon 19:27 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -229,7 +229,7 @@
       "k": "DXY",
       "v": 106.37,
       "u": null,
-      "as_of": "Mon 19:27 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "EURUSD",
@@ -269,43 +269,39 @@
     },
     {
       "k": "BRENT",
-      "v": 89.66,
+      "v": 90.08,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "WTI",
-      "v": 79.7,
+      "v": 79.94,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 20:00 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3593.47,
+      "v": 3586.67,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 20:00 GMT"
     }
   ],
-  "sources": "RTTNews, Nasdaq, AP, StockTitan, TradingEconomics, GulfNews",
+  "sources": "TradingEconomics, UN News, CNN, RTTNews, AP, StockTitan",
   "source_log": [
     {
-      "item": "Mon Dec 28 18:00 GMT US Treasury auctions: $69B 2Y note drew 4.864% high yield (below-avg demand, 10-auc avg b/c 2.61); $70B 5Y note drew 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32); $44B 7Y note auction set for Tue Dec 29 (RTTNews / Finanzen.ch / Nasdaq)",
-      "url": "https://www.finanzen.ch/nachrichten/zinsen/two-five-five-year-note-auctions-attract-below-average-demand-1036854710"
-    },
-    {
-      "item": "Mon Dec 28 19:26 GMT Crypto & FX: BTC $48,510.29 (-1.50%) (CurrencyResult); DXY 106.37 (+0.23%, Reuters / Economic Times)",
-      "url": "https://m.economictimes.com/world/business/traveling-abroad-or-buying-imported-goods-soon-how-the-dollars-rise-after-the-cuba-strike-could-help-your-wallet/articleshow/137116754.cms"
-    },
-    {
-      "item": "Mon Dec 28 US equities & Dallas Fed: S&P 500 -0.4%, Dow -88 pts, Nasdaq -0.7%, CCL -1.3%, RCL -2.4% (AP); Dallas Fed Mfg (Dec) -1.9 vs 6.8p, production 20.2, new orders 5.1 (TradingView)",
-      "url": "https://www.tradingview.com/news/seekingalpha:c914f117d094b:0-dallas-fed-manufacturing-index-slips-in-december-after-autumn-gains/"
-    },
-    {
-      "item": "Mon Dec 28 Commodities & Rates: Brent $89.66 (-1.25%), WTI $79.70 (-1.52%), NatGas $2.97 (-13.86%), Gold $3,593.47 (-1.24%), UST 2Y 4.86%, 10Y 5.02% (Trading Economics)",
+      "item": "Mon Dec 28 20:00 GMT Commodities & Crypto: Gold $3,586.67 (-1.43%), Silver $41.67 (-1.83%), US NatGas $2.96 (-14.05%), EU Gas 66.82 (+3.19%), Brent $90.08 (-0.79%), WTI $79.94 (-1.22%), Wheat -2.15% (Trading Economics); BTC $48,534.00 (-1.45%) (CurrencyResult)",
       "url": "https://tradingeconomics.com/commodity/crude-oil"
     },
     {
-      "item": "Mon Dec 28 Cuba & Middle East: Cuba cuts diplomatic ties & denies Rubio talks; Hormuz traffic 35/day vs 138 pre-war, 310 vessels anchored; CRML +22.4%, USAR +9.6% (StockTitan / Gulf News)",
+      "item": "Mon Dec 28 UN & Cuba diplomacy: UN chief says US strike on Cuba violates international law; Cuba requests UN General Assembly & Security Council sessions (UN News); Hegseth says Trump 'willing to finish what we start' (CNN)",
+      "url": "https://news.un.org/en/story/2026/12/1169081"
+    },
+    {
+      "item": "Mon Dec 28 18:00 GMT US Treasury auctions: $69B 2Y note drew 4.864% high yield (below-avg demand); $70B 5Y note drew 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32); $44B 7Y note auction Tue Dec 29 (RTTNews / Finanzen.ch)",
+      "url": "https://www.finanzen.ch/nachrichten/zinsen/two-five-five-year-note-auctions-attract-below-average-demand-1036854710"
+    },
+    {
+      "item": "Mon Dec 28 US equities & Dallas Fed: S&P 500 -0.4%, Dow -88 pts, Nasdaq -0.7%, CCL -1.3%, RCL -2.4% (AP); CRML +22.4%, USAR +9.6%, NVDA -1.6%, MRNA -7.5%, ABX -8.3% (StockTitan); Dallas Fed Mfg -1.9 vs 6.8p (TradingView)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
     },
     {
