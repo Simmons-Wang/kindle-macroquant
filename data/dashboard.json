@@ -1,29 +1,29 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 12:15",
-  "generated_utc": "2026-12-28T12:15:00Z",
+  "edition": "LIVE 12:43",
+  "generated_utc": "2026-12-28T12:43:00Z",
   "summary": {
-    "regime": "US premarket risk-off ahead of 14:30 LDN open (NQ -0.9%, SPX -0.5%, Dow -0.3%, NVDA -2.7%): US officials call Havana strike 'limited' with no more planned for now; Gold hovers $3,601 (-1.0%), BTC $48.1k (-2.2%), Brent $91.02.",
-    "alert": "US OPENS IN ~2H (14:30 LDN / 09:30 NY) · NQ -0.9% · SPX -0.5% · Cuba Strike 'Limited' · LSE SHUT"
+    "regime": "Cuba Pres Diaz-Canel calls US strike 'limited' (1 injured) & avoids escalation; China strongly condemns & France urges restraint; US premarket stays red (NQ -0.9%, SPX -0.5%, NVDA -2.7%), BTC pares to $48.3k (-1.9%).",
+    "alert": "US OPENS 14:30 LDN / 09:30 NY · Diaz-Canel: Strike 'Limited' (1 Injured) · China Condemns · LSE SHUT"
   },
   "review": {
-    "date": "Mon 28 Dec · US Premarket (12:15 GMT)",
+    "date": "Mon 28 Dec · US Premarket (12:43 GMT)",
     "rows": [
       {
-        "when": "11:45",
+        "when": "12:26",
         "cat": "RISK",
         "imp": "H",
-        "event": "US calls Cuba strike 'limited'",
-        "result": "US officials tell CBS no further strikes planned now; no casualty data",
-        "impact": "SPX futs -0.5% (7,393), NQ -0.9%, Dow -0.3%, NVDA -2.7% ($138.1); BTC $48.1k (-2.2%); Gold $3,601 (-1.0%)"
+        "event": "Diaz-Canel: strike limited; China slams",
+        "result": "Cuba Pres confirms 1 injured, avoids escalation; China strongly condemns",
+        "impact": "France urges restraint; BTC pares drop to $48.3k (-1.9%); SPX futs -0.5% (7,393), NQ -0.9%, Gold $3,601 (-1.0%)"
       },
       {
         "when": "10:35",
         "cat": "RISK",
         "imp": "H",
         "event": "32 US bombs hit Cuba; Rubio talks",
-        "result": "Trump: 32 precision bombs hit Havana, Rubio talking to Cuba; LatAm slams",
-        "impact": "Brazil, Mexico, Russia, Iran & EU MPs condemn; Russia warns citizens to stockpile; Brent $91.02 (+0.3%)"
+        "result": "Trump: 32 precision bombs hit Havana, Rubio talking to Cuba; CBS: limited",
+        "impact": "US officials say no more strikes planned now; Russia/Brazil/Mexico/Iran condemn; Brent $91.02 (+0.3%)"
       },
       {
         "when": "07:05",
@@ -31,7 +31,7 @@
         "imp": "H",
         "event": "Trump blasts Fed; China chip bill",
         "result": "Calls Fed 'more dangerous' than China/Russia; chip bill passes unsigned",
-        "impact": "Weighs on NVDA/semis & ags (wheat -1.8%, 10m low); DXY near 2025 high (106.30); UST 10Y 5.02% (-1bp)"
+        "impact": "NVDA pre -2.7% ($138.1), wheat -1.8% (10m low); DXY near 2025 high (106.30); UST 10Y 5.02% (-1bp)"
       },
       {
         "when": "06:00",
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPX futs -0.5% · NQ -0.9% · NVDA -2.7% · BTC 48.1k (-2.2%) · Brent 91.02 · Gold 3,601"
+      "v": "SPX futs -0.5% · NQ -0.9% · NVDA -2.7% · BTC 48.3k (-1.9%) · Brent 91.02 · Gold 3,601"
     }
   ],
   "levels_data": [
@@ -182,25 +182,25 @@
       "k": "UST2Y",
       "v": 4.85,
       "u": "%",
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "DXY",
       "v": 106.3,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0685,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2768,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.28,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6496,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "VIX",
@@ -272,33 +272,33 @@
       "k": "BRENT",
       "v": 91.02,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "WTI",
       "v": 81.11,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     },
     {
       "k": "GOLD",
       "v": 3601.28,
       "u": null,
-      "as_of": "Mon 12:15 GMT"
+      "as_of": "Mon 12:40 GMT"
     }
   ],
-  "sources": "Reuters/Fidelity, Zaobao, CBS/Siasat, TradingEconomics, BoJ/FXStreet",
+  "sources": "TheHindu/Reuters, Fidelity, TradingEconomics, BoJ/FXStreet",
   "source_log": [
     {
-      "item": "Mon Dec 28 11:45-12:15 GMT US premarket & Cuba strike update: US officials tell CBS strike was 'limited' with nothing further planned for now (Siasat); SPX futs -0.51% (7,392.80) (Zaobao), NQ -0.91%, Dow -0.28% (Reuters/Fidelity), NVDA pre -2.65% ($138.07) (Moomoo)",
-      "url": "https://www.fidelity.com/news/article/us-markets/202612280550RTRSNEWSCOMBINED_L4N4830FU_1"
+      "item": "Mon Dec 28 11:53-12:26 GMT Cuba strike responses: Cuban Pres Miguel Diaz-Canel says US strike was limited & left 1 person injured, vows self-defense while avoiding escalation; China 'strongly condemns' & urges halt to ops/blockade; France urges de-escalation & dialogue (The Hindu / Reuters / AFP)",
+      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
     },
     {
-      "item": "Mon Dec 28 12:15 GMT live crypto & commodities: BTC $48,146.53 (-2.24%) (CurrencyResult); Gold $3,601.28 (-1.03%), Brent $91.02 (+0.25%), UST 10Y 5.02% (-1bp), DXY 106.30 (Trading Economics)",
-      "url": "https://tradingeconomics.com/commodity/gold"
+      "item": "Mon Dec 28 12:41 GMT live premarket & crypto: BTC pares drop to $48,315.22 (-1.90%) (CurrencyResult); SPX futs -0.5% (7,393), NQ -0.9%, Dow -0.3% (Reuters/Fidelity), NVDA pre -2.7% ($138.07) (Moomoo); Gold $3,601.28 (-1.03%), Brent $91.02 (+0.25%), UST 10Y 5.02% (-1bp) (Trading Economics)",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612280553RTRSNEWSCOMBINED_KBN3XX0VM-OUSTP_1"
     },
     {
-      "item": "Mon Dec 28 Trump tells Fox News US dropped 32 precision bombs on Havana & Sec State Marco Rubio is talking with Cuban officials; Brazil, Mexico, Russia, Iran & EU Parliament condemn (ANI / Guardian)",
+      "item": "Mon Dec 28 Trump tells Fox News US dropped 32 precision bombs on Havana & Sec State Marco Rubio is talking with Cuban officials; US officials tell CBS strike was limited with no more planned now (ANI / Siasat)",
       "url": "https://www.aninews.in/news/world/others/attacking-cuba-an-attack-on-sovereignty-of-latin-america-brazil-condemns-us-strikes-on-cuba20261228151324"
     },
     {
