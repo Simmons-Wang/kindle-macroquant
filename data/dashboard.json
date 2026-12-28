@@ -1,21 +1,29 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 17:41",
-  "generated_utc": "2026-12-28T17:41:00Z",
+  "edition": "LIVE 19:28",
+  "generated_utc": "2026-12-28T19:28:00Z",
   "summary": {
-    "regime": "US stocks pare losses (SPX -0.4%, Nasdaq -0.7%, Dow -88 pts) ahead of 18:00 GMT 2Y/5Y UST auctions; Dallas Fed Mfg slips to -1.9 (vs 6.8p) as production jumps 20.2; NatGas plunges -13.9%, Brent <$90, rare earths surge.",
-    "alert": "PRE-AUCTION: SPX -0.4% · Nasdaq -0.7% · Dallas Fed -1.9 · US 2Y/5Y Auctions 18:00 GMT"
+    "regime": "US $139B 2Y/5Y UST auctions draw soft demand (2Y 4.864%, 5Y 4.888% b/c 2.26 vs 2.37p); SPX -0.4%, Nasdaq -0.7%, BTC $48.5k (-1.5%), NatGas -13.9%, Brent <$90; rare earths surge on China chip-bill retaliation fears.",
+    "alert": "US PM: Soft 2Y/5Y UST Auctions (4.864%/4.888%) · SPX -0.4% · Fed H.4.1 21:30 GMT · Tue 7Y $44B"
   },
   "review": {
-    "date": "Mon 28 Dec · US Midday (17:41 GMT)",
+    "date": "Mon 28 Dec · US Afternoon (19:28 GMT)",
     "rows": [
+      {
+        "when": "18:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US $139B 2Y & 5Y UST auctions soft",
+        "result": "$69B 2Y 4.864% (soft); $70B 5Y 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32)",
+        "impact": "Below-avg demand keeps UST 2Y 4.86%, 10Y 5.02%; $44B 7Y sale Tue; BTC $48.5k (-1.5%)"
+      },
       {
         "when": "16:05",
         "cat": "RISK",
         "imp": "H",
         "event": "Oil/Gas plunge; rare earths surge",
         "result": "NatGas -13.9% ($2.97), Brent <$90 (-1.3%), WTI <$80 (-1.5%); CRML +22.4%, USAR +9.6%",
-        "impact": "SPX pares loss to -0.4%, Nasdaq -0.7%, Dow -88; Gold <$3.6k (-1.2%), DXY 106.40"
+        "impact": "SPX pares loss to -0.4%, Nasdaq -0.7%, Dow -88; Gold <$3.6k (-1.2%), DXY 106.37 (+0.2%)"
       },
       {
         "when": "15:30",
@@ -23,7 +31,7 @@
         "imp": "M",
         "event": "Dallas Fed Mfg slips to -1.9",
         "result": "Dec Texas Mfg -1.9 vs 6.8p; production jumps 20.2 (vs 4.4p), new orders 5.1",
-        "impact": "UST 2Y 4.86%, 10Y 5.02% (-1bp) ahead of 18:00 GMT 2Y/5Y auctions; JPY 162.55"
+        "impact": "Mixed regional factory print; JPY 162.55 (+0.4%), EUR 1.0671 (-0.3%)"
       },
       {
         "when": "14:55",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "Cuba expels US diplomats; talks clash",
         "result": "Cuba cuts ties, ends deportation flights & denies Rubio talks; Trump warns 'may go all the way'",
-        "impact": "Cruises pare drops (CCL -1.3%, RCL -2.4%); AAL -2.1%, BTC $48.5k (-1.4%)"
+        "impact": "Cruises pare drops (CCL -1.3%, RCL -2.4%); AAL -2.1% (24 Cuba flights cut)"
       },
       {
         "when": "14:30",
@@ -45,31 +53,22 @@
         "when": "14:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran rejects US talks; Tehran fire",
-        "result": "Tehran calls talks 'propaganda'; fire hits Tehran power plant; 4 tankers claimed hit",
-        "impact": "Hormuz traffic drops to 35/day vs 138 pre-war; 310 vessels anchored"
-      },
-      {
-        "when": "13:10",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Houthis hit Jeddah; Beirut strikes",
-        "result": "Saudi confirms Jeddah transformer hit & strikes Houthis; Israel hits Beirut",
-        "impact": "Emirates cuts 4 Dubai-Beirut flights; Iraq raises readiness; Brent $89.66, WTI $79.70"
+        "event": "Iran rejects US talks; Hormuz jammed",
+        "result": "Tehran calls talks 'propaganda'; 4 tankers claimed hit; Saudi confirms Jeddah hit",
+        "impact": "Hormuz traffic drops to 35/day vs 138 pre-war; 310 vessels anchored; Brent $89.66"
       }
     ]
   },
   "board": [
     {
-      "date": "Mon, Dec 28",
-      "tag": "Today",
+      "date": "Tue, Dec 29",
       "rows": [
         {
           "ldn": "18:00",
           "ny": "13:00",
           "cat": "RISK",
-          "event": "US 2Y & 5Y UST auctions; LSE shut",
-          "notes": "UK Boxing Day sub (LSE shut); Fed H.4.1 at 21:30 GMT; FAA Cuba flight halt ends 19:00 GMT"
+          "event": "US $44B 7Y UST auction; LSE reopens",
+          "notes": "Follows soft $139B 2Y/5Y sales; S&P Case-Shiller home prices & Chicago PMI due"
         }
       ]
     },
@@ -166,15 +165,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 (-1bp) · 10Y 5.02 (-1bp) · 30Y 5.43 · 2s10s +16bp · Real 2.85 · JGB 2.72"
+      "v": "UST 2Y 4.86 · 5Y Auc 4.89 · 10Y 5.02 · 30Y 5.43 · 2s10s +16bp · Real 2.85 · JGB 2.72"
     },
     {
       "k": "FX",
-      "v": "DXY 106.40 (+0.3%) · EUR 1.0671 (-0.3%) · GBP 1.2778 (-0.1%) · JPY 162.55 (+0.4%) · CNY 6.682"
+      "v": "DXY 106.37 (+0.2%) · EUR 1.0671 (-0.3%) · GBP 1.2778 (-0.1%) · JPY 162.55 (+0.4%) · CNY 6.682"
     },
     {
       "k": "VOL",
-      "v": "SPX -0.4% · Nasdaq -0.7% · BTC 48.5k (-1.4%) · Brent 89.66 · NatGas -13.9% · Gold 3,593"
+      "v": "SPX -0.4% · Nasdaq -0.7% · BTC 48.5k (-1.5%) · Brent 89.66 · NatGas -13.9% · Gold 3,593"
     }
   ],
   "levels_data": [
@@ -182,25 +181,25 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "Mon 17:40 GMT"
+      "as_of": "Mon 19:27 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 17:40 GMT"
+      "as_of": "Mon 19:27 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 17:40 GMT"
+      "as_of": "Mon 19:27 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "Mon 17:40 GMT"
+      "as_of": "Mon 19:27 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -228,9 +227,9 @@
     },
     {
       "k": "DXY",
-      "v": 106.4,
+      "v": 106.37,
       "u": null,
-      "as_of": "Mon 17:40 GMT"
+      "as_of": "Mon 19:27 GMT"
     },
     {
       "k": "EURUSD",
@@ -287,30 +286,30 @@
       "as_of": "Mon 17:18 GMT"
     }
   ],
-  "sources": "AP, TradingView, StockTitan, TradingEconomics, Guardian, GulfNews",
+  "sources": "RTTNews, Nasdaq, AP, StockTitan, TradingEconomics, GulfNews",
   "source_log": [
     {
-      "item": "Mon Dec 28 17:37 GMT AP US midday equities: S&P 500 -0.4%, Dow -88 pts, Nasdaq -0.7%; cruises pare losses CCL -1.3%, RCL -2.4% (AP / WENY)",
-      "url": "https://www.weny.com/wires/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/article_1f7bfcfe-05d6-59eb-86e6-38c9763ef3ad.html"
+      "item": "Mon Dec 28 18:00 GMT US Treasury auctions: $69B 2Y note drew 4.864% high yield (below-avg demand, 10-auc avg b/c 2.61); $70B 5Y note drew 4.888% (vs 4.719%p), b/c 2.26 (vs 2.37p, avg 2.32); $44B 7Y note auction set for Tue Dec 29 (RTTNews / Finanzen.ch / Nasdaq)",
+      "url": "https://www.finanzen.ch/nachrichten/zinsen/two-five-five-year-note-auctions-attract-below-average-demand-1036854710"
     },
     {
-      "item": "Mon Dec 28 15:30 GMT Dallas Fed Manufacturing Index (Dec): -1.9 vs 6.8 prior; Production 20.2 vs 4.4, New Orders 5.1 vs -1.0, Shipments 16.2 vs 11.7 (Seeking Alpha / TradingView)",
+      "item": "Mon Dec 28 19:26 GMT Crypto & FX: BTC $48,510.29 (-1.50%) (CurrencyResult); DXY 106.37 (+0.23%, Reuters / Economic Times)",
+      "url": "https://m.economictimes.com/world/business/traveling-abroad-or-buying-imported-goods-soon-how-the-dollars-rise-after-the-cuba-strike-could-help-your-wallet/articleshow/137116754.cms"
+    },
+    {
+      "item": "Mon Dec 28 US equities & Dallas Fed: S&P 500 -0.4%, Dow -88 pts, Nasdaq -0.7%, CCL -1.3%, RCL -2.4% (AP); Dallas Fed Mfg (Dec) -1.9 vs 6.8p, production 20.2, new orders 5.1 (TradingView)",
       "url": "https://www.tradingview.com/news/seekingalpha:c914f117d094b:0-dallas-fed-manufacturing-index-slips-in-december-after-autumn-gains/"
     },
     {
-      "item": "Mon Dec 28 17:40 GMT Commodities, Rates, FX & Crypto: Brent $89.66 (-1.25%), WTI $79.70 (-1.52%), NatGas $2.97 (-13.86%), Gold $3,593.47 (-1.24%), UST 2Y 4.86%, 10Y 5.02%, DXY 106.40 (Trading Economics); BTC $48,538.51 (-1.44%) (CurrencyResult)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+      "item": "Mon Dec 28 Commodities & Rates: Brent $89.66 (-1.25%), WTI $79.70 (-1.52%), NatGas $2.97 (-13.86%), Gold $3,593.47 (-1.24%), UST 2Y 4.86%, 10Y 5.02% (Trading Economics)",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
     },
     {
-      "item": "Mon Dec 28 Cuba diplomatic rupture & rare earths: Cuba orders US diplomats out, ends deportation flights & denies Rubio talks (The Guardian); CRML +22.40%, USAR +9.58%, NVDA -1.58%, MRNA -7.50%, ABX -8.28% (StockTitan)",
+      "item": "Mon Dec 28 Cuba & Middle East: Cuba cuts diplomatic ties & denies Rubio talks; Hormuz traffic 35/day vs 138 pre-war, 310 vessels anchored; CRML +22.4%, USAR +9.6% (StockTitan / Gulf News)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
     },
     {
-      "item": "Mon Dec 28 Middle East & Hormuz: Hormuz traffic drops to 35 vessels/day (vs 138 pre-war), 310 vessels stationary; Saudi confirms Jeddah power transformer hit & strikes Houthis; Israel strikes Beirut (Gulf News)",
-      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
-    },
-    {
-      "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM)",
+      "item": "Two-Week Ahead Calendar (Dec 29 - Jan 8): US $44B 7Y auction (Tue Dec 29), FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM)",
       "url": "https://www.xm.com/blog/analysis/fed-minutes-to-see-out-2026-nfp-to-welcome-in-2027-week-ahead"
     }
   ]
