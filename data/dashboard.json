@@ -1,21 +1,29 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-28T07:07:00Z",
+  "edition": "LIVE 08:37",
+  "generated_utc": "2026-12-28T08:37:00Z",
   "summary": {
-    "regime": "Risk-off start to final 2026 week: US futs -0.3%, Nikkei -0.7%, HSI -1.0%, BTC -1.7% ($48.4k) as Trump lets China AI chip bill pass unsigned; BoJ Opinions keep hike bias (JPY 162.3); Gold -0.9% near $3,605.",
-    "alert": "TODAY LSE SHUT (UK BOXING DAY SUB) · US Opens 14:30 LDN / 09:30 NY · Chip Bill & BoJ"
+    "regime": "US F-35s launch precision strike on Havana port/shipyard (Cuba drone program): NQ futs tumble -1.2%, SPX futs -0.6%, BTC -2.7% ($47.9k); Trump also attacks Fed & lets China AI chip bill pass unsigned.",
+    "alert": "BREAKING: US STRIKES CUBA (NQ -1.2%, SPX -0.6%, BTC -2.7%) · LSE SHUT · US Opens 14:30 LDN"
   },
   "review": {
-    "date": "Mon 28 Dec · Overnight / Asia (07:07 GMT)",
+    "date": "Mon 28 Dec · Live Europe AM (08:37 GMT)",
     "rows": [
+      {
+        "when": "07:25",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US F-35s strike Havana port",
+        "result": "Trump & Hegseth hit Cuba naval shipyard/drone site; warn vs retaliation",
+        "impact": "NQ futs -1.2%, SPX futs -0.6%, BTC -2.7% ($47.9k, low $47.7k); Iran condemns US 'aggression'; Brent $90.80"
+      },
       {
         "when": "07:05",
         "cat": "RISK",
         "imp": "H",
-        "event": "US futs -0.3%; BTC $48.4k (-1.7%)",
-        "result": "Trump lets China AI chip bill pass unsigned ('hostile'); ag deal risk",
-        "impact": "SPX futs 7,405 (-0.3%), wheat -1.8% (10m low), Gold $3,605 (-0.9%), DXY 106.30 (+0.2%), BTC $48,421 (-1.7%)"
+        "event": "Trump blasts Fed; China chip bill",
+        "result": "Calls Fed 'more dangerous' than China/Russia; chip bill passes unsigned",
+        "impact": "Wheat -1.8% (10m low) on ag deal risk; Gold $3,605 (-0.9%); DXY 106.30 (+0.2%); UST 10Y 5.02% (-1bp)"
       },
       {
         "when": "06:00",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "Hormuz strikes; Iran talks stall",
         "result": "UKMTO confirms Dec 25 & 27 vessel strikes; US talks offer unanswered",
-        "impact": "Brent steady $90.77, WTI $81.14 (+0.3%); US holds Iran port blockade; Iraq on highest alert vs Kataib Hezbollah"
+        "impact": "Brent $90.80 flat, WTI $81.11 (+0.2%); US holds Iran port blockade; Iraq on highest alert vs Kataib Hezbollah"
       },
       {
         "when": "Sun 23:50",
@@ -40,14 +48,6 @@
         "event": "BoJ Opinions: hike bias, weak yen",
         "result": "Dec 17-18 summary shows broad support for hikes beyond 1.50%",
         "impact": "Board debates weak-yen inflation & neutral rate (1.1-2.5%), stresses flexible pace; JPY softens to 162.28"
-      },
-      {
-        "when": "Sun 18:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US 22 tankers to FL; Cuba push",
-        "result": "Trump eyes 'liberating Cuba'; 22 USAF tankers to FL; DR seizes diesel",
-        "impact": "DR seizes 70k+ gal Cuba-bound diesel; US lawmakers warn vs strike; Havana ready for talks; CARICOM mediates"
       },
       {
         "when": "Sun 16:30",
@@ -69,7 +69,7 @@
           "ny": "",
           "cat": "RISK",
           "event": "UK Boxing Day (sub): LSE shut",
-          "notes": "UK markets shut; US equities & bonds reopen 14:30 LDN / 09:30 ET; thin year-end liquidity"
+          "notes": "UK markets shut; US equities & bonds reopen 14:30 LDN / 09:30 ET; Cuba strike fallout"
         }
       ]
     },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (Thu) · SPX futs 7,405 (-0.3%) · BTC 48.4k (-1.7%) · Brent 90.77 · Gold 3,605 (-0.9%)"
+      "v": "VIX 15.06 (Thu) · SPX futs -0.6% · NQ -1.2% · BTC 47.9k (-2.7%) · Brent 90.80 · Gold 3,605"
     }
   ],
   "levels_data": [
@@ -182,25 +182,25 @@
       "k": "UST2Y",
       "v": 4.85,
       "u": "%",
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "DXY",
       "v": 106.3,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0685,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2768,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.28,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6496,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "VIX",
@@ -270,51 +270,51 @@
     },
     {
       "k": "BRENT",
-      "v": 90.77,
+      "v": 90.8,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "WTI",
-      "v": 81.14,
+      "v": 81.11,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     },
     {
       "k": "GOLD",
       "v": 3605.14,
       "u": null,
-      "as_of": "Mon 07:05 GMT"
+      "as_of": "Mon 08:35 GMT"
     }
   ],
-  "sources": "TradingEconomics, BoJ/FXStreet, Reuters/IranIntl, CNN, ST, XM",
+  "sources": "Guardian/CNN, StockAnalysis, AlJazeera, TradingEconomics, BoJ/FXStreet",
   "source_log": [
     {
-      "item": "Mon Dec 28 US futures edge lower (SPX 7,405.32, -0.34%) as Trump says he will let China AI chip bill become law without his signature ('hostile and insulting'); wheat hits >10m low ($5.40, -1.8%); Gold falls below $3,600 intraday ($3,605, -0.9%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/stock-market/news/612664"
+      "item": "Mon Dec 28 07:25 GMT BREAKING: US F-35 fighter jets launch 'precision strike' against naval shipyard & military facility in Port of Havana targeting Cuba's drone/missile program (Trump / Hegseth); Iran condemns 'military aggression' (The Guardian / CNN / NPR / The Hindu)",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
     },
     {
-      "item": "Mon Dec 28 live rates, FX & Asia equities: UST 2Y 4.85% (-1bp), 10Y 5.02% (-1bp), 30Y 5.43% (-1bp), JGB 10Y 2.72%; DXY 106.30 (+0.23%), EUR 1.0685 (-0.15%), GBP 1.2768 (-0.17%), JPY 162.28 (+0.21%), CNY 6.6872; Nikkei 59,850 (-0.66%), HSI 22,481 (-0.95%), SHCOMP 3,553 (-0.13%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/euro-area/currency"
+      "item": "Mon Dec 28 08:10-08:35 GMT Cuba strike market reaction: Nasdaq futures fall -1.2%, S&P 500 futures down -0.6% (StockAnalysis); BTC tumbles to $47,904.42 (-2.73% Mon, intraday low $47,726 at 07:45 GMT) (CurrencyResult)",
+      "url": "https://stockanalysis.com/news/us-strikes-cuba-havana-military-facility/"
     },
     {
-      "item": "Mon Dec 28 live commodities & crypto: Brent $90.77 (-0.03%), WTI $81.14 (+0.26%), EU Gas €63.45 (-2.0%), Gold $3,605.14 (-0.92%) (Trading Economics); BTC $48,420.56 (-1.68% Mon at 07:05 GMT) (CurrencyResult)",
+      "item": "Mon Dec 28 Trump calls US Federal Reserve a 'more dangerous' enemy than China or Russia (Al Jazeera); lets China AI chip bill become law unsigned ('hostile'); wheat -1.8% (10m low), Gold $3,605 (-0.9%) (Trading Economics)",
+      "url": "https://www.aljazeera.com/where/united-states/"
+    },
+    {
+      "item": "Mon Dec 28 live rates, FX, commodities & Asia equities: UST 2Y 4.85% (-1bp), 10Y 5.02% (-1bp), 30Y 5.43%, JGB 10Y 2.72%; DXY 106.30 (+0.2%), EUR 1.0685, GBP 1.2768, JPY 162.28, CNY 6.687; Brent $90.80, WTI $81.11 (+0.2%), EU Gas €63.45 (-2.0%); Nikkei 59,850 (-0.7%), HSI 22,481 (-1.0%) (Trading Economics)",
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
-      "item": "BoJ Dec 17-18 Summary of Opinions (released Mon Dec 28 08:50 JST / Sun 23:50 GMT): broad support for further hikes beyond 1.50%, debate on weak-yen inflation & neutral rate (1.1%-2.5%) (BoJ / FXStreet / Reuters)",
+      "item": "BoJ Dec 17-18 Summary of Opinions (released Sun 23:50 GMT / Mon 08:50 JST): broad support for hikes beyond 1.50%, debate on weak-yen inflation & neutral rate (1.1%-2.5%) (BoJ / FXStreet)",
       "url": "https://www.fxstreet.com/news/boj-summary-of-opinions-highlighted-the-debate-about-the-inflationary-impact-of-the-weak-yen-202612280211"
     },
     {
-      "item": "Mon Dec 28 Hormuz & Iran updates: UKMTO confirms Dec 25 & 27 vessel strikes in Strait of Hormuz; US proposal for direct talks with Iran still unanswered; US maintains Iran port blockade (Iran International / Trading Economics)",
+      "item": "Mon Dec 28 Hormuz & Iran updates: UKMTO confirms Dec 25 & 27 vessel strikes in Strait of Hormuz; US talks proposal unanswered; US maintains Iran port blockade (Iran International / Trading Economics)",
       "url": "https://www.iranintl.com/en/liveblog/202612267802"
     },
     {
-      "item": "Sun-Mon Dec 27-28 Cuba escalation: Trump says US has chance to 'liberate Cuba', 22 USAF refueling tankers deployed to FL, Dominican Republic seizes 70k+ gal diesel bound for Cuba; bipartisan lawmakers warn vs strike (CNN / UkrMedia)",
-      "url": "https://www.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl"
-    },
-    {
-      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for first time, Zelenskyy says (Reuters / Straits Times); Russian drone strikes hit Kyiv (1 dead, 6 hurt)",
+      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for first time, Zelenskyy says (Reuters / Straits Times)",
       "url": "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says?ref=latest"
     },
     {
