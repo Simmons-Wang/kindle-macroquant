@@ -1,75 +1,75 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-27T22:17:00Z",
+  "edition": "AM",
+  "generated_utc": "2026-12-28T07:07:00Z",
   "summary": {
-    "regime": "US futures reopen 23:00 GMT amid multi-front geo risks: US deploys 22 tankers to FL as Trump eyes Cuba, Iraq goes on highest alert vs Kataib Hezbollah, Ukraine hits Russia with domestic missiles; BTC rebounds +1.0% to $49.8k.",
-    "alert": "MON DEC 28 LSE SHUT (UK HOL) · Futures 23:00 GMT · BoJ Opinions 23:50 GMT · US 14:30 LDN"
+    "regime": "Risk-off start to final 2026 week: US futs -0.3%, Nikkei -0.7%, HSI -1.0%, BTC -1.7% ($48.4k) as Trump lets China AI chip bill pass unsigned; BoJ Opinions keep hike bias (JPY 162.3); Gold -0.9% near $3,605.",
+    "alert": "TODAY LSE SHUT (UK BOXING DAY SUB) · US Opens 14:30 LDN / 09:30 NY · Chip Bill & BoJ"
   },
   "review": {
-    "date": "Sun 27 Dec · Pre-Open PM (22:17 GMT)",
+    "date": "Mon 28 Dec · Overnight / Asia (07:07 GMT)",
     "rows": [
       {
-        "when": "22:15",
+        "when": "07:05",
         "cat": "RISK",
         "imp": "H",
-        "event": "BTC $49.8k (+1.0%); ETH +0.8%",
-        "result": "BTC $49,810 (+1.0%, peak $50.3k), ETH $1,591 (+0.8%) bounce pre-open",
-        "impact": "Recovers Sat drop ahead of 23:00 GMT CME futures reopen; TradFi shut (SPX 7,431, Brent $90.80, DXY 106.11)"
+        "event": "US futs -0.3%; BTC $48.4k (-1.7%)",
+        "result": "Trump lets China AI chip bill pass unsigned ('hostile'); ag deal risk",
+        "impact": "SPX futs 7,405 (-0.3%), wheat -1.8% (10m low), Gold $3,605 (-0.9%), DXY 106.30 (+0.2%), BTC $48,421 (-1.7%)"
       },
       {
-        "when": "18:00",
+        "when": "06:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Asia slips: Nikkei -0.7%, HSI -1.0%",
+        "result": "Nikkei 59,850 (-0.7%), HSI 22,481 (-1.0%), SHCOMP 3,553 (-0.1%)",
+        "impact": "Weak China Nov ind profits (+4.9%, 3m low) & chip curbs weigh; USD/JPY 162.28 (+0.2%), JGB 10Y 2.72% flat"
+      },
+      {
+        "when": "02:56",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Hormuz strikes; Iran talks stall",
+        "result": "UKMTO confirms Dec 25 & 27 vessel strikes; US talks offer unanswered",
+        "impact": "Brent steady $90.77, WTI $81.14 (+0.3%); US holds Iran port blockade; Iraq on highest alert vs Kataib Hezbollah"
+      },
+      {
+        "when": "Sun 23:50",
+        "cat": "CB",
+        "imp": "H",
+        "event": "BoJ Opinions: hike bias, weak yen",
+        "result": "Dec 17-18 summary shows broad support for hikes beyond 1.50%",
+        "impact": "Board debates weak-yen inflation & neutral rate (1.1-2.5%), stresses flexible pace; JPY softens to 162.28"
+      },
+      {
+        "when": "Sun 18:00",
         "cat": "RISK",
         "imp": "H",
         "event": "US 22 tankers to FL; Cuba push",
         "result": "Trump eyes 'liberating Cuba'; 22 USAF tankers to FL; DR seizes diesel",
-        "impact": "Dominican Rep seizes 70k+ gal Cuba-bound diesel; US lawmakers warn vs strike; China urges US to halt threats"
+        "impact": "DR seizes 70k+ gal Cuba-bound diesel; US lawmakers warn vs strike; Havana ready for talks; CARICOM mediates"
       },
       {
-        "when": "16:30",
+        "when": "Sun 16:30",
         "cat": "RISK",
         "imp": "H",
         "event": "Ukraine domestic missile strike",
         "result": "Kyiv hits Russian missile plant using only domestic ballistic missiles",
-        "impact": "Russian Sun drones hit Kyiv (1 dead, 6 hurt); Zelenskyy warns of mass year-end barrage; EU Gas €64.75 gap risk"
-      },
-      {
-        "when": "12:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Iraq highest alert; Riyadh hits",
-        "result": "Iraq deploys CTS & reshuffles brass vs Kataib Hezbollah; Houthi strikes",
-        "impact": "Baghdad protects US Embassy after Kuwait base drone claim; Houthis claim 2 Riyadh power hits; Qatar US LNG"
-      },
-      {
-        "when": "01:30",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "China Nov ind profits +4.9%",
-        "result": "Nov single-month slows to 3m low (20.1% Oct, 14.4% Sep); YTD +14.8%",
-        "impact": "Weak domestic demand drags autos (-28.5%) & utilities (-17.6%); electronics (+103%) & mining (+38%) lead"
-      },
-      {
-        "when": "Fri 06:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Nikkei -0.9% on ¥151.7T budget",
-        "result": "Nikkei 60,065 (-0.9%, 4d drop) on record FY27 budget + ¥14.1T extra",
-        "impact": "JGB 10Y 2.72%, JPY 161.94 (5th wk drop); Tokyo core CPI 3.1% & tonight's 23:50 GMT BoJ Opinions in focus"
+        "impact": "Russian Sun drones hit Kyiv (1 dead, 6 hurt); EU Gas eases -2.0% to €63.45 in thin post-holiday trade"
       }
     ]
   },
   "board": [
     {
       "date": "Mon, Dec 28",
-      "tag": "Next Session",
+      "tag": "Today",
       "rows": [
         {
           "ldn": "All day",
           "ny": "",
           "cat": "RISK",
           "event": "UK Boxing Day (sub): LSE shut",
-          "notes": "UK shut; US opens 09:30 ET; BoJ Dec Opinions (23:50 GMT Sun / 08:50 JST, post-1.50% hike)"
+          "notes": "UK markets shut; US equities & bonds reopen 14:30 LDN / 09:30 ET; thin year-end liquidity"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "cat": "RISK",
           "imp": "H",
           "event": "New Year's Day; MATCH deadline",
-          "notes": "Global markets shut; Trump 10-day window on AI chip bill runs to Jan 3 Congress end"
+          "notes": "Global markets shut; Trump letting AI chip bill become law unsigned by Jan 3 end"
         }
       ]
     },
@@ -166,41 +166,41 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.03 · 30Y 5.44 · 2s10s +17bp · Real 2.86 · Gilt 5.04 · JGB 2.72 (Fri)"
+      "v": "UST 2Y 4.85 (-1bp) · 10Y 5.02 (-1bp) · 30Y 5.43 · 2s10s +17bp · Real 2.86 · JGB 2.72"
     },
     {
       "k": "FX",
-      "v": "EUR 1.0700 (-0.1%) · GBP 1.2789 (-0.1%) · JPY 161.94 (+0.1%) · CNY 6.681 (Fri close)"
+      "v": "DXY 106.30 (+0.2%) · EUR 1.0685 (-0.2%) · GBP 1.2768 (-0.2%) · JPY 162.28 (+0.2%) · CNY 6.687"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.06 (-4.0%) · SPX 7,431 (Thu) · BTC 49.8k (+1.0% Sun) · Brent 90.80 · Gold 3,639"
+      "v": "VIX 15.06 (Thu) · SPX futs 7,405 (-0.3%) · BTC 48.4k (-1.7%) · Brent 90.77 · Gold 3,605 (-0.9%)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.86,
+      "v": 4.85,
       "u": "%",
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.03,
+      "v": 5.02,
       "u": "%",
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.44,
+      "v": 5.43,
       "u": "%",
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 17,
       "u": "bp",
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -224,37 +224,37 @@
       "k": "JGB10Y",
       "v": 2.72,
       "u": "%",
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.11,
+      "v": 106.3,
       "u": null,
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.07,
+      "v": 1.0685,
       "u": null,
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2789,
+      "v": 1.2768,
       "u": null,
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 161.94,
+      "v": 162.28,
       "u": null,
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.651,
+      "v": 0.6496,
       "u": null,
-      "as_of": "Fri close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "VIX",
@@ -264,62 +264,58 @@
     },
     {
       "k": "SPX",
-      "v": 7430.93,
+      "v": 7405.32,
       "u": null,
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT futs"
     },
     {
       "k": "BRENT",
-      "v": 90.8,
+      "v": 90.77,
       "u": null,
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "WTI",
-      "v": 80.93,
+      "v": 81.14,
       "u": null,
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3638.64,
+      "v": 3605.14,
       "u": null,
-      "as_of": "Thu close"
+      "as_of": "Mon 07:05 GMT"
     }
   ],
-  "sources": "Reuters/ST, CNN, AlJazeera, GulfNews, NBS/BT, TradingEconomics",
+  "sources": "TradingEconomics, BoJ/FXStreet, Reuters/IranIntl, CNN, ST, XM",
   "source_log": [
     {
-      "item": "Sun Dec 27 22:15 GMT live weekend crypto: BTC $49,810.08 (+1.01% Sun, intraday high $50,256), ETH $1,591.08 (+0.83%) (CurrencyResult); US futures reopen Sun 23:00 GMT (18:00 ET); TradFi Fri/Thu close reference (Trading Economics / Nacionale)",
-      "url": "https://www.nacionale.com/en/articles/when-do-stock-futures-open-sunday-december-27-2026-overnight-trading-new-years"
+      "item": "Mon Dec 28 US futures edge lower (SPX 7,405.32, -0.34%) as Trump says he will let China AI chip bill become law without his signature ('hostile and insulting'); wheat hits >10m low ($5.40, -1.8%); Gold falls below $3,600 intraday ($3,605, -0.9%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/612664"
     },
     {
-      "item": "Sun Dec 27 Trump says US has a chance to 'liberate Cuba', US deploys 22 refueling aircraft to Florida (UNN); Dominican Republic seizes 70,000+ gal diesel bound for Cuba (CNN); bipartisan US lawmakers warn against attack (Reuters / GV Wire)",
+      "item": "Mon Dec 28 live rates, FX & Asia equities: UST 2Y 4.85% (-1bp), 10Y 5.02% (-1bp), 30Y 5.43% (-1bp), JGB 10Y 2.72%; DXY 106.30 (+0.23%), EUR 1.0685 (-0.15%), GBP 1.2768 (-0.17%), JPY 162.28 (+0.21%), CNY 6.6872; Nikkei 59,850 (-0.66%), HSI 22,481 (-0.95%), SHCOMP 3,553 (-0.13%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    },
+    {
+      "item": "Mon Dec 28 live commodities & crypto: Brent $90.77 (-0.03%), WTI $81.14 (+0.26%), EU Gas €63.45 (-2.0%), Gold $3,605.14 (-0.92%) (Trading Economics); BTC $48,420.56 (-1.68% Mon at 07:05 GMT) (CurrencyResult)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "item": "BoJ Dec 17-18 Summary of Opinions (released Mon Dec 28 08:50 JST / Sun 23:50 GMT): broad support for further hikes beyond 1.50%, debate on weak-yen inflation & neutral rate (1.1%-2.5%) (BoJ / FXStreet / Reuters)",
+      "url": "https://www.fxstreet.com/news/boj-summary-of-opinions-highlighted-the-debate-about-the-inflationary-impact-of-the-weak-yen-202612280211"
+    },
+    {
+      "item": "Mon Dec 28 Hormuz & Iran updates: UKMTO confirms Dec 25 & 27 vessel strikes in Strait of Hormuz; US proposal for direct talks with Iran still unanswered; US maintains Iran port blockade (Iran International / Trading Economics)",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+      "item": "Sun-Mon Dec 27-28 Cuba escalation: Trump says US has chance to 'liberate Cuba', 22 USAF refueling tankers deployed to FL, Dominican Republic seizes 70k+ gal diesel bound for Cuba; bipartisan lawmakers warn vs strike (CNN / UkrMedia)",
       "url": "https://www.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl"
     },
     {
-      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for the first time, Zelenskyy says (Reuters / Straits Times); Russian drone strikes on Kyiv kill 1, injure 6 (Reuters / WHTC)",
+      "item": "Sun Dec 27 Ukraine strikes Russian missile plant using only domestic ballistic missiles for first time, Zelenskyy says (Reuters / Straits Times); Russian drone strikes hit Kyiv (1 dead, 6 hurt)",
       "url": "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says?ref=latest"
-    },
-    {
-      "item": "Sun Dec 27 Iraq puts forces on highest alert, deploys CTS nationwide & reshuffles military leadership amid escalating Kataib Hezbollah standoff over US Embassy threats & Kuwait base drone claim (Al Jazeera / Defense Post / JPost)",
-      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
-    },
-    {
-      "item": "Sun Dec 27 Houthis claim attacks on 2 Riyadh power stations after missile debris killed 2 women; Saudi coalition acts against 4 vessels at Yemen Ras Isa port; QatarEnergy buys 7mt/yr US LNG amid Hormuz war (Gulf News / Indian Express)",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
-    },
-    {
-      "item": "Sun Dec 27 01:30 GMT China Nov Industrial Profits (NBS): single-month +4.9% y/y (3m low, down from +20.1% Oct & +14.4% Sep); Jan-Nov YTD +14.8% y/y (electronics +103.1%, autos -28.5%) (The Business Times / CGTN)",
-      "url": "https://www.businesstimes.com.sg/international/chinas-industrial-profit-growth-slows-3-month-low-november-demand-stays-weak"
-    },
-    {
-      "item": "BoJ Dec Summary of Opinions from Dec 17-18 meeting (7-2 hike to 1.50%) due Sun 23:50 GMT / Mon 08:50 JST (1Trader); Japan ¥151.7T FY27 budget, Nikkei 60,065 (-0.91%), JPY 161.94 (Trading Economics)",
-      "url": "https://1trader.com/en/boj-summary-of-opinions-2026-12-28/"
-    },
-    {
-      "item": "Official US Thu Dec 24 close: S&P 500 7,430.93 (+0.71%), VIX 15.06 (-3.95%) (Kiplinger); UST 2Y 4.86%, 10Y 5.03%, 30Y 5.44%, Gilt 10Y 5.04%, JGB 10Y 2.72%, DXY 106.11, Brent $90.80, Gold $3,638.64 (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "Two-Week Ahead Calendar (Dec 28 - Jan 8): FOMC Minutes (Wed Dec 30), China NBS PMI (Thu Dec 31, prior 49.4, cons n/v), ISM Mfg (Tue Jan 5), Eurozone Flash CPI (Wed Jan 6: 3.6%e/2.4%e), ISM Services (Thu Jan 7), US NFP (Fri Jan 8: +70k e, -6k p, unemp 4.1%e) (XM / LiteFinance)",
