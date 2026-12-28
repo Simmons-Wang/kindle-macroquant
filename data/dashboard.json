@@ -1,13 +1,13 @@
 {
   "session": "MON 28 DEC 2026",
-  "edition": "LIVE 17:19",
-  "generated_utc": "2026-12-28T17:19:00Z",
+  "edition": "LIVE 17:41",
+  "generated_utc": "2026-12-28T17:41:00Z",
   "summary": {
-    "regime": "US midday: NatGas plunges -13.9%, Brent <$90 (-1.3%), WTI <$80 (-1.5%), Gold <$3.6k (-1.2%); rare earths surge (CRML +22%, USAR +10%) on China chip-bill retaliation fears; Cuba expels US diplomats & denies Rubio talks.",
-    "alert": "US MIDDAY: SPY -0.6% · QQQ -0.9% · NatGas -13.9% · Brent $89.66 · US 2Y/5Y Auctions 18:00 GMT"
+    "regime": "US stocks pare losses (SPX -0.4%, Nasdaq -0.7%, Dow -88 pts) ahead of 18:00 GMT 2Y/5Y UST auctions; Dallas Fed Mfg slips to -1.9 (vs 6.8p) as production jumps 20.2; NatGas plunges -13.9%, Brent <$90, rare earths surge.",
+    "alert": "PRE-AUCTION: SPX -0.4% · Nasdaq -0.7% · Dallas Fed -1.9 · US 2Y/5Y Auctions 18:00 GMT"
   },
   "review": {
-    "date": "Mon 28 Dec · US Midday (17:19 GMT)",
+    "date": "Mon 28 Dec · US Midday (17:41 GMT)",
     "rows": [
       {
         "when": "16:05",
@@ -15,7 +15,15 @@
         "imp": "H",
         "event": "Oil/Gas plunge; rare earths surge",
         "result": "NatGas -13.9% ($2.97), Brent <$90 (-1.3%), WTI <$80 (-1.5%); CRML +22.4%, USAR +9.6%",
-        "impact": "SPY -0.6%, QQQ -0.9%, Gold <$3.6k (-1.2%); DXY 106.40 (+0.3%), JPY 162.55 (+0.4%)"
+        "impact": "SPX pares loss to -0.4%, Nasdaq -0.7%, Dow -88; Gold <$3.6k (-1.2%), DXY 106.40"
+      },
+      {
+        "when": "15:30",
+        "cat": "ECO",
+        "imp": "M",
+        "event": "Dallas Fed Mfg slips to -1.9",
+        "result": "Dec Texas Mfg -1.9 vs 6.8p; production jumps 20.2 (vs 4.4p), new orders 5.1",
+        "impact": "UST 2Y 4.86%, 10Y 5.02% (-1bp) ahead of 18:00 GMT 2Y/5Y auctions; JPY 162.55"
       },
       {
         "when": "14:55",
@@ -23,7 +31,7 @@
         "imp": "H",
         "event": "Cuba expels US diplomats; talks clash",
         "result": "Cuba cuts ties, ends deportation flights & denies Rubio talks; Trump warns 'may go all the way'",
-        "impact": "Cruises pare drops (RCL -1.9%, CCL -2.2%, NCLH -3.1%); AAL -2.1%, BTC $48.6k (-1.4%)"
+        "impact": "Cruises pare drops (CCL -1.3%, RCL -2.4%); AAL -2.1%, BTC $48.5k (-1.4%)"
       },
       {
         "when": "14:30",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "US goods deficit hits record high",
         "result": "Nov goods exports -3%, imports record high; wholesale inventories miss",
-        "impact": "NVDA -1.6%, MRNA -7.5%, ABX -8.3% (restatement); UST 2Y 4.86%, 10Y 5.02% (-1bp)"
+        "impact": "NVDA -1.6%, MRNA -7.5%, ABX -8.3% (restatement); USO -1.2%"
       },
       {
         "when": "14:15",
@@ -39,7 +47,7 @@
         "imp": "H",
         "event": "Iran rejects US talks; Tehran fire",
         "result": "Tehran calls talks 'propaganda'; fire hits Tehran power plant; 4 tankers claimed hit",
-        "impact": "Hormuz traffic drops to 35/day vs 138 pre-war; 310 vessels anchored; USO -1.2%"
+        "impact": "Hormuz traffic drops to 35/day vs 138 pre-war; 310 vessels anchored"
       },
       {
         "when": "13:10",
@@ -48,14 +56,6 @@
         "event": "Houthis hit Jeddah; Beirut strikes",
         "result": "Saudi confirms Jeddah transformer hit & strikes Houthis; Israel hits Beirut",
         "impact": "Emirates cuts 4 Dubai-Beirut flights; Iraq raises readiness; Brent $89.66, WTI $79.70"
-      },
-      {
-        "when": "07:05",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Trump blasts Fed; China chip bill",
-        "result": "Calls Fed 'more dangerous' than China/Russia; chip bill passes unsigned",
-        "impact": "COIN -4.1% (hack), MSTR -4.4%, wheat -1.7%; Jan Fed +25bp hike 85% priced"
       }
     ]
   },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPY -0.6% · QQQ -0.9% · BTC 48.6k (-1.4%) · Brent 89.66 (-1.3%) · NatGas -13.9% · Gold 3,593"
+      "v": "SPX -0.4% · Nasdaq -0.7% · BTC 48.5k (-1.4%) · Brent 89.66 · NatGas -13.9% · Gold 3,593"
     }
   ],
   "levels_data": [
@@ -182,25 +182,25 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.02,
       "u": "%",
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.43,
       "u": "%",
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 16,
       "u": "bp",
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "UST10Y_REAL",
@@ -230,31 +230,31 @@
       "k": "DXY",
       "v": 106.4,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0671,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2778,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.55,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6508,
       "u": null,
-      "as_of": "Mon 17:18 GMT"
+      "as_of": "Mon 17:40 GMT"
     },
     {
       "k": "VIX",
@@ -287,26 +287,26 @@
       "as_of": "Mon 17:18 GMT"
     }
   ],
-  "sources": "StockTitan, TradingEconomics, Guardian, CNN, GulfNews, XM",
+  "sources": "AP, TradingView, StockTitan, TradingEconomics, Guardian, GulfNews",
   "source_log": [
     {
-      "item": "Mon Dec 28 16:01 GMT US midday equities: SPY -0.56%, QQQ -0.93%, NVDA -1.58%, MRNA -7.50%, ABX -8.28%, USO -1.20%; rare earths surge CRML +22.40%, USAR +9.58%, MP +1.42%; cruises pare drops RCL -1.86%, CCL -2.16%, NCLH -3.14% (StockTitan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+      "item": "Mon Dec 28 17:37 GMT AP US midday equities: S&P 500 -0.4%, Dow -88 pts, Nasdaq -0.7%; cruises pare losses CCL -1.3%, RCL -2.4% (AP / WENY)",
+      "url": "https://www.weny.com/wires/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/article_1f7bfcfe-05d6-59eb-86e6-38c9763ef3ad.html"
     },
     {
-      "item": "Mon Dec 28 17:18 GMT Commodities & Crypto: Brent $89.66 (-1.25%), WTI $79.70 (-1.52%), US NatGas $2.97 (-13.86%), Gold $3,593.47 (-1.24%) (Trading Economics); BTC $48,570.03 (-1.38%) (CurrencyResult)",
-      "url": "https://tradingeconomics.com/commodity/crude-oil"
+      "item": "Mon Dec 28 15:30 GMT Dallas Fed Manufacturing Index (Dec): -1.9 vs 6.8 prior; Production 20.2 vs 4.4, New Orders 5.1 vs -1.0, Shipments 16.2 vs 11.7 (Seeking Alpha / TradingView)",
+      "url": "https://www.tradingview.com/news/seekingalpha:c914f117d094b:0-dallas-fed-manufacturing-index-slips-in-december-after-autumn-gains/"
     },
     {
-      "item": "Mon Dec 28 17:18 GMT Rates & FX: UST 2Y 4.86% (-1bp), 10Y 5.02% (-1bp); DXY 106.40 (+0.32%), EUR 1.0671 (-0.27%), GBP 1.2778 (-0.08%), JPY 162.55 (+0.38%), AUD 0.6508, CNY 6.682 (Trading Economics)",
+      "item": "Mon Dec 28 17:40 GMT Commodities, Rates, FX & Crypto: Brent $89.66 (-1.25%), WTI $79.70 (-1.52%), NatGas $2.97 (-13.86%), Gold $3,593.47 (-1.24%), UST 2Y 4.86%, 10Y 5.02%, DXY 106.40 (Trading Economics); BTC $48,538.51 (-1.44%) (CurrencyResult)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Mon Dec 28 Cuba diplomatic rupture: Cuba orders US diplomats out, ends deportation flights & FM Rodriguez denies talks with Rubio; Trump warns 'we may go all the way' (The Guardian / CNN)",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+      "item": "Mon Dec 28 Cuba diplomatic rupture & rare earths: Cuba orders US diplomats out, ends deportation flights & denies Rubio talks (The Guardian); CRML +22.40%, USAR +9.58%, NVDA -1.58%, MRNA -7.50%, ABX -8.28% (StockTitan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
     },
     {
-      "item": "Mon Dec 28 Middle East & Hormuz: Hormuz traffic drops to 35 vessels/day (vs 138 pre-war), 310 vessels stationary; Saudi confirms Jeddah power transformer hit & strikes Houthis; Israel strikes Beirut (Gulf News / The National)",
+      "item": "Mon Dec 28 Middle East & Hormuz: Hormuz traffic drops to 35 vessels/day (vs 138 pre-war), 310 vessels stationary; Saudi confirms Jeddah power transformer hit & strikes Houthis; Israel strikes Beirut (Gulf News)",
       "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
     },
     {
