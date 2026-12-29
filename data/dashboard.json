@@ -1,14 +1,22 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 19:29",
-  "generated_utc": "2026-12-29T19:29:00Z",
+  "edition": "LIVE 19:46",
+  "generated_utc": "2026-12-29T19:46:00Z",
   "summary": {
-    "regime": "US $44B 7Y UST auction clears weak at 4.985% (2.30 b/c vs 2.49 avg), capping 3-for-3 soft year-end sales & keeping 10Y near 5.07%; US Embassy Havana orders shelter-in-place as Putin backs Cuba.",
+    "regime": "Wall St deepens afternoon drop (SPX -0.5%, Nasdaq -0.7%) on Big Tech & travel selling after weak 4.985% $44B 7Y UST sale (2.30 b/c); Brent breaks below $90 to $89.56 (-0.7%) ahead of 21:30 API.",
     "alert": "TUE: API crude stocks 21:30 GMT (+2.48M p) · WED: FOMC Minutes 19:00 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · NY Afternoon (19:29 GMT)",
+    "date": "Tue 29 Dec · Late NY (19:46 GMT)",
     "rows": [
+      {
+        "when": "19:45",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Wall St -0.5%/-0.7%; Brent <90",
+        "result": "SPX -0.5%, Nasdaq -0.7% on Big Tech & travel; Brent drops -0.7% $89.56",
+        "impact": "Post-7Y auction pressure keeps UST 10Y near 5.07% (Dec 3 hi); Gold $3,564 (-0.8%), BTC -3.5% ahead of 21:30 API"
+      },
       {
         "when": "18:15",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "Hormuz mines & sailor; SPR low",
         "result": "IRGC claims 3 ships hit mines; sailor killed; US SPR 255.7M bbl (1982)",
         "impact": "Lowest US SPR since 1982 (DOE); thin year-end trade keeps energy risk premium elevated ahead of API"
-      },
-      {
-        "when": "Asia",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Nikkei +1.7%; TAIEX +2.4%",
-        "result": "Nikkei 60,979 (+1.7%), KOSPI +1.1% (Hynix HBM4E), TAIEX +2.4%",
-        "impact": "JGB 10Y climbs to 2.79% (+6bp); Wang Yi condemns Cuba strike yet hails US ties (700k t US soy)"
       }
     ]
   },
@@ -174,7 +174,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPX 7,399 (-0.3%) · VIX 15.43 · Brent 90.41 · WTI 80.25 · Gold 3,564 (-0.8%) · BTC 47.04k"
+      "v": "SPX -0.5% · IXIC -0.7% · VIX 15.43 · Brent 89.56 (-0.7%) · Gold 3,564 (-0.8%) · BTC 47.0k"
     }
   ],
   "levels_data": [
@@ -270,9 +270,9 @@
     },
     {
       "k": "BRENT",
-      "v": 90.41,
+      "v": 89.56,
       "u": null,
-      "as_of": "Tue 17:45 GMT"
+      "as_of": "Tue 19:45 GMT"
     },
     {
       "k": "WTI",
@@ -287,8 +287,12 @@
       "as_of": "Tue 16:45 GMT"
     }
   ],
-  "sources": "Mace News, Finanzen, Guardian, Democracy Now, Investing.com",
+  "sources": "BNN Bloomberg, TradingEconomics, Mace News, Guardian, Finanzen",
   "source_log": [
+    {
+      "item": "Tue Dec 29 19:45 GMT Wall St Afternoon Selloff & Brent <$90: S&P 500 -0.5%, Nasdaq Composite -0.7% on Big Tech & travel declines (BNN Bloomberg); Brent crude falls -0.65% to $89.56/bbl, UST 10Y nears 5.07% (highest since Dec 3) (Trading Economics)",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/"
+    },
     {
       "item": "Tue Dec 29 18:00 GMT US $44B 7Y UST Auction: High yield 4.985% (vs 4.708% Nov), bid-to-cover 2.30 ('very low', vs 2.43 Nov & 2.49 10-auction avg), capping 3-for-3 weak year-end UST sales after 2Y (2.47) & 5Y (2.26) (Mace News / Finanzen.ch); UST 10Y 5.07% (Investing.com)",
       "url": "https://www.tradingview.com/news/macenews:b43070740094b:0-us-treasury-7-year-note-auction-high-yield-is-4-985-2-30-bid-cover-ratio-is-very-low/"
@@ -308,10 +312,6 @@
     {
       "item": "Tue Dec 29 Hormuz Mines & US SPR Low: IRGC claims 3 tankers struck naval mines near Hormuz (Indian Express); US SPR fell to 255.7M bbl (lowest since 1982, DOE)",
       "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/"
-    },
-    {
-      "item": "Two-Week Calendar (Dec 29 - Jan 8): API crude 21:30 GMT (+2.484M p, Investing.com); FOMC Minutes Wed, China PMI & US Claims Thu, AI Chip Bill Jan 1, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
-      "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997"
     }
   ]
 }
