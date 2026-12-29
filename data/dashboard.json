@@ -1,21 +1,29 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 17:48",
-  "generated_utc": "2026-12-29T17:48:00Z",
+  "edition": "LIVE 19:29",
+  "generated_utc": "2026-12-29T19:29:00Z",
   "summary": {
-    "regime": "US Amb. Waltz doubles down at UNSC on Cuba strike ('protect homeland') as Russia, China & UN chief condemn; UST 2Y ticks to 4.89% & 10Y 5.06% minutes before 18:00 $44B 7Y sale; Gold -0.8%, SPX 7,399.",
-    "alert": "TUE: $44B 7Y UST auction 18:00 (12m away, 7Y 4.96%) · API crude 21:30 GMT"
+    "regime": "US $44B 7Y UST auction clears weak at 4.985% (2.30 b/c vs 2.49 avg), capping 3-for-3 soft year-end sales & keeping 10Y near 5.07%; US Embassy Havana orders shelter-in-place as Putin backs Cuba.",
+    "alert": "TUE: API crude stocks 21:30 GMT (+2.48M p) · WED: FOMC Minutes 19:00 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · Pre-7Y Auction (17:48 GMT)",
+    "date": "Tue 29 Dec · NY Afternoon (19:29 GMT)",
     "rows": [
       {
-        "when": "17:45",
+        "when": "18:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "UNSC clash: Waltz defends",
-        "result": "US Amb. Waltz holds drone pic, defends Cuba strike; UN/CN/RU condemn",
-        "impact": "UST 2Y ticks to 4.89% (+4bp), 10Y 5.06%, 7Y 4.96% ahead of 18:00 $44B 7Y; Brent $90.41, WTI $80.25, SPX 7,399"
+        "event": "US Havana shelter-in-place",
+        "result": "US Embassy Havana orders shelter-in-place; Putin backs Cuba; CN denies",
+        "impact": "US Amb. Waltz defends strike at UNSC; Pentagon sinks Iran mine drone; Brent $90.41, WTI $80.25 pre-21:30 API"
+      },
+      {
+        "when": "18:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Weak $44B 7Y UST: 4.985%",
+        "result": "High yield 4.985% (+28bp vs 4.708%p); b/c 2.30 (vs 2.43p, 2.49 avg)",
+        "impact": "3-for-3 soft year-end UST sales (2Y 2.47, 5Y 2.26, 7Y 2.30); UST 10Y 5.07% (5.118% hi), SPX 7,399 (-0.3%)"
       },
       {
         "when": "16:45",
@@ -31,22 +39,14 @@
         "imp": "H",
         "event": "US HPI +2.4%; FHFA -0.6% miss",
         "result": "Case-Shiller 20-City +2.4% YoY (2.4%e, +0.2% MoM); FHFA -0.6% MoM",
-        "impact": "FHFA sharp miss (-0.1%e) as 30Y mortgage hit 7.2%; UST 7Y eases to 4.96% (+3bp) & 30Y 5.46% pre-$44B 7Y"
-      },
-      {
-        "when": "13:00",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Hormuz mines; UK/Italy warn",
-        "result": "IRGC claims 3 tankers hit mines; Italy urges US restraint on Cuba",
-        "impact": "DAX climbs +0.6% (26,608) vs FTSE flat (10,939) as oil rally fades; Silver +1.7%, EU Gas -2.4%"
+        "impact": "FHFA sharp miss (-0.1%e) as 30Y mortgage hit 7.2%; UK 10Y Gilt 5.09% (+6bp), DAX +0.6%, FTSE flat"
       },
       {
         "when": "10:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "Hormuz sailor killed; SPR low",
-        "result": "India confirms sailor killed in drone hit; US SPR drops to 255.7M bbl",
+        "event": "Hormuz mines & sailor; SPR low",
+        "result": "IRGC claims 3 ships hit mines; sailor killed; US SPR 255.7M bbl (1982)",
         "impact": "Lowest US SPR since 1982 (DOE); thin year-end trade keeps energy risk premium elevated ahead of API"
       },
       {
@@ -65,12 +65,11 @@
       "tag": "Today",
       "rows": [
         {
-          "ldn": "18:00",
-          "ny": "13:00",
-          "cat": "RISK",
-          "imp": "H",
-          "event": "US $44B 7Y UST auction",
-          "notes": "7Y trading 4.96% (+3bp) vs 4.708%p; follows soft 2Y/5Y; API crude 21:30 GMT"
+          "ldn": "21:30",
+          "ny": "16:30",
+          "cat": "ECO",
+          "event": "API Weekly Crude Oil Stocks",
+          "notes": "Prior +2.484M bbl; follows Hormuz mine hits & 1982-low US SPR (255.7M bbl)"
         }
       ]
     },
@@ -167,7 +166,7 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.89 (+4bp) · 10Y 5.06 (+4bp) · 30Y 5.46 (+3bp) · Gilt 5.09 · Bund 3.30 · JGB 2.79"
+      "v": "UST 2Y 4.89 (+4bp) · 7Y 4.985 (auc) · 10Y 5.07 (+4bp) · 30Y 5.46 · Gilt 5.09 · JGB 2.79"
     },
     {
       "k": "FX",
@@ -187,9 +186,9 @@
     },
     {
       "k": "UST10Y",
-      "v": 5.06,
+      "v": 5.07,
       "u": "%",
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue 19:25 GMT"
     },
     {
       "k": "UST30Y",
@@ -199,9 +198,9 @@
     },
     {
       "k": "UST2S10S",
-      "v": 17,
+      "v": 18,
       "u": "bp",
-      "as_of": "Tue 17:45 GMT"
+      "as_of": "Tue 19:25 GMT"
     },
     {
       "k": "GILT10Y",
@@ -288,19 +287,19 @@
       "as_of": "Tue 16:45 GMT"
     }
   ],
-  "sources": "Guardian, CBS, EconomicTimes, Investing.com, TradingEconomics",
+  "sources": "Mace News, Finanzen, Guardian, Democracy Now, Investing.com",
   "source_log": [
     {
-      "item": "Tue Dec 29 16:47 GMT Midday Metals, Rates & Fed Odds: Spot gold $3,563.57 (-0.8%), silver $41.81 (-0.21%), WTI $80.25 (+0.5%), UST 10Y 5.06% (+4bp, intraday high 5.118%), Jan Fed +25bp odds 90% (Economic Times / Investing.com)",
+      "item": "Tue Dec 29 18:00 GMT US $44B 7Y UST Auction: High yield 4.985% (vs 4.708% Nov), bid-to-cover 2.30 ('very low', vs 2.43 Nov & 2.49 10-auction avg), capping 3-for-3 weak year-end UST sales after 2Y (2.47) & 5Y (2.26) (Mace News / Finanzen.ch); UST 10Y 5.07% (Investing.com)",
+      "url": "https://www.tradingview.com/news/macenews:b43070740094b:0-us-treasury-7-year-note-auction-high-yield-is-4-985-2-30-bid-cover-ratio-is-very-low/"
+    },
+    {
+      "item": "Tue Dec 29 18:15 GMT US Havana Shelter-in-Place & UNSC Clash: US Embassy Havana directs Americans to shelter in place; Putin expresses firm solidarity with Cuba; China denies US intelligence claims; US Amb. Waltz defends strike (The Guardian); Pentagon says it sank Iranian mine-laying drone in Hormuz (Democracy Now!)",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+    },
+    {
+      "item": "Tue Dec 29 Midday Metals, Equities & Fed Odds: Spot gold $3,563.57 (-0.8%), silver $41.81 (-0.21%), WTI $80.25 (+0.5%), Jan Fed +25bp 90% priced (Economic Times); SPX 7,399 (-0.3%), SMH -0.9%, GOOGL -1.7%, CRML +22%, IONQ +15% (StockTitan)",
       "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms"
-    },
-    {
-      "item": "Tue Dec 29 17:45 GMT Pre-7Y Auction Rates & Oil: UST 2Y 4.89% (+4bp), 7Y 4.96% (+3bp), 10Y 5.06% (+4bp), 30Y 5.46% (+3bp), Brent $90.41 (+0.29%) (Trading Economics); WTI $80.25 (+0.5%), Gold $3,564 (-0.8%), Jan Fed +25bp 90% priced (Economic Times)",
-      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
-    },
-    {
-      "item": "Tue Dec 29 17:45 GMT UNSC Cuba Clash: US UN Amb. Michael Waltz holds drone photo & defends Cuba strike as 'to protect American homeland'; UN SG Guterres, China Amb. Fu Cong & Russia condemn strikes as int'l law violation (The Guardian / CBS News / Washington Post)",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b33e5018f080826ee1d6edb"
     },
     {
       "item": "Tue Dec 29 14:00 GMT US Housing Data: S&P Cotality Case-Shiller 20-City HPI +2.4% YoY (in line, +0.2% MoM); FHFA HPI -0.6% MoM to 441.9 (vs -0.1%e) (Seeking Alpha / TradingView)",
@@ -311,8 +310,8 @@
       "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/"
     },
     {
-      "item": "Two-Week Calendar (Dec 29 - Jan 8): $44B 7Y UST auction 18:00 GMT, API crude 21:30 GMT; FOMC Minutes Wed, China PMI & US Claims Thu, AI Chip Bill Jan 1, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
-      "url": "https://tradingeconomics.com/calendar"
+      "item": "Two-Week Calendar (Dec 29 - Jan 8): API crude 21:30 GMT (+2.484M p, Investing.com); FOMC Minutes Wed, China PMI & US Claims Thu, AI Chip Bill Jan 1, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
+      "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997"
     }
   ]
 }
