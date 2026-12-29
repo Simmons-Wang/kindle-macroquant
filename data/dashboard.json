@@ -1,29 +1,37 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 13:45",
-  "generated_utc": "2026-12-29T13:45:00Z",
+  "edition": "LIVE 15:05",
+  "generated_utc": "2026-12-29T15:05:00Z",
   "summary": {
-    "regime": "US futures stay red (NDX -0.33%, SPX -0.14%) with UST 10Y at 5.09-5.10% & Gilt 5.10%; oil & gold pare early spike (Brent $90.41, WTI $79.92, Gold $3,590) ahead of 14:00 HPI & 15:00 UNSC Cuba.",
-    "alert": "TUE: US Case-Shiller 14:00 · UNSC Cuba 15:00 · $44B 7Y UST 18:00 GMT"
+    "regime": "US stocks open soft (SPX 7,407 -0.2%) as UST 10Y holds 5.09% & 30Y hits 5.50% after Case-Shiller +2.4% / FHFA -0.6% miss; UNSC Cuba opens 15:00 with EASA airspace warning & DXY easing to 106.29.",
+    "alert": "TUE: $44B 7Y UST auction 18:00 (7Y at 4.99%) · API crude 21:30 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · Pre-Open (13:45 GMT)",
+    "date": "Tue 29 Dec · US Open (15:05 GMT)",
     "rows": [
       {
-        "when": "13:45",
+        "when": "15:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "US futs red; oil/gold pare",
-        "result": "NDX -0.33%, SPX -0.14%, UST 10Y 5.09-5.10%; Brent $90.41, Gold $3,590",
-        "impact": "WTI eases $79.92 & BTC $48.27k (-0.8%); chips -1% on AI bill vs IONQ +6%; EUR 1.0679, GBP 1.2794 pre-HPI"
+        "event": "UNSC Cuba opens; EASA ban",
+        "result": "UNSC meets 15:00; UK PM, Macron & UN slam strike; EASA warns airspace",
+        "impact": "EASA advises avoiding Cuban airspace thru Jan 4; SPX 7,407 (-0.2%), Brent $90.17, Gold $3,593, DXY 106.29"
+      },
+      {
+        "when": "14:00",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "US HPI +2.4%; FHFA -0.6% miss",
+        "result": "Case-Shiller 20-City +2.4% YoY (2.4%e, +0.2% MoM); FHFA -0.6% MoM",
+        "impact": "FHFA sharp miss (-0.1%e) as 30Y mortgage hit 7.2%; UST 10Y 5.09% (+7bp), 30Y 5.50%, 7Y 4.99% pre-auction"
       },
       {
         "when": "13:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "UK rejects Cuba strike; mines",
-        "result": "UK says it can't back US Cuba strike; IRGC claims 3 ships hit mines",
-        "impact": "Italy also urges restraint ahead of 15:00 UNSC Cuba meeting; Brent $91.02, WTI $81.08, Gold >$3,620"
+        "event": "Hormuz mines; UK/Italy warn",
+        "result": "IRGC claims 3 tankers hit mines; Italy urges US restraint on Cuba",
+        "impact": "GBP breaks 1.2801 (+0.2%), EUR 1.0688 (+0.2%); Silver +1.7%, WTI $80.07, EU Gas -2.4%; FTSE flat, DAX +0.4%"
       },
       {
         "when": "10:15",
@@ -31,30 +39,22 @@
         "imp": "H",
         "event": "Hormuz sailor killed; SPR low",
         "result": "India confirms sailor killed in drone hit; US SPR drops to 255.7M bbl",
-        "impact": "Lowest US SPR since 1982 (DOE); Silver +2.2%, Platinum +5%; thin year-end trade amplifies energy swings"
-      },
-      {
-        "when": "09:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US Cuba Level-3 alert; Wang Yi",
-        "result": "US Cuba travel alert; Dems vow war-powers curb; China condemns strike",
-        "impact": "Wang Yi still hails steady US ties (China buys 700k t US soy); travel stocks lag; FTSE +0.3%, DAX +0.5%"
+        "impact": "Lowest US SPR since 1982 (DOE); thin year-end trade keeps energy risk premium elevated ahead of API"
       },
       {
         "when": "Asia",
         "cat": "RISK",
         "imp": "H",
-        "event": "Nikkei +1.7%; KOSPI +1.1%",
+        "event": "Nikkei +1.7%; TAIEX +2.4%",
         "result": "Nikkei 60,979 (+1.7%), KOSPI +1.1% (Hynix HBM4E), TAIEX +2.4%",
-        "impact": "JGB 10Y climbs to 2.79% (+6bp); investors treat Cuba strikes as contained; Mt Gox moves 34k+ BTC"
+        "impact": "JGB 10Y climbs to 2.79% (+6bp); Wang Yi condemns Cuba strike yet hails US ties (700k t US soy)"
       },
       {
         "when": "Mon Cls",
         "cat": "RISK",
         "imp": "H",
         "event": "Wall St pares drop; soft USTs",
-        "result": "SPX 7,419 (-0.2%), NDX -0.3%, VIX 15.69; soft $139B 2Y/5Y UST sales",
+        "result": "SPX 7,419 (-0.2%), NDX -0.3%, VIX 15.43; soft $139B 2Y/5Y UST sales",
         "impact": "5Y b/c 2.26 (vs 2.32 avg) fuels yield push ahead of $44B 7Y today; Nov goods deficit $162.7B"
       }
     ]
@@ -65,26 +65,12 @@
       "tag": "Today",
       "rows": [
         {
-          "ldn": "14:00",
-          "ny": "09:00",
-          "cat": "ECO",
-          "event": "US Case-Shiller 20-City HPI (Oct)",
-          "notes": "YoY 2.4%e (2.6%p); LSE open post-Boxing Day sub; thin year-end trade"
-        },
-        {
-          "ldn": "15:00",
-          "ny": "10:00",
-          "cat": "RISK",
-          "imp": "H",
-          "event": "UNSC Emergency Meeting on Cuba",
-          "notes": "Requested by Russia, China & Cuba after US Havana strikes; oil/gold/FX risk"
-        },
-        {
           "ldn": "18:00",
           "ny": "13:00",
           "cat": "RISK",
+          "imp": "H",
           "event": "US $44B 7Y UST auction",
-          "notes": "Prior 4.708%; follows soft $139B 2Y/5Y sales; API crude stocks due 21:30 GMT"
+          "notes": "7Y trading 4.99% (+6bp) vs 4.708%p; follows soft 2Y/5Y; API crude 21:30 GMT"
         }
       ]
     },
@@ -181,15 +167,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.89 (+3bp) · 10Y 5.09 (+7bp) · 2s10s +20bp · Gilt 5.10 (+7bp) · Bund 3.30 · JGB 2.79"
+      "v": "UST 2Y 4.89 (+4bp) · 10Y 5.09 (+7bp) · 30Y 5.50 (+7bp) · Gilt 5.10 · Bund 3.30 · JGB 2.79"
     },
     {
       "k": "FX",
-      "v": "DXY 106.37 · EUR 1.0679 (+0.1%) · GBP 1.2794 (+0.2%) · JPY 162.77 · AUD 0.6511 · CNH 6.676"
+      "v": "DXY 106.29 (-0.1%) · EUR 1.0688 (+0.2%) · GBP 1.2801 (+0.2%) · JPY 162.73 · CNH 6.673"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.69 (Mon) · FTSE 10,970 (+0.3%) · Brent 90.41 · WTI 79.92 · Gold 3,590 · BTC 48.27k"
+      "v": "SPX 7,407 (-0.2%) · VIX 15.43 · Brent 90.17 · WTI 80.07 · Gold 3,593 · BTC 48.27k"
     }
   ],
   "levels_data": [
@@ -197,25 +183,25 @@
       "k": "UST2Y",
       "v": 4.89,
       "u": "%",
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.09,
       "u": "%",
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.47,
+      "v": 5.5,
       "u": "%",
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 20,
       "u": "bp",
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "GILT10Y",
@@ -237,95 +223,95 @@
     },
     {
       "k": "DXY",
-      "v": 106.37,
+      "v": 106.29,
       "u": null,
-      "as_of": "Tue 13:20 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0679,
+      "v": 1.0688,
       "u": null,
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2794,
+      "v": 1.2801,
       "u": null,
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.77,
+      "v": 162.73,
       "u": null,
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6511,
+      "v": 0.6518,
       "u": null,
-      "as_of": "Tue 06:16 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6757,
+      "v": 6.6734,
       "u": null,
-      "as_of": "Tue Asia"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "VIX",
-      "v": 15.69,
+      "v": 15.43,
       "u": null,
       "as_of": "Mon close"
     },
     {
       "k": "SPX",
-      "v": 7418.97,
+      "v": 7407.25,
       "u": null,
-      "as_of": "Mon close"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "BRENT",
-      "v": 90.41,
+      "v": 90.17,
       "u": null,
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "WTI",
-      "v": 79.92,
+      "v": 80.07,
       "u": null,
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3590.28,
+      "v": 3592.65,
       "u": null,
-      "as_of": "Tue 13:45 GMT"
+      "as_of": "Tue 15:05 GMT"
     }
   ],
-  "sources": "TradingEconomics, FXNX, Upstox, Indian Express, Guardian",
+  "sources": "TradingEconomics, SeekingAlpha, Guardian, CBS, Indian Express",
   "source_log": [
     {
-      "item": "Tue Dec 29 13:45 GMT Pre-Open Markets: SPX futures -0.14% (7,469), NDX -0.33% (28,091) (Upstox / Economic Times); UST 10Y 5.09% (+7bp), UK 10Y Gilt 5.10% (+7bp), Brent $90.41 (+0.29%) (Trading Economics); WTI $79.92, Gold $3,590.28 (-0.09%), BTC $48,274 (-0.79%), EUR 1.0679, GBP 1.2794 (FXNX)",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      "item": "Tue Dec 29 14:00 GMT US Housing Data: S&P Cotality Case-Shiller 20-City HPI +2.4% YoY (in line, +0.2% MoM vs +0.1%e); National HPI +1.9% YoY; FHFA HPI -0.6% MoM to 441.9 (vs -0.1%e, 0.0%p) (Seeking Alpha / TradingView / Calculated Risk)",
+      "url": "https://www.tradingview.com/news/seekingalpha:c371ca7c6094b:0-case-shiller-home-price-index-rises-2-4-y-y-in-line-with-expectations-while-fhfa-reports-0-6-m-m-decline/"
     },
     {
-      "item": "Tue Dec 29 13:00 GMT UK/Italy Cuba Reaction & Hormuz Mines: UK says it can't support US Cuba strikes citing lack of legal justification; IRGC claims 3 tankers struck naval mines near Hormuz (Indian Express / The Guardian)",
+      "item": "Tue Dec 29 15:00 GMT UNSC Cuba Meeting & EASA Airspace Warning: UNSC convenes on US Havana strikes; UN SG Guterres & France Macron cite int'l law violation; UK PM Andy Burnham says UK can't support strike; EASA advises avoiding Cuban airspace thru Jan 4 (The Guardian / CBS News)",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b33603f8f08da90aadd95aa"
+    },
+    {
+      "item": "Tue Dec 29 15:05 GMT US Open Cross-Asset Levels: SPX 7,407 (-0.16%), UST 2Y 4.89% (+4bp), 7Y 4.99% (+6bp), 10Y 5.09% (+7bp), 30Y 5.50% (+7bp), DXY 106.29 (-0.11%), EUR 1.0688 (+0.18%), GBP 1.2801 (+0.22%), JPY 162.73, Brent $90.17, WTI $80.07, Gold $3,593 (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Tue Dec 29 Hormuz Mines & US SPR Low: IRGC claims 3 tankers struck naval mines near Hormuz (Indian Express); India confirms sailor killed in drone attack; US SPR fell to 255.7M bbl, lowest since 1982 (DOE / BusinessDay)",
       "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/"
     },
     {
-      "item": "Tue Dec 29 Crude & Commodities: Brent $91.02, WTI $81.08 after Hormuz shipping attacks ahead of API/EIA (Invezz); US SPR at 255.7M bbl (lowest since 1982, DOE / BusinessDay)",
-      "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
-    },
-    {
-      "item": "Tue Dec 29 Cuba Travel Advisory & China FM Wang Yi: US State Dept issues Level-3 Cuba travel alert (Times of Israel); China condemns strike while hailing steady US ties & buying 700k t US soybeans (Al Arabiya)",
-      "url": "https://www.timesofisrael.com/liveblog_entry/us-urges-americans-to-reconsider-cuba-travel-after-launching-airstrikes-on-island/"
-    },
-    {
-      "item": "Tue Dec 29 Asia Close & UNSC Meeting: Nikkei 60,979 (+1.7%), KOSPI +1.1% (SK Hynix HBM4E), TAIEX +2.4% (Al Jazeera); UNSC emergency Cuba meeting set for 15:00 GMT (The Hindu)",
+      "item": "Tue Dec 29 Asia Close: Nikkei 60,979 (+1.7%), KOSPI +1.1% (SK Hynix HBM4E), TAIEX +2.4% (Al Jazeera); China FM Wang Yi condemns Cuba strike while hailing steady US ties (Al Arabiya)",
       "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
     },
     {
-      "item": "Two-Week Calendar (Dec 29 - Jan 8): Case-Shiller HPI 14:00 GMT, UNSC Cuba 15:00 GMT, $44B 7Y UST auction 18:00 GMT (4.708%p), API crude 21:30 GMT; FOMC Minutes Wed, China PMI & US Claims Thu, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
+      "item": "Two-Week Calendar (Dec 29 - Jan 8): $44B 7Y UST auction 18:00 GMT, API crude 21:30 GMT; FOMC Minutes Wed, China PMI & US Claims Thu, AI Chip Bill Jan 1, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
       "url": "https://tradingeconomics.com/calendar"
     }
   ]
