@@ -1,0 +1,332 @@
+{
+ "session": "TUE 29 DEC 2026",
+ "edition": "LIVE 10:18",
+ "generated_utc": "2026-12-29T10:18:00Z",
+ "summary": {
+  "regime": "Global yields jump in London (Gilt 10Y 5.11% +7bp, Bund 3.30% +5bp, UST 10Y 5.08% +5bp, JGB 2.79%); FTSE +0.3%, DAX +0.5%, Nikkei closes +1.6%; Gold $3,618 (+0.7%) & Silver +2.2%, Brent $90.62.",
+  "alert": "TUE: US Case-Shiller 14:00 · UNSC Cuba 15:00 · $44B 7Y UST 18:00 GMT"
+ },
+ "review": {
+  "date": "Tue 29 Dec · London Morning (10:18 GMT)",
+  "rows": [
+   {
+    "when": "10:15",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Global bond selloff; Gilt +7bp",
+    "result": "Gilt 10Y 5.11% (+7bp, 5.12% hi), Bund 3.30% (+5bp), UST 10Y 5.08%",
+    "impact": "UST 2Y 4.89% (+3bp), 30Y 5.46% (+4bp), JGB 2.79% (+6bp); FTSE +0.3%, DAX +0.5%; BTC slips $48.52k (-0.9%)"
+   },
+   {
+    "when": "09:30",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Metals surge; Wang Yi on Cuba",
+    "result": "Gold $3,618 (+0.7%), Silver +2.2%, Plat +5%; China condemns Cuba hit",
+    "impact": "Wang Yi still hails steady US ties as China buys 700k t US soy; EUR 1.0672, GBP 1.2791, JPY 162.72"
+   },
+   {
+    "when": "Asia",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Hormuz hits; US SPR 1982 low",
+    "result": "CENTCOM sinks Iran mine drone; tankers hit; US SPR falls to ~256M bbl",
+    "impact": "Brent pares peak to $90.62 (+0.5%), WTI $80.58 (+0.9%); Saudi strikes Yemen port (10+ killed)"
+   },
+   {
+    "when": "Asia",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Nikkei +1.6%; KOSPI +1.1%",
+    "result": "Nikkei 60,875 (+1.55%), KOSPI +1.1% (Hynix HBM4E), HSI +0.3%, SH +0.3%",
+    "impact": "SPX futs +0.1% (7,423); investors treat Cuba strikes as contained; Mt Gox wallet moves 34k+ BTC"
+   },
+   {
+    "when": "O/N",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "UNSC Cuba 15:00; allies warn",
+    "result": "UNSC meets 15:00 GMT; Brazil, Canada, Mexico urge US to halt strikes",
+    "impact": "Australia PM rules out backing escalation; US envoy cites Cuba drones; travel stocks slide"
+   },
+   {
+    "when": "Mon Cls",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Wall St pares drop; soft USTs",
+    "result": "SPX 7,419 (-0.2%), NDX -0.3%, VIX 15.69; soft $139B 2Y/5Y UST sales",
+    "impact": "5Y b/c 2.26 (vs 2.32 avg) fuels yield push ahead of $44B 7Y today; Nov goods deficit $162.7B"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Tue, Dec 29",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "14:00",
+     "ny": "09:00",
+     "cat": "ECO",
+     "event": "US Case-Shiller 20-City HPI (Oct)",
+     "notes": "YoY 2.4%e (2.6%p); LSE open post-Boxing Day sub; thin year-end trade"
+    },
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "UNSC Emergency Meeting on Cuba",
+     "notes": "Requested by Russia, China & Cuba after US Havana strikes; oil/gold/FX risk"
+    },
+    {
+     "ldn": "18:00",
+     "ny": "13:00",
+     "cat": "RISK",
+     "event": "US $44B 7Y UST auction",
+     "notes": "Prior 4.708%; follows soft $139B 2Y/5Y sales; API crude stocks due 21:30 GMT"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Dec 30",
+   "rows": [
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC Minutes (Dec 8-9)",
+     "notes": "Hiked to 4.00-4.25% (12-0); 8 members eyed 3rd 2027 hike; Jan +25bp 85% priced"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 31",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "event": "China NBS PMI (Dec) & US Claims",
+     "notes": "China 49.4p (cons n/v); US Claims 13:30 GMT (181k p, n/v); US bonds close 19:00 LDN"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 1",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "New Year's Day; AI Chip Bill Law",
+     "notes": "Global markets shut; Trump letting China AI chip bill become law unsigned"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Jan 5",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM Manufacturing PMI (Dec)",
+     "notes": "Shifted to Tue post-New Year; expected moderation >50 (cons n/v); factory check"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 6",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Eurozone Flash CPI (Dec)",
+     "notes": "Headline 3.6%e (3.7%p), core 2.4%e (2.4%p); soft print tests last +25bp ECB hike"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 7",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM Services PMI (Dec)",
+     "notes": "Expected moderation >50 (cons n/v); US factory orders & JP cash earnings also due"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 8",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Nonfarm Payrolls (Dec)",
+     "notes": "+70k e (-6k p), unemp 4.1%e (4.0%p); decisive for Jan Fed hike; UMich prel due"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.89 (+3bp) · 10Y 5.08 (+5bp) · 2s10s +19bp · Gilt 5.11 (+7bp) · Bund 3.30 · JGB 2.79"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 106.45 · EUR 1.0672 · GBP 1.2791 (+0.1%) · JPY 162.72 (+0.1%) · AUD 0.6511 · CNH 6.676"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 15.69 (Mon) · FTSE 10,967 (+0.3%) · Brent 90.62 (+0.5%) · Gold 3,618 (+0.7%) · BTC 48.52k"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.89,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.08,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.46,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 19,
+   "u": "bp",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.11,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.3,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.79,
+   "u": "%",
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "DXY",
+   "v": 106.45,
+   "u": null,
+   "as_of": "Tue 08:50 GMT"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0672,
+   "u": null,
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2791,
+   "u": null,
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.72,
+   "u": null,
+   "as_of": "Tue 10:16 GMT"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6511,
+   "u": null,
+   "as_of": "Tue 06:16 GMT"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.6757,
+   "u": null,
+   "as_of": "Tue Asia"
+  },
+  {
+   "k": "VIX",
+   "v": 15.69,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "SPX",
+   "v": 7418.97,
+   "u": null,
+   "as_of": "Mon close"
+  },
+  {
+   "k": "BRENT",
+   "v": 90.62,
+   "u": null,
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "WTI",
+   "v": 80.58,
+   "u": null,
+   "as_of": "Tue 10:15 GMT"
+  },
+  {
+   "k": "GOLD",
+   "v": 3618.47,
+   "u": null,
+   "as_of": "Tue 10:15 GMT"
+  }
+ ],
+ "sources": "TradingEconomics, Reuters, Al Arabiya, investingLive, The Hindu",
+ "source_log": [
+  {
+   "item": "Tue Dec 29 10:15 GMT Global Bond Selloff & Equities: UK 10Y Gilt 5.11% (+7bp, 5.12% hi), Bund 10Y 3.30% (+5bp), UST 2Y 4.89% (+3bp), 10Y 5.08% (+5.5bp), 30Y 5.46% (+4bp), JGB 2.79% (+6bp); FTSE 10,967 (+0.27%), DAX 26,590 (+0.51%), Nikkei 60,875 (+1.55%) (Trading Economics)",
+   "url": "https://tradingeconomics.com/commodity/gold/news"
+  },
+  {
+   "item": "Tue Dec 29 10:15 GMT Commodities & FX: Brent $90.62 (+0.52%), WTI $80.58 (+0.86%), Gold $3,618.47 (+0.69%), Silver $42.76 (+2.15%), Platinum +5% (Trading Economics); EUR 1.0672, GBP 1.2791, JPY 162.72, BTC $48,522 (-0.90%) (CurrencyResult 10:16 GMT)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Tue Dec 29 China FM Wang Yi on Cuba & US Ties: China condemns US strike on Cuba while hailing steady ties with Washington; Chinese buyers purchase 700k tons US soybeans (Al Arabiya / Reuters)",
+   "url": "https://english.alarabiya.net/News/world/2026/12/29/china-condemns-us-strike-on-cuba-but-hails-steady-ties-with-washington"
+  },
+  {
+   "item": "Tue Dec 29 Hormuz Strikes & US SPR Low: US CENTCOM destroys Iranian mine drone; tankers struck near Oman; US SPR drops to ~256M bbl (lowest since 1982); SK Hynix +2.6% on HBM4E mass production (investingLive / Reuters)",
+   "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/"
+  },
+  {
+   "item": "Tue Dec 29 UNSC Emergency Cuba Meeting (15:00 GMT): Requested by Russia, China & Cuba; Brazil, Canada & Mexico urge US to avoid further strikes; Australia PM rules out backing escalation (The Hindu / Times of Israel)",
+   "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece"
+  },
+  {
+   "item": "Two-Week Calendar (Dec 29 - Jan 8): Case-Shiller HPI 14:00 GMT, UNSC Cuba 15:00 GMT, $44B 7Y UST auction 18:00 GMT (4.708%p), API crude 21:30 GMT (Trading Economics); FOMC Minutes Wed, China PMI & US Claims Thu, ISM Mfg Jan 5, EZ CPI Jan 6, ISM Svc Jan 7, US NFP Jan 8",
+   "url": "https://tradingeconomics.com/calendar"
+  }
+ ]
+}
