@@ -1,29 +1,29 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 16:50",
-  "generated_utc": "2026-12-29T16:50:00Z",
+  "edition": "LIVE 17:48",
+  "generated_utc": "2026-12-29T17:48:00Z",
   "summary": {
-    "regime": "Gold drops -0.8% to $3,564 & silver flips red as Jan Fed +25bp odds hit 90% with UST 10Y at 5.06% (5.12% hi); Wall St churns red (SPX 7,399) while China demands US halt Cuba ops at UNSC pre-$44B 7Y.",
-    "alert": "TUE: $44B 7Y UST auction 18:00 (7Y at 4.96%) · API crude 21:30 GMT"
+    "regime": "US Amb. Waltz doubles down at UNSC on Cuba strike ('protect homeland') as Russia, China & UN chief condemn; UST 2Y ticks to 4.89% & 10Y 5.06% minutes before 18:00 $44B 7Y sale; Gold -0.8%, SPX 7,399.",
+    "alert": "TUE: $44B 7Y UST auction 18:00 (12m away, 7Y 4.96%) · API crude 21:30 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · NY Midday (16:50 GMT)",
+    "date": "Tue 29 Dec · Pre-7Y Auction (17:48 GMT)",
     "rows": [
+      {
+        "when": "17:45",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "UNSC clash: Waltz defends",
+        "result": "US Amb. Waltz holds drone pic, defends Cuba strike; UN/CN/RU condemn",
+        "impact": "UST 2Y ticks to 4.89% (+4bp), 10Y 5.06%, 7Y 4.96% ahead of 18:00 $44B 7Y; Brent $90.41, WTI $80.25, SPX 7,399"
+      },
       {
         "when": "16:45",
         "cat": "RISK",
         "imp": "H",
         "event": "Gold -0.8% $3,564; Jan Fed 90%",
         "result": "Spot gold $3,564 (-0.8%), silver -0.2%; Jan +25bp Fed hike 90% priced",
-        "impact": "UST 10Y 5.06% (5.118% hi) pre-18:00 $44B 7Y; WTI $80.25 (+0.5%), DXY 106.47, BTC -3.5% ($47.0k); SPX 7,399"
-      },
-      {
-        "when": "16:30",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "UNSC Cuba: China demands halt",
-        "result": "China UN Amb. Fu Cong demands US halt Cuba ops; UN chief warns risk",
-        "impact": "UK PM, Macron & UN slam strike; EASA warns off Cuban airspace thru Jan 4; rare earths (CRML +22%) & IONQ +15% bid"
+        "impact": "DXY 106.47 (+0.1%), BTC $47.0k (-3.5%); chips -0.9% & GOOGL -1.7% vs rare earths (CRML +22%) & IONQ +15%"
       },
       {
         "when": "14:00",
@@ -167,7 +167,7 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.88 (+2bp) · 10Y 5.06 (+4bp) · 30Y 5.46 (+3bp) · Gilt 5.09 · Bund 3.30 · JGB 2.79"
+      "v": "UST 2Y 4.89 (+4bp) · 10Y 5.06 (+4bp) · 30Y 5.46 (+3bp) · Gilt 5.09 · Bund 3.30 · JGB 2.79"
     },
     {
       "k": "FX",
@@ -175,15 +175,15 @@
     },
     {
       "k": "VOL",
-      "v": "SPX 7,399 (-0.3%) · VIX 15.43 · Brent 90.17 · WTI 80.25 · Gold 3,564 (-0.8%) · BTC 47.04k"
+      "v": "SPX 7,399 (-0.3%) · VIX 15.43 · Brent 90.41 · WTI 80.25 · Gold 3,564 (-0.8%) · BTC 47.04k"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.88,
+      "v": 4.89,
       "u": "%",
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue 17:45 GMT"
     },
     {
       "k": "UST10Y",
@@ -199,9 +199,9 @@
     },
     {
       "k": "UST2S10S",
-      "v": 18,
+      "v": 17,
       "u": "bp",
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue 17:45 GMT"
     },
     {
       "k": "GILT10Y",
@@ -271,9 +271,9 @@
     },
     {
       "k": "BRENT",
-      "v": 90.17,
+      "v": 90.41,
       "u": null,
-      "as_of": "Tue 15:05 GMT"
+      "as_of": "Tue 17:45 GMT"
     },
     {
       "k": "WTI",
@@ -288,19 +288,19 @@
       "as_of": "Tue 16:45 GMT"
     }
   ],
-  "sources": "EconomicTimes, Investing.com, Guardian, StockTitan, TradingEcon",
+  "sources": "Guardian, CBS, EconomicTimes, Investing.com, TradingEconomics",
   "source_log": [
     {
       "item": "Tue Dec 29 16:47 GMT Midday Metals, Rates & Fed Odds: Spot gold $3,563.57 (-0.8%), silver $41.81 (-0.21%), WTI $80.25 (+0.5%), UST 10Y 5.06% (+4bp, intraday high 5.118%), Jan Fed +25bp odds 90% (Economic Times / Investing.com)",
       "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms"
     },
     {
-      "item": "Tue Dec 29 16:20 GMT Rates, FX & Europe: UST 2Y 4.88% (+2bp), 7Y 4.96% (+3bp), 10Y 5.06% (+4bp), 30Y 5.46% (+3bp), UK 10Y Gilt 5.09% (+6bp), DXY 106.47 (+0.07%), EUR 1.0667, GBP 1.2784, JPY 162.69, FTSE 10,939 (+0.01%), DAX 26,608 (+0.58%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+      "item": "Tue Dec 29 17:45 GMT Pre-7Y Auction Rates & Oil: UST 2Y 4.89% (+4bp), 7Y 4.96% (+3bp), 10Y 5.06% (+4bp), 30Y 5.46% (+3bp), Brent $90.41 (+0.29%) (Trading Economics); WTI $80.25 (+0.5%), Gold $3,564 (-0.8%), Jan Fed +25bp 90% priced (Economic Times)",
+      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
     },
     {
-      "item": "Tue Dec 29 16:31 GMT UNSC Cuba Meeting: China UN Amb. Fu Cong strongly condemns US Cuba strike & demands immediate halt to military operations; UN SG Guterres warns of 'real' risk of escalation; EASA advises avoiding Cuban airspace thru Jan 4 (The Guardian)",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+      "item": "Tue Dec 29 17:45 GMT UNSC Cuba Clash: US UN Amb. Michael Waltz holds drone photo & defends Cuba strike as 'to protect American homeland'; UN SG Guterres, China Amb. Fu Cong & Russia condemn strikes as int'l law violation (The Guardian / CBS News / Washington Post)",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b33e5018f080826ee1d6edb"
     },
     {
       "item": "Tue Dec 29 14:00 GMT US Housing Data: S&P Cotality Case-Shiller 20-City HPI +2.4% YoY (in line, +0.2% MoM); FHFA HPI -0.6% MoM to 441.9 (vs -0.1%e) (Seeking Alpha / TradingView)",
