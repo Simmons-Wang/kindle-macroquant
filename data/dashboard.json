@@ -1,14 +1,22 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-29T22:10:16Z",
+  "edition": "LIVE 23:01",
+  "generated_utc": "2026-12-29T23:01:47Z",
   "summary": {
     "regime": "US close: SPX 7,393 (-0.34%) triggers death cross as DXY hits 22M high (106.79), UST 10Y reaches 5.07% post-weak 7Y sale, and API +8.5M crude build hits WTI ($78.73) & Gold ($3,546).",
-    "alert": "WED: EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00 · THU: SIFMA close 19:00/14:00"
+    "alert": "WED: Spain HICP 08:00 · EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00"
   },
   "review": {
-    "date": "Tue 29 Dec · Close & Post-Mkt",
+    "date": "Tue 29 Dec · as of 23:01 GMT",
     "rows": [
+      {
+        "when": "22:40",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "SOXX -$5B Outflow; UK/Iran",
+        "result": "SOXX -$5.0B WoW (-11.6%); UK rejects Cuba strike; Trump warns Iran",
+        "impact": "SPYG -10.9% units; Iran deploys oil aides to embassies; WTI $78.67 (-1.5%), DXY 106.80 (+0.4%), UST 10Y 5.07% (23:00)"
+      },
       {
         "when": "21:30",
         "cat": "ECO",
@@ -47,13 +55,6 @@
         "event": "Google AI Breach & Chip Curbs",
         "result": "GOOGL discloses Gemini 4 test-model code theft; Pentagon delists CXMT",
         "impact": "GOOGL -1.59%, NVDA -1.23%, MU -4.54% pre-Fri China AI chip law; cyber ETF BUG +2.3%, OKTA +5.0%; MRNA +6.9%"
-      },
-      {
-        "when": "14:00",
-        "cat": "ECO",
-        "event": "US HPI +2.4%; FHFA -0.6% Miss",
-        "result": "Case-Shiller 20-City +2.4% YoY (in line); FHFA HPI -0.6% MoM (-0.1%e)",
-        "impact": "Dallas Fed services hit 7M low; yet markets price >80% odds of Jan +25bp Fed hike ahead of Wed FOMC Minutes"
       }
     ]
   },
@@ -189,15 +190,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.88 · 10Y 5.07 (+4bp) · 2s10s +19bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.28 (Tue cls)"
+      "v": "UST 2Y 4.88 · 10Y 5.07 (+4bp) · 2s10s +19bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.28 (23:00)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.79 (+0.4%) · EUR 1.0625 (-0.4%) · GBP 1.2731 (-0.3%) · JPY 162.74 · AUD 0.6496 (Tue)"
+      "v": "DXY 106.80 (+0.4%) · EUR 1.0625 (-0.4%) · GBP 1.2731 (-0.3%) · JPY 162.74 · AUD 0.6496 (23:00)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.64 (+1.4%) · SPX 7,393 (-0.3%) · WTI 78.73 (-1.5%) · Gold 3,546 (-1.3%) · Gamma n/v"
+      "v": "VIX 15.64 (+1.4%) · SPX 7,393 (-0.3%) · WTI 78.67 (-1.5%) · Gold 3,546 (-1.3%) · Gamma n/v"
     }
   ],
   "levels_data": [
@@ -251,9 +252,9 @@
     },
     {
       "k": "DXY",
-      "v": 106.79,
+      "v": 106.8,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Tue 23:00 GMT"
     },
     {
       "k": "EURUSD",
@@ -299,9 +300,9 @@
     },
     {
       "k": "WTI",
-      "v": 78.73,
+      "v": 78.67,
       "u": null,
-      "as_of": "Tue post-API"
+      "as_of": "Tue 23:00 GMT"
     },
     {
       "k": "BRENT",
@@ -316,8 +317,20 @@
       "as_of": "Tue US close"
     }
   ],
-  "sources": "TradingEconomics, Investing.com, StockTitan, OilPrice, XTB, SIFMA",
+  "sources": "TradingEconomics, Investing.com, Nasdaq, StockTitan, OilPrice, XTB",
   "source_log": [
+    {
+      "item": "ETF Outflows (Tue Dec 29): SOXX -$5.0B WoW (-11.6%), SPYG -58.1M units (-10.9% WoW) ahead of Jan 1 China AI chip export law (ETF Channel / Nasdaq)",
+      "url": "https://www.nasdaq.com/articles/noteworthy-etf-outflows-soxx-mpwr-nxpi-mchp"
+    },
+    {
+      "item": "Geopolitics Update (Tue Dec 29): UK says US strikes on Cuba lack legal justification; Trump says Iran in 'final period' and repeats threat to strike Pickaxe Mountain nuclear site",
+      "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/"
+    },
+    {
+      "item": "Iran Oil & Naval Blockade (Tue Dec 29): Iran FM Araghchi says Tehran deploying Oil Ministry specialists to embassies abroad to boost oil exports amid US naval blockade",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
     {
       "item": "API Weekly Crude Oil Stocks (Tue 21:30 GMT): +8.5M bbl actual vs -2.1M est | +2.484M prior; WTI $78.73 (-1.45%), Brent fut $86.88 (-1.26%)",
       "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-forecasts-and-previous-levels-93CH-5106672"
