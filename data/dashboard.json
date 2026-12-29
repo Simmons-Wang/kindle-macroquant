@@ -1,45 +1,45 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 10:18",
-  "generated_utc": "2026-12-29T10:18:00Z",
+  "edition": "LIVE 10:58",
+  "generated_utc": "2026-12-29T10:58:00Z",
   "summary": {
-    "regime": "Global yields jump in London (Gilt 10Y 5.11% +7bp, Bund 3.30% +5bp, UST 10Y 5.08% +5bp, JGB 2.79%); FTSE +0.3%, DAX +0.5%, Nikkei closes +1.6%; Gold $3,618 (+0.7%) & Silver +2.2%, Brent $90.62.",
+    "regime": "Global bond selloff extends (UST 10Y 5.09% +6bp, 30Y 5.47%, Gilt 5.11% +7bp, Bund 3.30% +5bp); Brent rebounds to $90.93 (+0.9%) & Gold >$3,620; BTC slides to $48.23k (-1.5%) while FTSE/DAX gain.",
     "alert": "TUE: US Case-Shiller 14:00 · UNSC Cuba 15:00 · $44B 7Y UST 18:00 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · London Morning (10:18 GMT)",
+    "date": "Tue 29 Dec · Late London AM (10:58 GMT)",
     "rows": [
+      {
+        "when": "10:55",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Yields climb; BTC slips $48.2k",
+        "result": "UST 10Y 5.09% (+6bp), 30Y 5.47% (+4bp), Gilt 5.11% (+7bp), Bund 3.30%",
+        "impact": "BTC slides to $48.23k (-1.5%), JPY 162.77 (+0.1%); FTSE +0.3%, DAX +0.5%, SPX futs +0.1% (7,424)"
+      },
       {
         "when": "10:15",
         "cat": "RISK",
         "imp": "H",
-        "event": "Global bond selloff; Gilt +7bp",
-        "result": "Gilt 10Y 5.11% (+7bp, 5.12% hi), Bund 3.30% (+5bp), UST 10Y 5.08%",
-        "impact": "UST 2Y 4.89% (+3bp), 30Y 5.46% (+4bp), JGB 2.79% (+6bp); FTSE +0.3%, DAX +0.5%; BTC slips $48.52k (-0.9%)"
+        "event": "Hormuz sailor killed; oil $91",
+        "result": "India confirms sailor killed in Dec 28 drone hit; US SPR at ~256M bbl",
+        "impact": "Brent rebounds $90.93 (+0.9%), WTI $80.86 (+1.2%), Gold >$3,620 (+0.7%), Silver +2.2%, Plat +5%"
       },
       {
         "when": "09:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "Metals surge; Wang Yi on Cuba",
-        "result": "Gold $3,618 (+0.7%), Silver +2.2%, Plat +5%; China condemns Cuba hit",
-        "impact": "Wang Yi still hails steady US ties as China buys 700k t US soy; EUR 1.0672, GBP 1.2791, JPY 162.72"
+        "event": "US Cuba travel alert; Wang Yi",
+        "result": "US warns on Cuba travel; Dems vow war-powers curb; China condemns hit",
+        "impact": "Wang Yi still hails steady US ties (China buys 700k t US soy); EUR 1.0678, GBP 1.2789; travel stocks lag"
       },
       {
         "when": "Asia",
         "cat": "RISK",
         "imp": "H",
-        "event": "Hormuz hits; US SPR 1982 low",
-        "result": "CENTCOM sinks Iran mine drone; tankers hit; US SPR falls to ~256M bbl",
-        "impact": "Brent pares peak to $90.62 (+0.5%), WTI $80.58 (+0.9%); Saudi strikes Yemen port (10+ killed)"
-      },
-      {
-        "when": "Asia",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Nikkei +1.6%; KOSPI +1.1%",
-        "result": "Nikkei 60,875 (+1.55%), KOSPI +1.1% (Hynix HBM4E), HSI +0.3%, SH +0.3%",
-        "impact": "SPX futs +0.1% (7,423); investors treat Cuba strikes as contained; Mt Gox wallet moves 34k+ BTC"
+        "event": "Nikkei +1.7%; KOSPI +1.1%",
+        "result": "Nikkei 60,979 (+1.7%), KOSPI +1.1% (Hynix HBM4E), HSI +0.3%, SH +0.3%",
+        "impact": "JGB 10Y climbs to 2.79% (+6bp); investors treat Cuba strikes as contained; Mt Gox moves 34k+ BTC"
       },
       {
         "when": "O/N",
@@ -47,7 +47,7 @@
         "imp": "H",
         "event": "UNSC Cuba 15:00; allies warn",
         "result": "UNSC meets 15:00 GMT; Brazil, Canada, Mexico urge US to halt strikes",
-        "impact": "Australia PM rules out backing escalation; US envoy cites Cuba drones; travel stocks slide"
+        "impact": "Iran FM calls strike illegitimate & signs energy MoU; Australia PM rules out backing escalation"
       },
       {
         "when": "Mon Cls",
@@ -181,15 +181,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.89 (+3bp) · 10Y 5.08 (+5bp) · 2s10s +19bp · Gilt 5.11 (+7bp) · Bund 3.30 · JGB 2.79"
+      "v": "UST 2Y 4.89 (+3bp) · 10Y 5.09 (+6bp) · 2s10s +20bp · Gilt 5.11 (+7bp) · Bund 3.30 · JGB 2.79"
     },
     {
       "k": "FX",
-      "v": "DXY 106.45 · EUR 1.0672 · GBP 1.2791 (+0.1%) · JPY 162.72 (+0.1%) · AUD 0.6511 · CNH 6.676"
+      "v": "DXY 106.45 · EUR 1.0678 · GBP 1.2789 (+0.1%) · JPY 162.77 (+0.1%) · AUD 0.6511 · CNH 6.676"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.69 (Mon) · FTSE 10,967 (+0.3%) · Brent 90.62 (+0.5%) · Gold 3,618 (+0.7%) · BTC 48.52k"
+      "v": "VIX 15.69 (Mon) · FTSE 10,970 (+0.3%) · Brent 90.93 (+0.9%) · Gold 3,620 · BTC 48.23k (-1.5%)"
     }
   ],
   "levels_data": [
@@ -197,43 +197,43 @@
       "k": "UST2Y",
       "v": 4.89,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.08,
+      "v": 5.09,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.46,
+      "v": 5.47,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 19,
+      "v": 20,
       "u": "bp",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.11,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.3,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "DXY",
@@ -243,21 +243,21 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0672,
+      "v": 1.0678,
       "u": null,
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2791,
+      "v": 1.2789,
       "u": null,
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:56 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.72,
+      "v": 162.77,
       "u": null,
-      "as_of": "Tue 10:16 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "AUDUSD",
@@ -285,43 +285,43 @@
     },
     {
       "k": "BRENT",
-      "v": 90.62,
+      "v": 90.93,
       "u": null,
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "WTI",
-      "v": 80.58,
+      "v": 80.86,
       "u": null,
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3618.47,
+      "v": 3620.0,
       "u": null,
-      "as_of": "Tue 10:15 GMT"
+      "as_of": "Tue 10:55 GMT"
     }
   ],
-  "sources": "TradingEconomics, Reuters, Al Arabiya, investingLive, The Hindu",
+  "sources": "TradingEconomics, Reuters, ANI, Times of Israel, Al Arabiya",
   "source_log": [
     {
-      "item": "Tue Dec 29 10:15 GMT Global Bond Selloff & Equities: UK 10Y Gilt 5.11% (+7bp, 5.12% hi), Bund 10Y 3.30% (+5bp), UST 2Y 4.89% (+3bp), 10Y 5.08% (+5.5bp), 30Y 5.46% (+4bp), JGB 2.79% (+6bp); FTSE 10,967 (+0.27%), DAX 26,590 (+0.51%), Nikkei 60,875 (+1.55%) (Trading Economics)",
-      "url": "https://tradingeconomics.com/commodity/gold/news"
+      "item": "Tue Dec 29 10:55 GMT Rates, Equities & Commodities: UST 10Y 5.089% (+6bp), 30Y 5.47% (+4bp), 2Y 4.89% (+3bp), Bund 3.30% (+5bp), Gilt 5.11% (+7bp), JGB 2.79% (+6bp); Brent $90.93 (+0.86%), WTI $80.86 (+1.21%), Gold >$3,620 (+0.7%); FTSE 10,970 (+0.29%), DAX 26,584 (+0.49%), Nikkei 60,979 (+1.72%) (Trading Economics)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Tue Dec 29 10:15 GMT Commodities & FX: Brent $90.62 (+0.52%), WTI $80.58 (+0.86%), Gold $3,618.47 (+0.69%), Silver $42.76 (+2.15%), Platinum +5% (Trading Economics); EUR 1.0672, GBP 1.2791, JPY 162.72, BTC $48,522 (-0.90%) (CurrencyResult 10:16 GMT)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+      "item": "Tue Dec 29 10:55 GMT FX & Crypto: EUR 1.0678 (+0.05%), GBP 1.2789 (+0.09%), JPY 162.77 (+0.12%), BTC $48,232.56 (-1.49%) (CurrencyResult 10:55 GMT)",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+      "item": "Tue Dec 29 Hormuz & Cuba Developments: India confirms sailor died in Dec 28 drone attack on Antigua-flagged ship (diverted to UAE); US urges citizens to reconsider Cuba travel; Democrats vow war-powers curb; Iran FM Araghchi calls strike illegitimate & signs energy MoU (Times of Israel / ANI / Reuters)",
+      "url": "https://www.aninews.in/news/world/us/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint20261229050902/"
     },
     {
       "item": "Tue Dec 29 China FM Wang Yi on Cuba & US Ties: China condemns US strike on Cuba while hailing steady ties with Washington; Chinese buyers purchase 700k tons US soybeans (Al Arabiya / Reuters)",
       "url": "https://english.alarabiya.net/News/world/2026/12/29/china-condemns-us-strike-on-cuba-but-hails-steady-ties-with-washington"
     },
     {
-      "item": "Tue Dec 29 Hormuz Strikes & US SPR Low: US CENTCOM destroys Iranian mine drone; tankers struck near Oman; US SPR drops to ~256M bbl (lowest since 1982); SK Hynix +2.6% on HBM4E mass production (investingLive / Reuters)",
-      "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/"
-    },
-    {
-      "item": "Tue Dec 29 UNSC Emergency Cuba Meeting (15:00 GMT): Requested by Russia, China & Cuba; Brazil, Canada & Mexico urge US to avoid further strikes; Australia PM rules out backing escalation (The Hindu / Times of Israel)",
+      "item": "Tue Dec 29 US SPR Low & UNSC Cuba (15:00 GMT): US SPR falls to ~256M bbl (lowest since 1982); UNSC meets 15:00 GMT at Russia/China/Cuba request (investingLive / The Hindu)",
       "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece"
     },
     {
