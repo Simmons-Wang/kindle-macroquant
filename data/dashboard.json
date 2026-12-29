@@ -1,21 +1,21 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 13:23",
-  "generated_utc": "2026-12-29T13:23:00Z",
+  "edition": "LIVE 13:45",
+  "generated_utc": "2026-12-29T13:45:00Z",
   "summary": {
-    "regime": "US futures slip (NDX -0.33%, SPX -0.14%) as UST 10Y & Gilt hit 5.10% and chips dip on AI export bill; Brent $91.02 on Hormuz mine claims & UK rejection of Cuba strike ahead of 14:00 HPI.",
+    "regime": "US futures stay red (NDX -0.33%, SPX -0.14%) with UST 10Y at 5.09-5.10% & Gilt 5.10%; oil & gold pare early spike (Brent $90.41, WTI $79.92, Gold $3,590) ahead of 14:00 HPI & 15:00 UNSC Cuba.",
     "alert": "TUE: US Case-Shiller 14:00 · UNSC Cuba 15:00 · $44B 7Y UST 18:00 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · US Premarket (13:23 GMT)",
+    "date": "Tue 29 Dec · Pre-Open (13:45 GMT)",
     "rows": [
       {
-        "when": "13:20",
+        "when": "13:45",
         "cat": "RISK",
         "imp": "H",
-        "event": "US futs slip; UST 10Y 5.10%",
-        "result": "SPX futs -0.14%, NDX -0.33%, Dow -0.13%; UST 10Y & Gilt 10Y at 5.10%",
-        "impact": "Chips -1% premarket on AI export bill; quantum bucks drop (IONQ +6%); DXY 106.37 ahead of 14:00 HPI"
+        "event": "US futs red; oil/gold pare",
+        "result": "NDX -0.33%, SPX -0.14%, UST 10Y 5.09-5.10%; Brent $90.41, Gold $3,590",
+        "impact": "WTI eases $79.92 & BTC $48.27k (-0.8%); chips -1% on AI bill vs IONQ +6%; EUR 1.0679, GBP 1.2794 pre-HPI"
       },
       {
         "when": "13:00",
@@ -181,15 +181,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.89 (+3bp) · 10Y 5.10 (+7bp) · 2s10s +21bp · Gilt 5.10 (+7bp) · Bund 3.30 · JGB 2.79"
+      "v": "UST 2Y 4.89 (+3bp) · 10Y 5.09 (+7bp) · 2s10s +20bp · Gilt 5.10 (+7bp) · Bund 3.30 · JGB 2.79"
     },
     {
       "k": "FX",
-      "v": "DXY 106.37 · EUR 1.0674 · GBP 1.2792 (+0.1%) · JPY 162.77 (+0.1%) · AUD 0.6511 · CNH 6.676"
+      "v": "DXY 106.37 · EUR 1.0679 (+0.1%) · GBP 1.2794 (+0.2%) · JPY 162.77 · AUD 0.6511 · CNH 6.676"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.69 (Mon) · FTSE 10,970 (+0.3%) · Brent 91.02 · WTI 81.08 · Gold 3,620 · BTC 48.32k"
+      "v": "VIX 15.69 (Mon) · FTSE 10,970 (+0.3%) · Brent 90.41 · WTI 79.92 · Gold 3,590 · BTC 48.27k"
     }
   ],
   "levels_data": [
@@ -201,9 +201,9 @@
     },
     {
       "k": "UST10Y",
-      "v": 5.1,
+      "v": 5.09,
       "u": "%",
-      "as_of": "Tue 13:20 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "UST30Y",
@@ -213,9 +213,9 @@
     },
     {
       "k": "UST2S10S",
-      "v": 21,
+      "v": 20,
       "u": "bp",
-      "as_of": "Tue 13:20 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "GILT10Y",
@@ -243,15 +243,15 @@
     },
     {
       "k": "EURUSD",
-      "v": 1.0674,
+      "v": 1.0679,
       "u": null,
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2792,
+      "v": 1.2794,
       "u": null,
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "USDJPY",
@@ -285,28 +285,28 @@
     },
     {
       "k": "BRENT",
-      "v": 91.02,
+      "v": 90.41,
       "u": null,
-      "as_of": "Tue 13:20 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "WTI",
-      "v": 81.08,
+      "v": 79.92,
       "u": null,
-      "as_of": "Tue 13:20 GMT"
+      "as_of": "Tue 13:45 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3620.0,
+      "v": 3590.28,
       "u": null,
-      "as_of": "Tue 10:55 GMT"
+      "as_of": "Tue 13:45 GMT"
     }
   ],
-  "sources": "TradingEconomics, BBN Times, Invezz, Indian Express, Guardian",
+  "sources": "TradingEconomics, FXNX, Upstox, Indian Express, Guardian",
   "source_log": [
     {
-      "item": "Tue Dec 29 13:23 GMT US Premarket & Yields: SPX futures -0.14% (7,469), NDX -0.33%, Dow -0.13%, UST 10Y 5.10% (BBN Times / Trading Economics); chips -1% on AI export bill, IONQ +6% (TradingKey); UK 10Y Gilt 5.10% (+7bp), DXY 106.37 (Trading Economics)",
-      "url": "http://www.bbntimes.com/financial/s-p-500-futures-slip-0-14-to-7-469-as-10-year-treasury-yield-hits-5-10-what-to-expect-before-the-fed-minutes"
+      "item": "Tue Dec 29 13:45 GMT Pre-Open Markets: SPX futures -0.14% (7,469), NDX -0.33% (28,091) (Upstox / Economic Times); UST 10Y 5.09% (+7bp), UK 10Y Gilt 5.10% (+7bp), Brent $90.41 (+0.29%) (Trading Economics); WTI $79.92, Gold $3,590.28 (-0.09%), BTC $48,274 (-0.79%), EUR 1.0679, GBP 1.2794 (FXNX)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
       "item": "Tue Dec 29 13:00 GMT UK/Italy Cuba Reaction & Hormuz Mines: UK says it can't support US Cuba strikes citing lack of legal justification; IRGC claims 3 tankers struck naval mines near Hormuz (Indian Express / The Guardian)",
