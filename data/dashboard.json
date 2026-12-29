@@ -1,21 +1,21 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 19:46",
-  "generated_utc": "2026-12-29T19:46:00Z",
+  "edition": "LIVE 21:10",
+  "generated_utc": "2026-12-29T21:10:00Z",
   "summary": {
-    "regime": "Wall St deepens afternoon drop (SPX -0.5%, Nasdaq -0.7%) on Big Tech & travel selling after weak 4.985% $44B 7Y UST sale (2.30 b/c); Brent breaks below $90 to $89.56 (-0.7%) ahead of 21:30 API.",
-    "alert": "TUE: API crude stocks 21:30 GMT (+2.48M p) · WED: FOMC Minutes 19:00 GMT"
+    "regime": "US close: DXY jumps +0.4% to 106.80 (1Y hi), slamming Brent -1.3% ($88.97), WTI -1.5% ($78.67) & Gold -1.3% ($3,546); SPX 7,393 (-0.4%) & chips -1.8% (MU -4.6%) with UST 10Y at 5.07% pre-21:30 API.",
+    "alert": "TUE: API crude stocks 21:30 GMT (20m away) · WED: FOMC Minutes 19:00 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · Late NY (19:46 GMT)",
+    "date": "Tue 29 Dec · US Close (21:10 GMT)",
     "rows": [
       {
-        "when": "19:45",
+        "when": "US Cls",
         "cat": "RISK",
         "imp": "H",
-        "event": "Wall St -0.5%/-0.7%; Brent <90",
-        "result": "SPX -0.5%, Nasdaq -0.7% on Big Tech & travel; Brent drops -0.7% $89.56",
-        "impact": "Post-7Y auction pressure keeps UST 10Y near 5.07% (Dec 3 hi); Gold $3,564 (-0.8%), BTC -3.5% ahead of 21:30 API"
+        "event": "DXY 106.80; oil/gold/chips hit",
+        "result": "SPX 7,393 (-0.4%), IXIC -0.7%, SMH -1.8% (MU -4.6%); DXY +0.4% 106.80",
+        "impact": "Strong USD slams Brent -1.3% ($88.97), WTI -1.5% ($78.67), Gold -1.3% ($3,546), EUR 1.0625, GBP 1.2731; UST 10Y 5.07%"
       },
       {
         "when": "18:15",
@@ -31,7 +31,7 @@
         "imp": "H",
         "event": "Weak $44B 7Y UST: 4.985%",
         "result": "High yield 4.985% (+28bp vs 4.708%p); b/c 2.30 (vs 2.43p, 2.49 avg)",
-        "impact": "3-for-3 soft year-end UST sales (2Y 2.47, 5Y 2.26, 7Y 2.30); UST 10Y 5.07% (5.118% hi), SPX 7,399 (-0.3%)"
+        "impact": "Lowest 7Y b/c since Dec 2021; 3-for-3 soft UST sales (2Y 2.47, 5Y 2.26); UST 10Y 5.07%, 30Y 5.47%, Bund 3.28%"
       },
       {
         "when": "16:45",
@@ -39,7 +39,7 @@
         "imp": "H",
         "event": "Gold -0.8% $3,564; Jan Fed 90%",
         "result": "Spot gold $3,564 (-0.8%), silver -0.2%; Jan +25bp Fed hike 90% priced",
-        "impact": "DXY 106.47 (+0.1%), BTC $47.0k (-3.5%); chips -0.9% & GOOGL -1.7% vs rare earths (CRML +22%) & IONQ +15%"
+        "impact": "MU -4.6% on CXMT Pentagon removal & AI bill; MRNA +6.7% patent win; CRML +18.5%; FAA extends E. Cuba airspace curb"
       },
       {
         "when": "14:00",
@@ -166,95 +166,95 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.89 (+4bp) · 7Y 4.985 (auc) · 10Y 5.07 (+4bp) · 30Y 5.46 · Gilt 5.09 · JGB 2.79"
+      "v": "UST 2Y 4.88 (+2bp) · 10Y 5.07 (+4bp) · 30Y 5.47 (+4bp) · Gilt 5.07 · Bund 3.28 · JGB 2.80"
     },
     {
       "k": "FX",
-      "v": "DXY 106.47 (+0.1%) · EUR 1.0667 · GBP 1.2784 (+0.1%) · JPY 162.69 · AUD 0.6511 · CNH 6.672"
+      "v": "DXY 106.80 (+0.4%) · EUR 1.0625 (-0.4%) · GBP 1.2731 (-0.3%) · JPY 162.74 · CNH 6.670"
     },
     {
       "k": "VOL",
-      "v": "SPX -0.5% · IXIC -0.7% · VIX 15.43 · Brent 89.56 (-0.7%) · Gold 3,564 (-0.8%) · BTC 47.0k"
+      "v": "SPX 7,393 (-0.4%) · Brent 88.97 (-1.3%) · WTI 78.67 (-1.5%) · Gold 3,546 (-1.3%) · VIX 15.43"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.89,
+      "v": 4.88,
       "u": "%",
-      "as_of": "Tue 17:45 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "UST10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Tue 19:25 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "UST30Y",
-      "v": 5.46,
+      "v": 5.47,
       "u": "%",
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "UST2S10S",
-      "v": 18,
+      "v": 19,
       "u": "bp",
-      "as_of": "Tue 19:25 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "GILT10Y",
-      "v": 5.09,
+      "v": 5.07,
       "u": "%",
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "BUND10Y",
-      "v": 3.3,
+      "v": 3.28,
       "u": "%",
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "JGB10Y",
-      "v": 2.79,
+      "v": 2.8,
       "u": "%",
-      "as_of": "Tue 12:30 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "DXY",
-      "v": 106.47,
+      "v": 106.8,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "EURUSD",
-      "v": 1.0667,
+      "v": 1.0625,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2784,
+      "v": 1.2731,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "USDJPY",
-      "v": 162.69,
+      "v": 162.74,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6511,
+      "v": 0.6496,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "USDCNH",
-      "v": 6.6718,
+      "v": 6.6705,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "VIX",
@@ -264,34 +264,34 @@
     },
     {
       "k": "SPX",
-      "v": 7398.8,
+      "v": 7392.6,
       "u": null,
-      "as_of": "Tue 16:20 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "BRENT",
-      "v": 89.56,
+      "v": 88.97,
       "u": null,
-      "as_of": "Tue 19:45 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "WTI",
-      "v": 80.25,
+      "v": 78.67,
       "u": null,
-      "as_of": "Tue 16:45 GMT"
+      "as_of": "Tue US close"
     },
     {
       "k": "GOLD",
-      "v": 3563.57,
+      "v": 3545.54,
       "u": null,
-      "as_of": "Tue 16:45 GMT"
+      "as_of": "Tue US close"
     }
   ],
-  "sources": "BNN Bloomberg, TradingEconomics, Mace News, Guardian, Finanzen",
+  "sources": "TradingEconomics, StockTitan, Mace News, Guardian, Finanzen",
   "source_log": [
     {
-      "item": "Tue Dec 29 19:45 GMT Wall St Afternoon Selloff & Brent <$90: S&P 500 -0.5%, Nasdaq Composite -0.7% on Big Tech & travel declines (BNN Bloomberg); Brent crude falls -0.65% to $89.56/bbl, UST 10Y nears 5.07% (highest since Dec 3) (Trading Economics)",
-      "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/"
+      "item": "Tue Dec 29 21:00 GMT US Close Cross-Asset: SPX 7,393 (-0.36%), UST 2Y 4.88% (+2bp), 10Y 5.07% (+4bp), 30Y 5.47% (+4bp), Gilt 5.07%, Bund 3.28%, JGB 2.80%, DXY 106.80 (+0.37%), EUR 1.0625 (-0.41%), GBP 1.2731 (-0.33%), Brent $88.97 (-1.31%), WTI $78.67 (-1.53%), Gold $3,546 (-1.34%) (Trading Economics); SMH -1.81%, MU -4.56%, IXIC -0.72%, MRNA +6.68%, CRML +18.46% (StockTitan)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "Tue Dec 29 18:00 GMT US $44B 7Y UST Auction: High yield 4.985% (vs 4.708% Nov), bid-to-cover 2.30 ('very low', vs 2.43 Nov & 2.49 10-auction avg), capping 3-for-3 weak year-end UST sales after 2Y (2.47) & 5Y (2.26) (Mace News / Finanzen.ch); UST 10Y 5.07% (Investing.com)",
