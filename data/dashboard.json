@@ -1,29 +1,29 @@
 {
   "session": "TUE 29 DEC 2026",
-  "edition": "LIVE 16:21",
-  "generated_utc": "2026-12-29T16:21:00Z",
+  "edition": "LIVE 16:50",
+  "generated_utc": "2026-12-29T16:50:00Z",
   "summary": {
-    "regime": "SPX slips below 7,400 (-0.3%) as chips (-0.9%) & GOOGL (-1.7%, cyber breach filing) weigh while rare earths surge (CRML +22%) on China retaliation fears; UST 10Y cools to 5.06% pre-$44B 7Y; BTC -3.5%.",
+    "regime": "Gold drops -0.8% to $3,564 & silver flips red as Jan Fed +25bp odds hit 90% with UST 10Y at 5.06% (5.12% hi); Wall St churns red (SPX 7,399) while China demands US halt Cuba ops at UNSC pre-$44B 7Y.",
     "alert": "TUE: $44B 7Y UST auction 18:00 (7Y at 4.96%) · API crude 21:30 GMT"
   },
   "review": {
-    "date": "Tue 29 Dec · NY Midday / LDN Cls (16:21 GMT)",
+    "date": "Tue 29 Dec · NY Midday (16:50 GMT)",
     "rows": [
       {
-        "when": "16:20",
+        "when": "16:45",
         "cat": "RISK",
         "imp": "H",
-        "event": "SPX <7,400; rare earths; BTC",
-        "result": "SPX 7,399 (-0.3%), SMH -0.9%, GOOGL -1.7%; CRML +22%, BTC $47.0k -3.5%",
-        "impact": "Rare earths & quantum (IONQ +15%) surge on China AI-bill risk; UST 10Y cools 5.06%, DXY rebounds 106.47, FTSE flat"
+        "event": "Gold -0.8% $3,564; Jan Fed 90%",
+        "result": "Spot gold $3,564 (-0.8%), silver -0.2%; Jan +25bp Fed hike 90% priced",
+        "impact": "UST 10Y 5.06% (5.118% hi) pre-18:00 $44B 7Y; WTI $80.25 (+0.5%), DXY 106.47, BTC -3.5% ($47.0k); SPX 7,399"
       },
       {
-        "when": "15:00",
+        "when": "16:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "UNSC Cuba; Guterres warns",
-        "result": "UN chief warns 'real' escalation risk; UK PM, Macron slam; EASA ban",
-        "impact": "EASA advises avoiding Cuban airspace thru Jan 4; Brent $90.17, WTI $80.07, Gold $3,593; GBP eases to 1.2784"
+        "event": "UNSC Cuba: China demands halt",
+        "result": "China UN Amb. Fu Cong demands US halt Cuba ops; UN chief warns risk",
+        "impact": "UK PM, Macron & UN slam strike; EASA warns off Cuban airspace thru Jan 4; rare earths (CRML +22%) & IONQ +15% bid"
       },
       {
         "when": "14:00",
@@ -83,7 +83,7 @@
           "cat": "CB",
           "imp": "H",
           "event": "FOMC Minutes (Dec 8-9)",
-          "notes": "Hiked to 4.00-4.25% (12-0); 8 members eyed 3rd 2027 hike; Jan +25bp 85% priced"
+          "notes": "Hiked to 4.00-4.25% (12-0); 8 members eyed 3rd 2027 hike; Jan +25bp 90% priced"
         }
       ]
     },
@@ -175,7 +175,7 @@
     },
     {
       "k": "VOL",
-      "v": "SPX 7,399 (-0.3%) · VIX 15.43 · Brent 90.17 · WTI 80.07 · Gold 3,593 · BTC 47.04k (-3.5%)"
+      "v": "SPX 7,399 (-0.3%) · VIX 15.43 · Brent 90.17 · WTI 80.25 · Gold 3,564 (-0.8%) · BTC 47.04k"
     }
   ],
   "levels_data": [
@@ -277,30 +277,30 @@
     },
     {
       "k": "WTI",
-      "v": 80.07,
+      "v": 80.25,
       "u": null,
-      "as_of": "Tue 15:05 GMT"
+      "as_of": "Tue 16:45 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3592.65,
+      "v": 3563.57,
       "u": null,
-      "as_of": "Tue 15:05 GMT"
+      "as_of": "Tue 16:45 GMT"
     }
   ],
-  "sources": "TradingEconomics, StockTitan, Guardian, Decrypt, SeekingAlpha",
+  "sources": "EconomicTimes, Investing.com, Guardian, StockTitan, TradingEcon",
   "source_log": [
     {
-      "item": "Tue Dec 29 16:20 GMT Wall St Mid-Morning & Movers: SPX 7,399 (-0.27% to -0.31%), NDX Comp -0.24%, Dow -0.16%, SMH -0.93%, MU -1.91%, GOOGL -1.67% (cyber intrusion filing); CRML +22.2%, USAR +6.5%, IONQ +15.2%, RGTI +10.6% (StockTitan / Trading Economics); BTC $47,041 (-3.51%, Decrypt)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      "item": "Tue Dec 29 16:47 GMT Midday Metals, Rates & Fed Odds: Spot gold $3,563.57 (-0.8%), silver $41.81 (-0.21%), WTI $80.25 (+0.5%), UST 10Y 5.06% (+4bp, intraday high 5.118%), Jan Fed +25bp odds 90% (Economic Times / Investing.com)",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms"
     },
     {
       "item": "Tue Dec 29 16:20 GMT Rates, FX & Europe: UST 2Y 4.88% (+2bp), 7Y 4.96% (+3bp), 10Y 5.06% (+4bp), 30Y 5.46% (+3bp), UK 10Y Gilt 5.09% (+6bp), DXY 106.47 (+0.07%), EUR 1.0667, GBP 1.2784, JPY 162.69, FTSE 10,939 (+0.01%), DAX 26,608 (+0.58%) (Trading Economics)",
       "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
     },
     {
-      "item": "Tue Dec 29 15:00 GMT UNSC Cuba Meeting: UN SG Guterres condemns US Cuba strike & warns of 'real' risk of escalation; Cuba ambassador seeks General Assembly session; EASA advises avoiding Cuban airspace thru Jan 4 (The Guardian)",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b3357818f08da90aadd958b"
+      "item": "Tue Dec 29 16:31 GMT UNSC Cuba Meeting: China UN Amb. Fu Cong strongly condemns US Cuba strike & demands immediate halt to military operations; UN SG Guterres warns of 'real' risk of escalation; EASA advises avoiding Cuban airspace thru Jan 4 (The Guardian)",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
     },
     {
       "item": "Tue Dec 29 14:00 GMT US Housing Data: S&P Cotality Case-Shiller 20-City HPI +2.4% YoY (in line, +0.2% MoM); FHFA HPI -0.6% MoM to 441.9 (vs -0.1%e) (Seeking Alpha / TradingView)",
