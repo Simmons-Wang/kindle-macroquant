@@ -1,28 +1,29 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "LIVE 17:41",
-  "generated_utc": "2026-12-30T17:41:41Z",
+  "edition": "LIVE 18:54",
+  "generated_utc": "2026-12-30T18:54:57Z",
   "summary": {
-    "regime": "US stocks slip pre-19:00 FOMC Mins (SPX -0.4%, Dow -221, Nasdaq -0.5%, 3rd drop) as Brent holds -2.6% ($84.93) post-EIA +5M; UST 10Y 5.06-5.07%, DXY 106.84; OFAC warns Hormuz shippers.",
-    "alert": "NEXT (~1h): FOMC Mins 19:00/14:00 · Thu 01:30 CN NBS PMI · 13:30 US Claims"
+    "regime": "Broad US risk-off pre-19:00 FOMC Mins: SPX -0.8% (7,331), Dow -446, R2K -1.7%, VIX +1.3 to 16.86; Gold -0.8% ($3,516), Silver -2.1% as DXY nears 107 (106.95) & 10Y TIPS 2.89%; Brent $84.87 (-2.7%).",
+    "alert": "IMMINENT (19:00/14:00): FOMC Minutes · Thu 01:30 CN NBS PMI · 13:30 US Claims"
   },
   "review": {
-    "date": "Wed 30 Dec · as of 17:41 GMT",
+    "date": "Wed 30 Dec · as of 18:54 GMT",
     "rows": [
+      {
+        "when": "18:54",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Pre-FOMC Selloff; VIX 16.86",
+        "result": "SPX -0.8% (7,331), Dow -446, R2K -1.7%, VIX 16.86; NVDA/Meta -2.4%",
+        "impact": "Gold -0.8% ($3,516), Ag -2.1% as DXY hits 106.95 (EUR 1.0601), UST 10Y 5.07%, Brent $84.87 (-2.7%); cyber +5% (18:54)"
+      },
       {
         "when": "17:40",
         "cat": "RISK",
         "imp": "H",
-        "event": "US Stocks Slip; OFAC Hormuz",
-        "result": "SPX -0.4%, Dow -221, Nasdaq -0.5% pre-FOMC; OFAC warns Hormuz shippers",
-        "impact": "3rd US loss as Santa rally fades; Brent $84.93 (-2.6%), UST 10Y 5.06-5.07%, DXY 106.84, Gold $3,555, BTC $49.1k (17:40)"
-      },
-      {
-        "when": "16:30",
-        "cat": "RISK",
-        "event": "EU Close Up; NDX/BTC Lead",
-        "result": "DAX +0.8%, FTSE +0.1%; NDX +0.4% (cyber +4%), Gold +0.3%, BTC $49.1k",
-        "impact": "SPX flat (7,395), VIX 15.48, NVDA pares to -1.0%; Brent $85.01 (-2.5%), UST 10Y 5.06%, DXY 106.84 pre-FOMC (16:39)"
+        "event": "OFAC Hormuz Warning; EU Flat",
+        "result": "US Treasury warns Hormuz shippers on Iran; DAX +0.6%, FTSE/CAC flat",
+        "impact": "OFAC cites sanctions risk for Iran safe-passage deals & foreign banks; DAX ends 2026 +8.5%; Brent $84.87 (-2.7%) (18:54)"
       },
       {
         "when": "15:30",
@@ -167,15 +168,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.06-5.07 · 2s10s +20bp · 10Y Real 2.87 · Gilt 5.07 · Bund 3.29 (17:40)"
+      "v": "UST 2Y 4.86 · 10Y 5.07 (-1bp) · 2s10s +21bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29 (18:54)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.84 (flat) · EUR 1.0616 · GBP 1.2719 · JPY 162.27 (-0.3%) · CNH 6.661 (16:39)"
+      "v": "DXY 106.95 (+0.1%) · EUR 1.0601 (-0.2%) · GBP 1.2708 · JPY 162.43 · CNH 6.662 (18:54)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.48 · SPX -0.4% · Brent 84.93 (-2.6%) · WTI 76.83 (-2.7%) · Gold 3,555 (+0.3%)"
+      "v": "VIX 16.86 (+1.3) · SPX -0.8% · Brent 84.87 (-2.7%) · WTI 76.86 (-2.6%) · Gold 3,516 (-0.8%)"
     }
   ],
   "levels_data": [
@@ -183,119 +184,123 @@
       "k": "UST2Y",
       "v": 4.86,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.06,
+      "v": 5.07,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.46,
+      "v": 5.47,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 20,
+      "v": 21,
       "u": "bp",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.87,
+      "v": 2.89,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.84,
+      "v": 106.95,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0616,
+      "v": 1.0601,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2719,
+      "v": 1.2708,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.27,
+      "v": 162.43,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6481,
+      "v": 0.6473,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6614,
+      "v": 6.6616,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "VIX",
-      "v": 15.48,
+      "v": 16.86,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "SPX",
-      "v": 7394.79,
+      "v": 7331.29,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "WTI",
-      "v": 76.83,
+      "v": 76.86,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "BRENT",
-      "v": 84.93,
+      "v": 84.87,
       "u": null,
-      "as_of": "Wed 17:40 GMT"
+      "as_of": "Wed 18:54 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3554.99,
+      "v": 3515.55,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 18:54 GMT"
     }
   ],
-  "sources": "TradingEconomics, AP, Treasury.gov, OilPrice, TradingView",
+  "sources": "TradingEconomics, Treasury.gov, OilPrice, TradingView, AP",
   "source_log": [
+    {
+      "item": "Wed Dec 30 18:54 GMT Pre-FOMC Risk-Off Cross-Asset: SPX 7,331.29 (-0.84%), NDX 27,534.75 (-0.80%), Dow 50,010 (-0.88%), R2K -1.66%, VIX 16.86 (+1.31); NVDA -2.4%, Meta -2.5%, AMAT/LRCX -3%, GOOGL -1.5%, cyber +5% (PANW/FTNT/CRWD); Gold $3,515.55 (-0.79%), Silver $40.30 (-2.08%), Brent $84.87 (-2.65%), WTI $76.86 (-2.62%), BTC $48,509 (+1.0%); DXY 106.95 (+0.13%), EUR 1.0601 (-0.23%), GBP 1.2708, JPY 162.43; UST 2Y 4.86%, 10Y 5.07% (5.066%), 30Y 5.47%, 10Y TIPS 2.89%; DAX +0.60% (2026 +8.5%), FTSE -0.02%, CAC +0.03%",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
     {
       "item": "Wed Dec 30 Pre-FOMC US Midday (AP): SPX -0.4%, Dow -221 (-0.4%), Nasdaq -0.5% (3rd straight daily slide); UST 10Y 5.06-5.07%, Brent $84.93 (-2.6%)",
       "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
@@ -351,10 +356,6 @@
     {
       "item": "Wed Dec 30 Hormuz Mines Claim: Iran Navy says 4 tankers hit mines overnight & IRGC claims 2 more (11th UKMTO Dec incident); US rejects mine claims",
       "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
-    },
-    {
-      "item": "Wed Dec 30 11:25 GMT Europe/US Futures & Cross-Asset: STOXX 600 +0.38%, FTSE +0.27%, SPX fut +0.12% (Fortune); UST 10Y 5.08%, DXY 106.87, Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%)",
-      "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/"
     }
   ]
 }
