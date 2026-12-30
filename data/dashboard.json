@@ -1,13 +1,13 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "PM",
-  "generated_utc": "2026-12-30T22:00:00Z",
+  "edition": "LIVE 23:06",
+  "generated_utc": "2026-12-30T23:06:00Z",
   "summary": {
     "regime": "Wed close: Wall St down 3rd day on hawkish FOMC Mins ('almost all' see hikes) & AI jitters — SPX -0.9% (7,325), Dow -1.0% (<50k), VIX 17.0; DXY 106.98 (EUR <1.06), UST 10Y 5.06%, Brent $84.87.",
     "alert": "NEXT: Thu 01:30/Wed 20:30 CN PMIs · 13:30 US Claims · 19:00 Bond Close (Fri Shut)"
   },
   "review": {
-    "date": "Wed 30 Dec · US Close",
+    "date": "Wed 30 Dec · as of 23:06 GMT",
     "rows": [
       {
         "when": "21:00",
@@ -39,7 +39,7 @@
         "imp": "H",
         "event": "OFAC Hormuz Warning; Cuba Row",
         "result": "US Treasury warns Hormuz shippers on Iran; UK/FR join UNSC Cuba rebuke",
-        "impact": "OFAC cites sanctions risk for Iran safe-passage deals; Cuba severs US ties; DAX ends 2026 +8.5%, FTSE/CAC flat (close)"
+        "impact": "OFAC warns Hormuz shippers/banks; Cuba combat-ready & severs US ties (US intel: no collapse); DAX 2026 +8.5% (23:05)"
       },
       {
         "when": "15:30",
@@ -298,6 +298,10 @@
   "sources": "FederalReserve, Reuters, TradingEconomics, FXMacroData, OFAC",
   "source_log": [
     {
+      "item": "Wed Dec 30 23:05 GMT Overnight / Post-Close Check (TradingEconomics & CNN): Settled US close levels unchanged in thin NYE pre-Asia trade (JP/KR shut Thu); SPX 7,324.93 (-0.93%), Dow 49,954.45 (-0.99%), VIX 16.99, UST 2Y 4.85%, 10Y 5.06%, DXY 106.98, EUR 1.0599, Brent $84.87, WTI $76.90, Gold $3,524.18; CNN reports Cuba in full combat readiness & US intel sees no regime collapse",
+      "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+    },
+    {
       "item": "Wed Dec 30 US Cash Close Equities & Vol (TradingEconomics): SPX 7,324.93 (-0.93%), Dow 49,954.45 (-0.99%, -499.5), NDX 27,545.58 (-0.76%), R2K 2,642.56 (-1.63%), VIX 16.99 (+1.44); NVDA $136.42 (-2.63%), META $705.14 (-2.34%), SPCX $151.09 (-2.21%), GOOGL $282.09 (-1.21%), AAPL $339.85 (-1.03%); Cyber PANW/FTNT/CRWD +3-5%",
       "url": "https://tradingeconomics.com/united-states/stock-market"
     },
@@ -344,10 +348,6 @@
     {
       "item": "Wed Jan 6, 2027 Eurozone Flash HICP (Dec): 11:00 Europe/Berlin (10:00 GMT / 05:00 EST), prior 3.7% YoY (Nov)",
       "url": "https://fxmacrodata.com/eur/inflation/calendar"
-    },
-    {
-      "item": "Wed Jan 6, 2027 US ADP Employment & Thu Jan 7 Nov Trade Balance calendar",
-      "url": "https://marketlabanalytics.com/analytics/economic-calendar/"
     }
   ]
 }
