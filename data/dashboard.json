@@ -1,14 +1,22 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "LIVE 19:54",
-  "generated_utc": "2026-12-30T19:54:44Z",
+  "edition": "LIVE 21:24",
+  "generated_utc": "2026-12-30T21:24:00Z",
   "summary": {
-    "regime": "Hawkish FOMC Mins ('almost all' see more hikes; couple open to >25bp) & AI jitters sink Wall St: SPX -1.2% (7,307), Dow -556 (<50k), VIX 17.3 (+11%); Brent -3.4% ($84.26), UST 2Y 4.84%, DXY 106.94.",
+    "regime": "Wall St closes down 3rd day on hawkish FOMC Mins & AI jitters: SPX -0.9% (7,325), Dow -1.0% (<50k), VIX 17.0; DXY 106.98 (EUR <1.06), UST 10Y 5.06%, Brent $84.87 (-2.7%), Gold $3,524 (1M low).",
     "alert": "NEXT: Thu 01:30/Wed 20:30 CN NBS PMIs · 13:30 US Claims · 19:00 Bond Close"
   },
   "review": {
-    "date": "Wed 30 Dec · as of 19:54 GMT",
+    "date": "Wed 30 Dec · as of 21:24 GMT",
     "rows": [
+      {
+        "when": "21:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US Close: 3rd Slide; Dow <50k",
+        "result": "SPX -0.9% (7,325), Dow -1.0% (49,954), R2K -1.6%; VIX 16.99 (+1.44)",
+        "impact": "NDX -0.8% (27,546); NVDA -2.6%, META -2.3%, SPCX -2.2%; Cyber +3-5%; DXY 106.98, EUR 1.0599, Gold $3,524, Brent $84.87"
+      },
       {
         "when": "19:00",
         "cat": "CB",
@@ -21,9 +29,9 @@
         "when": "18:54",
         "cat": "RISK",
         "imp": "H",
-        "event": "AI Trade Slumps; Cyber +3-4%",
-        "result": "NVDA -3.2%, META -3.0%, SPCX -3.4% (Anthropic report); CRWD/PANW +3-4%",
-        "impact": "NDX -1.2% (27,428), GOOGL -1.7% (Gemini hack), MU -2.1%; Gold -0.5% ($3,527), WTI -3.3% ($76.36); 85% Jan hike (19:53)"
+        "event": "AI Trade Slumps; Cyber +3-5%",
+        "result": "NVDA -2.6%, META -2.3%, SPCX -2.2%; Anthropic foiled cyber breach",
+        "impact": "GOOGL -1.2% (Gemini hack), AAPL -1.0%; CRWD/PANW/FTNT +3-5%; WTI $76.90 (-2.6%), Silver -1.6%; 85% Jan hike (21:23)"
       },
       {
         "when": "17:40",
@@ -47,14 +55,6 @@
         "event": "US Chicago PMI (Dec)",
         "result": "53.9 vs 56.0e | 57.4p (-3.5pt miss; 4th straight expansion month)",
         "impact": "UST 10Y -1bp (5.06%), 2Y 4.86%, DXY 106.80 (flat); SPX +0.1% (7,400), NVDA -2.1%, Gold +0.1% ($3,547) (16:15)"
-      },
-      {
-        "when": "10:55",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "Cuba Talks; Iran Hormuz Mines",
-        "result": "UK/FR join UNSC Cuba rebuke; Iran claims 6 tankers hit mines",
-        "impact": "STOXX +0.4%, FTSE +0.3%, DAX +0.5%, SPX fut +0.1%; Brent -1.2% ($86.10), Gold +0.4%, UST 10Y 5.08%, DXY 106.87 (11:42)"
       }
     ]
   },
@@ -154,135 +154,153 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.84 (-3bp) · 10Y 5.06 (-1bp) · 2s10s +22bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29"
+      "v": "UST 2Y 4.85 (-2bp) · 10Y 5.06 (-1bp) · 2s10s +21bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29"
     },
     {
       "k": "FX",
-      "v": "DXY 106.94 (+0.1%) · EUR 1.0601 (-0.2%) · GBP 1.2708 · JPY 162.43 · CNH 6.662 (19:53)"
+      "v": "DXY 106.98 (+0.2%) · EUR 1.0599 (-0.3%) · GBP 1.2700 · JPY 162.36 · CNH 6.662 (21:23)"
     },
     {
       "k": "VOL",
-      "v": "VIX 17.27 (+11%) · SPX -1.2% · Brent 84.26 (-3.4%) · WTI 76.36 (-3.3%) · Gold 3,527 (-0.5%)"
+      "v": "VIX 16.99 (+1.44) · SPX -0.9% · Brent 84.87 (-2.7%) · WTI 76.90 (-2.6%) · Gold 3,524 (-0.6%)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.84,
+      "v": 4.85,
       "u": "%",
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.06,
       "u": "%",
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.47,
       "u": "%",
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 22,
+      "v": 21,
       "u": "bp",
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.89,
       "u": "%",
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.94,
+      "v": 106.98,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0601,
+      "v": 1.0599,
       "u": null,
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2708,
+      "v": 1.27,
       "u": null,
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.43,
+      "v": 162.36,
       "u": null,
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6473,
+      "v": 0.6471,
       "u": null,
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6616,
+      "v": 6.662,
       "u": null,
-      "as_of": "Wed 18:54 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "VIX",
-      "v": 17.27,
+      "v": 16.99,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "SPX",
-      "v": 7307.44,
+      "v": 7324.93,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
+    },
+    {
+      "k": "NDX",
+      "v": 27545.58,
+      "u": null,
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "WTI",
-      "v": 76.36,
+      "v": 76.9,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "BRENT",
-      "v": 84.26,
+      "v": 84.87,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3527.11,
+      "v": 3524.18,
       "u": null,
-      "as_of": "Wed 19:53 GMT"
+      "as_of": "Wed 21:23 GMT"
     }
   ],
   "sources": "FederalReserve, Reuters, Nasdaq/RTT, TradingEconomics, OilPrice",
   "source_log": [
+    {
+      "item": "Wed Dec 30 21:23 GMT US Cash Close Equities & Vol (TradingEconomics): SPX 7,324.93 (-0.93%), Dow 49,954.45 (-0.99%, -499.5), NDX 27,545.58 (-0.76%), R2K 2,642.56 (-1.63%), VIX 16.99 (+1.44); NVDA $136.42 (-2.63%), META $705.14 (-2.34%), SPCX $151.09 (-2.21%), GOOGL $282.09 (-1.21%), AAPL $339.85 (-1.03%), TSLA +0.71%; Cyber PANW/FTNT/CRWD +3-5%",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "item": "Wed Dec 30 21:23 GMT US Close Rates, FX & Commodities (TradingEconomics): UST 2Y 4.85% (-1.8bp), 10Y 5.06% (5.0610%, -1.0bp), 30Y 5.47% (+0.9bp), 2s10s +21bp, 10Y TIPS 2.89%, Gilt 5.07%, Bund 3.29%, JGB 2.79%; DXY 106.98 (+0.16%), EUR 1.0599 (-0.25%), GBP 1.2700 (-0.24%), JPY 162.36 (-0.25%), AUD 0.6471 (-0.35%), CNY 6.6620; Brent $84.87 (-2.65%), WTI $76.90 (-2.57%), Gold $3,524.18 (-0.55%, 1M low), Silver $40.49 (-1.62%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Wed Dec 30 Reuters/Investing.com Wall Street & Cyber Update: Anthropic detected and foiled cyber breach attempts similar to Google Gemini hack; SpaceX engineers covertly used Anthropic AI models for Grok; 3rd straight SPX decline threatens Santa Claus rally",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
+    },
     {
       "item": "Wed Dec 30 19:00 GMT FOMC Minutes (Dec 8-9, 2026): 'Almost all' participants favor further rate hikes; 'a couple' open to >25bp hikes if inflation fails to show convincing progress; most see disinflation stalled; Desk plans $10B RMPs; cyber/payment-system risk flagged; CME FedWatch 85% for Jan +25bp hike",
       "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
@@ -330,18 +348,6 @@
     {
       "item": "Wed Dec 30 13:49 GMT Red Sea/Cuba Update: Houthis threaten 7 Saudi Red Sea ports incl. Yanbu; Pope Leo calls for urgent US-Cuba dialogue as UK/France join UNSC rebuke",
       "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
-    },
-    {
-      "item": "Wed Dec 30 13:32 GMT Live Cross-Asset: WTI $76.85 (-2.63%), Brent $85.20 (-2.28%), Gold $3,540.22 (-0.09%), Silver -0.72%, Copper +1.24%; DXY 106.92 (+0.11%), EUR 1.0607 (-0.18%), GBP 1.2709 (-0.17%), AUD 0.6478 (-0.25%), JPY 162.46, CNY 6.6604; UST 2Y 4.87%, 10Y 5.08% (5.075%), 30Y 5.47%, 10Y TIPS 2.90% (+1.2bp), Gilt 5.08%, Bund 3.29%, JGB 2.79%; DAX +0.55%, FTSE +0.13%, BTC $48,765 (+1.54%)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "item": "Wed Dec 30 UNSC & Cuba Intel Update: UK & France join Russia/China criticizing US Cuba strikes at UNSC; Reuters reports Trump acted on Israeli intelligence",
-      "url": "https://www.ctvnews.ca/world/article/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say-reuters-exclusive/"
-    },
-    {
-      "item": "Wed Dec 30 Strait of Hormuz Oil Flow: Drops to 69% of pre-war levels (11.7M bpd); markets look past strikes as API +8.5M build keeps oil -1.2%",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
     }
   ]
 }
