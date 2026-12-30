@@ -1,21 +1,29 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-30T06:31:46Z",
+  "edition": "LIVE 09:27",
+  "generated_utc": "2026-12-30T09:27:19Z",
   "summary": {
     "regime": "Asia splits on 2026 finale: chips sink Kospi -1.7% while China RMB 13k EV subsidy lifts HSI +1.0% & Nikkei +0.4%; Brent drops -1.0% ($86.29) despite Jazan tanker hit; UST 10Y 5.07% pre-FOMC Minutes.",
-    "alert": "TODAY: Spain HICP 08:00 · EIA Crude 15:30/10:30 · FOMC Minutes 19:00/14:00"
+    "alert": "TODAY: Chicago PMI 14:45 · EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00"
   },
   "review": {
-    "date": "Tue 29 Dec & Wed Asia (06:30 GMT)",
+    "date": "Wed 30 Dec · as of 09:27 GMT",
     "rows": [
       {
-        "when": "Asia",
+        "when": "08:00",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "Spain HICP +3.4% Big Miss",
+        "result": "Prelim HICP +3.4% YoY vs 3.8%e | 4.1%p; CPI +3.5% vs 3.7%e (6M low)",
+        "impact": "EUR/USD -0.1% (1.0614), DXY 106.87; DAX +0.5%, FTSE +0.2% (8th gain); Bund 3.29% (+1bp), UST 10Y 5.08% (09:26)"
+      },
+      {
+        "when": "07:30",
         "cat": "RISK",
         "imp": "H",
-        "event": "Jazan Tanker Hit; Oil Falls",
-        "result": "2nd tanker hit at Saudi Jazan in 10d; Brent -1.0% ($86.29), WTI $78.17",
-        "impact": "API +8.5M build & 2027 glut fears override Middle East risk; Gold rebounds +0.6% ($3,565), EU gas -0.5% (€63.75)"
+        "event": "Dual Tanker Hits; Oil Drops",
+        "result": "UKMTO: tankers hit in Hormuz & Jazan; Saudi downs 2 Houthi drones",
+        "impact": "Brent -1.2% ($86.10), WTI -1.2% ($78.01), US gas -1.4% as API +8.5M build dominates; Gold +0.4% ($3,557) (09:26)"
       },
       {
         "when": "Asia",
@@ -48,13 +56,6 @@
         "event": "Weak $44B 7Y UST Sale: 4.985%",
         "result": "High yield 4.985% (+28bp vs 4.708%p); b/c 2.30 (lowest since Dec 2021)",
         "impact": "UST 10Y holds 5.07% (+91bp YTD, biggest since 2022), 10Y TIPS 2.88%, Gilt 5.07%, Bund 3.28%; 83.8% Jan Fed hike priced"
-      },
-      {
-        "when": "Tue 18:15",
-        "cat": "RISK",
-        "event": "Cuba Strikes & UNSC Backlash",
-        "result": "UK rejects US Cuba strikes; 30/31 UNSC speakers criticize; Iran warns",
-        "impact": "FAA extends E. Cuba airspace curb to Wed 19:00 GMT; 43 Gulf ship attacks in Dec (2026 hi); CRML +19.1%, NCLH -1.6%"
       }
     ]
   },
@@ -63,13 +64,6 @@
       "date": "Wed, Dec 30",
       "tag": "Today",
       "rows": [
-        {
-          "ldn": "08:00",
-          "ny": "03:00",
-          "cat": "ECO",
-          "event": "Spain Flash HICP (Dec)",
-          "notes": "Cons 3.8% YoY (early EZ inflation gauge ahead of Jan 6 flash CPI); EUR rates check"
-        },
         {
           "ldn": "14:45",
           "ny": "09:45",
@@ -190,101 +184,101 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.88 · 10Y 5.07 (flat) · 2s10s +19bp · 10Y Real 2.88 · Gilt 5.07 · JGB 2.78 (06:30)"
+      "v": "UST 2Y 4.87 · 10Y 5.08 (+1bp) · 2s10s +21bp · 10Y Real 2.89 · Gilt 5.08 · Bund 3.29 (09:27)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.77 (flat) · EUR 1.0627 · GBP 1.2731 · JPY 162.51 (-0.2%) · CNH 6.664 (06:30)"
+      "v": "DXY 106.87 (+0.1%) · EUR 1.0614 (-0.1%) · GBP 1.2716 (-0.1%) · JPY 162.47 · CNH 6.661 (09:27)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.64 (Tue) · SPX fut 7,406 (+0.2%) · Brent 86.29 (-1.0%) · Gold 3,565 (+0.6%) · Gam n/v"
+      "v": "VIX 15.64 (Tue) · DAX +0.5% · Brent 86.10 (-1.2%) · WTI 78.01 (-1.2%) · Gold 3,557 (+0.4%)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.88,
+      "v": 4.87,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.07,
+      "v": 5.08,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.47,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 19,
+      "v": 21,
       "u": "bp",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.88,
+      "v": 2.89,
       "u": "%",
-      "as_of": "Tue close"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "GILT10Y",
-      "v": 5.07,
+      "v": 5.08,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "BUND10Y",
-      "v": 3.28,
+      "v": 3.29,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.78,
       "u": "%",
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.77,
+      "v": 106.87,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0627,
+      "v": 1.0614,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2731,
+      "v": 1.2716,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.51,
+      "v": 162.47,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6494,
+      "v": 0.6486,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6638,
+      "v": 6.6609,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "VIX",
@@ -300,25 +294,37 @@
     },
     {
       "k": "WTI",
-      "v": 78.17,
+      "v": 78.01,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "BRENT",
-      "v": 86.29,
+      "v": 86.1,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3565.2,
+      "v": 3557.0,
       "u": null,
-      "as_of": "Wed 06:30 GMT"
+      "as_of": "Wed 09:27 GMT"
     }
   ],
-  "sources": "TradingEconomics, investingLive, Investing.com, SeekingAlpha, XTB",
+  "sources": "TradingEconomics, investingLive, GulfNews, Investing.com, XTB",
   "source_log": [
+    {
+      "item": "Wed Dec 30 08:00 GMT Spain Flash CPI/HICP: HICP +3.4% YoY vs 3.8%e | 4.1%p; CPI +3.5% vs 3.7%e | 4.0%p (6-month low on falling fuel prices)",
+      "url": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/"
+    },
+    {
+      "item": "Wed Dec 30 Middle East Tanker Attacks: UKMTO reports tankers hit in Strait of Hormuz & Saudi Jazan refinery; Saudi air defenses down 2 Houthi drones; US issues Middle East security alert",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+      "item": "Wed Dec 30 09:27 GMT Live Cross-Asset: UST 2Y 4.87%, 10Y 5.08% (+1bp), 10Y TIPS 2.89%, Gilt 5.08%, Bund 3.29%, DXY 106.87 (+0.06%), EUR 1.0614 (-0.11%), GBP 1.2716 (-0.11%), JPY 162.47, CNY 6.6609, Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%), DAX +0.53%, FTSE +0.19% (8th gain)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
     {
       "item": "Wed Dec 30 Asia Wrap & Saudi Jazan Tanker Hit: Kospi -1.7% (SK Hynix -3.5%, Samsung -2.8%) on final 2026 day; China 2027 EV subsidy up to RMB 13,000 lifts HSI; Nikkei +0.4% (~61k, +20% YTD) on final 2026 session; 2nd tanker struck at Saudi Jazan refinery in 10d yet Brent slips",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
