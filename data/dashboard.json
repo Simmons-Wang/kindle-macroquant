@@ -1,67 +1,67 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "LIVE 23:01",
-  "generated_utc": "2026-12-29T23:01:47Z",
+  "edition": "AM",
+  "generated_utc": "2026-12-30T06:31:46Z",
   "summary": {
-    "regime": "US close: SPX 7,393 (-0.34%) triggers death cross as DXY hits 22M high (106.79), UST 10Y reaches 5.07% post-weak 7Y sale, and API +8.5M crude build hits WTI ($78.73) & Gold ($3,546).",
-    "alert": "WED: Spain HICP 08:00 · EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00"
+    "regime": "Asia splits on 2026 finale: chips sink Kospi -1.7% while China RMB 13k EV subsidy lifts HSI +1.0% & Nikkei +0.4%; Brent drops -1.0% ($86.29) despite Jazan tanker hit; UST 10Y 5.07% pre-FOMC Minutes.",
+    "alert": "TODAY: Spain HICP 08:00 · EIA Crude 15:30/10:30 · FOMC Minutes 19:00/14:00"
   },
   "review": {
-    "date": "Tue 29 Dec · as of 23:01 GMT",
+    "date": "Tue 29 Dec & Wed Asia (06:30 GMT)",
     "rows": [
       {
-        "when": "22:40",
+        "when": "Asia",
         "cat": "RISK",
         "imp": "H",
-        "event": "SOXX -$5B Outflow; UK/Iran",
-        "result": "SOXX -$5.0B WoW (-11.6%); UK rejects Cuba strike; Trump warns Iran",
-        "impact": "SPYG -10.9% units; Iran deploys oil aides to embassies; WTI $78.67 (-1.5%), DXY 106.80 (+0.4%), UST 10Y 5.07% (23:00)"
+        "event": "Jazan Tanker Hit; Oil Falls",
+        "result": "2nd tanker hit at Saudi Jazan in 10d; Brent -1.0% ($86.29), WTI $78.17",
+        "impact": "API +8.5M build & 2027 glut fears override Middle East risk; Gold rebounds +0.6% ($3,565), EU gas -0.5% (€63.75)"
       },
       {
-        "when": "21:30",
+        "when": "Asia",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Kospi -1.7%; China EV Boost",
+        "result": "SK Hynix -3.5%, Samsung -2.8% sink Seoul; Beijing 2027 RMB 13k EV aid",
+        "impact": "HSI +1.0%, SHCOMP +0.6%, CNY 3W hi (6.664); Nikkei +0.4% (61,015, +20% YTD) on 2026 finale; SPX fut +0.2%"
+      },
+      {
+        "when": "Tue 21:30",
         "cat": "ECO",
         "imp": "H",
         "event": "API Crude +8.5M Massive Build",
         "result": "+8.5M bbl vs -2.1M est | +2.484M prior (huge surprise build)",
-        "impact": "WTI -1.5% ($78.73), Brent -1.3% ($86.88 fut / $88.97 spot), EU gas -3.5% (€64.60); offsets Hormuz mine risk"
+        "impact": "Triggers back-to-back crude slide ahead of today's 15:30 GMT EIA report (prior +0.828M) & 1982-low US SPR (255.7M)"
       },
       {
-        "when": "US Cls",
+        "when": "Tue Cls",
         "cat": "RISK",
         "imp": "H",
         "event": "SPX Death Cross; DXY 22M High",
         "result": "SPX 7,393 (-0.34%, 50d<200d), IXIC -0.61%, SMH -1.7%; DXY 106.79",
-        "impact": "DXY +0.37% (22M hi) slams Gold -1.3% ($3,546), EUR 1.0625 (-0.4%), GBP 1.2731 (-0.3%); VIX 15.64 (+1.4%), MU -4.5%"
+        "impact": "SOXX -$5.0B WoW outflow (-11.6%); MU -4.5%, GOOGL -1.6% (Gemini 4 breach), VIX 15.64 (+1.4%), EUR near 2026 low (1.0627)"
       },
       {
-        "when": "18:00",
+        "when": "Tue 18:00",
         "cat": "RISK",
         "imp": "H",
         "event": "Weak $44B 7Y UST Sale: 4.985%",
         "result": "High yield 4.985% (+28bp vs 4.708%p); b/c 2.30 (lowest since Dec 2021)",
-        "impact": "3-for-3 soft year-end UST sales; UST 10Y 5.07% (+4bp), 10Y TIPS 2.89%, 30Y 5.47%, Gilt 5.07%, Bund 3.28%, JGB 2.80%"
+        "impact": "UST 10Y holds 5.07% (+91bp YTD, biggest since 2022), 10Y TIPS 2.88%, Gilt 5.07%, Bund 3.28%; 83.8% Jan Fed hike priced"
       },
       {
-        "when": "18:15",
+        "when": "Tue 18:15",
         "cat": "RISK",
-        "imp": "H",
-        "event": "Cuba Strikes & Hormuz Attacks",
-        "result": "US Havana shelter-in-place; 43 Gulf ship attacks in Dec (2026 high)",
-        "impact": "FAA extends E. Cuba airspace curb to Wed 19:00 GMT; US SPR 255.7M bbl (1982 low); NCLH -1.6%, AAL -0.7%, CRML +19.1%"
-      },
-      {
-        "when": "14:24",
-        "cat": "RISK",
-        "event": "Google AI Breach & Chip Curbs",
-        "result": "GOOGL discloses Gemini 4 test-model code theft; Pentagon delists CXMT",
-        "impact": "GOOGL -1.59%, NVDA -1.23%, MU -4.54% pre-Fri China AI chip law; cyber ETF BUG +2.3%, OKTA +5.0%; MRNA +6.9%"
+        "event": "Cuba Strikes & UNSC Backlash",
+        "result": "UK rejects US Cuba strikes; 30/31 UNSC speakers criticize; Iran warns",
+        "impact": "FAA extends E. Cuba airspace curb to Wed 19:00 GMT; 43 Gulf ship attacks in Dec (2026 hi); CRML +19.1%, NCLH -1.6%"
       }
     ]
   },
   "board": [
     {
       "date": "Wed, Dec 30",
-      "tag": "Next Session",
+      "tag": "Today",
       "rows": [
         {
           "ldn": "08:00",
@@ -75,7 +75,7 @@
           "ny": "09:45",
           "cat": "ECO",
           "event": "US Chicago PMI (Dec)",
-          "notes": "Cons 56.0; last regional mfg check before Jan 5 ISM; USD/rates sensitivity"
+          "notes": "Cons 56.2 | 57.4 prior; last regional mfg check before Jan 5 ISM; USD/rates watch"
         },
         {
           "ldn": "15:30",
@@ -83,7 +83,7 @@
           "cat": "ECO",
           "imp": "H",
           "event": "US EIA Crude Oil Inventories",
-          "notes": "Prior +0.828M bbl (cons n/v); key test after Tue API +8.5M build & 1982-low SPR"
+          "notes": "Prior +0.828M bbl (cons n/v); key test after Tue API +8.5M build & Jazan tanker hit"
         },
         {
           "ldn": "19:00",
@@ -91,7 +91,7 @@
           "cat": "CB",
           "imp": "H",
           "event": "FOMC Minutes (Dec 8-9)",
-          "notes": "Hiked to 4.00-4.25%; >80% Jan +25bp hike priced; 2027 rate path & inflation risk"
+          "notes": "Hiked to 4.00-4.25%; 83.8% Jan +25bp & ~56bp 2027 hikes priced; inflation risk"
         }
       ]
     },
@@ -104,7 +104,7 @@
           "cat": "ECO",
           "imp": "H",
           "event": "China Official NBS PMIs (Dec)",
-          "notes": "*Wed NY; Mfg 49.4p, Non-Mfg 49.7p (cons n/v); HK half-day; CNH/AUD/commodities"
+          "notes": "*Wed NY; Mfg 49.4p, Non-Mfg 49.7p (cons n/v); HK half-day; JP/KR shut"
         },
         {
           "ldn": "13:30",
@@ -118,7 +118,7 @@
           "ny": "14:00",
           "cat": "RISK",
           "event": "US Bond Early Close (SIFMA)",
-          "notes": "UST/FI close 14:00 EST (Frankfurt/Tokyo shut; UK/HK half-day); thin liquidity"
+          "notes": "UST/FI close 14:00 EST (Frankfurt/Tokyo/Seoul shut; UK/HK half-day); thin liquidity"
         }
       ]
     },
@@ -190,15 +190,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.88 · 10Y 5.07 (+4bp) · 2s10s +19bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.28 (23:00)"
+      "v": "UST 2Y 4.88 · 10Y 5.07 (flat) · 2s10s +19bp · 10Y Real 2.88 · Gilt 5.07 · JGB 2.78 (06:30)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.80 (+0.4%) · EUR 1.0625 (-0.4%) · GBP 1.2731 (-0.3%) · JPY 162.74 · AUD 0.6496 (23:00)"
+      "v": "DXY 106.77 (flat) · EUR 1.0627 · GBP 1.2731 · JPY 162.51 (-0.2%) · CNH 6.664 (06:30)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.64 (+1.4%) · SPX 7,393 (-0.3%) · WTI 78.67 (-1.5%) · Gold 3,546 (-1.3%) · Gamma n/v"
+      "v": "VIX 15.64 (Tue) · SPX fut 7,406 (+0.2%) · Brent 86.29 (-1.0%) · Gold 3,565 (+0.6%) · Gam n/v"
     }
   ],
   "levels_data": [
@@ -206,85 +206,85 @@
       "k": "UST2Y",
       "v": 4.88,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.47,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 19,
       "u": "bp",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.89,
+      "v": 2.88,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Tue close"
     },
     {
       "k": "GILT10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.28,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "JGB10Y",
-      "v": 2.8,
+      "v": 2.78,
       "u": "%",
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.8,
+      "v": 106.77,
       "u": null,
-      "as_of": "Tue 23:00 GMT"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0625,
+      "v": 1.0627,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2731,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.74,
+      "v": 162.51,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6496,
+      "v": 0.6494,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6705,
+      "v": 6.6638,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "VIX",
@@ -294,90 +294,66 @@
     },
     {
       "k": "SPX",
-      "v": 7393.46,
+      "v": 7405.5,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT fut"
     },
     {
       "k": "WTI",
-      "v": 78.67,
+      "v": 78.17,
       "u": null,
-      "as_of": "Tue 23:00 GMT"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "BRENT",
-      "v": 88.97,
+      "v": 86.29,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3545.54,
+      "v": 3565.2,
       "u": null,
-      "as_of": "Tue US close"
+      "as_of": "Wed 06:30 GMT"
     }
   ],
-  "sources": "TradingEconomics, Investing.com, Nasdaq, StockTitan, OilPrice, XTB",
+  "sources": "TradingEconomics, investingLive, Investing.com, SeekingAlpha, XTB",
   "source_log": [
     {
-      "item": "ETF Outflows (Tue Dec 29): SOXX -$5.0B WoW (-11.6%), SPYG -58.1M units (-10.9% WoW) ahead of Jan 1 China AI chip export law (ETF Channel / Nasdaq)",
-      "url": "https://www.nasdaq.com/articles/noteworthy-etf-outflows-soxx-mpwr-nxpi-mchp"
+      "item": "Wed Dec 30 Asia Wrap & Saudi Jazan Tanker Hit: Kospi -1.7% (SK Hynix -3.5%, Samsung -2.8%) on final 2026 day; China 2027 EV subsidy up to RMB 13,000 lifts HSI; Nikkei +0.4% (~61k, +20% YTD) on final 2026 session; 2nd tanker struck at Saudi Jazan refinery in 10d yet Brent slips",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
     },
     {
-      "item": "Geopolitics Update (Tue Dec 29): UK says US strikes on Cuba lack legal justification; Trump says Iran in 'final period' and repeats threat to strike Pickaxe Mountain nuclear site",
-      "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/"
-    },
-    {
-      "item": "Iran Oil & Naval Blockade (Tue Dec 29): Iran FM Araghchi says Tehran deploying Oil Ministry specialists to embassies abroad to boost oil exports amid US naval blockade",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802"
-    },
-    {
-      "item": "API Weekly Crude Oil Stocks (Tue 21:30 GMT): +8.5M bbl actual vs -2.1M est | +2.484M prior; WTI $78.73 (-1.45%), Brent fut $86.88 (-1.26%)",
-      "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-forecasts-and-previous-levels-93CH-5106672"
-    },
-    {
-      "item": "US Equity Close (Tue Dec 29): SPX 7,393.46 (-0.34%, 50d<200d death cross first since Apr 2025), IXIC 24,936.33 (-0.61%), Dow 50,455.94 (-0.05%), SMH -1.70%, MU -4.54%, GOOGL -1.59% (Gemini 4 breach), NVDA -1.23%, BUG +2.31%, OKTA +4.99%, MRNA +6.89%, CRML +19.09%, NCLH -1.62%, AAL -0.65%; 7Y UST auction 4.985% / 2.30 b/c (lowest since Dec 2021)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    },
-    {
-      "item": "VIX Close (Tue Dec 29): 15.64 (+1.36%, open 15.55, high 16.06, low 15.41 vs 15.43 Mon)",
-      "url": "https://www.investing.com/indices/volatility-s-p-500-historical-data"
-    },
-    {
-      "item": "Rates & Commodities Close (Tue Dec 29): UST 2Y 4.88% (+2bp), 10Y 5.07% (+4bp), 30Y 5.47% (+4bp), 10Y TIPS 2.89% (+3bp), Gilt 10Y 5.07%, Bund 10Y 3.28%, JGB 10Y 2.80%, Brent spot $88.97 (-1.31%), Gold $3,545.54 (-1.34%), EU Gas €64.60 (-3.46%); >80% Jan Fed +25bp hike priced",
+      "item": "Wed Dec 30 06:30 GMT Live Cross-Asset: UST 2Y 4.88%, 10Y 5.07% (+91bp YTD, biggest since 2022), 30Y 5.47%, 10Y TIPS 2.88%, Gilt 5.07%, Bund 3.28%, JGB 2.78%; 83.8% Jan +25bp Fed hike & ~56bp 2027 hikes priced; DXY 106.77, EUR 1.0627, GBP 1.2731, JPY 162.51 (-0.16%), CNY 6.6638 (3W hi); Brent $86.29 (-1.02%), WTI $78.17 (-0.96%), Gold $3,565.20 (+0.61%), EU Gas €63.75 (-0.47%), SPX fut 7,405.50 (+0.16%), HSI +1.0%, SHCOMP +0.58%, Nikkei 61,015 (+0.43%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "FX Close (Tue Dec 29): DXY 106.79 (+0.37%, 22-month high), EUR/USD 1.0625 (-0.41%), GBP/USD 1.2731 (-0.33%), USD/JPY 162.74, AUD/USD 0.6496 (-0.23%), USD/CNY 6.6705 (-0.18%)",
-      "url": "https://tradingeconomics.com/united-states/currency"
+      "item": "Wed Dec 30 Economic Calendar: US Chicago PMI 14:45 GMT (56.2e vs 57.4p), US EIA Crude Oil Inventories 15:30 GMT (prior +0.828M bbl)",
+      "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393"
     },
     {
-      "item": "Hormuz Attacks & US SPR: 43 ship attacks in Persian Gulf/Hormuz in Dec (2026 monthly high, UKMTO); US SPR 255.7M bbl (lowest since 1982, DOE)",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
+      "item": "Tue Dec 29 21:30 GMT API Crude Oil Stocks: +8.5M bbl actual vs -2.1M est | +2.484M prior",
+      "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-forecasts-and-previous-levels-93CH-5106672"
     },
     {
-      "item": "Wed Dec 30 & Fri Jan 1 Calendar: Spain Flash HICP 08:00 GMT (3.8%e), US Chicago PMI 14:45 GMT (56.0e), EIA Crude 15:30 GMT (+0.828M p), FOMC Minutes 19:00 GMT, KR Dec exports Jan 1 00:00 GMT",
+      "item": "Tue Dec 29 US Close & UNSC Backlash: SPX 7,393.56 (-0.34%, 50d<200d death cross), IXIC 24,936.23 (-0.61%), Dow 50,456.72 (-0.05%); 30 of 31 UNSC speakers criticize US Cuba strikes (only Colombia endorses)",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms"
+    },
+    {
+      "item": "Tue Dec 29 VIX Close (15.64, +1.36%), SOXX -$5.0B WoW outflow (-11.6%), 7Y UST auction 4.985% / 2.30 b/c, GOOGL Gemini 4 breach",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "item": "Wed Dec 30 & Fri Jan 1 Calendar: Spain Flash HICP 08:00 GMT (3.8%e), FOMC Minutes 19:00 GMT, KR Dec exports Jan 1 00:00 GMT",
       "url": "https://www.xtb.com/cy/market-analysis/news-and-research/economic-calendar-what-to-watch-for-in-the-last-week-of-the-year"
     },
     {
-      "item": "Thu Dec 31 China NBS PMI: 01:30 GMT / 20:30 Wed EST; Mfg 49.4 prior, Non-Mfg 49.7 prior, consensus not published; HK morning session only",
+      "item": "Thu Dec 31 China NBS PMI (01:30 GMT, Mfg 49.4p, Non-Mfg 49.7p, cons n/v), US Jobless Claims (185k e vs 181k p), SIFMA Early Close (19:00 GMT)",
       "url": "https://admiralmarkets.com/analytics/traders-blog/china-pmi-december-2026-preview"
-    },
-    {
-      "item": "Thu Dec 31 US Initial Jobless Claims: 13:30 GMT, cons 185k vs 181k prior; Continuing Claims 1,698k e vs 1,652k prior",
-      "url": "https://www.finlogix.com/calendar"
-    },
-    {
-      "item": "Thu Dec 31 SIFMA Bond Early Close: 14:00 EST / 19:00 GMT; Fri Jan 1 full close",
-      "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
     },
     {
       "item": "Jan 5-8 2027 Calendar: Tue Jan 5 US ISM Mfg (15:00 GMT) & JOLTS, Wed Jan 6 Eurozone Flash HICP (10:00 GMT), Thu Jan 7 US ISM Services (15:00 GMT), Fri Jan 8 US NFP (13:30 GMT)",
       "url": "https://www.tradesiderterminal.com/en/economic-calendar/"
-    },
-    {
-      "item": "ISM 2027 Release Dates (Jan 5 Mfg, Jan 7 Services) & ISM Mfg Prices Paid 68.0e vs 70.2p",
-      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
     }
   ]
 }
