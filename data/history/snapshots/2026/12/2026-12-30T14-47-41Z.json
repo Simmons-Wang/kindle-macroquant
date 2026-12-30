@@ -1,0 +1,361 @@
+{
+ "session": "WED 30 DEC 2026",
+ "edition": "LIVE 14:47",
+ "generated_utc": "2026-12-30T14:47:41Z",
+ "summary": {
+  "regime": "Crude slide deepens pre-EIA (WTI -2.6% $76.85, Brent -2.3% $85.20) & Gold turns -0.1% as DXY hits 106.92 & 10Y TIPS reaches 2.90% (+1bp) ahead of 19:00 FOMC Mins; DAX +0.6%, SPX fut +0.1%.",
+  "alert": "TODAY: EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00 · Thu 01:30 CN PMI"
+ },
+ "review": {
+  "date": "Wed 30 Dec · as of 14:47 GMT",
+  "rows": [
+   {
+    "when": "14:45",
+    "cat": "ECO",
+    "event": "US Chicago PMI (Dec)",
+    "result": "Actual n/v (pending feed) vs 56.2e | 57.4p; US cash open steady",
+    "impact": "SPX 7,397 (+0.1%), NDX fut +0.5% on crude drop (WTI -2.6%, Brent -2.3%); UST 10Y 5.08%, DXY 106.92 (14:47)"
+   },
+   {
+    "when": "13:49",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Crude Sinks -2.6%; DXY 106.92",
+    "result": "WTI -2.6% ($76.85), Brent -2.3% ($85.20) pre-EIA; Gold turns -0.1%",
+    "impact": "DXY +0.1% (106.92), EUR 1.0607 (-0.2%), AUD -0.3%; 10Y Real 2.90% (+1bp), UST 10Y 5.08%; DAX +0.6%, BTC +1.5% (13:49)"
+   },
+   {
+    "when": "10:55",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Cuba Talks; Iran Hormuz Mines",
+    "result": "UK/FR join UNSC Cuba rebuke; Iran claims 6 tankers hit mines",
+    "impact": "STOXX +0.4%, FTSE +0.3%, DAX +0.5%, SPX fut +0.1%; Brent -1.2% ($86.10), Gold +0.4%, UST 10Y 5.08%, DXY 106.87 (11:42)"
+   },
+   {
+    "when": "10:19",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US Fut Up; 53 Iran Ships Held",
+    "result": "SPX fut +0.1%, NDX +0.4% pre-FOMC; UANI: 53 Iran tankers stranded",
+    "impact": "DAX +0.5%, FTSE +0.2% (8th gain), Cu +1.2%, BTC +1.4%; Brent -1.2% ($86.10) on API +8.5M; UST 10Y 5.08% (10:19)"
+   },
+   {
+    "when": "08:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "Spain HICP +3.4% Big Miss",
+    "result": "Prelim HICP +3.4% YoY vs 3.8%e | 4.1%p; CPI +3.5% vs 3.7%e (6M low)",
+    "impact": "EUR/USD -0.1% (1.0614), DXY 106.87; DAX +0.5%, FTSE +0.2% (8th gain); Bund 3.29% (+1bp), UST 10Y 5.08% (09:26)"
+   },
+   {
+    "when": "07:30",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Dual Tanker Hits; Oil Drops",
+    "result": "UKMTO: Hormuz & Jazan hits; Hormuz flow 69% (11.7M bpd); 1 killed",
+    "impact": "Brent -1.2% ($86.10), WTI -1.2% ($78.01), US gas -1.4% as API +8.5M build dominates; Gold +0.4% ($3,557) (09:26)"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Wed, Dec 30",
+   "tag": "Today",
+   "rows": [
+    {
+     "ldn": "15:30",
+     "ny": "10:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US EIA Crude Oil Inventories",
+     "notes": "Cons -2.1M | +0.828M prior; key test after Tue API +8.5M build & Hormuz mine claims"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "CB",
+     "imp": "H",
+     "event": "FOMC Minutes (Dec 8-9)",
+     "notes": "Hiked to 4.00-4.25%; 83.8% Jan +25bp & ~56bp 2027 hikes priced; inflation risk"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Dec 31",
+   "rows": [
+    {
+     "ldn": "01:30",
+     "ny": "*20:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "China NBS PMIs (Dec)",
+     "notes": "*Wed NY; Mfg 49.5e/49.4p, Non-Mfg 49.7e/49.7p; HK half-day; JP/KR shut"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "event": "US Initial Jobless Claims",
+     "notes": "Cons 185k | 181k prior (cont 1,698k e vs 1,652k p); year-end labor tightness"
+    },
+    {
+     "ldn": "19:00",
+     "ny": "14:00",
+     "cat": "RISK",
+     "event": "US Bond Early Close (SIFMA)",
+     "notes": "UST/FI close 14:00 EST (Frankfurt/Tokyo/Seoul shut; UK/HK half-day); thin liquidity"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 1",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "New Year's; AI Chip Law",
+     "notes": "Global markets shut; US China AI chip export law takes effect; KR Dec exports 00:00"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Jan 5",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM Mfg PMI & JOLTS",
+     "notes": "ISM Mfg cons n/v (Prices Paid 68.0e vs 70.2p); JOLTS cons n/v; first 2027 test"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 6",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "Eurozone Flash HICP (Dec)",
+     "notes": "Cons n/v; key for ECB policy path & EUR/Bund curve ahead of US payrolls"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 7",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM Services PMI (Dec)",
+     "notes": "Cons n/v; services inflation & employment sub-indices ahead of Fri NFP"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 8",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Nonfarm Payrolls (Dec)",
+     "notes": "Cons +67k | -6k prior (unemp 4.0%p); decisive for Jan 27 FOMC +25bp hike pricing"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.87 · 10Y 5.08 (flat) · 2s10s +21bp · 10Y Real 2.90 · Gilt 5.08 · Bund 3.29 (14:47)"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 106.92 (+0.1%) · EUR 1.0607 (-0.2%) · GBP 1.2709 (-0.2%) · JPY 162.46 · CNH 6.660 (14:47)"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 15.64 (Tue) · DAX +0.6% · Brent 85.20 (-2.3%) · WTI 76.85 (-2.6%) · Gold 3,540 (-0.1%)"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.87,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.08,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.47,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 21,
+   "u": "bp",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.9,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.08,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.29,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.79,
+   "u": "%",
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "DXY",
+   "v": 106.92,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0607,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2709,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.46,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6478,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.6604,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "VIX",
+   "v": 15.64,
+   "u": null,
+   "as_of": "Tue US close"
+  },
+  {
+   "k": "SPX",
+   "v": 7396.57,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "WTI",
+   "v": 76.85,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "BRENT",
+   "v": 85.2,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  },
+  {
+   "k": "GOLD",
+   "v": 3540.22,
+   "u": null,
+   "as_of": "Wed 14:47 GMT"
+  }
+ ],
+ "sources": "TradingEconomics, CNN, DefensePost, TheNational, TradingView",
+ "source_log": [
+  {
+   "item": "Wed Dec 30 14:45 GMT US Chicago PMI (Dec): Actual n/v as of 14:47 GMT (pending feed propagation) vs 56.1-56.6e | 57.4p",
+   "url": "https://ca.investing.com/economic-calendar/chicago-pmi-38"
+  },
+  {
+   "item": "Wed Dec 30 US Open Context: SPX fut +0.13% / NDX fut +0.5% ahead of open after Tue's first same-day SPX & Dow death cross since 1993",
+   "url": "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/"
+  },
+  {
+   "item": "Wed Dec 30 13:49 GMT Red Sea/Cuba Update: Houthis threaten 7 Saudi Red Sea ports incl. Yanbu; Pope Leo calls for urgent US-Cuba dialogue as UK/France join UNSC rebuke",
+   "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+  },
+  {
+   "item": "Wed Dec 30 13:32 GMT Live Cross-Asset: WTI $76.85 (-2.63%), Brent $85.20 (-2.28%), Gold $3,540.22 (-0.09%), Silver -0.72%, Copper +1.24%; DXY 106.92 (+0.11%), EUR 1.0607 (-0.18%), GBP 1.2709 (-0.17%), AUD 0.6478 (-0.25%), JPY 162.46, CNY 6.6604; UST 2Y 4.87%, 10Y 5.08% (5.075%), 30Y 5.47%, 10Y TIPS 2.90% (+1.2bp), Gilt 5.08%, Bund 3.29%, JGB 2.79%; DAX +0.55%, FTSE +0.13%, BTC $48,765 (+1.54%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Wed Dec 30 UNSC & Cuba Intel Update: UK & France join Russia/China criticizing US Cuba strikes at UNSC; Reuters reports Trump acted on Israeli intelligence",
+   "url": "https://www.ctvnews.ca/world/article/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say-reuters-exclusive/"
+  },
+  {
+   "item": "Wed Dec 30 Strait of Hormuz Oil Flow: Drops to 69% of pre-war levels (11.7M bpd); markets look past strikes as API +8.5M build keeps oil -1.2%",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+  },
+  {
+   "item": "Fri Jan 8 2027 US Nonfarm Payrolls (Dec) Consensus: +67k forecast vs -6k prior (Nov 2026)",
+   "url": "https://www.tradingview.com/symbols/ECONOMICS-USNFP/"
+  },
+  {
+   "item": "Wed Dec 30 10:55 GMT US-Cuba Diplomacy: Trump says Rubio delivered US 'terms' to Cuba in 'very good talks'; UN Amb Waltz calls Cuba 'Houthis of the Caribbean'",
+   "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+  },
+  {
+   "item": "Wed Dec 30 Hormuz Mines Claim: Iran Navy says 4 tankers hit mines overnight & IRGC claims 2 more (11th UKMTO Dec incident); US rejects mine claims",
+   "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+  },
+  {
+   "item": "Wed Dec 30 11:25 GMT Europe/US Futures & Cross-Asset: STOXX 600 +0.38%, FTSE +0.27%, SPX fut +0.12% (Fortune); UST 10Y 5.08%, DXY 106.87, Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%)",
+   "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/"
+  },
+  {
+   "item": "Wed Dec 30 15:30 GMT US EIA Crude Oil Inventories Consensus: -2.1M bbl forecast vs +0.828M prior",
+   "url": "https://libertex.com/economcalendar"
+  },
+  {
+   "item": "Thu Dec 31 01:30 GMT China Official NBS PMIs Consensus: Mfg 49.5e vs 49.4p, Non-Mfg 49.7e vs 49.7p",
+   "url": "https://www.finlogix.com/calendar"
+  },
+  {
+   "item": "Wed Dec 30 10:19 GMT Live Cross-Asset: UST 2Y 4.87%, 10Y 5.08% (+1bp), 30Y 5.47%, 10Y TIPS 2.89%, Gilt 5.08%, Bund 3.29%, JGB 2.78%; DXY 106.87, EUR 1.0614, GBP 1.2716, JPY 162.47, CNY 6.6609; Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%), Copper $5.45 (+1.21%), BTC $48,716 (+1.44%), DAX +0.53%, FTSE +0.19%",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  }
+ ]
+}
