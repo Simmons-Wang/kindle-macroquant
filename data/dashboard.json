@@ -1,14 +1,22 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "LIVE 11:42",
-  "generated_utc": "2026-12-30T11:42:26Z",
+  "edition": "LIVE 13:32",
+  "generated_utc": "2026-12-30T13:32:22Z",
   "summary": {
-    "regime": "STOXX +0.4%, DAX +0.5% & SPX fut +0.1% pre-FOMC Mins as Trump cites Cuba talks; Brent -1.2% ($86.10) despite Iran claiming 6 Hormuz mine hits & 53 ships held; UST 10Y 5.08%, DXY 106.87.",
+    "regime": "Crude slide deepens pre-EIA (WTI -2.6% $76.85, Brent -2.3% $85.20) & Gold turns -0.1% as DXY hits 106.92 & 10Y TIPS reaches 2.90% (+1bp) ahead of 19:00 FOMC Mins; DAX +0.6%, SPX fut +0.1%.",
     "alert": "TODAY: Chicago PMI 14:45 · EIA Crude 15:30/10:30 · FOMC Mins 19:00/14:00"
   },
   "review": {
-    "date": "Wed 30 Dec · as of 11:42 GMT",
+    "date": "Wed 30 Dec · as of 13:32 GMT",
     "rows": [
+      {
+        "when": "13:32",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Crude Sinks -2.6%; DXY 106.92",
+        "result": "WTI -2.6% ($76.85), Brent -2.3% ($85.20) pre-EIA; Gold turns -0.1%",
+        "impact": "DXY +0.1% (106.92), EUR 1.0607 (-0.2%), AUD -0.3%; 10Y Real 2.90% (+1bp), UST 10Y 5.08%; DAX +0.6%, BTC +1.5% (13:32)"
+      },
       {
         "when": "10:55",
         "cat": "RISK",
@@ -48,14 +56,6 @@
         "event": "Kospi -1.7%; China EV Boost",
         "result": "SK Hynix -3.5%, Samsung -2.8% sink Seoul; Beijing 2027 RMB 13k EV aid",
         "impact": "HSI +1.0%, SHCOMP +0.6%, CNY 3W hi (6.664); Nikkei +0.4% (61,015, +20% YTD) on 2026 finale; SPX fut +0.2%"
-      },
-      {
-        "when": "Tue 21:30",
-        "cat": "ECO",
-        "imp": "H",
-        "event": "API Crude +8.5M Massive Build",
-        "result": "+8.5M bbl vs -2.1M est | +2.484M prior (huge surprise build)",
-        "impact": "Triggers back-to-back crude slide ahead of today's 15:30 GMT EIA report (prior +0.828M) & 1982-low US SPR (255.7M)"
       }
     ]
   },
@@ -184,15 +184,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.87 · 10Y 5.08 (+1bp) · 2s10s +21bp · 10Y Real 2.89 · Gilt 5.08 · Bund 3.29 (11:42)"
+      "v": "UST 2Y 4.87 · 10Y 5.08 (flat) · 2s10s +21bp · 10Y Real 2.90 · Gilt 5.08 · Bund 3.29 (13:32)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.87 (+0.1%) · EUR 1.0614 (-0.1%) · GBP 1.2716 (-0.1%) · JPY 162.47 · CNH 6.661 (11:42)"
+      "v": "DXY 106.92 (+0.1%) · EUR 1.0607 (-0.2%) · GBP 1.2709 (-0.2%) · JPY 162.46 · CNH 6.660 (13:32)"
     },
     {
       "k": "VOL",
-      "v": "VIX 15.64 (Tue) · STOXX +0.4% · Brent 86.10 (-1.2%) · WTI 78.01 (-1.2%) · Gold 3,557"
+      "v": "VIX 15.64 (Tue) · DAX +0.6% · Brent 85.20 (-2.3%) · WTI 76.85 (-2.6%) · Gold 3,540 (-0.1%)"
     }
   ],
   "levels_data": [
@@ -200,85 +200,85 @@
       "k": "UST2Y",
       "v": 4.87,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.08,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.47,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 21,
       "u": "bp",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.89,
+      "v": 2.9,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.08,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "JGB10Y",
-      "v": 2.78,
+      "v": 2.79,
       "u": "%",
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.87,
+      "v": 106.92,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0614,
+      "v": 1.0607,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2716,
+      "v": 1.2709,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.47,
+      "v": 162.46,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6486,
+      "v": 0.6478,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6609,
+      "v": 6.6604,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "VIX",
@@ -288,31 +288,39 @@
     },
     {
       "k": "SPX",
-      "v": 7463.5,
+      "v": 7396.57,
       "u": null,
-      "as_of": "Wed 11:42 GMT fut"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "WTI",
-      "v": 78.01,
+      "v": 76.85,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "BRENT",
-      "v": 86.1,
+      "v": 85.2,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3557.0,
+      "v": 3540.22,
       "u": null,
-      "as_of": "Wed 11:42 GMT"
+      "as_of": "Wed 13:32 GMT"
     }
   ],
   "sources": "TradingEconomics, CNN, DefensePost, TheNational, TradingView",
   "source_log": [
+    {
+      "item": "Wed Dec 30 13:32 GMT Live Cross-Asset: WTI $76.85 (-2.63%), Brent $85.20 (-2.28%), Gold $3,540.22 (-0.09%), Silver -0.72%, Copper +1.24%; DXY 106.92 (+0.11%), EUR 1.0607 (-0.18%), GBP 1.2709 (-0.17%), AUD 0.6478 (-0.25%), JPY 162.46, CNY 6.6604; UST 2Y 4.87%, 10Y 5.08% (5.075%), 30Y 5.47%, 10Y TIPS 2.90% (+1.2bp), Gilt 5.08%, Bund 3.29%, JGB 2.79%; DAX +0.55%, FTSE +0.13%, BTC $48,765 (+1.54%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Wed Dec 30 UNSC & Cuba Intel Update: UK & France join Russia/China criticizing US Cuba strikes at UNSC; Reuters reports Trump acted on Israeli intelligence",
+      "url": "https://www.ctvnews.ca/world/article/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say-reuters-exclusive/"
+    },
     {
       "item": "Wed Dec 30 Strait of Hormuz Oil Flow: Drops to 69% of pre-war levels (11.7M bpd); markets look past strikes as API +8.5M build keeps oil -1.2%",
       "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
@@ -356,14 +364,6 @@
     {
       "item": "Wed Dec 30 08:00 GMT Spain Flash CPI/HICP: HICP +3.4% YoY vs 3.8%e | 4.1%p; CPI +3.5% vs 3.7%e | 4.0%p (6-month low on falling fuel prices)",
       "url": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/"
-    },
-    {
-      "item": "Wed Dec 30 Middle East Tanker Attacks: UKMTO reports tankers hit in Strait of Hormuz & Saudi Jazan refinery; Saudi air defenses down 2 Houthi drones; US issues Middle East security alert",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
-    },
-    {
-      "item": "Wed Dec 30 09:27 GMT Live Cross-Asset: UST 2Y 4.87%, 10Y 5.08% (+1bp), 10Y TIPS 2.89%, Gilt 5.08%, Bund 3.29%, DXY 106.87 (+0.06%), EUR 1.0614 (-0.11%), GBP 1.2716 (-0.11%), JPY 162.47, CNY 6.6609, Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%), DAX +0.53%, FTSE +0.19% (8th gain)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     }
   ]
 }
