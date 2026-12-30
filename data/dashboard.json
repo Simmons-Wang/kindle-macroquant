@@ -1,14 +1,22 @@
 {
   "session": "WED 30 DEC 2026",
-  "edition": "LIVE 16:39",
-  "generated_utc": "2026-12-30T16:39:58Z",
+  "edition": "LIVE 17:41",
+  "generated_utc": "2026-12-30T17:41:41Z",
   "summary": {
-    "regime": "Europe closes higher (DAX +0.8%, FTSE +0.1%) & NDX +0.4% (cyber +4%, NVDA pares to -1.0%) as Gold (+0.3% $3,555) & BTC (+2.3% $49.1k) rebound; Brent $85.01 (-2.5%), UST 10Y 5.06% pre-FOMC.",
-    "alert": "TODAY: FOMC Mins 19:00/14:00 · Thu 01:30 CN NBS PMI · 13:30 US Claims"
+    "regime": "US stocks slip pre-19:00 FOMC Mins (SPX -0.4%, Dow -221, Nasdaq -0.5%, 3rd drop) as Brent holds -2.6% ($84.93) post-EIA +5M; UST 10Y 5.06-5.07%, DXY 106.84; OFAC warns Hormuz shippers.",
+    "alert": "NEXT (~1h): FOMC Mins 19:00/14:00 · Thu 01:30 CN NBS PMI · 13:30 US Claims"
   },
   "review": {
-    "date": "Wed 30 Dec · as of 16:39 GMT",
+    "date": "Wed 30 Dec · as of 17:41 GMT",
     "rows": [
+      {
+        "when": "17:40",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US Stocks Slip; OFAC Hormuz",
+        "result": "SPX -0.4%, Dow -221, Nasdaq -0.5% pre-FOMC; OFAC warns Hormuz shippers",
+        "impact": "3rd US loss as Santa rally fades; Brent $84.93 (-2.6%), UST 10Y 5.06-5.07%, DXY 106.84, Gold $3,555, BTC $49.1k (17:40)"
+      },
       {
         "when": "16:30",
         "cat": "RISK",
@@ -38,14 +46,6 @@
         "event": "Cuba Talks; Iran Hormuz Mines",
         "result": "UK/FR join UNSC Cuba rebuke; Iran claims 6 tankers hit mines",
         "impact": "STOXX +0.4%, FTSE +0.3%, DAX +0.5%, SPX fut +0.1%; Brent -1.2% ($86.10), Gold +0.4%, UST 10Y 5.08%, DXY 106.87 (11:42)"
-      },
-      {
-        "when": "10:19",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US Fut Up; 53 Iran Ships Held",
-        "result": "SPX fut +0.1%, NDX +0.4% pre-FOMC; UANI: 53 Iran tankers stranded",
-        "impact": "DAX +0.5%, FTSE +0.2% (8th gain), Cu +1.2%, BTC +1.4%; Brent -1.2% ($86.10) on API +8.5M; UST 10Y 5.08% (10:19)"
       },
       {
         "when": "08:00",
@@ -167,7 +167,7 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.06 (-1bp) · 2s10s +20bp · 10Y Real 2.87 · Gilt 5.07 · Bund 3.29 (16:39)"
+      "v": "UST 2Y 4.86 · 10Y 5.06-5.07 · 2s10s +20bp · 10Y Real 2.87 · Gilt 5.07 · Bund 3.29 (17:40)"
     },
     {
       "k": "FX",
@@ -175,7 +175,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 15.48 (-0.1%) · NDX +0.4% · Brent 85.01 (-2.5%) · WTI 76.83 (-2.7%) · Gold 3,555 (+0.3%)"
+      "v": "VIX 15.48 · SPX -0.4% · Brent 84.93 (-2.6%) · WTI 76.83 (-2.7%) · Gold 3,555 (+0.3%)"
     }
   ],
   "levels_data": [
@@ -283,9 +283,9 @@
     },
     {
       "k": "BRENT",
-      "v": 85.01,
+      "v": 84.93,
       "u": null,
-      "as_of": "Wed 16:39 GMT"
+      "as_of": "Wed 17:40 GMT"
     },
     {
       "k": "GOLD",
@@ -294,8 +294,16 @@
       "as_of": "Wed 16:39 GMT"
     }
   ],
-  "sources": "TradingEconomics, OilPrice, TradingView, CNN, DefensePost",
+  "sources": "TradingEconomics, AP, Treasury.gov, OilPrice, TradingView",
   "source_log": [
+    {
+      "item": "Wed Dec 30 Pre-FOMC US Midday (AP): SPX -0.4%, Dow -221 (-0.4%), Nasdaq -0.5% (3rd straight daily slide); UST 10Y 5.06-5.07%, Brent $84.93 (-2.6%)",
+      "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+      "item": "Wed Dec 30 US Treasury OFAC Guidance (sb0723): Maritime actors cannot engage with Iran for Hormuz safe passage without designation risk/penalties; foreign banks dealing with designated Iranian banks face designation risk",
+      "url": "https://home.treasury.gov/news/press-releases/sb0723/"
+    },
     {
       "item": "Wed Dec 30 16:39 GMT Europe Close & US Midday Cross-Asset: DAX 26,701 (+0.78%), FTSE 10,960 (+0.13%), CAC 8,410 (+0.16%); SPX 7,394.79 (+0.02%), NDX 27,858.73 (+0.37%), Dow -0.13%, VIX 15.48 (-0.07%); cyber stocks +4% (CRWD/PANW/FTNT), NVDA -1.0%, Meta -1.2%; Brent $85.01 (-2.49%), WTI $76.83 (-2.66%), Gold $3,554.99 (+0.32%), Cu +1.63%, BTC $49,144 (+2.33%); UST 10Y 5.06%, DXY 106.84, EUR 1.0616, GBP 1.2719, JPY 162.27",
       "url": "https://tradingeconomics.com/united-states/stock-market"
@@ -347,14 +355,6 @@
     {
       "item": "Wed Dec 30 11:25 GMT Europe/US Futures & Cross-Asset: STOXX 600 +0.38%, FTSE +0.27%, SPX fut +0.12% (Fortune); UST 10Y 5.08%, DXY 106.87, Brent $86.10 (-1.24%), WTI $78.01 (-1.17%), Gold $3,557 (+0.38%)",
       "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/"
-    },
-    {
-      "item": "Wed Dec 30 15:30 GMT US EIA Crude Oil Inventories Consensus: -2.1M bbl forecast vs +0.828M prior",
-      "url": "https://libertex.com/economcalendar"
-    },
-    {
-      "item": "Thu Dec 31 01:30 GMT China Official NBS PMIs Consensus: Mfg 49.5e vs 49.4p, Non-Mfg 49.7e vs 49.7p",
-      "url": "https://www.finlogix.com/calendar"
     }
   ]
 }
