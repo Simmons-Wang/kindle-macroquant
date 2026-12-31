@@ -1,21 +1,21 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 16:03",
-  "generated_utc": "2026-12-31T16:03:14Z",
+  "edition": "LIVE 17:14",
+  "generated_utc": "2026-12-31T17:14:16Z",
   "summary": {
-    "regime": "Yields jump into 19:00 bond close: UST 10Y 5.18% (+9bp), 5Y hits 5.00% (+10bp), 2Y 4.94% (+8bp), DXY 107.18; SPX slides -0.6% (7,287, 4th loss) as Cu retakes $6.03 (+10%) & Brent holds $89.43.",
+    "regime": "US sell-off deepens into 19:00 bond close: SPX -0.9% (7,263), NDX -1.1%, VIX 17.98 (+6.9%) as UST 10Y hits 5.19% (highest yr-end since '99); Brent knocks on $90 ($89.94, +6.7%), Cu $6.07 (+10.7%).",
     "alert": "NEXT: 19:00/14:00 US Bond Close (SIFMA) · 21:00/16:00 US Cash Close (Fri Shut)"
   },
   "review": {
-    "date": "Thu 31 Dec · as of 16:03 GMT",
+    "date": "Thu 31 Dec · as of 17:14 GMT",
     "rows": [
       {
-        "when": "16:00",
+        "when": "17:05",
         "cat": "RISK",
         "imp": "H",
-        "event": "UST 10Y 5.18%; SPX -0.6%",
-        "result": "10Y 5.18% (+9bp), 5Y 5.00%, DXY 107.18; SPX 7,287 (-0.6%); Cu $6.03",
-        "impact": "FCX +14%, HBM +13% on tariff; JBLU -9%, UAL/AAL -4% on oil; Ag +5.9%, Au +1.5% ($3,577); SPX eyes 4th losing month"
+        "event": "SPX -0.9%, 10Y 5.19%, Oil $90",
+        "result": "SPX 7,263 (-0.9%), NDX -1.1%, Dow -0.9%; 10Y 5.19% (hi since '99)",
+        "impact": "VIX 17.98 (+6.9%), Brent $89.94 (+6.7%), Cu $6.07 (+10.7%); JBLU -10%, NCLH -4.6%, FCX +13%; 9/11 SPX sectors red"
       },
       {
         "when": "13:30",
@@ -147,7 +147,7 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.94 (+8bp) · 10Y 5.18 (+9bp) · 2s10s +24bp · 10Y Real 2.97 · Gilt 5.14 · Bund 3.29"
+      "v": "UST 2Y 4.94 (+8bp) · 10Y 5.19 (+10bp) · 2s10s +25bp · 10Y Real 2.97 · Gilt 5.14 · Bund 3.29"
     },
     {
       "k": "FX",
@@ -155,7 +155,7 @@
     },
     {
       "k": "VOL",
-      "v": "VIX 17.72 · SPX 7,287 (-0.6%) · Brent 89.43 (+6.1%) · WTI 80.85 (+5.9%) · Cu 6.03 (+10%)"
+      "v": "VIX 17.98 (+6.9%) · SPX 7,263 (-0.9%) · Brent 89.94 (+6.7%) · WTI 80.85 · Cu 6.07 (+10.7%)"
     }
   ],
   "levels_data": [
@@ -163,132 +163,136 @@
       "k": "UST2Y",
       "v": 4.94,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.18,
+      "v": 5.19,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.57,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 24,
+      "v": 25,
       "u": "bp",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.97,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.14,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "DXY",
       "v": 107.18,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0574,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.27,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.78,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6489,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "USDCNH",
       "v": 6.668,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "VIX",
-      "v": 17.72,
+      "v": 17.98,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "SPX",
-      "v": 7286.96,
+      "v": 7262.73,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "NDX",
       "v": 27429.14,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "WTI",
       "v": 80.85,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "BRENT",
-      "v": 89.43,
+      "v": 89.94,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     },
     {
       "k": "GOLD",
       "v": 3576.89,
       "u": null,
-      "as_of": "Thu 16:03 GMT"
+      "as_of": "Thu 17:14 GMT"
     }
   ],
-  "sources": "TradingEconomics, StockTitan, DOL/StockAnalysis, Guardian, Shafaq, AP",
+  "sources": "StockTitan, Cboe, TradingEconomics, DOL/StockAnalysis, Guardian, AP",
   "source_log": [
+    {
+      "item": "Thu Dec 31 StockTitan Live (11:05 EST / 16:05 GMT): SPX 7,262.73 (-0.94%, 9/11 sectors lower, +6.1% YTD), Nasdaq -1.14%, Dow -0.91%; UST 10Y 5.187% (highest year-end since 1999); Brent $89.94 (+6.67%), COMEX Copper $6.065 (+10.69%); JBLU -10.0%, ULCC -9.8%, NCLH -4.6%, CCL -4.0%, FCX +13.0%, TGB +24.8%",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "item": "Thu Dec 31 Cboe VIX Spot: 17.98 (+6.90%, +1.16)",
+      "url": "https://www.cboe.com/tradable-products/vix/"
+    },
     {
       "item": "Thu Dec 31 16:02 GMT Live Rates & Cross-Asset (TradingEconomics): UST 2Y 4.94% (+8.2bp), 5Y 5.00% (+10.3bp), 10Y 5.179% (+9.2bp), 30Y 5.57% (+8.2bp), UK Gilt 10Y 5.139% (+6.5bp), Canada 10Y 3.843% (+11.3bp); DXY 107.18 (+0.17%), EUR 1.0574, GBP 1.2700, JPY 162.78, AUD 0.6489, CNH 6.6678; SPX 7,286.96 (-0.61%), WTI $80.85 (+5.88%), Brent $89.43 (+6.06%), EU Gas EUR 66.50 (+4.04%), Copper $6.03 (+10.04%), Gold $3,576.89 (+1.49%), Silver $42.84 (+5.93%), BTC $50,523 (+1.20%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "item": "Thu Dec 31 StockTitan Live (10:08 EST): SPX down 4th day & on track for 4th straight losing month; Copper miners surge (FCX +14.2%, IE +18.9%, HBM +12.5%, TGB +24.7%); Airlines drop (JBLU -9.1%, ULCC -7.5%, UAL -4.1%, AAL -4.0%); Brent hit $89.90 (+6.62%)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
     },
     {
       "item": "Thu Dec 31 14:10 GMT The Guardian Business Live: Pan-European Stoxx 600 gained +11.9% in 2026; France CAC 40 lagged at +2.8%",
