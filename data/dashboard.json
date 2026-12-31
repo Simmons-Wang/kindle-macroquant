@@ -1,21 +1,21 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 09:18",
-  "generated_utc": "2026-12-31T09:18:31Z",
+  "edition": "LIVE 10:25",
+  "generated_utc": "2026-12-31T10:25:54Z",
   "summary": {
-    "regime": "London oil/rates breakout: WTI $80.58 (+5.5%) & Brent $88.76 (+5.3%) on Iran 7 tanker fires & US strike risk; UST 10Y 5.15% (+6bp), Gilt 5.16% (+9bp), SPX <7,300 (-0.5%), Cu $6.13 (+11.9%).",
-    "alert": "TODAY: 13:30/08:30 US Claims · 19:00/14:00 Bond Close (UK/HK half-day; Fri Shut)"
+    "regime": "Hormuz mines & rates shock: 7 tankers hit mines (13 in 2 nights); WTI $80.27 (+5.1%), Brent $88.34 (+4.8%), UST 10Y 5.14% (+6bp), Gilt 5.16% (+8bp), DXY 107.17, SPX <7,300, Cu $6.03.",
+    "alert": "TODAY: 13:30/08:30 US Claims · 19:00/14:00 Bond Close (UK 12:30 close; Fri Shut)"
   },
   "review": {
-    "date": "Thu 31 Dec · as of 09:18 GMT",
+    "date": "Thu 31 Dec · as of 10:25 GMT",
     "rows": [
       {
-        "when": "09:17",
+        "when": "10:25",
         "cat": "RISK",
         "imp": "H",
-        "event": "Oil >$80 & Rates Jump (LDN)",
-        "result": "Iran reports 7 tanker fires; WTI $80.58 (+5.5%), Brent $88.76 (+5.3%)",
-        "impact": "UST 10Y 5.15% (+6bp, 6W high), Gilt 5.16% (+9bp); SPX <7,300 (-0.5%), VIX 17.72; CAC -0.7%, FTSE +0.1%; Cu $6.13 (+12%)"
+        "event": "Hormuz Mines; Oil >$80 (LDN)",
+        "result": "7 tankers hit mines (13/2 nights); WTI $80.27 (+5.1%), Brent $88.34",
+        "impact": "UST 10Y 5.14% (+6bp), Gilt 5.16% (+8bp); DXY 107.17 (EUR 1.0578); SPX 7,295 (-0.5%), CAC -0.7%, FTSE flat; Cu $6.03"
       },
       {
         "when": "04:36",
@@ -155,15 +155,15 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.90 · 10Y 5.15 (+6bp) · 2s10s +24bp · 10Y Real 2.97 · Gilt 5.16 (+9bp) · Bund 3.29"
+      "v": "UST 2Y 4.90 · 10Y 5.14 (+6bp) · 2s10s +24bp · 10Y Real 2.97 · Gilt 5.16 (+8bp) · Bund 3.29"
     },
     {
       "k": "FX",
-      "v": "DXY 107.07 (+0.1%) · EUR 1.0587 · GBP 1.2702 · JPY 162.51 · AUD 0.6487 (+0.2%) · CNH 6.672"
+      "v": "DXY 107.17 (+0.2%) · EUR 1.0578 · GBP 1.2687 · JPY 162.55 · AUD 0.6482 (+0.1%) · CNH 6.673"
     },
     {
       "k": "VOL",
-      "v": "VIX 17.72 · SPX <7,300 (-0.5%) · Brent 88.76 (+5.3%) · WTI 80.58 (+5.5%) · Cu 6.13 (+11.9%)"
+      "v": "VIX 17.72 · SPX 7,295 (-0.5%) · Brent 88.34 (+4.8%) · WTI 80.27 (+5.1%) · Cu 6.03 (+11.1%)"
     }
   ],
   "levels_data": [
@@ -171,132 +171,136 @@
       "k": "UST2Y",
       "v": 4.9,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.15,
+      "v": 5.14,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.56,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 24,
       "u": "bp",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.97,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.16,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "DXY",
-      "v": 107.07,
+      "v": 107.17,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0587,
+      "v": 1.0578,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2702,
+      "v": 1.2687,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.51,
+      "v": 162.55,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6487,
+      "v": 0.6482,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6719,
+      "v": 6.6725,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "VIX",
       "v": 17.72,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "SPX",
-      "v": 7298.64,
+      "v": 7295.17,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "NDX",
       "v": 27429.14,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "WTI",
-      "v": 80.58,
+      "v": 80.27,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "BRENT",
-      "v": 88.76,
+      "v": 88.34,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3565.1,
+      "v": 3559.88,
       "u": null,
-      "as_of": "Thu 09:17 GMT"
+      "as_of": "Thu 10:25 GMT"
     }
   ],
-  "sources": "TradingEconomics, FMT, AlJazeera, WhiteHouse, CNN, Fed, AP",
+  "sources": "TradingEconomics, Shafaq, Guardian, WhiteHouse, CNN, Fed, AP",
   "source_log": [
     {
-      "item": "Thu Dec 31 09:17 GMT Live Rates (TradingEconomics): UST 10Y 5.147% (+6.0bp, 6W high), 2Y 4.90% (+4.4bp), 30Y 5.56% (+6.6bp), 10Y TIPS 2.97%, UK Gilt 10Y 5.16% (+8.6bp), Bund 3.29%, JGB 2.79%",
+      "item": "Thu Dec 31 10:25 GMT Live Rates & Cross-Asset (TradingEconomics): UST 10Y 5.143% (+5.6bp), 2Y 4.90%, 30Y 5.56%, 10Y TIPS 2.97%, UK Gilt 10Y 5.156% (+8.2bp), Bund 3.29%, JGB 2.79%; WTI $80.27 (+5.12%), Brent $88.34 (+4.76%), Copper $6.03 (+11.05%), Gold $3,559.88 (+1.00%), EU Gas EUR 65.85 (+3.02%); DXY 107.17 (+0.16%), EUR 1.0578 (-0.20%), GBP 1.2687 (-0.12%), JPY 162.55, AUD 0.6482, CNH 6.6725; SPX 7,295.17 (-0.49%), FTSE 10,945 (-0.03%), CAC 8,343 (-0.74%), BTC $51,025",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Thu Dec 31 09:17 GMT Live Cross-Asset (TradingEconomics): WTI $80.58 (+5.52%), Brent $88.76 (+5.27%), EU Gas EUR 65.96 (+3.21%), COMEX Copper $6.13 (+11.86%), Gold $3,565.10 (+1.15%), Silver $42.23 (+4.41%), SPX fut 7,298.64 (-0.44%/-0.49%), VIX 17.72, CAC -0.72%, FTSE +0.07%, Shanghai +0.76% (3,611), HSI +0.22% (22,773), DXY 107.07, EUR 1.0587, GBP 1.2702, JPY 162.51, AUD 0.6487, CNH 6.6719, BTC $50,993",
-      "url": "https://tradingeconomics.com/united-states/stock-market"
+      "item": "Thu Dec 31 Shafaq News: Iranian Army reports 7 oil tankers struck naval mines and caught fire in eastern Strait of Hormuz overnight, bringing two-night total to 13",
+      "url": "https://shafaq.com/en/World/Iranian-Army-Hormuz-tanker-fires-reach-13-over-two-nights"
+    },
+    {
+      "item": "Thu Dec 31 The Guardian Live: LME copper jumped up to 9.02% and Shanghai copper hit 9% daily limit on Trump 15% Sec 232 tariff; FTSE 100 half-day close at 12:30 GMT",
+      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
     },
     {
       "item": "Thu Dec 31 07:50 GMT FMT: Oil prices surge over 4% as Iran reports 7 tanker fires and US weighs fresh strikes",
