@@ -1,76 +1,68 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 23:06",
-  "generated_utc": "2026-12-30T23:06:00Z",
+  "edition": "AM",
+  "generated_utc": "2026-12-31T07:03:00Z",
   "summary": {
-    "regime": "Wed close: Wall St down 3rd day on hawkish FOMC Mins ('almost all' see hikes) & AI jitters — SPX -0.9% (7,325), Dow -1.0% (<50k), VIX 17.0; DXY 106.98 (EUR <1.06), UST 10Y 5.06%, Brent $84.87.",
-    "alert": "NEXT: Thu 01:30/Wed 20:30 CN PMIs · 13:30 US Claims · 19:00 Bond Close (Fri Shut)"
+    "regime": "Overnight commodity & geopolitical shock: Trump sets 15% copper tariff (Jan 1; Cu +16% to $6.30) & weighs new Iran nuclear strikes (Brent +3.6% $87.36, Gold $3,567); UST 10Y 5.09%, DXY 107.04.",
+    "alert": "TODAY: 13:30/08:30 US Claims · 19:00/14:00 Bond Close (UK/HK half-day; Fri Shut)"
   },
   "review": {
-    "date": "Wed 30 Dec · as of 23:06 GMT",
+    "date": "Thu 31 Dec · Overnight & Wed Close",
     "rows": [
       {
-        "when": "21:00",
+        "when": "04:36",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Trump Weighs New Iran Strikes",
+        "result": "Cabinet mulls Iran nuclear strike; Houthi Riyadh hit; Cuba no talks",
+        "impact": "Brent +3.6% ($87.36), WTI +3.7% ($79.21), Gold +1.2% ($3,567), Ag +3.7%; UST 10Y 5.09% (hit 5.11%), DXY 107.04 (07:01)"
+      },
+      {
+        "when": "03:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US Sets 15% Copper Tariff",
+        "result": "Sec 232 duty on refined copper from Jan 1 (doubles to 30% in 2028)",
+        "impact": "COMEX Copper surges +16.0% to $6.30/lb (spiked +18%), LME +8.1%; AUD +0.3% (0.6491); adds inflation & Fed-hike pressure"
+      },
+      {
+        "when": "01:30",
+        "cat": "ECO",
+        "imp": "H",
+        "event": "China NBS PMIs (Dec)",
+        "result": "Mfg 49.5 vs 49.5e | 49.4p; Non-Mfg 50.0 vs 49.7e | 49.7p; Comp 50.4",
+        "impact": "Services beat hits 50.0; Shanghai +0.4% (3,597), HSI -0.1% (half-day), ASX -0.9% (2026 +3.2%); CNH 6.665 (07:01)"
+      },
+      {
+        "when": "Wed 21:00",
         "cat": "RISK",
         "imp": "H",
         "event": "US Close: 3rd Slide; Dow <50k",
-        "result": "SPX -0.9% (7,325), Dow -1.0% (49,954), R2K -1.6%; VIX 16.99 (+1.44)",
-        "impact": "NDX -0.8% (27,546); NVDA -2.6%, META -2.3%, SPCX -2.2%; Cyber +3-5%; DXY 106.98, EUR 1.0599, Gold $3,524, Brent $84.87"
+        "result": "SPX -0.8% (7,331), Dow -1.0% (49,963), NDX -0.7%, R2K -1.5%; VIX 16.82",
+        "impact": "NVDA -2.5%, META -2.3%, SPCX -2.3%, GOOGL -1.2%; Cyber +3.0-3.4%; SPX fut -0.2% (7,317) Thu AM; BTC +2.5% ($51,157)"
       },
       {
-        "when": "19:00",
+        "when": "Wed 19:00",
         "cat": "CB",
         "imp": "H",
         "event": "FOMC Minutes (Dec 8-9)",
         "result": "Hawkish: 'almost all' see more hikes; couple open to >25bp; $10B RMPs",
-        "impact": "CME Jan +25bp hike 85%; UST 2Y 4.85% (-2bp), 10Y 5.06% (-1bp), 2s10s +21bp, 10Y TIPS 2.89%; DXY near 22M high (close)"
+        "impact": "CME Jan +25bp hike >80% (60bp priced for 2027); UST 2Y 4.86%, 10Y 5.09% (+2bp), 30Y 5.49%, 2s10s +23bp; EUR 1.0590"
       },
       {
-        "when": "18:54",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "AI Trade Slumps; Cyber +3-5%",
-        "result": "SpaceX/Anthropic Grok report; Anthropic foiled Gemini-style cyber hack",
-        "impact": "GOOGL -1.2%, AAPL -1.0%; CRWD/PANW/FTNT +3-5% (HACK ETF +101% YTD); US China AI chip law starts Fri Jan 1 (close)"
-      },
-      {
-        "when": "17:40",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "OFAC Hormuz Warning; Cuba Row",
-        "result": "US Treasury warns Hormuz shippers on Iran; UK/FR join UNSC Cuba rebuke",
-        "impact": "OFAC warns Hormuz shippers/banks; Cuba combat-ready & severs US ties (US intel: no collapse); DAX 2026 +8.5% (23:05)"
-      },
-      {
-        "when": "15:30",
+        "when": "Wed 15:30",
         "cat": "ECO",
-        "imp": "H",
-        "event": "US EIA Crude Oil Inventories",
-        "result": "+5.0M bbl vs -2.1Me | +0.83Mp; Dist +4.4M, Gas -0.5M (stocks 428.3M)",
-        "impact": "Brent -2.7% ($84.87), WTI -2.6% ($76.90, 5th drop); trumps Houthi Red Sea threats; Silver -1.6%, Cu +0.9% (close)"
-      },
-      {
-        "when": "14:45",
-        "cat": "ECO",
-        "event": "US Chicago PMI (Dec)",
-        "result": "53.9 vs 56.0e | 57.4p (-3.5pt miss; 4th straight expansion month)",
-        "impact": "Briefly capped 10Y UST at 5.06% before FOMC minutes; no S&P 500 AMC earnings; Santa rally at risk after 3rd drop"
+        "event": "US EIA Crude & Chicago PMI",
+        "result": "EIA +5.0M bbl vs -2.1Me (+0.83Mp); Chicago PMI 53.9 vs 56.0e | 57.4p",
+        "impact": "Wed crude drop reversed overnight on Iran/Riyadh strike risk; OFAC warns Hormuz shippers on Iran safe-passage deals"
       }
     ]
   },
   "board": [
     {
       "date": "Thu, Dec 31",
-      "tag": "Next Session",
+      "tag": "Today",
       "rows": [
-        {
-          "ldn": "01:30",
-          "ny": "*20:30",
-          "cat": "ECO",
-          "imp": "H",
-          "event": "China NBS PMIs (Dec)",
-          "notes": "*Wed NY; Mfg 49.5e/49.4p, Non-Mfg 49.7e/49.7p; HK half-day; JP/KR shut"
-        },
         {
           "ldn": "13:30",
           "ny": "08:30",
@@ -95,8 +87,8 @@
           "ny": "",
           "cat": "RISK",
           "imp": "H",
-          "event": "New Year's; AI Chip Law",
-          "notes": "Global markets shut; US China AI chip export law takes effect; KR Dec exports"
+          "event": "New Year's; Cu/Chip Laws",
+          "notes": "Global markets shut; 15% US copper tariff & China AI chip export law start"
         }
       ]
     },
@@ -162,191 +154,187 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.85 (-2bp) · 10Y 5.06 (-1bp) · 2s10s +21bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29"
+      "v": "UST 2Y 4.86 · 10Y 5.09 (+2bp) · 2s10s +23bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29 (07:01)"
     },
     {
       "k": "FX",
-      "v": "DXY 106.98 (+0.2%) · EUR 1.0599 (-0.3%) · GBP 1.2700 · JPY 162.36 · CNH 6.662 (Wed close)"
+      "v": "DXY 107.04 (+0.1%) · EUR 1.0590 · GBP 1.2693 · JPY 162.42 · AUD 0.6491 (+0.3%) · CNH 6.665"
     },
     {
       "k": "VOL",
-      "v": "VIX 16.99 (+1.44) · SPX -0.9% · Brent 84.87 (-2.7%) · WTI 76.90 (-2.6%) · Gold 3,524 (-0.6%)"
+      "v": "VIX 16.82 · SPX fut -0.2% · Brent 87.36 (+3.6%) · Gold 3,567 (+1.2%) · Cu 6.30 (+16.0%)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.85,
+      "v": 4.86,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.06,
+      "v": 5.09,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.47,
+      "v": 5.49,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 21,
+      "v": 23,
       "u": "bp",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.89,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.07,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "DXY",
-      "v": 106.98,
+      "v": 107.04,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0599,
+      "v": 1.059,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.27,
+      "v": 1.2693,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.36,
+      "v": 162.42,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6471,
+      "v": 0.6491,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.662,
+      "v": 6.6652,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "VIX",
-      "v": 16.99,
+      "v": 16.82,
       "u": null,
       "as_of": "Wed 30 Dec Close"
     },
     {
       "k": "SPX",
-      "v": 7324.93,
+      "v": 7317.98,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "NDX",
-      "v": 27545.58,
+      "v": 27525.52,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "WTI",
-      "v": 76.9,
+      "v": 79.21,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "BRENT",
-      "v": 84.87,
+      "v": 87.36,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3524.18,
+      "v": 3567.37,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 07:01 GMT"
     }
   ],
-  "sources": "FederalReserve, Reuters, TradingEconomics, FXMacroData, OFAC",
+  "sources": "WhiteHouse, CNN, AP, FederalReserve, TradingEconomics, Newsquawk",
   "source_log": [
     {
-      "item": "Wed Dec 30 23:05 GMT Overnight / Post-Close Check (TradingEconomics & CNN): Settled US close levels unchanged in thin NYE pre-Asia trade (JP/KR shut Thu); SPX 7,324.93 (-0.93%), Dow 49,954.45 (-0.99%), VIX 16.99, UST 2Y 4.85%, 10Y 5.06%, DXY 106.98, EUR 1.0599, Brent $84.87, WTI $76.90, Gold $3,524.18; CNN reports Cuba in full combat readiness & US intel sees no regime collapse",
+      "item": "Thu Dec 31 White House Section 232 Copper Proclamation: 15% ad valorem tariff on refined copper & copper alloys effective Jan 1, 2027, rising to 30% Jan 1, 2028",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    },
+    {
+      "item": "Thu Dec 31 04:36 GMT CNN Breaking: Trump convened Cabinet (Hegseth, Joint Chiefs Chair Caine) seriously mulling new Iran strikes (possibly Pickaxe Mountain underground nuclear site); Cuba Deputy FM says no negotiations with US",
       "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
     },
     {
-      "item": "Wed Dec 30 US Cash Close Equities & Vol (TradingEconomics): SPX 7,324.93 (-0.93%), Dow 49,954.45 (-0.99%, -499.5), NDX 27,545.58 (-0.76%), R2K 2,642.56 (-1.63%), VIX 16.99 (+1.44); NVDA $136.42 (-2.63%), META $705.14 (-2.34%), SPCX $151.09 (-2.21%), GOOGL $282.09 (-1.21%), AAPL $339.85 (-1.03%); Cyber PANW/FTNT/CRWD +3-5%",
-      "url": "https://tradingeconomics.com/united-states/stock-market"
-    },
-    {
-      "item": "Wed Dec 30 US Close Rates, FX & Commodities (TradingEconomics): UST 2Y 4.85% (-1.8bp), 10Y 5.06% (5.0610%, -1.0bp), 30Y 5.47% (+0.9bp), 2s10s +21bp, 10Y TIPS 2.89%, Gilt 5.07%, Bund 3.29%, JGB 2.79%; DXY 106.98 (+0.16%), EUR 1.0599 (-0.25%), GBP 1.2700 (-0.24%), JPY 162.36 (-0.25%), AUD 0.6471 (-0.35%), CNY 6.6620; Brent $84.87 (-2.65%), WTI $76.90 (-2.57%), Gold $3,524.18 (-0.55%, 1M low), Silver $40.49 (-1.62%), Copper $5.44 (+0.92%)",
+      "item": "Thu Dec 31 07:01 GMT Live Cross-Asset (TradingEconomics): COMEX Copper $6.3024 (+16.01%), Brent $87.36 (+3.60%), WTI $79.21 (+3.73%), Gold $3,567.37 (+1.22%), Silver $41.93 (+3.68%), BTC $51,157 (+2.47%); UST 2Y 4.86%, 10Y 5.09% (5.087%, +1.6bp), 30Y 5.49%, 10Y TIPS 2.89%, Gilt 5.07%, Bund 3.29%, JGB 2.79%; DXY 107.04 (+0.05%), EUR 1.0590, GBP 1.2693, JPY 162.42, AUD 0.6491 (+0.28%), CNY 6.6652; SPX fut 7,317 (-0.2%), Shanghai +0.37% (3,597), HSI -0.11% (22,699), ASX -0.90% (8,995)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Wed Dec 30 Reuters/Investing.com Wall Street & Cyber Recap: SpaceX engineers covertly used Anthropic models for Grok; Anthropic detected & foiled Gemini-style cyber breach; 3rd straight SPX decline threatens Santa Claus rally",
-      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
+      "item": "Thu Dec 31 01:30 GMT China NBS PMIs (Dec 2026): Manufacturing PMI 49.5 vs 49.5e | 49.4p; Non-Manufacturing PMI 50.0 vs 49.7e | 49.7p; Composite PMI 50.4 vs 50.0p",
+      "url": "https://tradingeconomics.com/china/business-confidence"
     },
     {
-      "item": "Wed Dec 30 TheStreet Pro: HACK cybersecurity ETF +100.8% YTD; no S&P 500 earnings, Fed speakers, or Treasury auctions; Redbook retail sales +12.1% YoY",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+      "item": "Thu Dec 31 China NBS Non-Manufacturing PMI (Dec 2026): 50.0 actual vs 49.7e | 49.7p",
+      "url": "https://tradingeconomics.com/china/non-manufacturing-pmi"
     },
     {
-      "item": "Wed Dec 30 19:00 GMT Official Federal Reserve FOMC Minutes (Dec 8-9, 2026): 'Almost all' favor further hikes; couple open to >25bp; Desk plans $10B RMPs; CME FedWatch 85% Jan +25bp hike",
+      "item": "Thu Dec 31 Copper Tariff Market Impact (PressInsider): US copper futures jumped up to +18%, London copper +8.1%",
+      "url": "https://pressinsider.com/policy/us-refined-copper-tariff-15-percent/"
+    },
+    {
+      "item": "Thu Dec 31 Oil Surge & Houthi Riyadh Strikes (Free Press Journal / Economic Times): Brent +3.6% to $87.36 on Iran strike risk & fresh Houthi strikes on Riyadh; UST 10Y hit 5.11% in Asia; 60bp Fed hikes priced for 2027",
+      "url": "https://m.economictimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms"
+    },
+    {
+      "item": "Wed Dec 30 Official US Cash Close (AP News): SPX 7,331.44 (-0.84%, -61.96), Dow 49,962.51 (-0.98%, -493.43), Nasdaq 24,729.82 (-0.83%), R2K 2,645.17 (-1.53%); NVDA -2.5%, META -2.3%, GOOGL -1.2%",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+    },
+    {
+      "item": "Wed Dec 30 FOMC Minutes (Dec 8-9, 2026) Official Federal Reserve PDF: 'Almost all' favor further hikes; couple open to >25bp; Desk plans $10B RMPs",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
     },
     {
-      "item": "Wed Dec 30 FOMC Minutes Summary (Nasdaq/RTT): 'Almost all' participants favor further rate hikes; couple open to >25bp",
-      "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
-    },
-    {
-      "item": "Wed Dec 30 US Treasury OFAC Guidance (sb0723): Hormuz shippers warned against Iran safe-passage deals; foreign banks dealing with designated Iranian banks face sanctions risk",
+      "item": "Wed Dec 30 US Treasury OFAC Guidance (sb0723): Hormuz shippers warned against Iran safe-passage deals",
       "url": "https://home.treasury.gov/news/press-releases/sb0723/"
     },
     {
-      "item": "Wed Dec 30 US-Cuba Strikes & UNSC Fallout (CNN / VOA): UK & France join UNSC rebuke; Cuba severs diplomatic ties with US; Trump says Rubio delivered US terms",
-      "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
-    },
-    {
-      "item": "Wed Dec 30 US EIA Crude Oil Inventories: +5.0M bbl vs -2.1Me | +0.828Mp (stocks 428.3M); Distillates +4.4M, Gasoline -0.5M",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html"
-    },
-    {
-      "item": "Wed Dec 30 US Chicago PMI (Dec): 53.9 vs 56.0e | 57.4p (-3.5pt miss)",
-      "url": "https://www.tradingview.com/news/macenews:e09a04f72094b:0-us-chicago-pmi-53-9-in-dec-vs-57-4-in-nov-vs-56-0-markets-expected/"
-    },
-    {
-      "item": "Tue Jan 5, 2027 US ISM Mfg Prices Paid (69.3e vs 70.2p) & New Orders (56.9p) calendar",
+      "item": "Tue Jan 5, 2027 US ISM Mfg Prices Paid (69.3e vs 70.2p) & New Orders (56.9p)",
       "url": "https://longbridge.com/en/events/10001044"
     },
     {
-      "item": "Wed Jan 6, 2027 Eurozone Flash HICP (Dec): 11:00 Europe/Berlin (10:00 GMT / 05:00 EST), prior 3.7% YoY (Nov)",
+      "item": "Wed Jan 6, 2027 Eurozone Flash HICP (Dec): 10:00 GMT / 05:00 EST, prior 3.7% YoY (Nov)",
       "url": "https://fxmacrodata.com/eur/inflation/calendar"
     }
   ]
