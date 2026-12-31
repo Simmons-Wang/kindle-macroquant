@@ -1,0 +1,393 @@
+{
+ "session": "THU 31 DEC 2026",
+ "edition": "LIVE 19:57",
+ "generated_utc": "2026-12-31T19:57:00Z",
+ "summary": {
+  "regime": "US bonds shut 2026 at 2Y 4.98% (+12bp) & 10Y 5.19% (highest yr-end since '99); SPX -1.4% (7,227, all 11/11 sectors red), IXIC -1.6%; DXY 107.43 (+0.4%), Brent $89.8, Cu $6.02, BTC slips <$49k.",
+  "alert": "NEXT: 21:00/16:00 US Cash Close (1h) · Fri Jan 1 Global Shut (Cu/Chip Laws)"
+ },
+ "review": {
+  "date": "Thu 31 Dec · as of 19:57 GMT",
+  "rows": [
+   {
+    "when": "19:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US Bond Close; All 11 SPX Red",
+    "result": "UST 2Y 4.98% (+12bp), 10Y 5.19% (+11bp, hi since '99), 30Y 5.57%",
+    "impact": "SPX 7,227 (-1.4%, 11/11 red), IXIC -1.6%; DXY 107.43 (+0.4%), Brent $89.8, Cu $6.02, BTC $49.0k (-1.9%); ANT -7.3%"
+   },
+   {
+    "when": "13:30",
+    "cat": "ECO",
+    "event": "US Initial Jobless Claims",
+    "result": "188k vs 190ke | 182k rev; Cont 1.637M (low since '23; cyber/holiday)",
+    "impact": "Keeps Jan +25bp Fed hike >80%; UST 2Y 4.92% (+6bp), 10Y 5.15% (+6bp), DXY 107.06, SPX fut 7,298 (-0.5%), Gold $3,559"
+   },
+   {
+    "when": "13:17",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Oil +6% (WTI >$81); IL Meets",
+    "result": "WTI $81.05 & Brent $89.50 (+6.1%); Iran 'ready for war'; IL cab meets",
+    "impact": "EU Gas +3.9% (€66.41), Gilt 5.15% (+8bp); FTSE shut 10,954 (+0.05%, +10.3% 2026); airlines/cruises slip premarket"
+   },
+   {
+    "when": "04:36",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Trump Weighs New Iran Strikes",
+    "result": "Cabinet mulls Iran nuclear strike; Houthi Riyadh hit; Cuba no talks",
+    "impact": "Brent +3.6% ($87.36), WTI +3.7% ($79.21), Gold +1.2% ($3,567), Ag +3.7%; UST 10Y 5.09% (hit 5.11%), DXY 107.04 (07:01)"
+   },
+   {
+    "when": "03:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US Sets 15% Copper Tariff",
+    "result": "Sec 232 duty on refined copper from Jan 1 (doubles to 30% in 2028)",
+    "impact": "COMEX Copper surges +16.0% to $6.30/lb (spiked +18%), LME +8.1%; AUD +0.3% (0.6491); adds inflation & Fed-hike pressure"
+   },
+   {
+    "when": "01:30",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "China NBS PMIs (Dec)",
+    "result": "Mfg 49.5 vs 49.5e | 49.4p; Non-Mfg 50.0 vs 49.7e | 49.7p; Comp 50.4",
+    "impact": "Services beat hits 50.0; Shanghai +0.8% (3,611), HSI +0.2% (22,773), ASX -0.9% (2026 +3.2%); CNH 6.672"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Fri, Jan 1",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "New Year; Cu/Chip Laws",
+     "notes": "Global markets shut; 15% US copper tariff & China AI chip export law start"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Jan 5",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM Mfg PMI & JOLTS",
+     "notes": "ISM Mfg cons n/v (Prices 69.3e/70.2p, New Ord 56.9p); JOLTS cons n/v"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 6",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ Flash HICP (Dec)",
+     "notes": "Cons n/v | 3.7% YoY prior (Nov, -0.3pp); key for ECB path & EUR/Bund curve"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP Employment (Dec)",
+     "notes": "Cons n/v; private payrolls preview ahead of Fri Jan 8 NFP & Jan 27 FOMC"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 7",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM Services PMI (Dec)",
+     "notes": "Cons n/v; services inflation & employment sub-indices; Nov Trade 13:30"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 8",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Nonfarm Payrolls",
+     "notes": "Cons +67k | -6k prior (unemp 4.0%p); decisive for Jan 27 FOMC +25bp hike"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 4.98 (+12bp) · 10Y 5.19 (+11bp) · 2s10s +21bp · 10Y Real 2.98 · Gilt 5.14 · Bund 3.29"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 107.43 (+0.4%) · EUR 1.0544 (-0.5%) · GBP 1.2672 · JPY 162.87 · AUD 0.6477 · CNH 6.669"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 17.76 (+5.6%) · SPX 7,227 (-1.4%) · Brent 89.78 (+6.5%) · Gold 3,571 (+1.3%) · Cu 6.02"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 4.98,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.19,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.57,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 21,
+   "u": "bp",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.98,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.14,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.29,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.79,
+   "u": "%",
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "DXY",
+   "v": 107.43,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0544,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2672,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.87,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6477,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.669,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "VIX",
+   "v": 17.76,
+   "u": null,
+   "as_of": "Thu 18:00 GMT"
+  },
+  {
+   "k": "SPX",
+   "v": 7226.9,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "NDX",
+   "v": 27429.14,
+   "u": null,
+   "as_of": "Thu 16:03 GMT"
+  },
+  {
+   "k": "WTI",
+   "v": 80.85,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "BRENT",
+   "v": 89.78,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  },
+  {
+   "k": "GOLD",
+   "v": 3570.62,
+   "u": null,
+   "as_of": "Thu 19:57 GMT"
+  }
+ ],
+ "sources": "TradingEconomics, StockTitan, MotleyFool, EurasiaBN, Investing, DOL",
+ "source_log": [
+  {
+   "item": "Thu Dec 31 19:32 GMT Post-SIFMA US Bond Close & Live Cross-Asset (TradingEconomics): UST 2Y 4.98% (+12.3bp, +149bp YTD), 10Y 5.192% (+10.5bp, +102bp YTD), 30Y 5.57% (+8.1bp), 10Y TIPS 2.98%; SPX 7,226.90 (-1.42%); DXY 107.426 (+0.40%), EUR 1.0544 (-0.52%), GBP 1.2672, JPY 162.87, AUD 0.6477, CNH 6.669; Brent $89.78 (+6.47%), WTI $80.85 (+5.88%), Copper $6.02 (+9.93%), Gold $3,570.62 (+1.31%), BTC $48,994 (-1.86%); Anthropic $142.20 (-7.28%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield#1932gmt"
+  },
+  {
+   "item": "Thu Dec 31 StockTitan Live (13:12 EST / 18:12 GMT): SPX 7,232.44 (-1.35%, all 11/11 sectors red: XLK -1.85%, XLI -1.82%, XLE -0.26%, XLB -0.59%), Nasdaq -1.58%, Dow -1.28%; JBLU -11.19%, NCLH -5.79%, ANT -7.12% (303M lockup Jan 5), FCX +12.42%, TGB +25.04%; BTC <$50k ($49,040)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026#1812gmt"
+  },
+  {
+   "item": "Thu Dec 31 Midday Sell-Off (Motley Fool 11:31 ET / 16:31 GMT): SPX 7,246 (-1.17%), Nasdaq Composite 24,380 (-1.41%), Dow 49,424 (-1.08%)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+  },
+  {
+   "item": "Thu Dec 31 Midday Cross-Asset & Sector Wrap (Eurasia Business News): 10/11 SPX sectors negative (only Materials up); UST 2Y 4.95% (+10bp), 10Y 5.18% (+10bp), 30Y 5.57% (+8bp); Jan +25bp Fed hike odds 85%; Kitco midday Gold $3,580.70 (+1.58%), Silver $42.30 (+4.78%); Anthropic -6.8%, FCX +12.4%; BTC ~$50,974 (+4.6%)",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"
+  },
+  {
+   "item": "Thu Dec 31 Investing.com Real-Time Cboe VIX: 17.76 (+5.59%, intraday range 17.54-17.86)",
+   "url": "https://www.investing.com/indices/volatility-s-p-500-historical-data"
+  },
+  {
+   "item": "Thu Dec 31 StockTitan Live (11:05 EST / 16:05 GMT): SPX 7,262.73 (-0.94%, 9/11 sectors lower, +6.1% YTD), Nasdaq -1.14%, Dow -0.91%; UST 10Y 5.187% (highest year-end since 1999); Brent $89.94 (+6.67%), COMEX Copper $6.065 (+10.69%); JBLU -10.0%, ULCC -9.8%, NCLH -4.6%, CCL -4.0%, FCX +13.0%, TGB +24.8%",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "item": "Thu Dec 31 Cboe VIX Spot: 17.98 (+6.90%, +1.16)",
+   "url": "https://www.cboe.com/tradable-products/vix/"
+  },
+  {
+   "item": "Thu Dec 31 16:02 GMT Live Rates & Cross-Asset (TradingEconomics): UST 2Y 4.94% (+8.2bp), 5Y 5.00% (+10.3bp), 10Y 5.179% (+9.2bp), 30Y 5.57% (+8.2bp), UK Gilt 10Y 5.139% (+6.5bp), Canada 10Y 3.843% (+11.3bp); DXY 107.18 (+0.17%), EUR 1.0574, GBP 1.2700, JPY 162.78, AUD 0.6489, CNH 6.6678; SPX 7,286.96 (-0.61%), WTI $80.85 (+5.88%), Brent $89.43 (+6.06%), EU Gas EUR 66.50 (+4.04%), Copper $6.03 (+10.04%), Gold $3,576.89 (+1.49%), Silver $42.84 (+5.93%), BTC $50,523 (+1.20%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Thu Dec 31 14:10 GMT The Guardian Business Live: Pan-European Stoxx 600 gained +11.9% in 2026; France CAC 40 lagged at +2.8%",
+   "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+  },
+  {
+   "item": "Thu Dec 31 StockAnalysis: S&P 500 enters final 2026 session up +7.1% YTD (smallest annual gain since 2022)",
+   "url": "https://stockanalysis.com/news/sp-500-smallest-annual-gain-since-2022/"
+  },
+  {
+   "item": "Thu Dec 31 Upstox: UST 10Y yield on track to end a year above 5% for the first time since 2001 as US stocks face weak open (Dow/SPX/NDX ~-0.5%)",
+   "url": "https://upstox.com/news/market-news/us-stocks/weak-open-for-wall-street-ahead-on-dec-31-dow-s-and-p-500-nasdaq-futures-hint-gap-down-open-key-things-to-know/article-205910/"
+  },
+  {
+   "item": "Thu Dec 31 13:30 GMT US Initial Jobless Claims (DOL / StockAnalysis): 188,000 actual vs 190,000 Dow Jones est (prev revised to 182,000 from 181,000; 4-wk avg 186,250); Continuing Claims 1,637,000 (prev rev 1,638,000, lowest since Feb 2023)",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-31-2026/"
+  },
+  {
+   "item": "Thu Dec 31 13:30 GMT RTTNews/finanzen.ch: US weekly initial jobless claims rose +6,000 to 188,000 vs 190,000 expected",
+   "url": "https://www.finanzen.ch/nachrichten/zinsen/u-s-weekly-jobless-claims-rise-to-188-000-1036857274"
+  },
+  {
+   "item": "Thu Dec 31 SeekingAlpha/TradingView: Airline (DAL, LUV, UAL, AAL) and cruise stocks turn defensive premarket on +6% oil spike",
+   "url": "https://www.tradingview.com/news/seekingalpha:5cfee4dd8094b:0-airline-cruise-stocks-turn-defensive-on-geopolitically-fueled-oil-spike/"
+  },
+  {
+   "item": "Thu Dec 31 Kotak Neo: WTI crude gained +5.74% to $80.74/bbl and Brent topped $89.02/bbl as Trump weighs fresh Iran strikes & 7 tankers caught fire",
+   "url": "https://www.kotakneo.com/news/commodities/crude-oil-price-rises-over-5-percent-on-last-trading-day-of-2026-as-trump-weighs-fresh-military-strikes-on-iran"
+  },
+  {
+   "item": "Thu Dec 31 WSLS / Indian Express: Iran FM says country is 'ready for war' and armed forces ready to confront any fresh US aggression",
+   "url": "https://www.wsls.com/news/world/2026/12/31/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/"
+  },
+  {
+   "item": "Thu Dec 31 Shafaq News: Iranian Army reports 7 oil tankers struck naval mines and caught fire in eastern Strait of Hormuz overnight, bringing two-night total to 13",
+   "url": "https://shafaq.com/en/World/Iranian-Army-Hormuz-tanker-fires-reach-13-over-two-nights"
+  },
+  {
+   "item": "Thu Dec 31 07:50 GMT FMT: Oil prices surge over 4% as Iran reports 7 tanker fires and US weighs fresh strikes",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+  },
+  {
+   "item": "Thu Dec 31 Al Jazeera: Oil prices spike after reports Trump considering resuming major air strikes on Iran; Brent tops $88",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+  },
+  {
+   "item": "Thu Dec 31 White House Section 232 Copper Proclamation: 15% ad valorem tariff on refined copper & copper alloys effective Jan 1, 2027, rising to 30% Jan 1, 2028",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "item": "Thu Dec 31 04:36 GMT CNN Breaking: Trump convened Cabinet (Hegseth, Joint Chiefs Chair Caine) seriously mulling new Iran strikes (possibly Pickaxe Mountain underground nuclear site); Cuba Deputy FM says no negotiations with US",
+   "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+  },
+  {
+   "item": "Thu Dec 31 01:30 GMT China NBS PMIs (Dec 2026): Manufacturing PMI 49.5 vs 49.5e | 49.4p; Non-Manufacturing PMI 50.0 vs 49.7e | 49.7p; Composite PMI 50.4 vs 50.0p",
+   "url": "https://tradingeconomics.com/china/business-confidence"
+  },
+  {
+   "item": "Thu Dec 31 China NBS Non-Manufacturing PMI (Dec 2026): 50.0 actual vs 49.7e | 49.7p",
+   "url": "https://tradingeconomics.com/china/non-manufacturing-pmi"
+  },
+  {
+   "item": "Thu Dec 31 Copper Tariff Market Impact (PressInsider): US copper futures jumped up to +18%, London copper +8.1%",
+   "url": "https://pressinsider.com/policy/us-refined-copper-tariff-15-percent/"
+  },
+  {
+   "item": "Thu Dec 31 Oil Surge & Houthi Riyadh Strikes (Free Press Journal / Economic Times): Brent +3.6% to $87.36 on Iran strike risk & fresh Houthi strikes on Riyadh; UST 10Y hit 5.11% in Asia; 60bp Fed hikes priced for 2027",
+   "url": "https://m.economictimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms"
+  },
+  {
+   "item": "Wed Dec 30 Official US Cash Close (AP News): SPX 7,331.44 (-0.84%, -61.96), Dow 49,962.51 (-0.98%, -493.43), Nasdaq 24,729.82 (-0.83%), R2K 2,645.17 (-1.53%); NVDA -2.5%, META -2.3%, GOOGL -1.2%",
+   "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+  },
+  {
+   "item": "Wed Dec 30 FOMC Minutes (Dec 8-9, 2026) Official Federal Reserve PDF: 'Almost all' favor further hikes; couple open to >25bp; Desk plans $10B RMPs",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+  },
+  {
+   "item": "Wed Dec 30 US Treasury OFAC Guidance (sb0723): Hormuz shippers warned against Iran safe-passage deals",
+   "url": "https://home.treasury.gov/news/press-releases/sb0723/"
+  },
+  {
+   "item": "Tue Jan 5, 2027 US ISM Mfg Prices Paid (69.3e vs 70.2p) & New Orders (56.9p)",
+   "url": "https://longbridge.com/en/events/10001044"
+  },
+  {
+   "item": "Wed Jan 6, 2027 Eurozone Flash HICP (Dec): 10:00 GMT / 05:00 EST, prior 3.7% YoY (Nov)",
+   "url": "https://fxmacrodata.com/eur/inflation/calendar"
+  }
+ ]
+}
