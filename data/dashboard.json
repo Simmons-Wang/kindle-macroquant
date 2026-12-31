@@ -1,13 +1,13 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 19:33",
-  "generated_utc": "2026-12-31T19:33:00Z",
+  "edition": "LIVE 19:57",
+  "generated_utc": "2026-12-31T19:57:00Z",
   "summary": {
     "regime": "US bonds shut 2026 at 2Y 4.98% (+12bp) & 10Y 5.19% (highest yr-end since '99); SPX -1.4% (7,227, all 11/11 sectors red), IXIC -1.6%; DXY 107.43 (+0.4%), Brent $89.8, Cu $6.02, BTC slips <$49k.",
-    "alert": "NEXT: 21:00/16:00 US Cash Close (1.5h) · Fri Jan 1 Global Shut (Cu/Chip Laws)"
+    "alert": "NEXT: 21:00/16:00 US Cash Close (1h) · Fri Jan 1 Global Shut (Cu/Chip Laws)"
   },
   "review": {
-    "date": "Thu 31 Dec · as of 19:33 GMT",
+    "date": "Thu 31 Dec · as of 19:57 GMT",
     "rows": [
       {
         "when": "19:00",
@@ -150,85 +150,85 @@
       "k": "UST2Y",
       "v": 4.98,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.19,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.57,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 21,
       "u": "bp",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.98,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.14,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "DXY",
       "v": 107.43,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0544,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2672,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.87,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6477,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "USDCNH",
       "v": 6.669,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "VIX",
@@ -240,7 +240,7 @@
       "k": "SPX",
       "v": 7226.9,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "NDX",
@@ -252,19 +252,19 @@
       "k": "WTI",
       "v": 80.85,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "BRENT",
       "v": 89.78,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     },
     {
       "k": "GOLD",
       "v": 3570.62,
       "u": null,
-      "as_of": "Thu 19:33 GMT"
+      "as_of": "Thu 19:57 GMT"
     }
   ],
   "sources": "TradingEconomics, StockTitan, MotleyFool, EurasiaBN, Investing, DOL",
