@@ -1,21 +1,21 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 18:00",
-  "generated_utc": "2026-12-31T18:00:00Z",
+  "edition": "LIVE 19:33",
+  "generated_utc": "2026-12-31T19:33:00Z",
   "summary": {
-    "regime": "Midday US sell-off deepens 1h before 19:00 bond close: SPX -1.2% (7,246), IXIC -1.4%, Dow -1.1% (10/11 sectors red); UST 2Y 4.95%/10Y 5.18% (Jan hike odds 85%); Brent $89.4, Cu $6.03, Gold $3,581.",
-    "alert": "NEXT: 19:00/14:00 US Bond Close (SIFMA, 1h) · 21:00/16:00 US Cash Close"
+    "regime": "US bonds shut 2026 at 2Y 4.98% (+12bp) & 10Y 5.19% (highest yr-end since '99); SPX -1.4% (7,227, all 11/11 sectors red), IXIC -1.6%; DXY 107.43 (+0.4%), Brent $89.8, Cu $6.02, BTC slips <$49k.",
+    "alert": "NEXT: 21:00/16:00 US Cash Close (1.5h) · Fri Jan 1 Global Shut (Cu/Chip Laws)"
   },
   "review": {
-    "date": "Thu 31 Dec · as of 18:00 GMT",
+    "date": "Thu 31 Dec · as of 19:33 GMT",
     "rows": [
       {
-        "when": "17:55",
+        "when": "19:00",
         "cat": "RISK",
         "imp": "H",
-        "event": "SPX -1.2%, IXIC -1.4% (Midday)",
-        "result": "SPX 7,246 (-1.2%), IXIC 24,380 (-1.4%), Dow -1.1%; 10/11 sectors red",
-        "impact": "UST 2Y 4.95% (+10bp), 10Y 5.18% (Jan hike 85%); Gold $3,581 (+1.6%), Brent $89.4, Cu $6.03; Anthropic -6.8%, FCX +12.4%"
+        "event": "US Bond Close; All 11 SPX Red",
+        "result": "UST 2Y 4.98% (+12bp), 10Y 5.19% (+11bp, hi since '99), 30Y 5.57%",
+        "impact": "SPX 7,227 (-1.4%, 11/11 red), IXIC -1.6%; DXY 107.43 (+0.4%), Brent $89.8, Cu $6.02, BTC $49.0k (-1.9%); ANT -7.3%"
       },
       {
         "when": "13:30",
@@ -59,19 +59,6 @@
     ]
   },
   "board": [
-    {
-      "date": "Thu, Dec 31",
-      "tag": "Today",
-      "rows": [
-        {
-          "ldn": "19:00",
-          "ny": "14:00",
-          "cat": "RISK",
-          "event": "US Bond Early Close (SIFMA)",
-          "notes": "UST/FI close 14:00 EST (US stocks full day; UK/HK half-day; DE/JP/KR shut)"
-        }
-      ]
-    },
     {
       "date": "Fri, Jan 1",
       "rows": [
@@ -147,101 +134,101 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.95 (+10bp) · 10Y 5.18 (+10bp) · 2s10s +23bp · 10Y Real 2.97 · Gilt 5.14 · Bund 3.29"
+      "v": "UST 2Y 4.98 (+12bp) · 10Y 5.19 (+11bp) · 2s10s +21bp · 10Y Real 2.98 · Gilt 5.14 · Bund 3.29"
     },
     {
       "k": "FX",
-      "v": "DXY 107.18 (+0.2%) · EUR 1.0574 · GBP 1.2700 · JPY 162.78 · AUD 0.6489 (+0.3%) · CNH 6.668"
+      "v": "DXY 107.43 (+0.4%) · EUR 1.0544 (-0.5%) · GBP 1.2672 · JPY 162.87 · AUD 0.6477 · CNH 6.669"
     },
     {
       "k": "VOL",
-      "v": "VIX 17.76 (+5.6%) · SPX 7,246 (-1.2%) · Brent 89.43 (+6.1%) · Gold 3,581 (+1.6%) · Cu 6.03"
+      "v": "VIX 17.76 (+5.6%) · SPX 7,227 (-1.4%) · Brent 89.78 (+6.5%) · Gold 3,571 (+1.3%) · Cu 6.02"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.95,
+      "v": 4.98,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.18,
+      "v": 5.19,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.57,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 23,
+      "v": 21,
       "u": "bp",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.97,
+      "v": 2.98,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.14,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "DXY",
-      "v": 107.18,
+      "v": 107.43,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.0574,
+      "v": 1.0544,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.27,
+      "v": 1.2672,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.78,
+      "v": 162.87,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6489,
+      "v": 0.6477,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.668,
+      "v": 6.669,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "VIX",
@@ -251,9 +238,9 @@
     },
     {
       "k": "SPX",
-      "v": 7246.0,
+      "v": 7226.9,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "NDX",
@@ -265,23 +252,31 @@
       "k": "WTI",
       "v": 80.85,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "BRENT",
-      "v": 89.43,
+      "v": 89.78,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3580.7,
+      "v": 3570.62,
       "u": null,
-      "as_of": "Thu 18:00 GMT"
+      "as_of": "Thu 19:33 GMT"
     }
   ],
-  "sources": "MotleyFool, EurasiaBN, TradingEconomics, StockTitan, Investing, DOL",
+  "sources": "TradingEconomics, StockTitan, MotleyFool, EurasiaBN, Investing, DOL",
   "source_log": [
+    {
+      "item": "Thu Dec 31 19:32 GMT Post-SIFMA US Bond Close & Live Cross-Asset (TradingEconomics): UST 2Y 4.98% (+12.3bp, +149bp YTD), 10Y 5.192% (+10.5bp, +102bp YTD), 30Y 5.57% (+8.1bp), 10Y TIPS 2.98%; SPX 7,226.90 (-1.42%); DXY 107.426 (+0.40%), EUR 1.0544 (-0.52%), GBP 1.2672, JPY 162.87, AUD 0.6477, CNH 6.669; Brent $89.78 (+6.47%), WTI $80.85 (+5.88%), Copper $6.02 (+9.93%), Gold $3,570.62 (+1.31%), BTC $48,994 (-1.86%); Anthropic $142.20 (-7.28%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield#1932gmt"
+    },
+    {
+      "item": "Thu Dec 31 StockTitan Live (13:12 EST / 18:12 GMT): SPX 7,232.44 (-1.35%, all 11/11 sectors red: XLK -1.85%, XLI -1.82%, XLE -0.26%, XLB -0.59%), Nasdaq -1.58%, Dow -1.28%; JBLU -11.19%, NCLH -5.79%, ANT -7.12% (303M lockup Jan 5), FCX +12.42%, TGB +25.04%; BTC <$50k ($49,040)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026#1812gmt"
+    },
     {
       "item": "Thu Dec 31 Midday Sell-Off (Motley Fool 11:31 ET / 16:31 GMT): SPX 7,246 (-1.17%), Nasdaq Composite 24,380 (-1.41%), Dow 49,424 (-1.08%)",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
