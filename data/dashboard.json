@@ -1,21 +1,28 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "LIVE 12:50",
-  "generated_utc": "2026-12-31T12:50:03Z",
+  "edition": "LIVE 14:12",
+  "generated_utc": "2026-12-31T14:12:15Z",
   "summary": {
-    "regime": "Oil tops +6%: WTI breaks $81 ($81.05) & Brent hits $89.50 (+6.1%) on Iran 'ready for war' & 13 mined tankers; UST 2Y 4.92% (+6bp), 10Y 5.15% (+6bp), DXY 107.06, SPX <7,300 (-0.5%), Cu $5.98.",
-    "alert": "NEXT: 13:30/08:30 US Claims · 19:00/14:00 Bond Close (UK shut; Fri Global Shut)"
+    "regime": "US claims 188k (<190ke) & cont 1.637M (3-yr low) reinforce Fed hike path as oil +6.1% (WTI $81.05, Brent $89.50) & Israel security cabinet meets on Iran; UST 10Y 5.15%, DXY 107.06, SPX fut -0.5%.",
+    "alert": "NEXT: 14:30/09:30 US Open · 19:00/14:00 Bond Close (UK shut; Fri Global Shut)"
   },
   "review": {
-    "date": "Thu 31 Dec · as of 12:50 GMT",
+    "date": "Thu 31 Dec · as of 14:12 GMT",
     "rows": [
       {
-        "when": "12:50",
+        "when": "13:30",
+        "cat": "ECO",
+        "event": "US Initial Jobless Claims",
+        "result": "188k vs 190ke | 182k rev; Cont 1.637M (low since '23; cyber/holiday)",
+        "impact": "Keeps Jan +25bp Fed hike >80%; UST 2Y 4.92% (+6bp), 10Y 5.15% (+6bp), DXY 107.06, SPX fut 7,298 (-0.5%), Gold $3,559"
+      },
+      {
+        "when": "13:17",
         "cat": "RISK",
         "imp": "H",
-        "event": "WTI >$81 & Brent $89.5 (+6.1%)",
-        "result": "Iran FM 'ready for war' (13 tankers mined); EU Gas +3.9% (€66.41)",
-        "impact": "UST 2Y 4.92% (+6bp), 10Y 5.15% (+6bp), Gilt 5.15% (+8bp); DXY 107.06; SPX <7,300 (-0.5%), FTSE shut flat (+10% in 2026)"
+        "event": "Oil +6% (WTI >$81); IL Meets",
+        "result": "WTI $81.05 & Brent $89.50 (+6.1%); Iran 'ready for war'; IL cab meets",
+        "impact": "EU Gas +3.9% (€66.41), Gilt 5.15% (+8bp); FTSE shut 10,954 (+0.05%, +10.3% 2026); airlines/cruises slip premarket"
       },
       {
         "when": "04:36",
@@ -48,14 +55,6 @@
         "event": "US Close: 3rd Slide; Dow <50k",
         "result": "SPX -0.8% (7,331), Dow -1.0% (49,963), NDX -0.7%, R2K -1.5%; VIX 16.82",
         "impact": "NVDA -2.5%, META -2.3%, SPCX -2.3%, GOOGL -1.2%; Cyber +3.0-3.4%; SPX fut -0.2% (7,317) Thu AM; BTC +2.5% ($51,157)"
-      },
-      {
-        "when": "Wed 19:00",
-        "cat": "CB",
-        "imp": "H",
-        "event": "FOMC Minutes (Dec 8-9)",
-        "result": "Hawkish: 'almost all' see more hikes; couple open to >25bp; $10B RMPs",
-        "impact": "CME Jan +25bp hike >80% (60bp priced for 2027); UST 2Y 4.86%, 10Y 5.09% (+2bp), 30Y 5.49%, 2s10s +23bp; EUR 1.0590"
       }
     ]
   },
@@ -64,13 +63,6 @@
       "date": "Thu, Dec 31",
       "tag": "Today",
       "rows": [
-        {
-          "ldn": "13:30",
-          "ny": "08:30",
-          "cat": "ECO",
-          "event": "US Initial Jobless Claims",
-          "notes": "Cons 185k | 181k prior (cont 1,698k e vs 1,652k p); year-end labor tightness"
-        },
         {
           "ldn": "19:00",
           "ny": "14:00",
@@ -88,7 +80,7 @@
           "ny": "",
           "cat": "RISK",
           "imp": "H",
-          "event": "New Year's; Cu/Chip Laws",
+          "event": "New Year; Cu/Chip Laws",
           "notes": "Global markets shut; 15% US copper tariff & China AI chip export law start"
         }
       ]
@@ -171,132 +163,144 @@
       "k": "UST2Y",
       "v": 4.92,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "UST10Y",
       "v": 5.15,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "UST30Y",
       "v": 5.55,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "UST2S10S",
       "v": 23,
       "u": "bp",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "UST10Y_REAL",
       "v": 2.97,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "GILT10Y",
       "v": 5.15,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "DXY",
       "v": 107.06,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "EURUSD",
       "v": 1.0587,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "GBPUSD",
       "v": 1.2707,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "USDJPY",
       "v": 162.52,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "AUDUSD",
       "v": 0.6488,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "USDCNH",
       "v": 6.669,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "VIX",
       "v": 17.72,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "SPX",
       "v": 7298.14,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "NDX",
       "v": 27429.14,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "WTI",
       "v": 81.05,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "BRENT",
       "v": 89.5,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     },
     {
       "k": "GOLD",
       "v": 3559.1,
       "u": null,
-      "as_of": "Thu 12:50 GMT"
+      "as_of": "Thu 14:12 GMT"
     }
   ],
-  "sources": "TradingEconomics, Guardian, Shafaq, WhiteHouse, CNN, Fed, AP",
+  "sources": "DOL/StockAnalysis, TradingEconomics, Guardian, Shafaq, WhiteHouse, AP",
   "source_log": [
+    {
+      "item": "Thu Dec 31 13:30 GMT US Initial Jobless Claims (DOL / StockAnalysis): 188,000 actual vs 190,000 Dow Jones est (prev revised to 182,000 from 181,000; 4-wk avg 186,250); Continuing Claims 1,637,000 (prev rev 1,638,000, lowest since Feb 2023)",
+      "url": "https://stockanalysis.com/news/jobless-claims-december-31-2026/"
+    },
+    {
+      "item": "Thu Dec 31 13:30 GMT RTTNews/finanzen.ch: US weekly initial jobless claims rose +6,000 to 188,000 vs 190,000 expected",
+      "url": "https://www.finanzen.ch/nachrichten/zinsen/u-s-weekly-jobless-claims-rise-to-188-000-1036857274"
+    },
+    {
+      "item": "Thu Dec 31 13:17 GMT The Guardian Business Live: Israel security cabinet (PM Gadi Eisenkot) meeting today over Iran fighting risk (Bloomberg); FTSE 100 officially closed at 10,954 (+0.05%, +10.3% in 2026, equalling 1984-89 6-yr streak)",
+      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+    },
+    {
+      "item": "Thu Dec 31 SeekingAlpha/TradingView: Airline (DAL, LUV, UAL, AAL) and cruise stocks turn defensive premarket on +6% oil spike",
+      "url": "https://www.tradingview.com/news/seekingalpha:5cfee4dd8094b:0-airline-cruise-stocks-turn-defensive-on-geopolitically-fueled-oil-spike/"
+    },
     {
       "item": "Thu Dec 31 12:50 GMT Live Rates & Cross-Asset (TradingEconomics): WTI $81.05 (+6.14%), Brent $89.50 (+6.14%), EU Gas EUR 66.41 (+3.90%), Copper $5.98 (+9.13%), Gold $3,559.10 (+0.98%); UST 2Y 4.92% (+6.3bp), 10Y 5.151% (+6.4bp), 30Y 5.55% (+6.3bp), 10Y TIPS 2.97%, UK Gilt 10Y 5.153% (+7.9bp), Bund 3.29%; DXY 107.06 (+0.06%), EUR 1.0587, GBP 1.2707, JPY 162.52, AUD 0.6488, CNH 6.6690; SPX 7,298.14 (-0.45%), FTSE 10,949 (0.00%, shut 12:30 GMT), CAC 8,360 (-0.54%), BTC $51,026",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "item": "Thu Dec 31 The Guardian Business Live (10:51 GMT): Iran FM Abbas Araqchi warns 'Do not threaten us. We are ready for war, more ready than any time before'; Brent surges +6% to $89.41/bbl; UK 10Y Gilt jumped >10bp (largest 1-day rise since Sep)",
-      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
     },
     {
       "item": "Thu Dec 31 Kotak Neo: WTI crude gained +5.74% to $80.74/bbl and Brent topped $89.02/bbl as Trump weighs fresh Iran strikes & 7 tankers caught fire",
