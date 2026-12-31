@@ -1,14 +1,22 @@
 {
   "session": "THU 31 DEC 2026",
-  "edition": "AM",
-  "generated_utc": "2026-12-31T07:03:00Z",
+  "edition": "LIVE 09:18",
+  "generated_utc": "2026-12-31T09:18:31Z",
   "summary": {
-    "regime": "Overnight commodity & geopolitical shock: Trump sets 15% copper tariff (Jan 1; Cu +16% to $6.30) & weighs new Iran nuclear strikes (Brent +3.6% $87.36, Gold $3,567); UST 10Y 5.09%, DXY 107.04.",
+    "regime": "London oil/rates breakout: WTI $80.58 (+5.5%) & Brent $88.76 (+5.3%) on Iran 7 tanker fires & US strike risk; UST 10Y 5.15% (+6bp), Gilt 5.16% (+9bp), SPX <7,300 (-0.5%), Cu $6.13 (+11.9%).",
     "alert": "TODAY: 13:30/08:30 US Claims · 19:00/14:00 Bond Close (UK/HK half-day; Fri Shut)"
   },
   "review": {
-    "date": "Thu 31 Dec · Overnight & Wed Close",
+    "date": "Thu 31 Dec · as of 09:18 GMT",
     "rows": [
+      {
+        "when": "09:17",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "Oil >$80 & Rates Jump (LDN)",
+        "result": "Iran reports 7 tanker fires; WTI $80.58 (+5.5%), Brent $88.76 (+5.3%)",
+        "impact": "UST 10Y 5.15% (+6bp, 6W high), Gilt 5.16% (+9bp); SPX <7,300 (-0.5%), VIX 17.72; CAC -0.7%, FTSE +0.1%; Cu $6.13 (+12%)"
+      },
       {
         "when": "04:36",
         "cat": "RISK",
@@ -31,7 +39,7 @@
         "imp": "H",
         "event": "China NBS PMIs (Dec)",
         "result": "Mfg 49.5 vs 49.5e | 49.4p; Non-Mfg 50.0 vs 49.7e | 49.7p; Comp 50.4",
-        "impact": "Services beat hits 50.0; Shanghai +0.4% (3,597), HSI -0.1% (half-day), ASX -0.9% (2026 +3.2%); CNH 6.665 (07:01)"
+        "impact": "Services beat hits 50.0; Shanghai +0.8% (3,611), HSI +0.2% (22,773), ASX -0.9% (2026 +3.2%); CNH 6.672"
       },
       {
         "when": "Wed 21:00",
@@ -48,13 +56,6 @@
         "event": "FOMC Minutes (Dec 8-9)",
         "result": "Hawkish: 'almost all' see more hikes; couple open to >25bp; $10B RMPs",
         "impact": "CME Jan +25bp hike >80% (60bp priced for 2027); UST 2Y 4.86%, 10Y 5.09% (+2bp), 30Y 5.49%, 2s10s +23bp; EUR 1.0590"
-      },
-      {
-        "when": "Wed 15:30",
-        "cat": "ECO",
-        "event": "US EIA Crude & Chicago PMI",
-        "result": "EIA +5.0M bbl vs -2.1Me (+0.83Mp); Chicago PMI 53.9 vs 56.0e | 57.4p",
-        "impact": "Wed crude drop reversed overnight on Iran/Riyadh strike risk; OFAC warns Hormuz shippers on Iran safe-passage deals"
       }
     ]
   },
@@ -154,141 +155,157 @@
   "levels": [
     {
       "k": "RATES",
-      "v": "UST 2Y 4.86 · 10Y 5.09 (+2bp) · 2s10s +23bp · 10Y Real 2.89 · Gilt 5.07 · Bund 3.29 (07:01)"
+      "v": "UST 2Y 4.90 · 10Y 5.15 (+6bp) · 2s10s +24bp · 10Y Real 2.97 · Gilt 5.16 (+9bp) · Bund 3.29"
     },
     {
       "k": "FX",
-      "v": "DXY 107.04 (+0.1%) · EUR 1.0590 · GBP 1.2693 · JPY 162.42 · AUD 0.6491 (+0.3%) · CNH 6.665"
+      "v": "DXY 107.07 (+0.1%) · EUR 1.0587 · GBP 1.2702 · JPY 162.51 · AUD 0.6487 (+0.2%) · CNH 6.672"
     },
     {
       "k": "VOL",
-      "v": "VIX 16.82 · SPX fut -0.2% · Brent 87.36 (+3.6%) · Gold 3,567 (+1.2%) · Cu 6.30 (+16.0%)"
+      "v": "VIX 17.72 · SPX <7,300 (-0.5%) · Brent 88.76 (+5.3%) · WTI 80.58 (+5.5%) · Cu 6.13 (+11.9%)"
     }
   ],
   "levels_data": [
     {
       "k": "UST2Y",
-      "v": 4.86,
+      "v": 4.9,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "UST10Y",
-      "v": 5.09,
+      "v": 5.15,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "UST30Y",
-      "v": 5.49,
+      "v": 5.56,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "UST2S10S",
-      "v": 23,
+      "v": 24,
       "u": "bp",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "UST10Y_REAL",
-      "v": 2.89,
+      "v": 2.97,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "GILT10Y",
-      "v": 5.07,
+      "v": 5.16,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "BUND10Y",
       "v": 3.29,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "JGB10Y",
       "v": 2.79,
       "u": "%",
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "DXY",
-      "v": 107.04,
+      "v": 107.07,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "EURUSD",
-      "v": 1.059,
+      "v": 1.0587,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "GBPUSD",
-      "v": 1.2693,
+      "v": 1.2702,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "USDJPY",
-      "v": 162.42,
+      "v": 162.51,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "AUDUSD",
-      "v": 0.6491,
+      "v": 0.6487,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "USDCNH",
-      "v": 6.6652,
+      "v": 6.6719,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "VIX",
-      "v": 16.82,
+      "v": 17.72,
       "u": null,
-      "as_of": "Wed 30 Dec Close"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "SPX",
-      "v": 7317.98,
+      "v": 7298.64,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "NDX",
-      "v": 27525.52,
+      "v": 27429.14,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "WTI",
-      "v": 79.21,
+      "v": 80.58,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "BRENT",
-      "v": 87.36,
+      "v": 88.76,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     },
     {
       "k": "GOLD",
-      "v": 3567.37,
+      "v": 3565.1,
       "u": null,
-      "as_of": "Thu 07:01 GMT"
+      "as_of": "Thu 09:17 GMT"
     }
   ],
-  "sources": "WhiteHouse, CNN, AP, FederalReserve, TradingEconomics, Newsquawk",
+  "sources": "TradingEconomics, FMT, AlJazeera, WhiteHouse, CNN, Fed, AP",
   "source_log": [
+    {
+      "item": "Thu Dec 31 09:17 GMT Live Rates (TradingEconomics): UST 10Y 5.147% (+6.0bp, 6W high), 2Y 4.90% (+4.4bp), 30Y 5.56% (+6.6bp), 10Y TIPS 2.97%, UK Gilt 10Y 5.16% (+8.6bp), Bund 3.29%, JGB 2.79%",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Thu Dec 31 09:17 GMT Live Cross-Asset (TradingEconomics): WTI $80.58 (+5.52%), Brent $88.76 (+5.27%), EU Gas EUR 65.96 (+3.21%), COMEX Copper $6.13 (+11.86%), Gold $3,565.10 (+1.15%), Silver $42.23 (+4.41%), SPX fut 7,298.64 (-0.44%/-0.49%), VIX 17.72, CAC -0.72%, FTSE +0.07%, Shanghai +0.76% (3,611), HSI +0.22% (22,773), DXY 107.07, EUR 1.0587, GBP 1.2702, JPY 162.51, AUD 0.6487, CNH 6.6719, BTC $50,993",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "item": "Thu Dec 31 07:50 GMT FMT: Oil prices surge over 4% as Iran reports 7 tanker fires and US weighs fresh strikes",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+    },
+    {
+      "item": "Thu Dec 31 Al Jazeera: Oil prices spike after reports Trump considering resuming major air strikes on Iran; Brent tops $88",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    },
     {
       "item": "Thu Dec 31 White House Section 232 Copper Proclamation: 15% ad valorem tariff on refined copper & copper alloys effective Jan 1, 2027, rising to 30% Jan 1, 2028",
       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
@@ -296,10 +313,6 @@
     {
       "item": "Thu Dec 31 04:36 GMT CNN Breaking: Trump convened Cabinet (Hegseth, Joint Chiefs Chair Caine) seriously mulling new Iran strikes (possibly Pickaxe Mountain underground nuclear site); Cuba Deputy FM says no negotiations with US",
       "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
-    },
-    {
-      "item": "Thu Dec 31 07:01 GMT Live Cross-Asset (TradingEconomics): COMEX Copper $6.3024 (+16.01%), Brent $87.36 (+3.60%), WTI $79.21 (+3.73%), Gold $3,567.37 (+1.22%), Silver $41.93 (+3.68%), BTC $51,157 (+2.47%); UST 2Y 4.86%, 10Y 5.09% (5.087%, +1.6bp), 30Y 5.49%, 10Y TIPS 2.89%, Gilt 5.07%, Bund 3.29%, JGB 2.79%; DXY 107.04 (+0.05%), EUR 1.0590, GBP 1.2693, JPY 162.42, AUD 0.6491 (+0.28%), CNY 6.6652; SPX fut 7,317 (-0.2%), Shanghai +0.37% (3,597), HSI -0.11% (22,699), ASX -0.90% (8,995)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "item": "Thu Dec 31 01:30 GMT China NBS PMIs (Dec 2026): Manufacturing PMI 49.5 vs 49.5e | 49.4p; Non-Manufacturing PMI 50.0 vs 49.7e | 49.7p; Composite PMI 50.4 vs 50.0p",
