@@ -1,21 +1,21 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 19:09",
-  "generated_utc": "2027-01-01T19:09:00Z",
+  "edition": "LIVE 20:20",
+  "generated_utc": "2027-01-01T20:20:00Z",
   "summary": {
-    "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
+    "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35%; UK pulls Iran staff as Trump weighs strikes; Korea chips +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 19:09 GMT",
+    "date": "Fri 1 Jan · as of 20:20 GMT",
     "rows": [
       {
         "when": "Fri PM",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran: Sun Talks; Hormuz Risk",
-        "result": "Trump: 'nothing imminent'; Tehran hosts Sun 6-nation talks; Oman hit",
-        "impact": "UKMTO 283-26 off Sohar; Houthi missile downed; G10 shut (Brent $90.33); BTC $48,966 (-0.7% at 19:07)"
+        "event": "Iran: UK Staff Out; NSC Meets",
+        "result": "UK pulls Iran staff; Trump-Eisenkot call & Fri NSC meet; Sun 6-way",
+        "impact": "US weighs new strikes (Israel seen joining); UKMTO 283-26; G10 shut (Brent $90.33); BTC $48,986 (-0.7% at 20:20)"
       },
       {
         "when": "Fri 00:00",
@@ -326,8 +326,16 @@
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
     {
-      "item": "Fri Jan 1 19:09 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 19:06-19:07 GMT: BTC $48,966.39 (-0.71%), ETH $1,612.33 (+0.96%); no new breaking shocks since 18:30 GMT",
+      "item": "Fri Jan 1 20:20 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 20:20 GMT: BTC $48,986.32 (-0.67%), ETH $1,608.08 (+0.70%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Fri Jan 1 UK Temporarily Withdraws Staff from Iran Amid Escalation Fears; New Democrat-Controlled US Congress Takes Office Sunday Alongside Tehran 6-Nation FM Talks (AP / KARE11)",
+      "url": "https://www.kare11.com/article/syndication/associatedpress/heres-where-things-stand-as-us-iran-tensions-rise-again/616-0b8a8b63-fa91-46b5-b08b-c543fa3d2e7e"
+    },
+    {
+      "item": "Fri Jan 1 Trump & Israeli PM Eisenkot Discussed Iran; Trump Expected to Meet Top National Security Team Friday as US Weighs New Strikes with Israel Expected to Join (Axios / Anadolu Agency)",
+      "url": "https://www.aa.com.tr/en/americas/trump-israels-eisenkot-talked-iran-as-us-weighs-new-strikes-report/4178288"
     },
     {
       "item": "Fri Jan 1 Tehran to Host Six-Nation Foreign Ministers Regional Security Talks Sunday (Jan 3); Trump Signals No Imminent Iran Strikes (WANA / Al Jazeera)",
