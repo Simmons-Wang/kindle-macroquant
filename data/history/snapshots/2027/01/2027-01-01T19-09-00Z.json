@@ -1,0 +1,437 @@
+{
+ "session": "MON 4 JAN 2027",
+ "edition": "LIVE 19:09",
+ "generated_utc": "2027-01-01T19:09:00Z",
+ "summary": {
+  "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
+  "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
+ },
+ "review": {
+  "date": "Fri 1 Jan · as of 19:09 GMT",
+  "rows": [
+   {
+    "when": "Fri PM",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "Iran: Sun Talks; Hormuz Risk",
+    "result": "Trump: 'nothing imminent'; Tehran hosts Sun 6-nation talks; Oman hit",
+    "impact": "UKMTO 283-26 off Sohar; Houthi missile downed; G10 shut (Brent $90.33); BTC $48,966 (-0.7% at 19:07)"
+   },
+   {
+    "when": "Fri 00:00",
+    "cat": "ECO",
+    "imp": "H",
+    "event": "S.Korea Dec Trade (Record)",
+    "result": "Exports +103.3% YoY vs 87.9%e ($141.3B); Semis +258%; Surplus $61.58B",
+    "impact": "Imports +39.0% vs 35%e; fastest export surge since 1974 on AI memory boom; markets shut (USD/KRW 1,331; Mon chip open)"
+   },
+   {
+    "when": "Thu 23:20",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US Hikes Canada Autos to 35%",
+    "result": "Trump raises CA car/parts tariff 25%->35% (<50% threat); live in ~1 wk",
+    "impact": "PM Carney cites USMCA breach & NA supply-chain hit; markets shut (USD/CAD 1.4462); adds US inflation & Fed-hike risk"
+   },
+   {
+    "when": "Thu 21:00",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "2026 Close: 10Y 5.21%, Oil $90",
+    "result": "SPX 7,266 (-0.9%, +6.1% '26), IXIC -1.0%, Dow -441; 10Y 5.21%, 2Y 5.00",
+    "impact": "Brent $90.33 (+7.1%), WTI $80.87 (+40.8% '26); VIX 18.34 (+9%), DXY 107.45 (22-mo hi), Gold $3,579 (-18% '26)"
+   },
+   {
+    "when": "Thu 16:04",
+    "cat": "RISK",
+    "imp": "H",
+    "event": "US Bans China Autos to 2042",
+    "result": "Trump signs 15-yr+ Chinese car ban; Beijing warns of countermeasures",
+    "impact": "Compounds Jan 1 15% US Cu tariff (COMEX $6.03, +10%) & ECMA AI chip law; CNH 6.669, DXY 107.45 (+0.4%)"
+   },
+   {
+    "when": "Thu 13:30",
+    "cat": "ECO",
+    "event": "US Initial Jobless Claims",
+    "result": "188k vs 190ke | 182k rev; Cont 1.637M (low since '23; cyber/holiday)",
+    "impact": "Keeps Jan +25bp Fed hike >80%; UST 2Y ended 5.00% (+14bp), 10Y 5.21% (+12bp, hi since '99); 30Y mortgage 7.21%"
+   }
+  ]
+ },
+ "board": [
+  {
+   "date": "Mon, Jan 4",
+   "tag": "Next Session",
+   "rows": [
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "2027 Open: Tariffs & AI Law",
+     "notes": "First trade on 15% Cu tariff, 35% CA auto hike & ECMA chip law; CN rare-earth pause ends Jan 10"
+    }
+   ]
+  },
+  {
+   "date": "Tue, Jan 5",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US ISM Mfg PMI & JOLTS",
+     "notes": "ISM 55.1e | 55.4p (Prices 69.3e); JOLTS 7.75Me | 7.74Mp; DE/FR/IT flash CPI"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 6",
+   "rows": [
+    {
+     "ldn": "10:00",
+     "ny": "05:00",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "EZ Flash HICP (Dec)",
+     "notes": "Cons n/v | 3.7% YoY prior (2.4% core); key for ECB path & EUR/Bund curve"
+    },
+    {
+     "ldn": "13:15",
+     "ny": "08:15",
+     "cat": "ECO",
+     "event": "US ADP Employment (Dec)",
+     "notes": "Cons +45k | +76k prior; private payrolls preview ahead of Fri Jan 8 NFP"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 7",
+   "rows": [
+    {
+     "ldn": "15:00",
+     "ny": "10:00",
+     "cat": "ECO",
+     "event": "US ISM Services PMI (Dec)",
+     "notes": "Cons n/v (expansion exp); Nov US Trade Balance 13:30/08:30 (record deficit)"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 8",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Nonfarm Payrolls (Dec)",
+     "notes": "Cons +70k | -6k prior; unemp 4.1%e | 4.0%p; 5-yr revisions; Jan 27 FOMC"
+    }
+   ]
+  },
+  {
+   "date": "Wed, Jan 13",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US CPI (Dec)",
+     "notes": "Cons n/v | 3.7% YoY prior (Nov); final CPI print before Jan 27 FOMC hike"
+    }
+   ]
+  },
+  {
+   "date": "Thu, Jan 14",
+   "rows": [
+    {
+     "ldn": "BMO",
+     "ny": "",
+     "cat": "EARN",
+     "imp": "H",
+     "event": "Q4 Banks: JPM, WFC, C, MS",
+     "notes": "JPM ~11:45/06:45 (call 13:30/08:30), WFC ~12:00/07:00; implied move n/v"
+    },
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US PPI (Dec)",
+     "notes": "Cons n/v; wholesale pipeline inflation & PCE inputs after Wed CPI"
+    }
+   ]
+  },
+  {
+   "date": "Fri, Jan 15",
+   "rows": [
+    {
+     "ldn": "13:30",
+     "ny": "08:30",
+     "cat": "ECO",
+     "imp": "H",
+     "event": "US Retail Sales (Dec)",
+     "notes": "Cons n/v; holiday spend test; BAC/USB BMO; UK Nov IP 07:00; US IP 14:15"
+    },
+    {
+     "ldn": "All day",
+     "ny": "",
+     "cat": "RISK",
+     "imp": "H",
+     "event": "Jan Monthly OPEX & LEAPS",
+     "notes": "2027 equity LEAPS & monthly expiry ahead of Mon Jan 18 US MLK holiday"
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "k": "RATES",
+   "v": "UST 2Y 5.00 (+14bp)·10Y 5.21 (+12bp)·2s10s +21bp·Real 2.99·Gilt 4.72/5.14 (Thu close)"
+  },
+  {
+   "k": "FX",
+   "v": "DXY 107.45 (+0.4%) · EUR 1.0544 (-0.5%) · GBP 1.2674 · JPY 162.95 · AUD 0.6476 · CNH 6.669"
+  },
+  {
+   "k": "VOL",
+   "v": "VIX 18.34 (+9.0%) · SPX 7,266 (-0.9%) · Brent 90.33 (+7.1%) · WTI 80.87 · Gold 3,579 (Close)"
+  }
+ ],
+ "levels_data": [
+  {
+   "k": "UST2Y",
+   "v": 5.0,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "UST10Y",
+   "v": 5.21,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "UST30Y",
+   "v": 5.59,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "UST2S10S",
+   "v": 21,
+   "u": "bp",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "UST10Y_REAL",
+   "v": 2.99,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "GILT2Y",
+   "v": 4.72,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "GILT10Y",
+   "v": 5.14,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "BUND10Y",
+   "v": 3.29,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "JGB10Y",
+   "v": 2.79,
+   "u": "%",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "DXY",
+   "v": 107.45,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "EURUSD",
+   "v": 1.0544,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "GBPUSD",
+   "v": 1.2674,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "USDJPY",
+   "v": 162.95,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "AUDUSD",
+   "v": 0.6476,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "USDCNH",
+   "v": 6.6687,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "VIX",
+   "v": 18.34,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "SPX",
+   "v": 7265.61,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "WTI",
+   "v": 80.87,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "BRENT",
+   "v": 90.33,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "k": "GOLD",
+   "v": 3578.5,
+   "u": null,
+   "as_of": "Thu Dec 31 close"
+  }
+ ],
+ "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
+ "source_log": [
+  {
+   "item": "Fri Jan 1 19:09 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 19:06-19:07 GMT: BTC $48,966.39 (-0.71%), ETH $1,612.33 (+0.96%); no new breaking shocks since 18:30 GMT",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Fri Jan 1 Tehran to Host Six-Nation Foreign Ministers Regional Security Talks Sunday (Jan 3); Trump Signals No Imminent Iran Strikes (WANA / Al Jazeera)",
+   "url": "https://wanaen.com/tehran-meeting-to-focus-on-regional-security-not-iran-us-talks/"
+  },
+  {
+   "item": "Fri Jan 1 13:43 GMT Live Check (TradingEconomics / EA WorldView): G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%); no new breaking shocks since 13:36 GMT",
+   "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
+  },
+  {
+   "item": "Fri Jan 1 12:18 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%), SOL $60.63 (+1.43%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield#1218gmt"
+  },
+  {
+   "item": "Fri Jan 1 Trump & Qatar Emir Sheikh Tamim Discuss De-Escalation & Freedom of Maritime Navigation Amid US Refueler Deployments to Tel Aviv (Times of Israel)",
+   "url": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/"
+  },
+  {
+   "item": "Fri Jan 1 10:00 GMT (15:30 IST) India 2027 First Session Close (Business Standard / ET): Sensex 82,154.55 (-94.64, -0.12%), Nifty50 25,275.50 (-0.14%), USD/INR 93.5525 (-0.1%); G10 shut; BTC $49,342 (+0.08%)",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+  },
+  {
+   "item": "Fri Jan 1 Iran Tightens Control Over Strait of Hormuz, Warns Ships Against Unauthorized Routes; FM Araghchi Says Iran Ready for War 'More Than Ever' (Middle East Monitor)",
+   "url": "https://www.middleeastmonitor.com/20270101-iran-tightens-control-over-strait-of-hormuz-warns-ships-against-using-unauthorised-routes/"
+  },
+  {
+   "item": "Fri Jan 1 Saudi-Led Coalition Intercepts Houthi Cruise Missile, 2 Drones & Bomb Boat Targeting Saudi Arabia/Red Sea; US Seizes $475M Iran-Linked Crypto (Gulf News)",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+  },
+  {
+   "item": "Fri Jan 1 09:35 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; India Sensex 82,104 (-0.18%, 10Y 7.334%), BTC $49,342 (+0.08%), ETH $1,599.56 (+0.16%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield#0935gmt"
+  },
+  {
+   "item": "Fri Jan 1 Iran FM Spokesman Denies Supplying Drones/Weapons to Cuba; Trump Tells Axios 'No Decisions Yet' on Iran Strikes (Times of Israel / Iran International)",
+   "url": "https://www.timesofisrael.com/liveblog_entry/iran-trump-claim-that-we-provided-drones-offensive-weapons-to-cuba-an-absolute-lie/"
+  },
+  {
+   "item": "Fri Jan 1 02:11 GMT Trump Says 'Nothing Imminent' on Iran Strikes; White House Denies S.Iran Explosions; Tanker Hit by Projectile Off Oman's Sohar (UKMTO 283-26); US Refuelers Land in Tel Aviv (Times of Israel / Indian Express)",
+   "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+  },
+  {
+   "item": "Fri Jan 1 UKMTO Warning 283-26 & Red Sea 26 Drifting Mines Removed (Indian Express)",
+   "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-netanyahu-trump-prepared-strike-tehran-hormuz-shipping-india-oil-prices-today-11028864/"
+  },
+  {
+   "item": "Fri Jan 1 00:00 GMT South Korea Dec 2026 Exports +103.3% YoY vs 87.9%e to Record $141.3B (Semis +258% to $74.45B), Imports +39.0% vs 35%e, Record Surplus $61.58B vs $53.05Be (MOTIE / TradingEconomics)",
+   "url": "https://tradingeconomics.com/south-korea/exports-yoy/news/614069"
+  },
+  {
+   "item": "Fri Jan 1 South Korea Record Trade Surplus $61.58B in Dec 2026 (TradingEconomics)",
+   "url": "https://tradingeconomics.com/south-korea/balance-of-trade"
+  },
+  {
+   "item": "Thu Dec 31 23:20 GMT (18:20 EST) Trump Raises Tariffs on Canadian Cars & Auto Parts from 25% to 35% (Effective Within 1 Week of Federal Register); PM Carney Warns USMCA Breach (The Guardian / Reuters / TradingEconomics)",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+  },
+  {
+   "item": "Fri Jan 1 06:36 GMT Final 2026 Cross-Asset Settlement & Live Crypto (TradingEconomics): SPX 7,265.61 (-0.90%), UST 2Y 5.00% (+13.8bp), 10Y 5.21% (+12.3bp), 30Y 5.59%, 10Y TIPS 2.99%, Gilt 10Y 5.14%, Bund 10Y 3.29%, JGB 10Y 2.79%; Brent $90.33 (+7.13%), WTI $80.87 (+5.91%), Gold $3,578.50 (+1.53%), Copper $6.03; DXY 107.45 (22-mo hi), EUR 1.0544, GBP 1.2674, JPY 162.95, AUD 0.6476, CNH 6.6687, CAD 1.4462; BTC $49,108 (-0.39%)",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "item": "Thu Dec 31 UK 2Y Gilt Close: 4.72% (+6bp) (TradingEconomics)",
+   "url": "https://tradingeconomics.com/united-kingdom/2-year-note-yield"
+  },
+  {
+   "item": "Thu Dec 31 Official 2026 US Close & Full-Year Gains (CNN / Kiplinger / Cboe): SPX +6.14% '26, Dow 49,520 (-441, +3.03% '26), Nasdaq 24,493 (-1.0%, +5.38% '26), WTI +40.8% '26, VIX 18.34 (+9.04%)",
+   "url": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026"
+  },
+  {
+   "item": "Thu Dec 31 16:04 GMT Trump Signs Law Banning Chinese Autos Through At Least 2042; 15% US Copper Tariff & ECMA AI Chip Law Live Jan 1; China Rare-Earth Pause Ends Jan 10 (The Oregon Group / Canadian Mining Report)",
+   "url": "https://theoregongroup.com/latest-news/us-15-percent-tariff-refined-copper-january-2027/"
+  },
+  {
+   "item": "Thu Dec 31 US Initial Jobless Claims: 188k vs 190ke | 182k rev; Continuing Claims 1.637M (low since Feb 2023) (DOL / StockAnalysis)",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-31-2026/"
+  },
+  {
+   "item": "Tue Jan 5, 2027 US ISM Mfg PMI Consensus: 55.1e vs 55.4p (Longbridge)",
+   "url": "https://longbridge.com/en/events/10001049"
+  },
+  {
+   "item": "Week of Jan 4, 2027 Consensus (TradingEconomics Week Ahead): NFP +70k (-6k p), Unemp 4.1%e (4.0%p), ADP +45k (+76k p), JOLTS 7.75Me (7.74Mp), DE/FR/IT Flash CPI Tue Jan 5",
+   "url": "https://tradingeconomics.com/articles/12312026091341.htm"
+  },
+  {
+   "item": "Wed Jan 6, 2027 Eurozone Flash HICP (Dec): 10:00 LDN / 05:00 NY, prior 3.7% YoY (2.4% core), cons n/v (Eurostat / FinanceCalendar)",
+   "url": "https://www.financecalendar.com/event/eurozone-flash-cpi-january-2027/"
+  },
+  {
+   "item": "Jan 2027 Official BLS Schedule: JOLTS Tue Jan 5 10:00 ET, NFP Fri Jan 8 08:30 ET, CPI Wed Jan 13 08:30 ET, PPI Thu Jan 14 08:30 ET",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "item": "Jan 2027 Calendar: ISM Services Thu Jan 7 10:00 ET, US Retail Sales Fri Jan 15 08:30 ET, US IP Fri Jan 15 09:15 ET, UK Nov IP Fri Jan 15 07:00 LDN (Scotiabank)",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html"
+  },
+  {
+   "item": "Q4 2026 Big Bank Earnings: Thu Jan 14 BMO JPM (~06:45 ET, call 08:30), WFC (~07:00 ET), C, MS; Fri Jan 15 BMO BAC (~06:45 ET), USB (JorgAI)",
+   "url": "https://jorgai.com/blog/q4-2026-earnings-season-january-14-2027"
+  },
+  {
+   "item": "Fri Jan 15, 2027 Monthly OPEX & 2027 Equity LEAPS Expiration ahead of Mon Jan 18 MLK Holiday (EarningsWatcher / StockTitan)",
+   "url": "https://earnings-watcher.com/wiki/options-expiration-calendar"
+  }
+ ]
+}
