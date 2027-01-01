@@ -1,13 +1,13 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 20:20",
-  "generated_utc": "2027-01-01T20:20:00Z",
+  "edition": "LIVE 20:48",
+  "generated_utc": "2027-01-01T20:48:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35%; UK pulls Iran staff as Trump weighs strikes; Korea chips +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 20:20 GMT",
+    "date": "Fri 1 Jan · as of 20:48 GMT",
     "rows": [
       {
         "when": "Fri PM",
@@ -15,7 +15,7 @@
         "imp": "H",
         "event": "Iran: UK Staff Out; NSC Meets",
         "result": "UK pulls Iran staff; Trump-Eisenkot call & Fri NSC meet; Sun 6-way",
-        "impact": "US weighs new strikes (Israel seen joining); UKMTO 283-26; G10 shut (Brent $90.33); BTC $48,986 (-0.7% at 20:20)"
+        "impact": "US weighs new strikes (Israel seen joining); UKMTO 283-26; G10 shut (Brent $90.33); BTC $48,860 (-0.9% at 20:46)"
       },
       {
         "when": "Fri 00:00",
@@ -326,7 +326,7 @@
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
     {
-      "item": "Fri Jan 1 20:20 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 20:20 GMT: BTC $48,986.32 (-0.67%), ETH $1,608.08 (+0.70%)",
+      "item": "Fri Jan 1 20:48 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 20:46 GMT: BTC $48,859.76 (-0.92%), ETH $1,605.51 (+0.54%); no new breaking shocks since 20:20 GMT",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
