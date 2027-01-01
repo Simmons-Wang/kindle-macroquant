@@ -1,13 +1,13 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 10:40",
-  "generated_utc": "2027-01-01T10:40:00Z",
+  "edition": "LIVE 12:19",
+  "generated_utc": "2027-01-01T12:19:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 10:40 GMT",
+    "date": "Fri 1 Jan · as of 12:19 GMT",
     "rows": [
       {
         "when": "Fri AM",
@@ -15,7 +15,7 @@
         "imp": "H",
         "event": "Iran: Trump 'No Imminent Hit'",
         "result": "Trump: 'nothing imminent'; Oman tanker hit; Houthi missile shot down",
-        "impact": "UKMTO 283-26 off Sohar; Saudi downs 2 drones & bomb boat; G10 shut (Brent $90.33; India -0.1%, BTC $49,342)"
+        "impact": "UKMTO 283-26 off Sohar; Trump-Qatar de-escalation call; G10 shut (Brent $90.33; India -0.1%, BTC $49,409)"
       },
       {
         "when": "Fri 00:00",
@@ -325,6 +325,14 @@
   ],
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
+    {
+      "item": "Fri Jan 1 12:18 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%), SOL $60.63 (+1.43%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield#1218gmt"
+    },
+    {
+      "item": "Fri Jan 1 Trump & Qatar Emir Sheikh Tamim Discuss De-Escalation & Freedom of Maritime Navigation Amid US Refueler Deployments to Tel Aviv (Times of Israel)",
+      "url": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/"
+    },
     {
       "item": "Fri Jan 1 10:00 GMT (15:30 IST) India 2027 First Session Close (Business Standard / ET): Sensex 82,154.55 (-94.64, -0.12%), Nifty50 25,275.50 (-0.14%), USD/INR 93.5525 (-0.1%); G10 shut; BTC $49,342 (+0.08%)",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
