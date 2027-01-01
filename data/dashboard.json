@@ -1,13 +1,13 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 12:19",
-  "generated_utc": "2027-01-01T12:19:00Z",
+  "edition": "LIVE 13:36",
+  "generated_utc": "2027-01-01T13:36:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 12:19 GMT",
+    "date": "Fri 1 Jan · as of 13:36 GMT",
     "rows": [
       {
         "when": "Fri AM",
@@ -325,6 +325,10 @@
   ],
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
+    {
+      "item": "Fri Jan 1 13:35 GMT Live Check: G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%); India Ports Min confirms 3 missing from Liberia-flagged tanker MT AL FAYA in Hormuz; Netanyahu denies Cuba drone briefing (EA WorldView / The National)",
+      "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
+    },
     {
       "item": "Fri Jan 1 12:18 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%), SOL $60.63 (+1.43%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield#1218gmt"
