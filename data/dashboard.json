@@ -1,21 +1,21 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 09:36",
-  "generated_utc": "2027-01-01T09:36:00Z",
+  "edition": "LIVE 09:48",
+  "generated_utc": "2027-01-01T09:48:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 09:36 GMT",
+    "date": "Fri 1 Jan · as of 09:48 GMT",
     "rows": [
       {
-        "when": "Fri 02:11",
+        "when": "Fri AM",
         "cat": "RISK",
         "imp": "H",
         "event": "Iran: Trump 'No Imminent Hit'",
-        "result": "Trump: 'nothing imminent'; WH denies S.Iran blasts; Oman tanker hit",
-        "impact": "UKMTO 283-26 off Sohar; Iran denies Cuba arms claim; G10 shut (Brent $90.33; India -0.2%, BTC $49,342 at 09:36)"
+        "result": "Trump: 'nothing imminent'; Oman tanker hit; Houthi missile shot down",
+        "impact": "UKMTO 283-26 off Sohar; Saudi downs 2 drones & bomb boat; G10 shut (Brent $90.33; India flat, BTC $49,342)"
       },
       {
         "when": "Fri 00:00",
@@ -325,6 +325,14 @@
   ],
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
+    {
+      "item": "Fri Jan 1 09:30 GMT (15:00 IST) India Late-Session Rebound (Business Standard): Sensex 82,262 (+0.02%), Nifty50 25,300 (+0.04%), Nifty Oil & Gas -1%+; G10 shut; BTC $49,342 (+0.08%), ETH $1,599.56 (+0.16%)",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+    },
+    {
+      "item": "Fri Jan 1 Saudi-Led Coalition Intercepts Houthi Cruise Missile, 2 Drones & Bomb Boat Targeting Saudi Arabia/Red Sea; US Seizes $475M Iran-Linked Crypto (Gulf News)",
+      "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+    },
     {
       "item": "Fri Jan 1 09:35 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; India Sensex 82,104 (-0.18%, 10Y 7.334%), BTC $49,342 (+0.08%), ETH $1,599.56 (+0.16%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield#0935gmt"
