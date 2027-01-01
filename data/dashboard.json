@@ -1,21 +1,21 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 20:48",
-  "generated_utc": "2027-01-01T20:48:00Z",
+  "edition": "PM",
+  "generated_utc": "2027-01-01T21:50:00Z",
   "summary": {
-    "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35%; UK pulls Iran staff as Trump weighs strikes; Korea chips +258%; markets shut (10Y 5.21%, Brent $90.33).",
-    "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
+    "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35%; UK pulls Iran staff & BTC drops -3.6% as Trump holds Fri NSC meet; Korea chips +258%; G10 shut (10Y 5.21%, Brent $90.33).",
+    "alert": "NEXT: Mon Jan 4 2027 Open (15% Cu Tariff, 35% CA Auto & Iran Risk) · Fri Holiday"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 20:48 GMT",
+    "date": "Fri 1 Jan · PM (G10 Holiday)",
     "rows": [
       {
         "when": "Fri PM",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran: UK Staff Out; NSC Meets",
+        "event": "Iran: UK Staff Out; BTC -3.6%",
         "result": "UK pulls Iran staff; Trump-Eisenkot call & Fri NSC meet; Sun 6-way",
-        "impact": "US weighs new strikes (Israel seen joining); UKMTO 283-26; G10 shut (Brent $90.33); BTC $48,860 (-0.9% at 20:46)"
+        "impact": "US weighs strikes (IDF on high alert); G10 shut (Brent $90.33); 24/7 risk-off: BTC $47,523 (-3.6%), ETH $1,563 (-2.1%)"
       },
       {
         "when": "Fri 00:00",
@@ -114,7 +114,7 @@
           "ny": "10:00",
           "cat": "ECO",
           "event": "US ISM Services PMI (Dec)",
-          "notes": "Cons n/v (expansion exp); Nov US Trade Balance 13:30/08:30 (record deficit)"
+          "notes": "Cons n/v | 55.8 prior; Nov US Trade Balance 13:30/08:30 (record deficit)"
         }
       ]
     },
@@ -326,8 +326,20 @@
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
     {
-      "item": "Fri Jan 1 20:48 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto at 20:46 GMT: BTC $48,859.76 (-0.92%), ETH $1,605.51 (+0.54%); no new breaking shocks since 20:20 GMT",
+      "item": "Fri Jan 1 21:50 GMT PM Full Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); sharp 24/7 crypto selloff at 21:50 GMT: BTC $47,522.69 (-3.64%), ETH $1,563.01 (-2.13%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Fri Jan 1 Britain Withdraws Diplomatic Staff from Iran; Israeli Military on High Alert (Cannot Strike Alone Without US); Trump Holds Fri NSC Meeting (The Guardian / Axios)",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+    },
+    {
+      "item": "Fri Jan 1 Scoop: Trump & Israeli PM Eisenkot Spoke Thursday; Trump Convening Second Iran National Security Meeting on New Year's Day (Axios)",
+      "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes"
+    },
+    {
+      "item": "Thu Jan 7, 2027 US ISM Services PMI (Dec): 15:00 LDN / 10:00 NY, prior 55.8 (Nov), consensus not yet published (ISM / FinanceCalendar)",
+      "url": "https://www.financecalendar.com/event/us-ism-services-pmi-january-2027/"
     },
     {
       "item": "Fri Jan 1 UK Temporarily Withdraws Staff from Iran Amid Escalation Fears; New Democrat-Controlled US Congress Takes Office Sunday Alongside Tehran 6-Nation FM Talks (AP / KARE11)",
