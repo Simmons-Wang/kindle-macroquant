@@ -1,21 +1,21 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 13:43",
-  "generated_utc": "2027-01-01T13:43:00Z",
+  "edition": "LIVE 14:36",
+  "generated_utc": "2027-01-01T14:36:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 13:43 GMT",
+    "date": "Fri 1 Jan · as of 14:36 GMT",
     "rows": [
       {
-        "when": "Fri AM",
+        "when": "Fri PM",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran: Trump 'No Imminent Hit'",
-        "result": "Trump: 'nothing imminent'; Oman tanker hit; Houthi missile shot down",
-        "impact": "UKMTO 283-26 off Sohar; Trump-Qatar de-escalation call; G10 shut (Brent $90.33; India -0.1%, BTC $49,409)"
+        "event": "Iran: Sun Talks; Hormuz Risk",
+        "result": "Trump: 'nothing imminent'; Tehran hosts Sun 6-nation talks; Oman hit",
+        "impact": "UKMTO 283-26 off Sohar; Houthi missile downed; G10 shut (Brent $90.33); BTC $48,939 (-0.8% at 14:35)"
       },
       {
         "when": "Fri 00:00",
@@ -325,6 +325,14 @@
   ],
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
+    {
+      "item": "Fri Jan 1 14:36 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto dips at 14:35 GMT: BTC $48,938.89 (-0.76%), ETH $1,603.42 (+0.40%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Fri Jan 1 Tehran to Host Six-Nation Foreign Ministers Regional Security Talks Sunday (Jan 3); Trump Signals No Imminent Iran Strikes (WANA / Al Jazeera)",
+      "url": "https://wanaen.com/tehran-meeting-to-focus-on-regional-security-not-iran-us-talks/"
+    },
     {
       "item": "Fri Jan 1 13:43 GMT Live Check (TradingEconomics / EA WorldView): G10 markets shut at Dec 31 close; BTC $49,409 (+0.22%), ETH $1,611.72 (+0.92%); no new breaking shocks since 13:36 GMT",
       "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
