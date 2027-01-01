@@ -1,21 +1,21 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "PM",
-  "generated_utc": "2027-01-01T21:50:00Z",
+  "edition": "LIVE 22:51",
+  "generated_utc": "2027-01-01T22:51:00Z",
   "summary": {
-    "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35%; UK pulls Iran staff & BTC drops -3.6% as Trump holds Fri NSC meet; Korea chips +258%; G10 shut (10Y 5.21%, Brent $90.33).",
-    "alert": "NEXT: Mon Jan 4 2027 Open (15% Cu Tariff, 35% CA Auto & Iran Risk) · Fri Holiday"
+    "regime": "BREAKING: Blasts hit Tehran, Mashhad, Karaj & Qom (no US/Israel claim) after UK pulls Iran staff; BTC -3.6%; 35% CA auto & 15% Cu tariffs loom; G10 shut (10Y 5.21%, Brent $90.33).",
+    "alert": "BREAKING: Iran Blasts (Tehran/Mashhad) · Next: Sun Futures / Mon Jan 4 2027 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · PM (G10 Holiday)",
+    "date": "Fri 1 Jan · as of 22:51 GMT",
     "rows": [
       {
-        "when": "Fri PM",
+        "when": "Fri 22:40",
         "cat": "RISK",
         "imp": "H",
-        "event": "Iran: UK Staff Out; BTC -3.6%",
-        "result": "UK pulls Iran staff; Trump-Eisenkot call & Fri NSC meet; Sun 6-way",
-        "impact": "US weighs strikes (IDF on high alert); G10 shut (Brent $90.33); 24/7 risk-off: BTC $47,523 (-3.6%), ETH $1,563 (-2.1%)"
+        "event": "BREAKING: Blasts Across Iran",
+        "result": "State media: blasts in Tehran, Mashhad (3), Karaj & Qom; no claim yet",
+        "impact": "Follows UK staff exit & Trump NSC meet; G10 shut (Brent $90.33); 24/7: BTC $47,549 (-3.6%), ETH $1,561 (-2.2%)"
       },
       {
         "when": "Fri 00:00",
@@ -326,8 +326,16 @@
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
     {
-      "item": "Fri Jan 1 21:50 GMT PM Full Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); sharp 24/7 crypto selloff at 21:50 GMT: BTC $47,522.69 (-3.64%), ETH $1,563.01 (-2.13%)",
+      "item": "Fri Jan 1 22:51 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto risk-off at 22:50 GMT: BTC $47,548.79 (-3.58%), ETH $1,561.27 (-2.24%)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "item": "Fri Jan 1 22:41 GMT BREAKING: Iranian State Media Reports Explosions in Tehran and Mashhad Early Saturday; No Immediate US or Israeli Claim of Responsibility (AP / WSLS)",
+      "url": "https://www.wsls.com/news/politics/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/"
+    },
+    {
+      "item": "Fri Jan 1 22:45 GMT BREAKING: Multiple Explosions Reportedly Heard in Tehran, Karaj, Qom and Mashhad (Times of Israel)",
+      "url": "https://www.timesofisrael.com/liveblog_entry/multiple-explosions-reportedly-heard-in-irans-tehran-karaj-and-qom/"
     },
     {
       "item": "Fri Jan 1 Britain Withdraws Diplomatic Staff from Iran; Israeli Military on High Alert (Cannot Strike Alone Without US); Trump Holds Fri NSC Meeting (The Guardian / Axios)",
