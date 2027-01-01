@@ -1,13 +1,13 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "AM",
-  "generated_utc": "2027-01-01T06:36:00Z",
+  "edition": "LIVE 09:36",
+  "generated_utc": "2027-01-01T09:36:00Z",
   "summary": {
     "regime": "2027 opens on trade & Iran shocks: Trump hikes Canada auto tariffs to 35% & says 'nothing imminent' on Iran despite Oman tanker hit; Korea chip exports +258%; markets shut (10Y 5.21%, Brent $90.33).",
     "alert": "TODAY Fri Jan 1 US/Global Holiday (15% Cu Tariff & AI Law) · Next: Mon Jan 4 Open"
   },
   "review": {
-    "date": "Fri 1 Jan · Overnight & Thu 31 Dec Close",
+    "date": "Fri 1 Jan · as of 09:36 GMT",
     "rows": [
       {
         "when": "Fri 02:11",
@@ -15,7 +15,7 @@
         "imp": "H",
         "event": "Iran: Trump 'No Imminent Hit'",
         "result": "Trump: 'nothing imminent'; WH denies S.Iran blasts; Oman tanker hit",
-        "impact": "UKMTO 283-26 off Sohar; US refuelers land in Tel Aviv; markets shut (Brent $90.33, +7.1%; BTC $49,108, -0.4% at 06:36)"
+        "impact": "UKMTO 283-26 off Sohar; Iran denies Cuba arms claim; G10 shut (Brent $90.33; India -0.2%, BTC $49,342 at 09:36)"
       },
       {
         "when": "Fri 00:00",
@@ -325,6 +325,14 @@
   ],
   "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
   "source_log": [
+    {
+      "item": "Fri Jan 1 09:35 GMT Live Check (TradingEconomics): G10 markets shut at Dec 31 close; India Sensex 82,104 (-0.18%, 10Y 7.334%), BTC $49,342 (+0.08%), ETH $1,599.56 (+0.16%)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield#0935gmt"
+    },
+    {
+      "item": "Fri Jan 1 Iran FM Spokesman Denies Supplying Drones/Weapons to Cuba; Trump Tells Axios 'No Decisions Yet' on Iran Strikes (Times of Israel / Iran International)",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-trump-claim-that-we-provided-drones-offensive-weapons-to-cuba-an-absolute-lie/"
+    },
     {
       "item": "Fri Jan 1 02:11 GMT Trump Says 'Nothing Imminent' on Iran Strikes; White House Denies S.Iran Explosions; Tanker Hit by Projectile Off Oman's Sohar (UKMTO 283-26); US Refuelers Land in Tel Aviv (Times of Israel / Indian Express)",
       "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
