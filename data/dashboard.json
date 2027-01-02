@@ -1,21 +1,37 @@
 {
   "session": "MON 4 JAN 2027",
-  "edition": "LIVE 22:51",
-  "generated_utc": "2027-01-01T22:51:00Z",
+  "edition": "AM",
+  "generated_utc": "2027-01-02T07:05:00Z",
   "summary": {
-    "regime": "BREAKING: Blasts hit Tehran, Mashhad, Karaj & Qom (no US/Israel claim) after UK pulls Iran staff; BTC -3.6%; 35% CA auto & 15% Cu tariffs loom; G10 shut (10Y 5.21%, Brent $90.33).",
-    "alert": "BREAKING: Iran Blasts (Tehran/Mashhad) · Next: Sun Futures / Mon Jan 4 2027 Open"
+    "regime": "US/Israel launch major Iran strikes (MOAB on Hormuz island; Khamenei targeted, Jalili killed); IRGC bans Gulf oil loading 13:30 GMT; Iran hits Israel/Saudi/UAE; BTC $46.9k (-4.5% vs Thu).",
+    "alert": "Sat 13:30/08:30 IRGC Gulf Oil Ban · Sun 23:00/18:00 Futures Open (Oil >$100 Risk)"
   },
   "review": {
-    "date": "Fri 1 Jan · as of 22:51 GMT",
+    "date": "Sat 2 Jan · as of 07:05 GMT",
     "rows": [
       {
-        "when": "Fri 22:40",
+        "when": "Sat 06:25",
         "cat": "RISK",
         "imp": "H",
-        "event": "BREAKING: Blasts Across Iran",
-        "result": "State media: blasts in Tehran, Mashhad (3), Karaj & Qom; no claim yet",
-        "impact": "Follows UK staff exit & Trump NSC meet; G10 shut (Brent $90.33); 24/7: BTC $47,549 (-3.6%), ETH $1,561 (-2.2%)"
+        "event": "IRGC Bans Gulf Oil Terminals",
+        "result": "IRGC Navy bans Gulf/Oman tanker docking from 13:30 GMT; threatens hits",
+        "impact": "Oil seen spiking >$100 Mon open (Brent $90.33 Thu close, +48% '26); S.Korea emergency refiner meet; G10 shut"
+      },
+      {
+        "when": "Sat 00:00",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US/Israel Launch Iran Strikes",
+        "result": "MOAB on Hormuz island; Khamenei targeted; Jalili killed; Fordow hit",
+        "impact": "Iran fires missiles at Israel & Saudi (5 intercepted); 1 dead in Dubai, DXB delays; 24/7 BTC $46,880 (-1.0% Sat)"
+      },
+      {
+        "when": "Sat 04:51",
+        "cat": "RISK",
+        "imp": "H",
+        "event": "US Congress Vows War Halt",
+        "result": "Dem-led Congress sworn in Sun; Schumer/Jeffries vow War Powers bill",
+        "impact": "Trump says strikes 'not finished', Sat presser ahead; PM Eisenkot warns prolonged op; ETH $1,524 (-1.6% Sat)"
       },
       {
         "when": "Fri 00:00",
@@ -40,21 +56,6 @@
         "event": "2026 Close: 10Y 5.21%, Oil $90",
         "result": "SPX 7,266 (-0.9%, +6.1% '26), IXIC -1.0%, Dow -441; 10Y 5.21%, 2Y 5.00",
         "impact": "Brent $90.33 (+7.1%), WTI $80.87 (+40.8% '26); VIX 18.34 (+9%), DXY 107.45 (22-mo hi), Gold $3,579 (-18% '26)"
-      },
-      {
-        "when": "Thu 16:04",
-        "cat": "RISK",
-        "imp": "H",
-        "event": "US Bans China Autos to 2042",
-        "result": "Trump signs 15-yr+ Chinese car ban; Beijing warns of countermeasures",
-        "impact": "Compounds Jan 1 15% US Cu tariff (COMEX $6.03, +10%) & ECMA AI chip law; CNH 6.669, DXY 107.45 (+0.4%)"
-      },
-      {
-        "when": "Thu 13:30",
-        "cat": "ECO",
-        "event": "US Initial Jobless Claims",
-        "result": "188k vs 190ke | 182k rev; Cont 1.637M (low since '23; cyber/holiday)",
-        "impact": "Keeps Jan +25bp Fed hike >80%; UST 2Y ended 5.00% (+14bp), 10Y 5.21% (+12bp, hi since '99); 30Y mortgage 7.21%"
       }
     ]
   },
@@ -68,8 +69,8 @@
           "ny": "",
           "cat": "RISK",
           "imp": "H",
-          "event": "2027 Open: Tariffs & AI Law",
-          "notes": "First trade on 15% Cu tariff, 35% CA auto hike & ECMA chip law; CN rare-earth pause ends Jan 10"
+          "event": "2027 Open: Iran Oil Shock & Tariffs",
+          "notes": "First cash open post-Iran strikes/Hormuz ban + 15% Cu tariff, 35% CA auto hike & ECMA chip law"
         }
       ]
     },
@@ -323,19 +324,35 @@
       "as_of": "Thu Dec 31 close"
     }
   ],
-  "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Reuters, TimesOfIsrael, Cboe",
+  "sources": "BLS, Eurostat, MOTIE, TradingEconomics, Guardian, NPR, TheNational",
   "source_log": [
     {
-      "item": "Fri Jan 1 22:51 GMT Live Check (TradingEconomics / Google Finance): G10 markets shut at Dec 31 close (UST 10Y 5.21%, Brent $90.33); 24/7 crypto risk-off at 22:50 GMT: BTC $47,548.79 (-3.58%), ETH $1,561.27 (-2.24%)",
+      "item": "Sat Jan 2 06:39 GMT Middle East Crisis Live (The Guardian): US/Israel launch major Iran strikes; US drops GBU-43/B MOAB on Hormuz island; Supreme Leader Mojtaba Khamenei targeted (Trump: 50-50 to 70-30 killed), Saeed Jalili killed, Fordow nuclear facility hit (no radiation risk); IRGC Navy prohibits tankers from docking at Gulf & Gulf of Oman oil terminals from 17:00 Tehran (13:30 GMT / 08:30 EST) Sat; 1 killed in Dubai interception debris, UAE partial airspace closure, Emirates suspends Dubai check-ins",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+      "item": "Sat Jan 2 02:42 GMT US & Israel Strikes on Iran & Retaliation (NPR / GPB): Iran fires waves of missiles at Israel (Tel Aviv/Jerusalem) and Saudi Arabia (5 missiles intercepted); NetBlocks reports near-total Iran internet blackout; incoming Dem Congress leaders Schumer & Jeffries vow binding War Powers legislation early next week",
+      "url": "https://www.gpb.org/news/2027/01/01/the-us-and-israel-have-launched-new-strikes-against-iran"
+    },
+    {
+      "item": "Sat Jan 2 Oil Prices Expected to Surge Further After Iran Strikes (The National / Chosun Ilbo): Brent settled at $90.33 Thu (+48% in 2026); Hormuz clearance averaged 10.9M bpd vs 17.1M pre-war; analysts warn oil may exceed $100 Mon open; South Korea MOTIE holds emergency refiner/shipping meeting Sat",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+      "item": "Sat Jan 2 South Korea Emergency Refiner Meeting & Oil >$100 Risk (Chosun Ilbo)",
+      "url": "https://www.chosun.com/english/industry-en/2027/01/02/CRMP7T6PIZBUFPHWUPGB3QBJNM/"
+    },
+    {
+      "item": "Sat Jan 2 07:00 GMT Live Cross-Asset & 24/7 Crypto Check (TradingEconomics / Google Finance): G10 markets shut at Thu Dec 31 close (UST 2Y 5.00%, 10Y 5.21%, 30Y 5.59%, 10Y TIPS 2.99%, Gilt 10Y 5.14%, Bund 10Y 3.29%, JGB 10Y 2.79%, DXY 107.45, EUR 1.0544, GBP 1.2674, JPY 162.95, AUD 0.6476, CNH 6.6687, SPX 7,265.61, Brent $90.33, WTI $80.87, Gold $3,578.50); 24/7 Crypto at 07:00 GMT Sat: BTC $46,880 (-0.96% Sat, -4.5% vs Thu close), ETH $1,524.41 (-1.60% Sat)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "item": "Fri Jan 1 22:41 GMT BREAKING: Iranian State Media Reports Explosions in Tehran and Mashhad Early Saturday; No Immediate US or Israeli Claim of Responsibility (AP / WSLS)",
-      "url": "https://www.wsls.com/news/politics/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/"
+      "item": "Sat Jan 2 Re-Verified Week Ahead Calendar (TradingEconomics): Tue Jan 5 JOLTS 7.75Me (7.74Mp) & DE/FR/IT Flash CPI; Wed Jan 6 EZ Flash HICP (3.7%p) & US ADP +45k (+76k p); Fri Jan 8 NFP +70k (-6k p), Unemp 4.1%e (4.0%p)",
+      "url": "https://tradingeconomics.com/articles/12312026091341.htm"
     },
     {
-      "item": "Fri Jan 1 22:45 GMT BREAKING: Multiple Explosions Reportedly Heard in Tehran, Karaj, Qom and Mashhad (Times of Israel)",
-      "url": "https://www.timesofisrael.com/liveblog_entry/multiple-explosions-reportedly-heard-in-irans-tehran-karaj-and-qom/"
+      "item": "Sat Jan 2 Re-Verified Official BLS Jan 2027 Schedule: JOLTS Tue Jan 5 10:00 ET, NFP Fri Jan 8 08:30 ET, CPI Wed Jan 13 08:30 ET, PPI Thu Jan 14 08:30 ET",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     },
     {
       "item": "Fri Jan 1 Britain Withdraws Diplomatic Staff from Iran; Israeli Military on High Alert (Cannot Strike Alone Without US); Trump Holds Fri NSC Meeting (The Guardian / Axios)",
